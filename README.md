@@ -1,6 +1,6 @@
 # Conversational recommender simulation
 
-This repository accompanies the paper "How Much Should a Conversational Recommender System Converse?". It creates interactions between a conversational recommender and persona-based LLM buyers using the OpenAI API. The repo contains data for 40 persona categories, as well as the implemented catalogs and evaluation results for 10 of these categories. It supports two main modes of interaction: 1) an adaptive agent that decides when to recommend based on the interaction and 2) a controlled branching policy used in the paper, which evaluates how recommendations and downstream outcomes change as the buyer provides more information. 
+This repository accompanies the paper "[How Much Should a Conversational Recommender System Converse?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6481459)". It creates interactions between a conversational recommender and persona-based LLM buyers using the OpenAI API. The repo contains data for 40 persona categories, as well as the implemented catalogs and evaluation results for 10 of these categories. It supports two main modes of interaction: 1) an adaptive agent that decides when to recommend based on the interaction and 2) a controlled branching policy used in the paper, which evaluates how recommendations and downstream outcomes change as the buyer provides more information. 
 
 The paper additionally contains scripts for generating the figures in the paper. 
 
