@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "kettle_001",
+      "gender": "male",
+      "background": "Remote worker in a small apartment kitchen, makes tea and instant meals between meetings. ",
+      "ground_truth_need": "He needs a counter-top electric kettle that reliably lasts for years with heavy daily use (4\u20136 boils/day) and never leaks at the base. The dealbreaker is durability and consistent performance; he is replacing a unit that started rusting and intermittently failed to heat. He strongly prefers an all-stainless interior with minimal plastic contact, plus an easy-lift cordless base and a lid that opens smoothly with a thumb button. Secondary wants include fast boil time, easy descaling, and a stable handle grip. Budget target is $70, with a hard maximum of $110 if longevity seems genuinely better.",
+      "context_trail": [
+        "I'm looking for a kettle.",
+        "My main priority is [[something that won\u2019t fail or start leaking after a few months]].",
+        "I also want [[an all-stainless interior with no plastic touching the water]].",
+        "It would help if [[the base is cordless so I can lift it off easily]].",
+        "I really prefer [[a lid that opens with a simple thumb button, not a fiddly latch]].",
+        "If possible, I\u2019d like [[a faster boil time than a typical budget kettle]].",
+        "I\u2019m aiming for [[around $70, and I don\u2019t want to go over $110]].",
+        "A nice extra would be [[that it\u2019s easy to descale and clean inside]]."
+      ]
+    },
+    {
+      "id": "kettle_002",
+      "gender": "female",
+      "background": "Caregiver for an elderly relative, preparing morning tea in a compact, cluttered kitchen.",
+      "ground_truth_need": "She needs a lightweight stovetop whistling kettle that is easy for an older person to lift and pour safely without requiring a large minimum fill. The primary requirement is low weight when filled for one or two cups, with a balanced handle and controlled pour to reduce strain and spills. A loud whistle is important so it\u2019s noticeable across the house. It must be durable stainless steel and compatible with gas; aesthetics are unimportant. She dislikes wide, awkward handles and sharp lid edges. Budget target is $45, with a hard maximum of $80 if it is significantly easier to handle and safer.",
+      "context_trail": [
+        "I need a kettle.",
+        "The biggest thing is [[it has to be lightweight and easy to lift when it has water in it]].",
+        "I also need [[it to work well for small amounts of water, like a couple cups]].",
+        "It\u2019s important that [[the whistle is loud enough to hear from another room]].",
+        "I\u2019d prefer [[stainless steel for durability]].",
+        "It must be [[safe and steady to pour without wrist strain]].",
+        "I\u2019m trying to keep it [[around $45, and definitely under $80]].",
+        "If possible, I\u2019d like [[a handle that stays comfortable and doesn\u2019t get too hot]]."
+      ]
+    },
+    {
+      "id": "kettle_003",
+      "gender": "unspecified",
+      "background": "Coffee hobbyist who makes pour-over every morning and experiments with different brew recipes.",
+      "ground_truth_need": "They want a premium gooseneck electric kettle optimized for pour-over control, with a narrow spout that enables precise flow rate and a handle shape that feels steady during slow pours. The top priority is consistent pour control, followed by accurate variable temperature with a clear readout for repeatable recipes. They prefer quick heating, stable base, and a hold/warm function, but they can sacrifice capacity since they usually heat under a liter. They dislike sloppy spouts that drip and buttons that feel cheap. Budget target is $140, hard maximum $220 if build quality and temperature accuracy are clearly superior.",
+      "context_trail": [
+        "I'm looking for a kettle.",
+        "My top priority is [[a true gooseneck spout that gives precise pour control]].",
+        "I also need [[variable temperature control with good accuracy]].",
+        "I want [[a clear temperature display I can glance at while brewing]].",
+        "Ideally it has [[a hold/warm feature for a few minutes]].",
+        "I\u2019d like [[a spout that doesn\u2019t drip after I pour]].",
+        "My budget is [[around $140, with a hard cap of $220]].",
+        "A bonus would be [[buttons or a dial that feel solid and not flimsy]]."
+      ]
+    },
+    {
+      "id": "kettle_004",
+      "gender": "female",
+      "background": "Office worker stocking a shared breakroom, trying to avoid constant replacements and complaints.",
+      "ground_truth_need": "She needs a simple electric kettle for an office counter that can survive frequent use by many people without breaking, rusting, or developing lid issues. Reliability is the dealbreaker; she wants something that can handle being used all day and still shut off correctly. She prefers a cordless base for convenience, and a wide opening to make cleaning less of a chore. Temperature presets are not necessary, but she wants a clear water window and a sturdy on/off switch. Budget target is $50, with a hard maximum of $90 if it demonstrably lasts longer and has a good warranty.",
+      "context_trail": [
+        "I want to buy a kettle.",
+        "The main thing is [[it needs to be reliable for heavy daily office use]].",
+        "I\u2019d really like [[an automatic shut-off that works consistently]].",
+        "It should have [[a cordless base so people aren\u2019t wrestling with a cord]].",
+        "Cleaning matters, so [[a wide opening is important]].",
+        "I prefer [[a sturdy switch that won\u2019t feel loose after a few months]].",
+        "I\u2019m trying to stay [[near $50 and not over $90]].",
+        "A small plus would be [[a clear water-level window that\u2019s easy to read]]."
+      ]
+    },
+    {
+      "id": "kettle_005",
+      "gender": "male",
+      "background": "Home cook who uses an induction range and values coordinated kitchen aesthetics.",
+      "ground_truth_need": "He wants a stovetop kettle that works on induction and looks high-end on the counter, with durability that holds up to daily boiling. Induction compatibility is the absolute dealbreaker, followed by build quality that won\u2019t dent easily or develop a loose handle. He prefers stainless steel with a pleasing finish and a comfortable grip, and he wants a whistle so he can multitask. He dislikes kettles that wobble on the cooktop or have cheap plastic accents. Budget target is $120, with a hard maximum of $200 if the craftsmanship and materials are notably better and it feels \u201cbuy it once.\u201d",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[it must be compatible with an induction stovetop]].",
+        "I also want [[something built to last years without loosening or leaking]].",
+        "I\u2019d like [[a whistle so I don\u2019t forget it\u2019s boiling]].",
+        "Appearance matters, so [[it should look premium and fit a modern kitchen]].",
+        "I prefer [[stainless steel with minimal plastic parts]].",
+        "I\u2019m aiming for [[about $120, with a max of $200]].",
+        "A nice detail would be [[a handle that feels comfortable and secure]]."
+      ]
+    },
+    {
+      "id": "kettle_006",
+      "gender": "unspecified",
+      "background": "Tea drinker learning different tea styles and trying to stop guessing water temperature by feel.",
+      "ground_truth_need": "They need an electric kettle with accurate temperature selection and a real-time temperature readout to brew delicate teas without bitterness. The top priority is reliable temperature control (not just \u2018hot\u2019 vs \u2018boil\u2019), and they want the display to be easy to read. They also value consistent shutoff, quick reheats, and a lid that opens smoothly for filling. Capacity around 1\u20131.2 L is fine. They dislike kettles where plastic odors appear after heating. Budget target is $90, with a hard maximum of $150 for trustworthy temperature accuracy and better materials.",
+      "context_trail": [
+        "I need a kettle.",
+        "The main thing is [[variable temperature control, not just boiling]].",
+        "I also want [[a temperature display that shows the actual water temp]].",
+        "It\u2019s important that [[the temperature settings are accurate and repeatable]].",
+        "I\u2019d like [[a dependable auto shut-off every time]].",
+        "I prefer [[no plastic smell when the water heats]].",
+        "My budget is [[around $90, and I won\u2019t go past $150]].",
+        "A small bonus would be [[a lid that opens smoothly for easy filling]]."
+      ]
+    },
+    {
+      "id": "kettle_007",
+      "gender": "female",
+      "background": "Busy parent who regularly forgets timers while juggling chores and kids at home.",
+      "ground_truth_need": "She wants a stovetop whistling kettle that is extremely hard to ruin if someone forgets it, because prior kettles have burned dry and warped. The primary need is durability under neglect, paired with a whistle that is loud and unmistakable from another room. It should work on gas and be simple to maintain, with a sturdy lid and handle. Aesthetics are secondary, but she wants something that won\u2019t rust. Budget target is $60, with a hard maximum of $120 if it is meaningfully sturdier and the whistle is notably louder.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My top priority is [[a kettle that can handle being accidentally left boiling without quickly getting ruined]].",
+        "I also need [[a very loud whistle that\u2019s hard to miss]].",
+        "It should be [[durable enough for daily use over many years]].",
+        "I want [[something that won\u2019t rust easily]].",
+        "It must be [[simple to use with no finicky parts]].",
+        "I\u2019m hoping for [[about $60, with a hard cap of $120]].",
+        "A bonus would be [[a lid that stays secure and doesn\u2019t rattle]]."
+      ]
+    },
+    {
+      "id": "kettle_008",
+      "gender": "male",
+      "background": "Minimalist renter with limited counter space who buys most appliances online and hates returns.",
+      "ground_truth_need": "He needs a straightforward electric kettle that boils quickly and doesn\u2019t develop common failures like random shutoffs, dead heating elements, or base leaks. Reliability is the key factor; fancy temperature features don\u2019t matter. He prefers a compact footprint, a stable base, and an all-metal interior to avoid odor. He is skeptical of overly hyped brands and wants something that feels solid and well-assembled. Budget target is $55, with a hard maximum of $100 if it has stronger reviews for longevity and a meaningful warranty.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The biggest requirement is [[it needs to be reliable and not die within a year or two]].",
+        "I mainly want [[fast boiling on the counter]].",
+        "I\u2019d prefer [[a compact size that doesn\u2019t take up much space]].",
+        "I want [[a stable base that doesn\u2019t feel wobbly]].",
+        "Ideally it has [[an all-metal interior to avoid smells]].",
+        "I\u2019m trying to keep it [[around $55 and under $100]].",
+        "A nice extra would be [[a warranty that actually covers typical failures]]."
+      ]
+    },
+    {
+      "id": "kettle_009",
+      "gender": "female",
+      "background": "European apartment dweller upgrading a kitchen setup and avoiding plastic-heavy appliances.",
+      "ground_truth_need": "She wants an electric kettle available in the EU that matches a modern kitchen and avoids plastic in contact with hot water. The dealbreaker is a stainless-steel interior and lid underside, because she dislikes plastic smell and long-term wear. She also needs a larger capacity for guests and cooking, plus dependable shutoff and easy cleaning. She prefers quiet operation but can tolerate normal kettle noise. Budget target is \u20ac70, with a hard maximum of \u20ac120 if the materials and construction are clearly superior and the kettle is easy to source locally.",
+      "context_trail": [
+        "I need a kettle.",
+        "My top priority is [[a stainless interior with minimal plastic touching the water]].",
+        "I also need [[a larger capacity, roughly 1.5 liters or more]].",
+        "It has to be [[easy to buy in Europe]].",
+        "I want [[reliable automatic shut-off]].",
+        "Cleaning matters, so [[it should be easy to descale and wipe out]].",
+        "I\u2019m aiming for [[about \u20ac70, with a max of \u20ac120]].",
+        "A small preference would be [[a design that looks good on the counter]]."
+      ]
+    },
+    {
+      "id": "kettle_010",
+      "gender": "male",
+      "background": "Gift shopper for a picky relative who complains about appliances and keeps returning products.",
+      "ground_truth_need": "He is buying a high-end kettle as a gift for someone who cares about quality feel and long-term durability, and price is not the limiting factor. The main requirement is premium build and dependable performance over years, with smooth lid action and sturdy handle hardware that won\u2019t loosen. Temperature control would be appreciated but is not necessary if the kettle is truly well-made. He wants a reputable brand with strong customer support and minimal cosmetic wear. Budget target is $160, with a hard maximum of $300 if it is demonstrably best-in-class and built to last.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The most important thing is [[top-tier build quality that feels genuinely premium]].",
+        "I also need [[excellent long-term durability, not something disposable]].",
+        "I\u2019d like [[a lid and handle that operate smoothly with no rattles]].",
+        "Strong support matters, so [[a good warranty and customer service are important]].",
+        "I prefer [[a brand with a reputation for consistent quality]].",
+        "I\u2019m comfortable spending [[around $160, and up to $300 for the right one]].",
+        "A nice-to-have would be [[a design that won\u2019t look worn or shabby quickly]]."
+      ]
+    },
+    {
+      "id": "kettle_011",
+      "gender": "non-binary",
+      "background": "Camping-and-cabin enthusiast who uses both a wood stove and gas burner during trips.",
+      "ground_truth_need": "They need a rugged stovetop kettle that can survive daily use on a wood stove and occasional use on gas without warping, cracking, or loosening at seams. The top priority is durability under high, uneven heat, followed by a loud whistle so they don\u2019t forget it while tending the fire. They prefer stainless steel for longevity and want a comfortable handle that\u2019s safe to grab with gloves. They avoid flimsy enamel finishes that chip. Budget target is $85, with a hard maximum of $160 if it is notably sturdier and well-reviewed for real stove use.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[it must handle daily use on a wood stove without warping or failing]].",
+        "I also need [[a loud whistle so I don\u2019t forget it while I\u2019m doing other things]].",
+        "I prefer [[stainless steel for long-term durability]].",
+        "I want [[a handle that\u2019s safe and comfortable to grip]].",
+        "I\u2019m trying to avoid [[finishes that chip or flake over time]].",
+        "My budget is [[around $85, with a max of $160]].",
+        "A bonus would be [[a sturdy lid that doesn\u2019t get loose]]."
+      ]
+    },
+    {
+      "id": "kettle_012",
+      "gender": "female",
+      "background": "Tea drinker with a sensitive sense of smell who notices off-flavors from certain materials.",
+      "ground_truth_need": "She needs a kettle that will not impart any plastic or metallic taste to water, because she uses it for delicate teas and can detect subtle off-notes. The main requirement is a clean-tasting boil with food-safe materials, ideally stainless interior and a non-reactive spout path. She also wants an easy-pour spout and a lid that doesn\u2019t trap grime. Variable temperature would be nice, but purity and taste are more important. Budget target is $80, with a hard maximum of $140 if the materials and construction are convincingly better for taste neutrality.",
+      "context_trail": [
+        "I need a kettle.",
+        "The biggest requirement is [[it must not add any plastic smell or off-taste to the water]].",
+        "I strongly prefer [[a stainless interior and food-safe materials]].",
+        "I want [[a spout that pours cleanly without dribbling]].",
+        "Cleaning matters, so [[the lid and opening should be easy to keep hygienic]].",
+        "If available, I\u2019d like [[simple temperature settings for different teas]].",
+        "I\u2019m aiming for [[about $80, with a hard cap of $140]].",
+        "A small plus would be [[a design that doesn\u2019t trap water in crevices]]."
+      ]
+    },
+    {
+      "id": "kettle_013",
+      "gender": "male",
+      "background": "Student in shared housing, making noodles and tea while trying to keep utility costs down.",
+      "ground_truth_need": "He needs an inexpensive electric kettle that still feels dependable in a shared kitchen where things get knocked around. Price is the primary driver, but he\u2019s replacing a cheap unit that stopped heating and had a loose switch. He wants basic safety shutoff and a simple on/off operation, plus a compact size for limited counter space. He prefers something easy to clean and doesn\u2019t rust. He can live with plastic as long as it doesn\u2019t stink. Budget target is $30, with a hard maximum of $55.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My top priority is [[keeping it cheap, ideally around $30]].",
+        "I need [[it to be dependable and not stop heating randomly]].",
+        "Safety matters, so [[automatic shut-off is important]].",
+        "I\u2019d like [[a compact size for a small shared counter]].",
+        "I want [[simple controls with a switch that feels sturdy]].",
+        "I can go up to [[$55 at most]].",
+        "A bonus would be [[that it\u2019s easy to clean and doesn\u2019t rust]]."
+      ]
+    },
+    {
+      "id": "kettle_014",
+      "gender": "unspecified",
+      "background": "Apartment resident who prefers to avoid certain manufacturing origins for personal reasons.",
+      "ground_truth_need": "They want a well-made electric kettle that is not manufactured in China, while still being durable and safe for daily boiling. Country-of-origin is the primary constraint, followed by overall build quality and reliability, because they are tired of products that fail within a couple years. They prefer stainless steel construction with a clean interior and a dependable auto shutoff. Extra features like variable temperature are optional. Budget target is $95, with a hard maximum of $170 if it satisfies origin constraints and has strong longevity signals (materials, warranty, reputable maker).",
+      "context_trail": [
+        "I need a kettle.",
+        "The dealbreaker is [[it cannot be made in China]].",
+        "I also need [[solid long-term reliability]].",
+        "I prefer [[stainless steel construction]].",
+        "Safety matters, so [[it needs a dependable automatic shut-off]].",
+        "I\u2019d like [[a design that\u2019s easy to clean inside]].",
+        "My budget is [[around $95, with a maximum of $170]].",
+        "A nice extra would be [[a warranty from a reputable manufacturer]]."
+      ]
+    },
+    {
+      "id": "kettle_015",
+      "gender": "female",
+      "background": "Frequent tea drinker who wants a simple, elegant countertop appliance without fiddly mechanisms.",
+      "ground_truth_need": "She needs an electric kettle that is straightforward to use and won\u2019t annoy her with a finicky lid latch or awkward opening, because her current kettle\u2019s lid mechanism is frustrating. The primary requirement is a smooth, easy-open lid that can be operated with one hand, followed by a cordless base for easy lifting and pouring. She still wants strong safety shutoff and a durable build that won\u2019t rust. Variable temperature is a secondary preference. Budget target is $75, with a hard maximum of $130 if the lid mechanism and build quality are notably better.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My main priority is [[a lid that opens easily with one hand and doesn\u2019t have an annoying latch]].",
+        "I also want [[a cordless base so lifting and pouring is easy]].",
+        "Safety is important, so [[automatic shut-off is a must]].",
+        "I need [[a build that won\u2019t rust or corrode]].",
+        "If possible, I\u2019d like [[simple temperature options for tea]].",
+        "I\u2019m aiming for [[about $75, and I don\u2019t want to exceed $130]].",
+        "A small plus would be [[a handle that feels comfortable and secure]]."
+      ]
+    },
+    {
+      "id": "kettle_016",
+      "gender": "male",
+      "background": "Home barista who values consistent routine and hates appliances with confusing interfaces.",
+      "ground_truth_need": "He wants an electric kettle that boils fast and lasts, but he also needs the controls to be intuitive and durable, since he uses it groggy every morning. Reliability and speed are most important; he\u2019s replacing a kettle that randomly stopped working. He prefers stainless interior and a clear indicator for on/off status. Temperature control is optional, but if included it must be simple. He dislikes overly sensitive touch panels. Budget target is $65, with a hard maximum of $120 if it\u2019s clearly more reliable and faster with better controls.",
+      "context_trail": [
+        "I need a kettle.",
+        "The biggest thing is [[reliability, because my last one randomly stopped working]].",
+        "I also want [[fast boiling time]].",
+        "I prefer [[simple, intuitive controls that won\u2019t break easily]].",
+        "I\u2019d like [[a stainless interior]].",
+        "I want [[a clear on/off indicator so I know it\u2019s running]].",
+        "My budget is [[around $65, with a max of $120]].",
+        "If it has temperature features, I only want [[a straightforward interface, not a finicky touch panel]]."
+      ]
+    },
+    {
+      "id": "kettle_017",
+      "gender": "female",
+      "background": "Small-family cook who uses boiling water for tea and quick meal prep throughout the day.",
+      "ground_truth_need": "She needs a mid-sized electric kettle that won\u2019t leak at the base and won\u2019t develop mineral buildup issues quickly, because a previous kettle started dripping within months. The main requirement is leak-free construction with a sturdy base connection, followed by easy cleaning and descaling to handle hard water. She prefers a wider opening and a removable filter. Materials should be stainless steel, and she wants dependable auto shutoff. Budget target is $60, with a hard maximum of $105 if it is clearly better sealed and easier to maintain.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[it must not leak at the base over time]].",
+        "I also need [[something that\u2019s easy to descale for hard water]].",
+        "I\u2019d like [[a wider opening so cleaning isn\u2019t annoying]].",
+        "I prefer [[stainless steel construction]].",
+        "A helpful feature would be [[a removable filter for scale]].",
+        "I\u2019m aiming for [[about $60, with a max of $105]].",
+        "Safety-wise, I want [[reliable automatic shut-off]]."
+      ]
+    },
+    {
+      "id": "kettle_018",
+      "gender": "non-binary",
+      "background": "Design-focused homeowner who avoids clutter and wants appliances that look intentional.",
+      "ground_truth_need": "They want a kettle that looks sleek on the counter and feels thoughtfully designed, but still must be durable for daily use. Aesthetics are the first priority\u2014clean lines, cohesive finish, and no cheap-looking parts\u2014because the kettle will be visible all day. Next is build quality to avoid early failures like dead heating elements or rust spots. They prefer stainless interior and a comfortable pour. Variable temperature is a nice-to-have, not essential. Budget target is $120, with a hard maximum of $200 if it truly nails both design and durability.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[a sleek design that looks great sitting out on the counter]].",
+        "I also need [[solid durability so it doesn\u2019t feel disposable]].",
+        "I prefer [[a stainless interior for a cleaner feel]].",
+        "I want [[a comfortable pour that feels controlled]].",
+        "I\u2019d rather avoid [[cheap-looking plastic details]].",
+        "My budget is [[around $120, with a cap of $200]].",
+        "A small bonus would be [[optional temperature settings, but only if they\u2019re simple]]."
+      ]
+    },
+    {
+      "id": "kettle_019",
+      "gender": "male",
+      "background": "Retired coffee enthusiast who insists on stovetop boiling and wants a whistle for reminders.",
+      "ground_truth_need": "He needs a high-quality stovetop whistling kettle made from stainless steel, because he refuses electric kettles and doesn\u2019t want any material that could affect flavor. The dealbreaker is stainless construction and a clean, non-reactive boil path. He also wants a loud, crisp whistle and a solid handle that stays secure. It must work on gas and be comfortable for frequent pours. He dislikes painted or enamel kettles that can chip. Budget target is $130, with a hard maximum of $250 if it is clearly superior and built for long-term daily use.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[a stainless steel stovetop kettle, because I won\u2019t use electric]].",
+        "I also need [[a whistle so I know exactly when it\u2019s boiling]].",
+        "I want [[materials that won\u2019t affect taste]].",
+        "It should be [[built for daily use over many years]].",
+        "I prefer [[a handle that feels secure and comfortable to pour]].",
+        "My budget is [[around $130, with a max of $250]].",
+        "I\u2019d like to avoid [[painted or enamel finishes that can chip]]."
+      ]
+    },
+    {
+      "id": "kettle_020",
+      "gender": "unspecified",
+      "background": "Household that buys fewer, better items and prefers products with strong warranties.",
+      "ground_truth_need": "They need an electric kettle intended to last, ideally backed by a strong warranty, because they are tired of replacing appliances every few years. The main requirement is long-term durability and dependable shutoff, with sturdy internal components that won\u2019t fail unexpectedly. They prefer stainless steel and a cordless base, and they want easy cleaning to reduce maintenance. They don\u2019t care about fancy presets, but they do want consistent performance and reasonable customer support. Budget target is $85, with a hard maximum of $140 if the warranty and construction are clearly better than typical options.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The most important thing is [[long-term durability so I\u2019m not replacing it every few years]].",
+        "I also want [[a strong warranty from the manufacturer]].",
+        "Safety-wise, I need [[reliable automatic shut-off]].",
+        "I prefer [[stainless steel construction]].",
+        "Convenience matters, so [[a cordless base would be ideal]].",
+        "I\u2019m aiming for [[about $85, with a max of $140]].",
+        "A nice extra would be [[an interior that\u2019s easy to clean and descale]]."
+      ]
+    },
+    {
+      "id": "kettle_021",
+      "gender": "female",
+      "background": "Shift worker who makes late-night tea quietly in a studio and tries not to wake a sleeping partner.",
+      "ground_truth_need": "She needs an electric kettle that\u2019s noticeably quieter than typical models, because loud boiling and clicky switches wake her partner. The dealbreaker is low noise during heat-up and shutoff. She still wants safe auto shutoff, a stable base, and materials that won\u2019t create plastic smell. Capacity around 1.0\u20131.5 L is fine. She prefers a simple on/off experience over complex temperature menus, but would accept a few presets if they\u2019re not fussy. Budget target is $80 with a hard maximum of $140 if it\u2019s genuinely quieter and well-built.",
+      "context_trail": [
+        "I'm looking for a kettle.",
+        "My main priority is [[a kettle that runs quietly so it won\u2019t wake anyone up]].",
+        "I need [[reliable automatic shut-off every time]].",
+        "I\u2019d like [[a stable base that doesn\u2019t wobble]].",
+        "I prefer [[no plastic smell when heating water]].",
+        "I want [[simple controls, basically just on and off]].",
+        "My budget is [[around $80, with a hard cap of $140]].",
+        "A bonus would be [[a comfortable handle that pours smoothly]]."
+      ]
+    },
+    {
+      "id": "kettle_022",
+      "gender": "male",
+      "background": "Meal-prep enthusiast who boils water repeatedly for instant grains and soups in a busy household.",
+      "ground_truth_need": "He needs a fast-boiling electric kettle that can handle frequent cycles without tripping, stalling, or overheating. The dealbreaker is speed with consistent performance across back-to-back boils, since he often refills and boils multiple times in a row. He prefers a larger capacity (around 1.7 L), a wide opening for quick refills, and a sturdy switch. Stainless interior is preferred but not mandatory if taste is clean. Budget target is $55 with a hard maximum of $95 if it\u2019s clearly faster and more durable than basic options.",
+      "context_trail": [
+        "I need a kettle.",
+        "The biggest thing is [[very fast boiling time]].",
+        "I also need [[it to handle repeated boils without acting up]].",
+        "I want [[a larger capacity around 1.7 liters]].",
+        "I\u2019d like [[a wide opening for quick refills]].",
+        "I prefer [[a sturdy on/off switch that won\u2019t loosen]].",
+        "I\u2019m trying to spend [[about $55, with a max of $95]].",
+        "A bonus would be [[materials that keep the water tasting neutral]]."
+      ]
+    },
+    {
+      "id": "kettle_023",
+      "gender": "non-binary",
+      "background": "Small-office manager who wants to reduce countertop mess and prevent drips around outlets.",
+      "ground_truth_need": "They need an electric kettle that pours cleanly without dripping down the body, because a previous kettle left puddles near the plug and stained the counter. The dealbreaker is drip-free pouring and a well-designed spout. They also want a sturdy lid, reliable shutoff, and easy cleaning for hard water buildup. A water-level window is helpful for preventing overfill. They prefer stainless steel and a cordless base. Budget target is $70 with a hard maximum of $120 if it clearly solves dripping and feels robust.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My top priority is [[a spout that pours without dripping all over the counter]].",
+        "I also need [[a dependable automatic shut-off]].",
+        "I\u2019d like [[a lid that feels sturdy and closes securely]].",
+        "Cleaning matters, so [[it should be easy to descale]].",
+        "It would help to have [[a clear water-level window]].",
+        "I\u2019m aiming for [[around $70, with a max of $120]].",
+        "A nice extra would be [[a cordless base for easier handling]]."
+      ]
+    },
+    {
+      "id": "kettle_024",
+      "gender": "female",
+      "background": "New homeowner setting up a coordinated kitchen and choosing a statement appliance for the counter.",
+      "ground_truth_need": "She wants an electric kettle that looks premium and matches a curated kitchen style, with clean lines and a cohesive finish. Aesthetics are the primary driver, but she won\u2019t accept a flimsy build; durability and safe shutoff are essential next. She prefers stainless interior for a \u201cclean\u201d feel and easy maintenance. She dislikes bright LEDs and overly large logos. Temperature control is optional as long as it stays simple. Budget target is $130 with a hard maximum of $220 for a design-forward kettle that still feels durable.",
+      "context_trail": [
+        "I want to buy a kettle.",
+        "My main priority is [[a design that looks high-end and fits my kitchen aesthetic]].",
+        "I also need [[solid build quality that won\u2019t feel flimsy]].",
+        "Safety-wise, [[reliable auto shut-off is a must]].",
+        "I prefer [[a stainless interior for easier upkeep]].",
+        "I\u2019d like to avoid [[overly bright lights or flashy branding]].",
+        "My budget is [[around $130, with a hard cap of $220]].",
+        "A bonus would be [[simple temperature options, but nothing complicated]]."
+      ]
+    },
+    {
+      "id": "kettle_025",
+      "gender": "male",
+      "background": "Tea drinker in a hard-water area who descaled constantly and is frustrated with crusty buildup.",
+      "ground_truth_need": "He needs an electric kettle that\u2019s easy to maintain in hard water, because scale builds up quickly and makes his current kettle unpleasant and slow. The dealbreaker is easy descaling and an interior shape that\u2019s easy to reach, ideally with a wide mouth and removable scale filter. He also wants stainless interior, reliable shutoff, and a sturdy lid hinge. Speed is secondary. Budget target is $65 with a hard maximum of $110 if it\u2019s clearly easier to clean and designed for hard water.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[it needs to be very easy to descale in hard water]].",
+        "I also want [[a wide opening so I can actually clean inside]].",
+        "It would help to have [[a removable filter for mineral buildup]].",
+        "I prefer [[a stainless interior]].",
+        "I need [[reliable automatic shut-off]].",
+        "My budget is [[around $65, with a max of $110]].",
+        "A bonus would be [[a lid hinge that doesn\u2019t feel fragile]]."
+      ]
+    },
+    {
+      "id": "kettle_026",
+      "gender": "unspecified",
+      "background": "Traveler furnishing a short-term rental and wants an appliance that\u2019s safe and hard to misuse.",
+      "ground_truth_need": "They need a basic electric kettle for a temporary setup, but safety is the top requirement because different people will use it. The dealbreaker is dependable auto shutoff plus boil-dry protection that actually works. They want simple controls, a stable base, and a body that doesn\u2019t get dangerously hot to touch. They can accept average boil speed. Materials should not create odors. Budget target is $40 with a hard maximum of $75 since it\u2019s for short-term use, but they still want safe operation.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[strong safety features like reliable shut-off and boil-dry protection]].",
+        "I want [[simple controls that anyone can use]].",
+        "I need [[a stable base so it won\u2019t tip easily]].",
+        "I\u2019d prefer [[a body that doesn\u2019t get dangerously hot to touch]].",
+        "I want [[no weird plastic odors when it heats]].",
+        "I\u2019m trying to spend [[around $40, with a max of $75]].",
+        "A small plus would be [[a compact footprint for tight counters]]."
+      ]
+    },
+    {
+      "id": "kettle_027",
+      "gender": "female",
+      "background": "Home barista practicing pour-over technique and wants consistent flow without hand fatigue.",
+      "ground_truth_need": "She needs a gooseneck kettle that enables controlled, steady pouring for pour-over coffee, because inconsistent flow ruins her brews. Pour control is the dealbreaker, followed by comfortable ergonomics that reduce wrist fatigue during slow circles. Temperature precision is helpful but not required if the kettle pours perfectly. She prefers a stable base and a spout that doesn\u2019t drip. Capacity around 0.8\u20131.0 L is fine. Budget target is $110 with a hard maximum of $180 if the ergonomics and pour control are noticeably better.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[a gooseneck spout with really consistent pour control]].",
+        "I also need [[a handle that feels comfortable during slow pours]].",
+        "I want [[a spout that doesn\u2019t drip afterward]].",
+        "It should have [[a stable base that doesn\u2019t slide around]].",
+        "If possible, I\u2019d like [[basic temperature control, but it\u2019s secondary]].",
+        "My budget is [[around $110, with a max of $180]].",
+        "A bonus would be [[a compact size since I don\u2019t need huge capacity]]."
+      ]
+    },
+    {
+      "id": "kettle_028",
+      "gender": "male",
+      "background": "Older adult with reduced grip strength who struggles with stiff lids and heavy pours.",
+      "ground_truth_need": "He needs a stovetop kettle that\u2019s easy to handle: light enough when filled for a few cups and designed to pour without straining his wrist. The dealbreaker is comfortable, secure handling\u2014balanced weight, easy grip, and controlled spout. He also needs a loud whistle and compatibility with gas. He prefers stainless for durability and wants a lid that opens without a tight seal. Budget target is $75 with a hard maximum of $140 if it\u2019s noticeably easier and safer to use.",
+      "context_trail": [
+        "I need a kettle.",
+        "The most important thing is [[it must be easy to lift and pour without straining my hand]].",
+        "I also want [[a balanced feel so it doesn\u2019t tip when pouring]].",
+        "I need [[a loud whistle I can hear easily]].",
+        "It must be [[compatible with a gas stove]].",
+        "I prefer [[stainless steel for durability]].",
+        "My budget is [[around $75, with a max of $140]].",
+        "A nice extra would be [[a lid that opens easily without sticking]]."
+      ]
+    },
+    {
+      "id": "kettle_029",
+      "gender": "female",
+      "background": "Busy professional who wants fewer appliances and values multi-function features that reduce daily steps.",
+      "ground_truth_need": "She needs an electric kettle that can hold a set temperature for a while, because she makes multiple cups of tea during work blocks and hates reheating from scratch. The dealbreaker is a reliable keep-warm/hold function with stable temperature behavior. She also wants accurate temperature selection, a readable display, and safe shutoff. Stainless interior is preferred, and she wants easy cleaning. Budget target is $120 with a hard maximum of $200 if the temperature holding is genuinely stable and the build feels premium.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My main priority is [[a keep-warm function that holds temperature reliably]].",
+        "I also need [[variable temperature settings for different teas]].",
+        "I want [[a clear display so I can see the temperature quickly]].",
+        "Safety matters, so [[automatic shut-off is required]].",
+        "I prefer [[a stainless interior]].",
+        "My budget is [[around $120, with a max of $200]].",
+        "A bonus would be [[an interior that\u2019s easy to wipe clean]]."
+      ]
+    },
+    {
+      "id": "kettle_030",
+      "gender": "male",
+      "background": "Budget-focused renter who has had multiple cheap kettles fail and wants the best value possible.",
+      "ground_truth_need": "He needs an electric kettle that is inexpensive but not disposable; he\u2019s replacing a low-cost model that stopped heating and had a wobbly base. Value is the top priority: maximum reliability per dollar. He wants basic safety shutoff, a sturdy switch, and decent boil speed. He prefers a compact size and dislikes strong plastic smell. He is willing to accept fewer features to stay within budget. Budget target is $35 with a hard maximum of $60, and he won\u2019t pay more unless durability is clearly superior.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[keeping it inexpensive, ideally around $35]].",
+        "I also need [[it to be reliable and not quit heating]].",
+        "Safety-wise, [[automatic shut-off is important]].",
+        "I want [[a base that feels stable, not wobbly]].",
+        "I\u2019d like [[a compact size for a small counter]].",
+        "I can stretch to [[$60 max, but that\u2019s my ceiling]].",
+        "A bonus would be [[no strong plastic smell when boiling]]."
+      ]
+    },
+    {
+      "id": "kettle_031",
+      "gender": "unspecified",
+      "background": "Apartment cook using an induction cooktop who wants a simple stovetop kettle for daily tea.",
+      "ground_truth_need": "They need a stovetop whistling kettle that works reliably on induction, because their current kettle doesn\u2019t heat properly and rattles. Induction compatibility is the dealbreaker, followed by a flat, stable base that sits firmly without rocking. They want stainless steel for durability, a whistle loud enough to hear, and a handle that stays comfortable. They don\u2019t want fragile finishes. Budget target is $95 with a hard maximum of $180 if it\u2019s clearly well-made and stable on induction.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[it must work on an induction cooktop]].",
+        "I also need [[a flat base that sits stable without rocking]].",
+        "I want [[stainless steel construction]].",
+        "I\u2019d like [[a whistle that\u2019s easy to hear]].",
+        "I prefer [[a handle that stays comfortable to use]].",
+        "My budget is [[around $95, with a max of $180]].",
+        "A bonus would be [[a finish that won\u2019t chip or flake]]."
+      ]
+    },
+    {
+      "id": "kettle_032",
+      "gender": "female",
+      "background": "Health-conscious tea drinker who avoids plastics and reads product materials carefully before buying.",
+      "ground_truth_need": "She needs an electric kettle with minimal plastic contact, because she\u2019s sensitive to odors and worries about hot water touching plastic parts. The dealbreaker is an all-stainless interior including the lid underside and spout path, with no silicone smells. She also wants easy cleaning, dependable shutoff, and a solid handle. She doesn\u2019t need temperature presets, but she wants fast, consistent boiling. Budget target is $100 with a hard maximum of $170 if it truly minimizes plastic and feels durable.",
+      "context_trail": [
+        "I need a kettle.",
+        "My top priority is [[no plastic parts touching the hot water]].",
+        "I specifically want [[an all-stainless interior including the lid underside]].",
+        "I need [[reliable automatic shut-off]].",
+        "Cleaning matters, so [[it should be easy to descale]].",
+        "I\u2019d like [[fast, consistent boiling]].",
+        "My budget is [[around $100, with a max of $170]].",
+        "A bonus would be [[a handle that feels sturdy and secure]]."
+      ]
+    },
+    {
+      "id": "kettle_033",
+      "gender": "male",
+      "background": "Tech worker who hates clutter and wants a kettle with cord management and a tidy setup.",
+      "ground_truth_need": "He needs an electric kettle setup that looks neat on the counter, with a base that manages cord length and doesn\u2019t create a messy loop. The dealbreaker is clean cord management and a compact footprint that reduces visual clutter. Next priorities are reliability and safety shutoff, then a stainless interior. He dislikes overly tall designs that feel tippy. Temperature control is unnecessary. Budget target is $70 with a hard maximum of $120 if it looks tidier and feels more solid than typical models.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The biggest requirement is [[good cord management so it doesn\u2019t look messy on the counter]].",
+        "I also want [[a compact footprint to reduce clutter]].",
+        "I need [[reliable automatic shut-off for safety]].",
+        "I want [[something that feels stable and not tippy]].",
+        "I\u2019d prefer [[a stainless interior]].",
+        "My budget is [[around $70, with a max of $120]].",
+        "A nice extra would be [[a simple on/off switch instead of complex controls]]."
+      ]
+    },
+    {
+      "id": "kettle_034",
+      "gender": "female",
+      "background": "Person with limited storage who wants a kettle that can be tucked away easily after use.",
+      "ground_truth_need": "She needs an electric kettle that\u2019s compact and easy to store, because she has little counter and cabinet space. The dealbreaker is small size without sacrificing basic safety and function. She still wants dependable shutoff, a lid that opens easily for filling, and a spout that pours cleanly. She prefers a lightweight kettle but not one that feels flimsy. Materials should not cause strong odors. Budget target is $50 with a hard maximum of $90 for a compact kettle that still feels reliable.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[a compact kettle that\u2019s easy to store away]].",
+        "I also need [[reliable automatic shut-off]].",
+        "I want [[a lid that opens easily for filling]].",
+        "I\u2019d like [[a spout that pours without splashing]].",
+        "I prefer [[something lightweight but not flimsy]].",
+        "My budget is [[around $50, with a max of $90]].",
+        "A bonus would be [[no strong plastic smell when heating]]."
+      ]
+    },
+    {
+      "id": "kettle_035",
+      "gender": "non-binary",
+      "background": "Tea and ramen fan in a shared dorm, tired of roommates misusing appliances and breaking them.",
+      "ground_truth_need": "They need an electric kettle that can take some abuse and still work, because shared living leads to rough handling, overfilling, and constant use. Durability is the dealbreaker, especially a sturdy lid and switch that won\u2019t break. Safety shutoff is important to reduce accidents. They prefer a larger capacity so they don\u2019t have to refill as often. They don\u2019t care about fancy settings. Budget target is $45 with a hard maximum of $80, prioritizing toughness and simplicity.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[it has to be tough enough for shared housing without breaking]].",
+        "I also need [[a sturdy lid and hinge that won\u2019t get loose]].",
+        "Safety matters, so [[automatic shut-off is required]].",
+        "I want [[a bigger capacity so I refill less often]].",
+        "I prefer [[simple controls with no extra settings]].",
+        "My budget is [[around $45, with a max of $80]].",
+        "A bonus would be [[a switch that still feels solid after heavy use]]."
+      ]
+    },
+    {
+      "id": "kettle_036",
+      "gender": "female",
+      "background": "Cooking-focused household that uses boiling water for blanching, soups, and tea throughout the day.",
+      "ground_truth_need": "She needs a large-capacity electric kettle that\u2019s dependable and quick, because she uses it for cooking prep and hates waiting. The dealbreaker is capacity\u2014around 1.7 L\u2014combined with consistent heating performance. She also wants easy filling, a sturdy handle, and a clean pour. She prefers stainless interior and easy descaling, since it sees frequent use. Budget target is $75 with a hard maximum of $130 if it\u2019s faster, larger, and built sturdier than basic models.",
+      "context_trail": [
+        "I need a kettle.",
+        "My top priority is [[a large capacity, around 1.7 liters]].",
+        "I also need [[consistent performance so it heats reliably every time]].",
+        "I\u2019d like [[fast boiling speed]].",
+        "I want [[easy filling without fighting the lid]].",
+        "I prefer [[a stainless interior]].",
+        "My budget is [[around $75, with a hard cap of $130]].",
+        "A bonus would be [[easy descaling for regular use]]."
+      ]
+    },
+    {
+      "id": "kettle_037",
+      "gender": "male",
+      "background": "Careful shopper who prioritizes reputable brands and avoids products with inconsistent quality control.",
+      "ground_truth_need": "He needs an electric kettle from a brand known for consistent quality, because he\u2019s had bad luck with random off-brand appliances failing early. The dealbreaker is trustworthy quality control and strong reliability signals (materials, warranty, track record). He wants safe shutoff, a sturdy base, and clean-tasting water. Stainless interior is preferred. He\u2019s willing to pay more for a dependable brand but doesn\u2019t want luxury pricing without value. Budget target is $90 with a hard maximum of $160 if the reliability case is strong.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The biggest thing is [[a reputable brand with consistent quality control]].",
+        "I also need [[strong reliability so it won\u2019t fail early]].",
+        "Safety-wise, [[automatic shut-off is required]].",
+        "I prefer [[materials that keep water tasting neutral]].",
+        "I\u2019d like [[a sturdy base and solid overall feel]].",
+        "My budget is [[around $90, with a max of $160]].",
+        "A bonus would be [[a stainless interior if possible]]."
+      ]
+    },
+    {
+      "id": "kettle_038",
+      "gender": "female",
+      "background": "Person who loves hosting and wants a kettle that can stay out and serve guests without fuss.",
+      "ground_truth_need": "She needs a kettle that is easy for guests to use safely, looks nice on the counter, and holds up to frequent entertaining. The dealbreaker is foolproof usability\u2014simple operation with safe shutoff\u2014so guests don\u2019t get confused. Next is attractive design, then decent capacity and clean pouring. She prefers stainless interior for maintenance and wants easy descaling. Budget target is $110 with a hard maximum of $180 for a guest-friendly, attractive, durable kettle.",
+      "context_trail": [
+        "I want to buy a kettle.",
+        "My main priority is [[simple, foolproof operation that guests can\u2019t mess up]].",
+        "Safety matters, so [[reliable automatic shut-off is essential]].",
+        "I\u2019d like [[a design that looks nice left out on the counter]].",
+        "I want [[a capacity that works well when hosting]].",
+        "I prefer [[a spout that pours cleanly for guests]].",
+        "My budget is [[around $110, with a max of $180]].",
+        "A bonus would be [[an interior that\u2019s easy to clean and descale]]."
+      ]
+    },
+    {
+      "id": "kettle_039",
+      "gender": "unspecified",
+      "background": "Person replacing a glass kettle after cracks and worries about safety from thermal shock.",
+      "ground_truth_need": "They need an electric kettle that is not glass, because they\u2019re worried about cracking and safety after a previous glass kettle developed a fracture. The dealbreaker is a safer, more durable body material\u2014preferably stainless steel\u2014without brittle parts. They also want reliable shutoff, a sturdy handle, and no leaks at the base. They don\u2019t need temperature presets, just consistent boiling. Budget target is $70 with a hard maximum of $125 if it feels substantially safer and sturdier than glass models.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[not glass, because I\u2019m worried about cracking and safety]].",
+        "I prefer [[a stainless steel body for durability]].",
+        "I need [[reliable automatic shut-off]].",
+        "It must have [[a handle that feels sturdy and secure]].",
+        "I want [[no leaking at the base over time]].",
+        "My budget is [[around $70, with a max of $125]].",
+        "A bonus would be [[simple controls with no unnecessary features]]."
+      ]
+    },
+    {
+      "id": "kettle_040",
+      "gender": "male",
+      "background": "Early riser who makes tea before dawn and values a predictable routine with minimal waiting.",
+      "ground_truth_need": "He needs a kettle that gets water hot quickly and predictably every morning, because slow or inconsistent kettles disrupt his routine. The dealbreaker is fast, consistent heat-up, followed by reliability across daily use. He wants safe shutoff and a clear indicator light so he can see it\u2019s running in low light. Stainless interior is preferred for taste and durability. He doesn\u2019t need fancy temperature control. Budget target is $60 with a hard maximum of $105 if it\u2019s meaningfully faster and more reliable.",
+      "context_trail": [
+        "I need a kettle.",
+        "My top priority is [[fast, consistent boiling every morning]].",
+        "I also need [[reliability so it keeps working day after day]].",
+        "Safety-wise, [[automatic shut-off is required]].",
+        "I want [[a clear indicator light I can see in low light]].",
+        "I prefer [[a stainless interior]].",
+        "My budget is [[around $60, with a max of $105]].",
+        "A bonus would be [[a stable base that stays put on the counter]]."
+      ]
+    },
+    {
+      "id": "kettle_041",
+      "gender": "female",
+      "background": "Yoga instructor who drinks herbal tea throughout the day and values calm, uncluttered routines.",
+      "ground_truth_need": "She needs an electric kettle that feels calm and reliable to use multiple times daily, without loud clicks or distracting elements. The primary requirement is smooth, quiet operation with dependable shutoff. She prefers a clean stainless interior for taste neutrality and easy cleaning, and a stable base for one-handed use. Capacity around 1.2\u20131.5 L is sufficient. She dislikes overly bright displays or harsh beeps. Budget target is $85, with a hard maximum of $150 if the kettle feels noticeably smoother, quieter, and better built.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My main priority is [[quiet, smooth operation without loud clicks or beeps]].",
+        "I also need [[reliable automatic shut-off every time]].",
+        "I prefer [[a stainless interior for clean-tasting water]].",
+        "I want [[a stable base that\u2019s easy to use one-handed]].",
+        "I\u2019d like [[a calm design without bright lights]].",
+        "My budget is [[around $85, with a max of $150]].",
+        "A bonus would be [[easy cleaning with minimal crevices]]."
+      ]
+    },
+    {
+      "id": "kettle_042",
+      "gender": "male",
+      "background": "Home renovator buying appliances that match a brushed-metal kitchen theme.",
+      "ground_truth_need": "He wants an electric kettle that visually matches brushed stainless appliances and won\u2019t look out of place on a new counter. Aesthetics are the top driver, but the kettle still needs to feel solid and well-assembled. He wants stainless interior, dependable shutoff, and a comfortable handle. He dislikes glossy plastic accents. Temperature features are unnecessary. Budget target is $100, with a hard maximum of $170 if the finish and build quality are clearly superior.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[a brushed stainless look that matches my kitchen]].",
+        "I also want [[solid build quality that feels well assembled]].",
+        "Safety-wise, [[automatic shut-off is required]].",
+        "I prefer [[a stainless interior]].",
+        "I want to avoid [[glossy plastic accents]].",
+        "My budget is [[around $100, with a max of $170]].",
+        "A bonus would be [[a handle that feels comfortable and balanced]]."
+      ]
+    },
+    {
+      "id": "kettle_043",
+      "gender": "unspecified",
+      "background": "Person with arthritis who finds stiff switches and heavy lids painful to use.",
+      "ground_truth_need": "They need an electric kettle that minimizes strain on hands and wrists, because stiff switches and heavy lids cause pain. The dealbreaker is ease of use: a light-touch switch and an easy-opening lid. They also need reliable shutoff, a stable base, and a controlled pour. Capacity can be modest. Materials should not create odors. Budget target is $70, with a hard maximum of $120 if it\u2019s noticeably easier and more comfortable to operate.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[controls and a lid that are easy on my hands]].",
+        "I also need [[a light-touch on/off switch]].",
+        "I want [[a lid that opens without force]].",
+        "Safety matters, so [[reliable automatic shut-off is important]].",
+        "I prefer [[a stable base for controlled pouring]].",
+        "My budget is [[around $70, with a max of $120]].",
+        "A bonus would be [[no strong smells from heated materials]]."
+      ]
+    },
+    {
+      "id": "kettle_044",
+      "gender": "female",
+      "background": "Eco-conscious shopper trying to reduce waste by buying long-lasting appliances.",
+      "ground_truth_need": "She wants an electric kettle designed to last many years, because she\u2019s trying to reduce waste from frequent replacements. Durability is the primary requirement, especially internal components and the base connection. She also values repairability signals like warranties and solid construction. Stainless interior is preferred for longevity. She can accept simple features only. Budget target is $95, with a hard maximum of $160 if it convincingly lasts longer and reduces replacement cycles.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My top priority is [[long-term durability so it won\u2019t need replacing soon]].",
+        "I also care about [[strong build quality inside, not just looks]].",
+        "Safety-wise, [[automatic shut-off is required]].",
+        "I prefer [[a stainless interior for longevity]].",
+        "I value [[a warranty that supports long-term use]].",
+        "My budget is [[around $95, with a max of $160]].",
+        "A bonus would be [[a design that\u2019s easy to maintain and clean]]."
+      ]
+    },
+    {
+      "id": "kettle_045",
+      "gender": "male",
+      "background": "Night-shift nurse who preps tea at odd hours and wants predictable performance.",
+      "ground_truth_need": "He needs an electric kettle that performs the same way every time, even when used late at night while tired. The dealbreaker is consistent performance without random shutoffs or failures. He also wants fast boiling, clear indicator lights, and dependable safety shutoff. Stainless interior is preferred. He doesn\u2019t want complicated controls. Budget target is $65, with a hard maximum of $115 if it\u2019s clearly more reliable and faster.",
+      "context_trail": [
+        "I need a kettle.",
+        "The biggest thing is [[consistent performance with no random failures]].",
+        "I also want [[fast boiling]].",
+        "Safety matters, so [[automatic shut-off is essential]].",
+        "I want [[a clear indicator light]].",
+        "I prefer [[simple controls without menus]].",
+        "My budget is [[around $65, with a max of $115]].",
+        "A bonus would be [[a stainless interior]]."
+      ]
+    },
+    {
+      "id": "kettle_046",
+      "gender": "female",
+      "background": "Tea lover who frequently travels between home and a vacation cabin.",
+      "ground_truth_need": "She needs a kettle that\u2019s easy to transport and works reliably in different kitchens, because she brings it between locations. The dealbreaker is portability without fragility: manageable weight and sturdy construction. She also wants dependable shutoff, a clean pour, and materials that won\u2019t dent easily. Capacity can be moderate. Budget target is $75, with a hard maximum of $130 if it\u2019s clearly durable while remaining easy to carry.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My main priority is [[a kettle that\u2019s easy to transport without feeling fragile]].",
+        "I also need [[solid durability so it survives travel]].",
+        "Safety-wise, [[automatic shut-off is required]].",
+        "I want [[a spout that pours cleanly]].",
+        "I prefer [[materials that don\u2019t dent easily]].",
+        "My budget is [[around $75, with a max of $130]].",
+        "A bonus would be [[a manageable weight when empty]]."
+      ]
+    },
+    {
+      "id": "kettle_047",
+      "gender": "unspecified",
+      "background": "Person sensitive to clutter who stores appliances immediately after use.",
+      "ground_truth_need": "They need an electric kettle that\u2019s easy to unplug, wrap, and store neatly, because counter clutter causes stress. The dealbreaker is easy storage: compact size and manageable cord. They also want reliable shutoff and a lid that closes securely so it doesn\u2019t drip when moved. They prefer a lightweight feel but still want durability. Budget target is $55, with a hard maximum of $95 if it stores noticeably better.",
+      "context_trail": [
+        "I need a kettle.",
+        "The dealbreaker is [[easy storage with a compact shape]].",
+        "I also want [[a cord that\u2019s easy to manage]].",
+        "Safety matters, so [[automatic shut-off is important]].",
+        "I need [[a lid that stays closed when moving it]].",
+        "I prefer [[something lightweight but still solid]].",
+        "My budget is [[around $55, with a max of $95]].",
+        "A bonus would be [[a base that\u2019s easy to detach and stash]]."
+      ]
+    },
+    {
+      "id": "kettle_048",
+      "gender": "male",
+      "background": "Coffee beginner experimenting with pour-over but not ready to invest heavily yet.",
+      "ground_truth_need": "He wants an entry-level gooseneck kettle that improves pour control without a big investment, because he\u2019s still learning. The dealbreaker is better pour control than a standard spout. He\u2019d like basic temperature accuracy but can accept presets. Build quality should be decent, and the spout shouldn\u2019t drip. Capacity can be small. Budget target is $70, with a hard maximum of $120 if the pour control is clearly superior.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My main priority is [[better pour control than a regular spout]].",
+        "I also want [[a gooseneck shape that\u2019s easy to use]].",
+        "I\u2019d like [[basic temperature control, but nothing fancy]].",
+        "I want [[a spout that doesn\u2019t drip]].",
+        "I prefer [[a small capacity since I brew one cup]].",
+        "My budget is [[around $70, with a max of $120]].",
+        "A bonus would be [[a base that feels stable]]."
+      ]
+    },
+    {
+      "id": "kettle_049",
+      "gender": "female",
+      "background": "Person living at high altitude where appliances sometimes behave unpredictably.",
+      "ground_truth_need": "She needs an electric kettle that shuts off correctly at high altitude, because previous kettles have boiled over or failed to trigger shutoff. The dealbreaker is reliable auto shutoff under non-standard conditions. She also wants consistent heating, a secure lid, and a stable base. Stainless interior is preferred. She doesn\u2019t need extra features. Budget target is $80, with a hard maximum of $140 if it reliably handles altitude.",
+      "context_trail": [
+        "I need a kettle.",
+        "The dealbreaker is [[reliable shut-off even at high altitude]].",
+        "I also need [[consistent heating without boiling over]].",
+        "Safety-wise, [[automatic shut-off must be dependable]].",
+        "I want [[a lid that stays secure]].",
+        "I prefer [[a stable base]].",
+        "My budget is [[around $80, with a max of $140]].",
+        "A bonus would be [[a stainless interior]]."
+      ]
+    },
+    {
+      "id": "kettle_050",
+      "gender": "male",
+      "background": "Person who primarily drinks instant coffee and values speed over precision.",
+      "ground_truth_need": "He needs a basic electric kettle that boils water as fast as possible, because he uses it several times a day for instant coffee. Speed is the primary requirement, followed by reliability and safety shutoff. He doesn\u2019t care about temperature control or aesthetics. He wants simple operation and a sturdy switch. Budget target is $45, with a hard maximum of $80 if it\u2019s clearly faster and holds up better.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My main priority is [[the fastest possible boiling time]].",
+        "I also need [[reliable performance day after day]].",
+        "Safety matters, so [[automatic shut-off is required]].",
+        "I want [[very simple on/off controls]].",
+        "I prefer [[a sturdy switch]].",
+        "My budget is [[around $45, with a max of $80]].",
+        "A bonus would be [[a compact footprint]]."
+      ]
+    },
+    {
+      "id": "kettle_051",
+      "gender": "unspecified",
+      "background": "Home cook who dislikes appliances that trap food smells over time.",
+      "ground_truth_need": "They need an electric kettle that doesn\u2019t retain odors from repeated boiling, because they are sensitive to lingering smells. The dealbreaker is odor neutrality, especially after frequent use. Stainless interior is strongly preferred, with easy cleaning and descaling. They also want reliable shutoff and a clean pour. Budget target is $75, with a hard maximum of $130 if it clearly avoids odor buildup.",
+      "context_trail": [
+        "I need a kettle.",
+        "The dealbreaker is [[no lingering odors after repeated use]].",
+        "I strongly prefer [[a stainless interior for odor control]].",
+        "I want [[easy cleaning and descaling]].",
+        "Safety matters, so [[automatic shut-off is important]].",
+        "I\u2019d like [[a spout that pours cleanly]].",
+        "My budget is [[around $75, with a max of $130]].",
+        "A bonus would be [[materials that don\u2019t stain easily]]."
+      ]
+    },
+    {
+      "id": "kettle_052",
+      "gender": "female",
+      "background": "Parent teaching a teenager to make tea safely and independently.",
+      "ground_truth_need": "She needs an electric kettle that\u2019s very safe and intuitive for a teenager to use, because she wants to reduce accident risk. The dealbreaker is foolproof safety features like dependable shutoff and boil-dry protection. She also wants simple controls, a stable base, and a body that doesn\u2019t get dangerously hot. Durability matters for daily use. Budget target is $60, with a hard maximum of $100 if safety features are clearly robust.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My top priority is [[strong safety features for a beginner user]].",
+        "I also need [[simple, intuitive controls]].",
+        "Safety-wise, [[reliable automatic shut-off is essential]].",
+        "I want [[a stable base to prevent tipping]].",
+        "I prefer [[a body that doesn\u2019t get too hot to touch]].",
+        "My budget is [[around $60, with a max of $100]].",
+        "A bonus would be [[durable construction for daily use]]."
+      ]
+    },
+    {
+      "id": "kettle_053",
+      "gender": "male",
+      "background": "Minimalist who owns very few kitchen tools and expects each to be dependable.",
+      "ground_truth_need": "He needs an electric kettle that just works, without unnecessary features or gimmicks. The dealbreaker is reliability and simplicity: one switch, consistent boiling, and solid shutoff. He prefers stainless interior and a compact form factor. He dislikes flashy designs and complicated interfaces. Budget target is $65, with a hard maximum of $110 if it\u2019s clearly more reliable and better built.",
+      "context_trail": [
+        "I need a kettle.",
+        "The dealbreaker is [[simple, no-nonsense reliability]].",
+        "I also want [[very straightforward controls]].",
+        "Safety matters, so [[automatic shut-off is required]].",
+        "I prefer [[a stainless interior]].",
+        "I want [[a compact, minimalist design]].",
+        "My budget is [[around $65, with a max of $110]].",
+        "A bonus would be [[a solid, weighty feel]]."
+      ]
+    },
+    {
+      "id": "kettle_054",
+      "gender": "female",
+      "background": "Person living in an older building with sensitive electrical circuits.",
+      "ground_truth_need": "She needs an electric kettle that doesn\u2019t trip breakers or overload circuits, because her apartment wiring is old. The dealbreaker is electrical compatibility and stable power draw. She also wants dependable shutoff, moderate boil speed, and a safe, stable base. She doesn\u2019t need high wattage or extra features. Budget target is $70, with a hard maximum of $120 if it reliably avoids electrical issues.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My main priority is [[a kettle that won\u2019t trip my apartment\u2019s circuits]].",
+        "I also need [[stable, predictable power usage]].",
+        "Safety-wise, [[automatic shut-off is important]].",
+        "I want [[a stable base]].",
+        "I\u2019m fine with [[moderate boiling speed]].",
+        "My budget is [[around $70, with a max of $120]].",
+        "A bonus would be [[simple controls]]."
+      ]
+    },
+    {
+      "id": "kettle_055",
+      "gender": "unspecified",
+      "background": "Frequent reviewer who pays attention to small design flaws and usability issues.",
+      "ground_truth_need": "They need an electric kettle with thoughtful design details, because small annoyances quickly ruin the experience for them. The dealbreaker is good ergonomics and usability, such as a clean pour, intuitive lid, and readable indicators. Reliability and safety shutoff are also required. Stainless interior is preferred. Budget target is $90, with a hard maximum of $150 if the design avoids common annoyances.",
+      "context_trail": [
+        "I need a kettle.",
+        "My top priority is [[good ergonomics with no annoying design flaws]].",
+        "I also want [[a spout that pours cleanly every time]].",
+        "I need [[a lid that opens and closes smoothly]].",
+        "Safety matters, so [[automatic shut-off is required]].",
+        "I prefer [[a stainless interior]].",
+        "My budget is [[around $90, with a max of $150]].",
+        "A bonus would be [[clear, readable indicators]]."
+      ]
+    },
+    {
+      "id": "kettle_056",
+      "gender": "male",
+      "background": "Home brewer who occasionally uses hot water for sanitizing equipment.",
+      "ground_truth_need": "He needs an electric kettle that can reliably reach and maintain a rolling boil, because he uses it for brewing sanitation as well as drinks. The dealbreaker is reaching full boil consistently, without early shutoff. He also wants a larger capacity, sturdy handle, and safe shutoff afterward. Stainless interior is preferred. Budget target is $85, with a hard maximum of $150 if it\u2019s clearly capable and durable.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[reaching a full rolling boil reliably]].",
+        "I also need [[a larger capacity for brewing tasks]].",
+        "Safety matters, so [[automatic shut-off afterward is important]].",
+        "I want [[a sturdy handle]].",
+        "I prefer [[a stainless interior]].",
+        "My budget is [[around $85, with a max of $150]].",
+        "A bonus would be [[consistent performance over repeated boils]]."
+      ]
+    },
+    {
+      "id": "kettle_057",
+      "gender": "female",
+      "background": "Person with a small child who wants to minimize burn risks in the kitchen.",
+      "ground_truth_need": "She needs an electric kettle designed to reduce burn risk around a child, because her kitchen is shared space. The dealbreaker is child-conscious safety: cool-touch exterior and reliable shutoff. She also wants a stable base and simple controls. She prefers stainless interior if possible. Budget target is $75, with a hard maximum of $130 if safety features are clearly better.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[features that reduce burn risk around a child]].",
+        "I also need [[a cool-touch exterior]].",
+        "Safety-wise, [[reliable automatic shut-off is essential]].",
+        "I want [[a stable base that won\u2019t tip]].",
+        "I prefer [[simple controls]].",
+        "My budget is [[around $75, with a max of $130]].",
+        "A bonus would be [[a stainless interior]]."
+      ]
+    },
+    {
+      "id": "kettle_058",
+      "gender": "unspecified",
+      "background": "Apartment dweller who frequently shares counter space with roommates.",
+      "ground_truth_need": "They need an electric kettle that clearly signals when it\u2019s in use, because shared kitchens cause confusion. The dealbreaker is a visible indicator that shows when the kettle is heating or hot. They also want safe shutoff, stable base, and clean pouring. Stainless interior is preferred. Budget target is $60, with a hard maximum of $100 if it communicates status clearly.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[a clear indicator that shows when it\u2019s heating]].",
+        "I also need [[reliable automatic shut-off]].",
+        "I want [[a stable base]].",
+        "I\u2019d like [[a spout that pours cleanly]].",
+        "I prefer [[a stainless interior]].",
+        "My budget is [[around $60, with a max of $100]].",
+        "A bonus would be [[simple controls]]."
+      ]
+    },
+    {
+      "id": "kettle_059",
+      "gender": "male",
+      "background": "Person replacing an old kettle with peeling exterior coating.",
+      "ground_truth_need": "He needs a kettle with a durable exterior finish, because his previous one peeled and looked awful quickly. The dealbreaker is an exterior that doesn\u2019t chip, peel, or discolor. He also wants reliable shutoff, solid construction, and a clean pour. Stainless interior is preferred. Budget target is $80, with a hard maximum of $140 if the finish is clearly more durable.",
+      "context_trail": [
+        "I need a kettle.",
+        "The dealbreaker is [[an exterior finish that won\u2019t peel or chip]].",
+        "I also need [[solid overall build quality]].",
+        "Safety matters, so [[automatic shut-off is required]].",
+        "I want [[a spout that pours cleanly]].",
+        "I prefer [[a stainless interior]].",
+        "My budget is [[around $80, with a max of $140]].",
+        "A bonus would be [[a handle that stays secure over time]]."
+      ]
+    },
+    {
+      "id": "kettle_060",
+      "gender": "female",
+      "background": "Person downsizing belongings and choosing fewer but better kitchen tools.",
+      "ground_truth_need": "She needs an electric kettle that can serve multiple purposes and last long-term, because she\u2019s downsizing and doesn\u2019t want replacements. The dealbreaker is versatility paired with durability: consistent boiling, dependable shutoff, and solid construction. She prefers stainless interior and easy cleaning. She doesn\u2019t need advanced features. Budget target is $90, with a hard maximum of $160 if it clearly replaces cheaper kettles long-term.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My main priority is [[one durable kettle that can serve all my daily needs]].",
+        "I also need [[reliable performance without frequent maintenance]].",
+        "Safety-wise, [[automatic shut-off is essential]].",
+        "I prefer [[a stainless interior]].",
+        "I want [[easy cleaning and descaling]].",
+        "My budget is [[around $90, with a max of $160]].",
+        "A bonus would be [[a simple, timeless design]]."
+      ]
+    },
+    {
+      "id": "kettle_061",
+      "gender": "male",
+      "background": "Software tester who notices small defects quickly and returns products that feel inconsistent.",
+      "ground_truth_need": "He needs an electric kettle with consistent behavior across cycles, because small inconsistencies annoy him and lead to returns. The dealbreaker is predictable operation: same boil time, same shutoff behavior, every use. He also wants a sturdy base, clear indicator, and no rattling parts. Stainless interior is preferred for durability and taste. He dislikes gimmicky features. Budget target is $75, with a hard maximum of $130 if the consistency and build feel clearly better.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[consistent behavior every time I use it]].",
+        "I also need [[reliable automatic shut-off with no quirks]].",
+        "I want [[a sturdy base with no rattles]].",
+        "I prefer [[a stainless interior]].",
+        "I want [[a clear indicator that shows it\u2019s heating]].",
+        "My budget is [[around $75, with a max of $130]].",
+        "A bonus would be [[simple features without gimmicks]]."
+      ]
+    },
+    {
+      "id": "kettle_062",
+      "gender": "female",
+      "background": "Person sharing a kitchen with visually impaired family member.",
+      "ground_truth_need": "She needs an electric kettle that provides clear non-visual cues, because a family member relies on sound and touch. The dealbreaker is an audible signal when boiling finishes. She also wants dependable shutoff, a stable base, and a handle that\u2019s easy to identify by feel. Materials should not get excessively hot. Budget target is $70, with a hard maximum of $120 if accessibility features are clearly better.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[a clear audible cue when it finishes boiling]].",
+        "I also need [[reliable automatic shut-off]].",
+        "I want [[a handle that\u2019s easy to find and grip by feel]].",
+        "Safety matters, so [[a body that doesn\u2019t get dangerously hot]].",
+        "I prefer [[a stable base]].",
+        "My budget is [[around $70, with a max of $120]].",
+        "A bonus would be [[simple, uncluttered controls]]."
+      ]
+    },
+    {
+      "id": "kettle_063",
+      "gender": "unspecified",
+      "background": "Home baker who needs hot water quickly for yeast and prep steps.",
+      "ground_truth_need": "They need an electric kettle that heats quickly and allows approximate temperature control, because baking often requires warm, not boiling, water. The dealbreaker is having a usable warm-water setting or preset. They also want fast heat-up, reliable shutoff, and easy pouring. Stainless interior is preferred. Budget target is $80, with a hard maximum of $140 if the temperature handling is accurate enough for baking.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[a setting for warm water, not just boiling]].",
+        "I also need [[fast heating]].",
+        "Safety-wise, [[automatic shut-off is required]].",
+        "I want [[a spout that pours cleanly]].",
+        "I prefer [[a stainless interior]].",
+        "My budget is [[around $80, with a max of $140]].",
+        "A bonus would be [[simple temperature presets that are easy to use]]."
+      ]
+    },
+    {
+      "id": "kettle_064",
+      "gender": "female",
+      "background": "Person living in a humid climate where metal appliances often corrode.",
+      "ground_truth_need": "She needs an electric kettle that resists corrosion and rust, because humidity quickly damages cheaper models. The dealbreaker is corrosion resistance, especially around the base and interior seams. She also wants dependable shutoff, easy cleaning, and a stable base. Stainless interior and good sealing are preferred. Budget target is $85, with a hard maximum of $150 if materials and construction clearly handle humidity better.",
+      "context_trail": [
+        "I need a kettle.",
+        "The dealbreaker is [[resistance to rust and corrosion in humid conditions]].",
+        "I also need [[good sealing around the base and seams]].",
+        "Safety matters, so [[automatic shut-off is essential]].",
+        "I prefer [[a stainless interior]].",
+        "I want [[easy cleaning to prevent buildup]].",
+        "My budget is [[around $85, with a max of $150]].",
+        "A bonus would be [[a solid, non-flimsy feel]]."
+      ]
+    },
+    {
+      "id": "kettle_065",
+      "gender": "male",
+      "background": "Frequent mover who wants appliances that survive packing and unpacking.",
+      "ground_truth_need": "He needs an electric kettle that can handle being packed and moved often, because he relocates frequently. The dealbreaker is durability during transport: no fragile glass, secure lid, and solid base connection. He also wants reliable shutoff and simple operation. Capacity can be modest. Budget target is $60, with a hard maximum of $110 if it clearly survives repeated moves.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My main priority is [[durability for frequent moving and packing]].",
+        "I also need [[no fragile glass parts]].",
+        "Safety-wise, [[automatic shut-off is required]].",
+        "I want [[a lid that stays secure in transit]].",
+        "I prefer [[simple, sturdy construction]].",
+        "My budget is [[around $60, with a max of $110]].",
+        "A bonus would be [[a compact shape that packs easily]]."
+      ]
+    },
+    {
+      "id": "kettle_066",
+      "gender": "female",
+      "background": "Early adopter who likes modern features but gets frustrated by buggy execution.",
+      "ground_truth_need": "She wants an electric kettle with modern conveniences that actually work well, because she\u2019s tired of buggy smart features. The dealbreaker is reliable execution of features, especially temperature control, without glitches. She also wants dependable shutoff, a clear display, and solid build quality. Stainless interior is preferred. Budget target is $120, with a hard maximum of $200 if the features feel polished and dependable.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[modern features that actually work reliably]].",
+        "I also want [[accurate temperature control]].",
+        "Safety matters, so [[automatic shut-off is required]].",
+        "I want [[a clear, readable display]].",
+        "I prefer [[solid overall build quality]].",
+        "My budget is [[around $120, with a max of $200]].",
+        "A bonus would be [[a stainless interior]]."
+      ]
+    },
+    {
+      "id": "kettle_067",
+      "gender": "unspecified",
+      "background": "Person who drinks multiple kinds of tea and coffee but hates overcomplicated appliances.",
+      "ground_truth_need": "They need an electric kettle that supports different drinks without becoming complicated. The dealbreaker is intuitive multi-temperature use that doesn\u2019t require navigating menus. They want reliable shutoff, consistent heating, and easy cleaning. Stainless interior is preferred. They dislike touch panels that misread inputs. Budget target is $90, with a hard maximum of $150 if usability is clearly better.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[easy multi-temperature use without complicated menus]].",
+        "I also need [[reliable automatic shut-off]].",
+        "I want [[consistent heating performance]].",
+        "I prefer [[simple physical controls]].",
+        "I\u2019d like [[easy cleaning and descaling]].",
+        "My budget is [[around $90, with a max of $150]].",
+        "A bonus would be [[a stainless interior]]."
+      ]
+    },
+    {
+      "id": "kettle_068",
+      "gender": "male",
+      "background": "Person upgrading from a travel kettle to a full-size home setup.",
+      "ground_truth_need": "He needs a full-size electric kettle that feels sturdier and faster than a travel model, because his current one is slow and flimsy. The dealbreaker is noticeably faster boiling with better build quality. He also wants dependable shutoff, a comfortable handle, and a stable base. Stainless interior is preferred. Budget target is $65, with a hard maximum of $115 if it feels like a real upgrade.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[a clear upgrade in speed and build over a travel kettle]].",
+        "I also need [[reliable automatic shut-off]].",
+        "I want [[a comfortable handle for daily use]].",
+        "I prefer [[a stable base]].",
+        "I\u2019d like [[a stainless interior]].",
+        "My budget is [[around $65, with a max of $115]].",
+        "A bonus would be [[quiet operation]]."
+      ]
+    },
+    {
+      "id": "kettle_069",
+      "gender": "female",
+      "background": "Design student who wants a visually distinctive but functional kitchen appliance.",
+      "ground_truth_need": "She wants an electric kettle that stands out visually while still working well, because it will be visible in a small studio kitchen. The dealbreaker is distinctive design that feels intentional, not cheap. She also wants reliable shutoff, clean pouring, and decent durability. Stainless interior is preferred if it doesn\u2019t compromise aesthetics. Budget target is $110, with a hard maximum of $190 if the design and function are both strong.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My main priority is [[a visually distinctive design that doesn\u2019t look cheap]].",
+        "I also need [[reliable automatic shut-off]].",
+        "I want [[a spout that pours cleanly]].",
+        "I prefer [[durable materials]].",
+        "I\u2019d like [[a stainless interior if it fits the design]].",
+        "My budget is [[around $110, with a max of $190]].",
+        "A bonus would be [[a compact footprint]]."
+      ]
+    },
+    {
+      "id": "kettle_070",
+      "gender": "male",
+      "background": "Person living with chronic fatigue who values low-effort daily routines.",
+      "ground_truth_need": "He needs an electric kettle that minimizes effort and cognitive load, because fatigue makes complex steps difficult. The dealbreaker is effortless operation: one-touch start, smooth pouring, and reliable shutoff. He also wants a stable base and a handle that doesn\u2019t strain his wrist. Stainless interior is preferred. Budget target is $70, with a hard maximum of $120 if it noticeably reduces daily effort.",
+      "context_trail": [
+        "I need a kettle.",
+        "The dealbreaker is [[effortless, low-effort daily operation]].",
+        "I also want [[one-touch start with no extra steps]].",
+        "Safety matters, so [[automatic shut-off is essential]].",
+        "I need [[a handle that doesn\u2019t strain my wrist]].",
+        "I prefer [[a stable base]].",
+        "My budget is [[around $70, with a max of $120]].",
+        "A bonus would be [[a stainless interior]]."
+      ]
+    },
+    {
+      "id": "kettle_071",
+      "gender": "female",
+      "background": "Person who brews large batches of tea for iced drinks.",
+      "ground_truth_need": "She needs an electric kettle that can handle large volumes and repeated boils, because she brews tea concentrates regularly. The dealbreaker is large capacity paired with consistent performance. She also wants easy pouring, reliable shutoff, and easy cleaning. Stainless interior is preferred. Budget target is $80, with a hard maximum of $140 if it\u2019s clearly suited to batch use.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My main priority is [[large capacity for brewing batches]].",
+        "I also need [[consistent performance over repeated boils]].",
+        "Safety-wise, [[automatic shut-off is required]].",
+        "I want [[easy, controlled pouring]].",
+        "I prefer [[easy cleaning and descaling]].",
+        "My budget is [[around $80, with a max of $140]].",
+        "A bonus would be [[a stainless interior]]."
+      ]
+    },
+    {
+      "id": "kettle_072",
+      "gender": "unspecified",
+      "background": "Person who dislikes loud kitchen appliances due to sensory sensitivity.",
+      "ground_truth_need": "They need an electric kettle that minimizes sensory overload, because loud noises and harsh clicks are uncomfortable. The dealbreaker is low-noise operation throughout heating and shutoff. They also want reliable safety shutoff, a smooth pour, and a stable base. Stainless interior is preferred. Budget target is $85, with a hard maximum of $150 if it\u2019s noticeably quieter.",
+      "context_trail": [
+        "I need a kettle.",
+        "The dealbreaker is [[very quiet operation with no harsh sounds]].",
+        "I also need [[reliable automatic shut-off]].",
+        "I want [[a smooth, controlled pour]].",
+        "I prefer [[a stable base]].",
+        "I\u2019d like [[a stainless interior]].",
+        "My budget is [[around $85, with a max of $150]].",
+        "A bonus would be [[a calm, understated design]]."
+      ]
+    },
+    {
+      "id": "kettle_073",
+      "gender": "male",
+      "background": "Homeowner replacing multiple small appliances with coordinated upgrades.",
+      "ground_truth_need": "He needs an electric kettle that matches other upgraded appliances and feels like a long-term purchase. The dealbreaker is cohesive design with solid construction. He also wants reliable shutoff, easy cleaning, and a comfortable handle. Stainless interior is preferred. Budget target is $100, with a hard maximum of $170 if it clearly fits the set.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My main priority is [[a design that coordinates with my other appliances]].",
+        "I also need [[solid build quality]].",
+        "Safety matters, so [[automatic shut-off is required]].",
+        "I want [[easy cleaning and descaling]].",
+        "I prefer [[a comfortable handle]].",
+        "My budget is [[around $100, with a max of $170]].",
+        "A bonus would be [[a stainless interior]]."
+      ]
+    },
+    {
+      "id": "kettle_074",
+      "gender": "female",
+      "background": "Person with limited countertop outlets who rotates appliances frequently.",
+      "ground_truth_need": "She needs an electric kettle that\u2019s easy to plug, unplug, and reposition, because outlets are limited. The dealbreaker is easy handling and cord management. She also wants reliable shutoff, a stable base, and a lid that doesn\u2019t drip when moved. Stainless interior is preferred. Budget target is $60, with a hard maximum of $105 if it handles movement well.",
+      "context_trail": [
+        "I need a kettle.",
+        "The dealbreaker is [[easy plugging, unplugging, and repositioning]].",
+        "I also want [[good cord management]].",
+        "Safety matters, so [[automatic shut-off is important]].",
+        "I need [[a lid that doesn\u2019t drip when moving it]].",
+        "I prefer [[a stable base]].",
+        "My budget is [[around $60, with a max of $105]].",
+        "A bonus would be [[a stainless interior]]."
+      ]
+    },
+    {
+      "id": "kettle_075",
+      "gender": "unspecified",
+      "background": "Person who wants a backup kettle for power outages using a gas stove.",
+      "ground_truth_need": "They need a stovetop kettle as a backup during power outages, because electricity isn\u2019t always reliable. The dealbreaker is gas compatibility and sturdy stovetop construction. They also want a loud whistle, comfortable handle, and durable materials. Stainless steel is preferred. Budget target is $90, with a hard maximum of $160 if it\u2019s clearly robust.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[compatibility with a gas stove during outages]].",
+        "I also need [[a loud whistle]].",
+        "I want [[durable stovetop construction]].",
+        "I prefer [[stainless steel materials]].",
+        "I need [[a comfortable handle]].",
+        "My budget is [[around $90, with a max of $160]].",
+        "A bonus would be [[easy pouring]]."
+      ]
+    },
+    {
+      "id": "kettle_076",
+      "gender": "male",
+      "background": "Coffee enthusiast who dislikes scale ruining kettle performance.",
+      "ground_truth_need": "He needs an electric kettle that resists scale buildup or makes it easy to remove, because mineral scale has slowed past kettles. The dealbreaker is scale management, either through design or filtration. He also wants reliable shutoff, clean pouring, and stainless interior. Budget target is $85, with a hard maximum of $150 if scale handling is clearly better.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[design that minimizes or manages scale buildup]].",
+        "I also want [[easy descaling access]].",
+        "Safety matters, so [[automatic shut-off is required]].",
+        "I want [[a spout that pours cleanly]].",
+        "I prefer [[a stainless interior]].",
+        "My budget is [[around $85, with a max of $150]].",
+        "A bonus would be [[a removable scale filter]]."
+      ]
+    },
+    {
+      "id": "kettle_077",
+      "gender": "female",
+      "background": "Person who makes tea during online meetings and wants minimal interruption.",
+      "ground_truth_need": "She needs an electric kettle that finishes quickly and doesn\u2019t draw attention, because she often uses it mid-meeting. The dealbreaker is fast, quiet boiling. She also wants reliable shutoff, a clean pour, and a stable base. Stainless interior is preferred. Budget target is $75, with a hard maximum of $130 if it\u2019s noticeably quieter and faster.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[fast and quiet boiling during meetings]].",
+        "I also need [[reliable automatic shut-off]].",
+        "I want [[a clean pour with no drips]].",
+        "I prefer [[a stable base]].",
+        "I\u2019d like [[a stainless interior]].",
+        "My budget is [[around $75, with a max of $130]].",
+        "A bonus would be [[a subtle indicator light]]."
+      ]
+    },
+    {
+      "id": "kettle_078",
+      "gender": "unspecified",
+      "background": "Person who prioritizes safety certifications and compliance.",
+      "ground_truth_need": "They need an electric kettle that clearly meets safety standards, because certification and compliance matter to them. The dealbreaker is recognized safety certification and trustworthy construction. They also want reliable shutoff, stable base, and simple operation. Stainless interior is preferred. Budget target is $80, with a hard maximum of $140 if certifications are clearly documented.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[clear safety certification and compliance]].",
+        "I also need [[reliable automatic shut-off]].",
+        "I want [[a stable base]].",
+        "I prefer [[simple, intuitive controls]].",
+        "I\u2019d like [[a stainless interior]].",
+        "My budget is [[around $80, with a max of $140]].",
+        "A bonus would be [[transparent product documentation]]."
+      ]
+    },
+    {
+      "id": "kettle_079",
+      "gender": "male",
+      "background": "Person who uses a kettle mainly for quick oatmeal and soups.",
+      "ground_truth_need": "He needs a kettle that boils quickly and pours accurately into bowls, because he uses it for food more than drinks. The dealbreaker is controlled pouring without splashing. He also wants fast heat-up, reliable shutoff, and a comfortable handle. Stainless interior is preferred. Budget target is $55, with a hard maximum of $95 if it pours noticeably better.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[controlled pouring without splashing]].",
+        "I also need [[fast boiling]].",
+        "Safety matters, so [[automatic shut-off is required]].",
+        "I want [[a comfortable handle]].",
+        "I prefer [[a stainless interior]].",
+        "My budget is [[around $55, with a max of $95]].",
+        "A bonus would be [[easy cleaning]]."
+      ]
+    },
+    {
+      "id": "kettle_080",
+      "gender": "female",
+      "background": "Person setting up a vacation rental kitchen with durable essentials.",
+      "ground_truth_need": "She needs an electric kettle that\u2019s durable, safe, and hard for guests to misuse, because it will be used by many different people. The dealbreaker is durability paired with foolproof safety shutoff. She also wants simple controls, stable base, and easy cleaning between stays. Stainless interior is preferred. Budget target is $65, with a hard maximum of $110 if it\u2019s clearly more durable for rental use.",
+      "context_trail": [
+        "I need a kettle.",
+        "The dealbreaker is [[durability for frequent guest use]].",
+        "I also need [[foolproof automatic shut-off]].",
+        "I want [[simple controls that guests won\u2019t misuse]].",
+        "I prefer [[a stable base]].",
+        "I\u2019d like [[easy cleaning between stays]].",
+        "My budget is [[around $65, with a max of $110]].",
+        "A bonus would be [[a stainless interior]]."
+      ]
+    },
+    {
+      "id": "kettle_081",
+      "gender": "male",
+      "background": "Busy commuter who makes tea before leaving and wants a reliable, quick routine with minimal fuss.",
+      "ground_truth_need": "He needs an electric kettle that boils quickly and reliably every morning, because delays throw off his schedule. The dealbreaker is consistent fast boil performance without random failures or slowdowns. He also requires dependable auto shutoff and boil-dry protection for safety when distracted. He prefers a compact footprint and a stable base, plus a clean-tasting boil (ideally stainless interior). He dislikes flimsy switches and hard-to-clean interiors that collect scale. Budget target is $60 with a hard maximum of $110, only stretching higher if reliability and speed are clearly better.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My main priority is [[fast boiling that\u2019s consistent every morning]].",
+        "I also need [[reliability so it doesn\u2019t randomly stop working]].",
+        "Safety matters, so [[boil-dry protection is important]].",
+        "I want [[a dependable automatic shut-off]].",
+        "I\u2019d like [[a compact size for a small counter]].",
+        "My budget is [[around $60, with a hard cap of $110]].",
+        "A bonus would be [[a stainless interior for clean-tasting water]]."
+      ]
+    },
+    {
+      "id": "kettle_082",
+      "gender": "female",
+      "background": "Tea enthusiast who tracks brewing parameters and wants repeatable results without babysitting the kettle.",
+      "ground_truth_need": "She needs an electric kettle with accurate variable temperature control for different teas, because small temperature differences change flavor. The dealbreaker is temperature accuracy and repeatability, not just presets. She also wants a clear display, a hold/warm function for short periods, and reliable auto shutoff. She prefers an all-stainless interior to avoid plastic smell and wants easy descaling. Budget target is $140 with a hard maximum of $230, paying more only if accuracy, build quality, and usability are demonstrably better.",
+      "context_trail": [
+        "I need a kettle.",
+        "My top priority is [[accurate variable temperature control for tea]].",
+        "I also need [[repeatable temperatures that don\u2019t drift]].",
+        "I want [[a clear display showing the current temperature]].",
+        "It would help if [[it can hold the temperature for a while]].",
+        "Safety-wise, [[reliable automatic shut-off is required]].",
+        "My budget is [[around $140, with a max of $230]].",
+        "A bonus would be [[an all-stainless interior with no plastic smell]]."
+      ]
+    },
+    {
+      "id": "kettle_083",
+      "gender": "non-binary",
+      "background": "Roommate in a crowded kitchen who shares appliances and wants to avoid mess and arguments.",
+      "ground_truth_need": "They need an electric kettle that pours cleanly without dripping and doesn\u2019t leave puddles around outlets, because shared counters get messy fast. The dealbreaker is drip-free pouring and a well-designed spout. They also want a stable base, reliable auto shutoff, and simple controls that anyone can use. Stainless interior is preferred for durability, and easy descaling matters because the household has hard water. Budget target is $55 with a hard maximum of $100, prioritizing practical design over extra features.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[a spout that pours without dripping everywhere]].",
+        "I also need [[a stable base that won\u2019t wobble]].",
+        "Safety matters, so [[automatic shut-off is essential]].",
+        "I want [[simple controls that anyone can figure out]].",
+        "Cleaning matters, so [[it should be easy to descale]].",
+        "My budget is [[around $55, with a max of $100]].",
+        "A bonus would be [[a stainless interior for durability]]."
+      ]
+    },
+    {
+      "id": "kettle_084",
+      "gender": "female",
+      "background": "Home cook in a hard-water region who is tired of kettles that get crusty and slow down quickly.",
+      "ground_truth_need": "She needs an electric kettle designed for hard water maintenance, because she is constantly fighting mineral buildup that ruins performance and makes cleaning unpleasant. The dealbreaker is easy descaling and an interior shape that\u2019s easy to access. She also wants a removable filter, dependable shutoff, and a wide opening for quick wiping. Stainless interior is strongly preferred. Speed is secondary to maintainability. Budget target is $70 with a hard maximum of $120, only paying more if it is clearly easier to keep clean long-term.",
+      "context_trail": [
+        "I need a kettle.",
+        "The dealbreaker is [[very easy descaling and maintenance for hard water]].",
+        "I also want [[a wide opening so I can reach inside]].",
+        "It would help to have [[a removable filter for mineral buildup]].",
+        "Safety-wise, [[reliable automatic shut-off is required]].",
+        "I prefer [[a stainless interior]].",
+        "My budget is [[around $70, with a max of $120]].",
+        "A bonus would be [[a lid that opens smoothly for quick refills]]."
+      ]
+    },
+    {
+      "id": "kettle_085",
+      "gender": "male",
+      "background": "Induction-stove owner who wants a classic kettle experience and prefers stovetop boiling.",
+      "ground_truth_need": "He needs a stovetop kettle that reliably works on induction, because his current one heats unevenly and rattles. The dealbreaker is induction compatibility with a flat, stable base. He also wants durable stainless steel, a loud whistle, and a handle that feels secure when pouring. He dislikes finishes that chip or discolor. Budget target is $110 with a hard maximum of $200, willing to pay more for stability, craftsmanship, and long-term durability on induction.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[true induction compatibility]].",
+        "I also need [[a flat base that sits stable and heats evenly]].",
+        "I want [[stainless steel construction for durability]].",
+        "I\u2019d like [[a loud whistle that\u2019s easy to hear]].",
+        "I prefer [[a handle that feels secure when pouring]].",
+        "My budget is [[around $110, with a hard cap of $200]].",
+        "A bonus would be [[a finish that won\u2019t chip or discolor]]."
+      ]
+    },
+    {
+      "id": "kettle_086",
+      "gender": "unspecified",
+      "background": "Frequent host who wants guests to use a kettle safely without asking questions.",
+      "ground_truth_need": "They need an electric kettle that is foolproof for guests, because it will be used during gatherings and by people unfamiliar with the kitchen. The dealbreaker is simple, intuitive operation combined with reliable safety shutoff. They also want a stable base, a visible indicator that it\u2019s heating, and easy cleaning between uses. Stainless interior is preferred, and a decent capacity helps when hosting. Budget target is $90 with a hard maximum of $160, stretching only if usability and safety feel clearly superior.",
+      "context_trail": [
+        "I want to buy a kettle.",
+        "My main priority is [[simple, foolproof operation for guests]].",
+        "Safety-wise, [[reliable automatic shut-off is essential]].",
+        "I also want [[a stable base that stays put]].",
+        "It would help to have [[a clear heating indicator]].",
+        "I\u2019d like [[easy cleaning and descaling]].",
+        "My budget is [[around $90, with a max of $160]].",
+        "A bonus would be [[a larger capacity for hosting]]."
+      ]
+    },
+    {
+      "id": "kettle_087",
+      "gender": "female",
+      "background": "New parent who is extra cautious about hot surfaces and spill risks around a crawling baby.",
+      "ground_truth_need": "She needs an electric kettle that reduces burn risk, because a baby is often in the kitchen area and she worries about accidental contact or tipping. The dealbreaker is child-conscious safety, especially a cool-touch exterior or insulated body. She also requires reliable shutoff and boil-dry protection, plus a stable base that resists tipping. She prefers simple controls and a clean interior. Budget target is $85 with a hard maximum of $150, paying more if safety features are clearly stronger.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[child-safety features that reduce burn risk]].",
+        "I specifically want [[a cool-touch exterior]].",
+        "Safety-wise, [[boil-dry protection is important]].",
+        "I also need [[a stable base that\u2019s hard to tip]].",
+        "I prefer [[simple controls without extra settings]].",
+        "My budget is [[around $85, with a hard cap of $150]].",
+        "A bonus would be [[an interior that\u2019s easy to keep clean]]."
+      ]
+    },
+    {
+      "id": "kettle_088",
+      "gender": "male",
+      "background": "Coffee hobbyist doing pour-over daily and chasing more control over flow rate and consistency.",
+      "ground_truth_need": "He needs a gooseneck kettle that enables precise pour control, because his current spout gushes and ruins agitation and extraction. The dealbreaker is controlled, steady flow from a true gooseneck spout with no drips. He also wants comfortable ergonomics for slow pours, stable temperature control (preferably variable), and a stable base. Capacity can be around 0.8\u20131.0 L. Budget target is $150 with a hard maximum of $240, paying more if pour control and build quality are clearly top-tier.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My top priority is [[a true gooseneck spout with precise flow control]].",
+        "I also need [[a spout that doesn\u2019t drip after pouring]].",
+        "I want [[comfortable ergonomics for slow, steady pours]].",
+        "It would help to have [[variable temperature control]].",
+        "I prefer [[a stable base that doesn\u2019t slide around]].",
+        "My budget is [[around $150, with a max of $240]].",
+        "A bonus would be [[solid, premium build quality]]."
+      ]
+    },
+    {
+      "id": "kettle_089",
+      "gender": "female",
+      "background": "Person in a small condo who prefers appliances that look nice but hates anything fragile or fussy.",
+      "ground_truth_need": "She needs an electric kettle that looks good on the counter without being delicate, because she wants a tidy aesthetic but is rough on everyday items. The dealbreaker is durable construction that still feels stylish. She also wants reliable shutoff, clean pouring, and a lid that opens easily. Stainless interior is preferred and bright LEDs are a negative. Budget target is $120 with a hard maximum of $200, paying more only if it combines durable build with a genuinely refined look.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[a stylish kettle that\u2019s still durable and not fragile]].",
+        "I also need [[solid build quality that won\u2019t feel flimsy]].",
+        "Safety matters, so [[reliable automatic shut-off is required]].",
+        "I want [[a lid that opens easily for refilling]].",
+        "I\u2019d like [[a spout that pours cleanly]].",
+        "My budget is [[around $120, with a max of $200]].",
+        "A bonus would be [[no overly bright lights or flashy branding]]."
+      ]
+    },
+    {
+      "id": "kettle_090",
+      "gender": "unspecified",
+      "background": "Practical shopper replacing a kettle that died early and wants strong warranty coverage for peace of mind.",
+      "ground_truth_need": "They need an electric kettle that is likely to last and is backed by a meaningful warranty, because they are tired of early failures and hassle. The dealbreaker is a strong warranty and reliable customer support paired with durable construction. They also require dependable shutoff, a sturdy switch, and easy cleaning. Stainless interior is preferred. Budget target is $85 with a hard maximum of $150, stretching upward only if warranty and reliability signals are clearly stronger than average.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[a strong warranty and support in case it fails]].",
+        "I also need [[long-term reliability, not something disposable]].",
+        "Safety-wise, [[automatic shut-off is required]].",
+        "I want [[a sturdy on/off switch]].",
+        "I\u2019d like [[easy cleaning and descaling]].",
+        "My budget is [[around $85, with a max of $150]].",
+        "A bonus would be [[a stainless interior]]."
+      ]
+    },
+    {
+      "id": "kettle_091",
+      "gender": "male",
+      "background": "Office admin who wants to minimize maintenance calls and keep breakroom equipment running smoothly.",
+      "ground_truth_need": "He needs an office-friendly electric kettle that can handle frequent use by many people without failing. The dealbreaker is durability under heavy daily cycles and consistent shutoff behavior. He also wants a wide opening for cleaning, a stable base, and simple controls. Stainless interior is preferred to reduce rust and odor issues. Budget target is $70 with a hard maximum of $120, paying more only if it clearly lasts longer in high-use environments.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[durability for heavy daily office use]].",
+        "I also need [[reliable automatic shut-off every time]].",
+        "I want [[simple controls so nobody gets confused]].",
+        "Cleaning matters, so [[a wide opening is important]].",
+        "I prefer [[a stable base that won\u2019t wobble]].",
+        "My budget is [[around $70, with a max of $120]].",
+        "A bonus would be [[a stainless interior for longevity]]."
+      ]
+    },
+    {
+      "id": "kettle_092",
+      "gender": "female",
+      "background": "Person with sensitive taste who notices metallic notes and wants neutral water for delicate teas.",
+      "ground_truth_need": "She needs a kettle that produces clean-tasting water with no off-flavors, because she brews delicate teas and can detect subtle taste changes. The dealbreaker is taste neutrality, especially avoiding plastic smell and metallic aftertaste. She prefers an all-stainless interior and a smooth, drip-free pour. Reliable shutoff is required, and easy cleaning matters to prevent scale impacting taste. Budget target is $95 with a hard maximum of $160, paying more only if materials and taste neutrality are convincingly better.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[water that tastes completely neutral with no off-flavors]].",
+        "I also want [[no plastic smell when heating]].",
+        "I strongly prefer [[an all-stainless interior]].",
+        "Safety-wise, [[reliable automatic shut-off is required]].",
+        "I\u2019d like [[a spout that pours without dribbling]].",
+        "My budget is [[around $95, with a max of $160]].",
+        "A bonus would be [[easy descaling to keep taste consistent]]."
+      ]
+    },
+    {
+      "id": "kettle_093",
+      "gender": "non-binary",
+      "background": "Person living in a tiny home who values compact gear that feels sturdy and efficient.",
+      "ground_truth_need": "They need an electric kettle that takes minimal space, because storage and counter area are extremely limited. The dealbreaker is a compact footprint that still feels stable and safe. They also need reliable shutoff, a lid that closes securely, and easy cord management. Stainless interior is preferred but not required if there\u2019s no odor. Budget target is $55 with a hard maximum of $100, prioritizing compactness and stability over extra features.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[a compact footprint for a very small space]].",
+        "I also need [[a stable base so it doesn\u2019t feel tippy]].",
+        "Safety matters, so [[automatic shut-off is required]].",
+        "I want [[good cord management]].",
+        "I\u2019d like [[a lid that closes securely]].",
+        "My budget is [[around $55, with a max of $100]].",
+        "A bonus would be [[a stainless interior if possible]]."
+      ]
+    },
+    {
+      "id": "kettle_094",
+      "gender": "female",
+      "background": "Person who prefers stovetop kettles and wants a strong whistle because they often step outside briefly.",
+      "ground_truth_need": "She needs a stovetop whistling kettle with an unmistakably loud whistle, because she sometimes steps outside and needs to hear it clearly. The dealbreaker is a loud, attention-getting whistle. She also wants durable stainless construction, comfortable handle, and compatibility with gas. She dislikes kettles that rust or have loose lids. Budget target is $80 with a hard maximum of $150, paying more if the whistle and build quality are clearly superior.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[a very loud whistle that\u2019s hard to miss]].",
+        "I also need [[durable construction that won\u2019t warp easily]].",
+        "I prefer [[stainless steel materials]].",
+        "It must be [[compatible with a gas stove]].",
+        "I want [[a handle that feels comfortable when pouring]].",
+        "My budget is [[around $80, with a max of $150]].",
+        "A bonus would be [[a lid that stays secure without rattling]]."
+      ]
+    },
+    {
+      "id": "kettle_095",
+      "gender": "male",
+      "background": "Apartment resident with older wiring who wants a kettle that doesn\u2019t stress the circuit.",
+      "ground_truth_need": "He needs an electric kettle that won\u2019t trip breakers in an older apartment, because high-power appliances can be problematic. The dealbreaker is electrical friendliness: stable power draw and no sudden surges. He still wants reliable shutoff and acceptable boil speed, with a stable base and simple controls. Stainless interior is preferred if it fits budget. Budget target is $70 with a hard maximum of $125, paying more only if it reliably avoids electrical issues.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[a kettle that won\u2019t trip my breaker in an older apartment]].",
+        "I also want [[stable, predictable power usage]].",
+        "Safety matters, so [[automatic shut-off is required]].",
+        "I want [[simple controls with no complicated settings]].",
+        "I prefer [[a stable base]].",
+        "My budget is [[around $70, with a max of $125]].",
+        "A bonus would be [[a stainless interior]]."
+      ]
+    },
+    {
+      "id": "kettle_096",
+      "gender": "female",
+      "background": "Person buying a kettle as a gift and wants it to feel premium without being overly complicated.",
+      "ground_truth_need": "She needs a gift-worthy electric kettle that feels premium in hand and looks elegant, because the recipient is picky about quality. The dealbreaker is premium build quality and a refined feel, especially in the lid and handle. She also wants reliable shutoff, clean pouring, and a reputable brand. Temperature features are optional but should be simple. Budget target is $150 with a hard maximum of $280 if the craftsmanship and reliability are clearly best-in-class.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[a premium, high-quality feel suitable for a gift]].",
+        "I also need [[excellent build quality that won\u2019t feel flimsy]].",
+        "Safety-wise, [[reliable automatic shut-off is required]].",
+        "I want [[a spout that pours cleanly]].",
+        "I prefer [[a reputable brand with good support]].",
+        "My budget is [[around $150, with a max of $280]].",
+        "A bonus would be [[simple temperature options that aren\u2019t complicated]]."
+      ]
+    },
+    {
+      "id": "kettle_097",
+      "gender": "non-binary",
+      "background": "Person who uses a kettle multiple times daily and hates cleaning tools that require special brushes or tricks.",
+      "ground_truth_need": "They need an electric kettle that is genuinely easy to clean, because they use it constantly and won\u2019t keep up with complicated maintenance. The dealbreaker is easy interior access with a wide mouth and simple shapes. They also want easy descaling, reliable shutoff, and a lid that doesn\u2019t trap grime. Stainless interior is preferred. Budget target is $65 with a hard maximum of $115, paying more only if cleaning is truly simpler.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[a kettle that\u2019s genuinely easy to clean inside]].",
+        "I also want [[a wide opening for easy access]].",
+        "I need [[easy descaling without hassle]].",
+        "Safety matters, so [[automatic shut-off is required]].",
+        "I want [[a lid design that doesn\u2019t trap grime]].",
+        "My budget is [[around $65, with a max of $115]].",
+        "A bonus would be [[a stainless interior]]."
+      ]
+    },
+    {
+      "id": "kettle_098",
+      "gender": "male",
+      "background": "Person who insists on non-China manufacturing for personal sourcing preferences.",
+      "ground_truth_need": "He needs an electric kettle that is not manufactured in China, because country of origin is a hard constraint for him. The dealbreaker is verified non-China manufacturing. He also wants reliable performance and safety shutoff, plus solid build quality that doesn\u2019t feel disposable. Stainless interior is preferred, and he wants easy cleaning. He can accept fewer features to meet origin requirements. Budget target is $110 with a hard maximum of $190 if it satisfies origin and feels durable.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "The dealbreaker is [[it cannot be made in China]].",
+        "I also need [[clear documentation of the country of manufacture]].",
+        "I want [[reliable performance over years]].",
+        "Safety-wise, [[automatic shut-off is required]].",
+        "I prefer [[solid build quality that feels sturdy]].",
+        "My budget is [[around $110, with a max of $190]].",
+        "A bonus would be [[a stainless interior]]."
+      ]
+    },
+    {
+      "id": "kettle_099",
+      "gender": "female",
+      "background": "Person who drinks tea while working and wants to keep water hot for refills without repeated boils.",
+      "ground_truth_need": "She needs an electric kettle that can hold water at a set temperature for repeated cups, because she refills throughout focused work sessions. The dealbreaker is a reliable keep-warm function that maintains temperature steadily. She also wants accurate temperature settings, a readable display, and dependable shutoff. Stainless interior is preferred and easy cleaning matters. Budget target is $130 with a hard maximum of $220, paying more if temperature holding is truly stable and the build is durable.",
+      "context_trail": [
+        "I\u2019m looking for a kettle.",
+        "My main priority is [[a keep-warm function that holds temperature reliably]].",
+        "I also want [[accurate temperature settings for different drinks]].",
+        "I need [[a clear display for the temperature]].",
+        "Safety matters, so [[automatic shut-off is required]].",
+        "I prefer [[a stainless interior]].",
+        "My budget is [[around $130, with a max of $220]].",
+        "A bonus would be [[easy descaling and cleaning]]."
+      ]
+    },
+    {
+      "id": "kettle_100",
+      "gender": "unspecified",
+      "background": "Budget-conscious household that wants a dependable basic kettle and dislikes paying for features they won\u2019t use.",
+      "ground_truth_need": "They need a low-cost electric kettle that is still dependable, because their main goal is value and they\u2019ve had cheap models fail early. The dealbreaker is staying within a strict low budget while still getting acceptable reliability. They require automatic shutoff for safety, simple controls, and a stable base. They prefer minimal plastic smell and easy cleaning, but those are secondary to price and basic function. Budget target is $30 with a hard maximum of $55, and they will not exceed it.",
+      "context_trail": [
+        "I need a kettle.",
+        "My main priority is [[keeping it very affordable, around $30]].",
+        "I also need [[decent reliability so it doesn\u2019t die quickly]].",
+        "Safety-wise, [[automatic shut-off is required]].",
+        "I want [[simple on/off controls]].",
+        "I need [[a stable base]].",
+        "I won\u2019t go over [[$55 max]].",
+        "A bonus would be [[no strong plastic smell when boiling]]."
+      ]
+    }
+  ]
+}

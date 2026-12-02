@@ -1,0 +1,31 @@
+category: opener
+display_name: Opener
+
+catalog_path: data/categories/opener/products.jsonl
+questions_path: data/categories/opener/questions.yaml
+index_dir: data/categories/opener/index
+
+# Fixed turn-zero assortment shown before any preferences are elicited.
+default_slate:
+  - B07YP2VH4B
+  - B00T4RH8E6
+  - B00004OCJW
+
+scrape:
+  # Can openers dominate the personas; wine and bottle openers also occur.
+  # Broad categories first; specialized persona needs follow.
+  seed_queries:
+    - "can opener"
+    - "manual can opener"
+    - "electric can opener"
+    - "heavy duty can opener"
+    - "ergonomic easy turn can opener"
+    - "smooth edge can opener"
+    # - "stainless steel can opener"  # Inspect materials on the selected models.
+    - "compact camping can opener"
+    # - "large can opener"  # Covered by heavy-duty query.
+    - "OXO Good Grips can opener"
+    - "wine opener corkscrew"
+    - "bottle opener"
+  target_products: 250
+  reviews_per_product: 8

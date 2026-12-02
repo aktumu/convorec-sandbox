@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "belt_001",
+      "gender": "male",
+      "background": "Works in an office environment and wears jeans or chinos daily, preferring minimal accessories that quietly last for years.",
+      "ground_truth_need": "He needs a durable everyday leather belt suitable for office and casual wear, prioritizing long-term durability above all else because past belts peeled or split within a year. Full-grain or single-piece leather is strongly preferred, with solid stitching and a buckle that will not loosen or scratch easily. His target budget is around $60, with a hard maximum of $80 if the quality clearly justifies it. Appearance should be simple and professional in black or dark brown. Comfort matters, but he will tolerate slight stiffness if it improves longevity, and he dislikes flashy logos or oversized buckles.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main concern is [[something that won\u2019t fall apart after daily wear]].",
+        "I\u2019d like it to be [[made from solid, real leather rather than bonded or painted material]].",
+        "It needs to [[look appropriate for an office setting]].",
+        "I\u2019m aiming for [[a budget around $60, with $80 as an absolute ceiling]].",
+        "I prefer [[a simple black or dark brown color]].",
+        "I don\u2019t want [[a bulky or decorative buckle]].",
+        "I\u2019m okay if it\u2019s [[a bit stiff at first as long as it lasts]]."
+      ]
+    },
+    {
+      "id": "belt_002",
+      "gender": "female",
+      "background": "Lives a minimalist lifestyle and wants fewer replacements, buying clothing accessories only when old ones fail.",
+      "ground_truth_need": "She wants a women\u2019s leather belt that will last for many years, replacing cheap department-store belts that crack quickly. Durability is the top priority, followed closely by a clean, understated look suitable for work and casual outfits. She prefers black leather with a discreet buckle that does not draw attention. Her ideal price is about $45, but she can stretch to a hard maximum of $70 if the belt is clearly higher quality. Comfort around the waist is important, and she dislikes overly thick belts or shiny hardware. Ethical manufacturing is a mild plus but not a dealbreaker.",
+      "context_trail": [
+        "I want to buy a belt.",
+        "What matters most is [[that it actually lasts more than a few months]].",
+        "I\u2019m specifically looking for [[a simple black leather style]].",
+        "I really want [[a low-key, inoffensive buckle]].",
+        "I\u2019d like to stay [[around $45, with $70 as my max]].",
+        "It should [[feel comfortable for all-day wear]].",
+        "I don\u2019t like [[very thick or stiff belts]].",
+        "Bonus points if it\u2019s [[made in a responsible or ethical way]]."
+      ]
+    },
+    {
+      "id": "belt_003",
+      "gender": "male",
+      "background": "Has a physically demanding warehouse job and wears the same belt every single day with jeans.",
+      "ground_truth_need": "He needs an extremely durable men\u2019s belt that can handle daily physical work without stretching, kinking, or tearing. Durability under stress is the clear dealbreaker, even more important than looks. He prefers thick, full-grain leather or a heavy-duty alternative that still fits standard belt loops. The belt must stay in place and not ride up while bending or lifting. His target budget is $70, with a hard cap of $100 for something proven to last years. Appearance should be neutral brown and acceptable for casual outings, but style is secondary to toughness.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The most important thing is [[that it can handle heavy daily use without warping]].",
+        "I need [[something that stays in place when I\u2019m moving and lifting]].",
+        "I\u2019d prefer [[thick, full-grain leather or an equally tough material]].",
+        "I\u2019m budgeting [[around $70, but I could go up to $100]].",
+        "It should [[work well with jeans]].",
+        "I don\u2019t care much about [[fashion-forward styling]].",
+        "I\u2019d rather avoid [[cheap buckles that bend or snap]]."
+      ]
+    },
+    {
+      "id": "belt_004",
+      "gender": "male",
+      "background": "Travels frequently for work and wants hassle-free airport experiences without sacrificing daily wearability.",
+      "ground_truth_need": "He is looking for a sturdy everyday belt that can be worn through airport security without removing it, making non-metal components a key requirement. Security compatibility is the top priority, followed by durability suitable for frequent travel and walking. Lightweight comfort matters because he wears it for long days. His target budget is $50, with a firm maximum of $75. The belt should be neutral in color and work with casual and business-casual outfits. He is open to nylon or leather alternatives but dislikes flimsy plastic buckles that feel brittle.",
+      "context_trail": [
+        "I need a belt.",
+        "My top priority is [[being able to wear it through airport security]].",
+        "It still needs to [[hold up well to frequent daily use]].",
+        "I want [[something lightweight and comfortable]].",
+        "I\u2019m looking to spend [[around $50, maxing out at $75]].",
+        "It should [[look neutral enough for travel outfits]].",
+        "I\u2019m open to [[nylon or leather materials]].",
+        "I want to avoid [[cheap-feeling plastic buckles]]."
+      ]
+    },
+    {
+      "id": "belt_005",
+      "gender": "unspecified",
+      "background": "Prefers classic wardrobe pieces and replaces accessories only after many years of use.",
+      "ground_truth_need": "They want a classic leather belt intended to last a decade or more, replacing an old one that finally wore out after long service. Longevity is the primary driver, with a strong preference for single-piece leather that will not peel. The belt should be versatile enough for both formal and casual settings, ideally in black or brown. Their target budget is $75, with a hard ceiling of $120 for exceptional craftsmanship. Comfort and flexibility matter, but they are willing to break it in over time. They dislike reversible belts due to past quality issues.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "Above all, I want [[something that will last for many years]].",
+        "I\u2019m specifically after [[a high-quality, single-piece leather belt]].",
+        "It should [[work for both casual and dressier outfits]].",
+        "My budget is [[around $75, with $120 as a hard limit]].",
+        "I\u2019m fine with [[a break-in period]].",
+        "I prefer [[black or brown neutral colors]].",
+        "I want to avoid [[reversible designs]]."
+      ]
+    },
+    {
+      "id": "belt_006",
+      "gender": "male",
+      "background": "Enjoys fitness and strength training and wants gear that lasts through years of workouts.",
+      "ground_truth_need": "He needs a weightlifting belt designed for long-term use, prioritizing structural integrity and safety during heavy lifts. Durability under load is the main requirement, with thick leather and reinforced stitching as dealbreakers. Comfort and proper support around the core are crucial, while appearance is largely irrelevant. He is willing to spend more for reliability, targeting $80 with a hard maximum of $120. He prefers traditional leather over synthetic materials and dislikes cheap buckles that may fail unexpectedly.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The most important thing is [[that it holds up safely under heavy lifting]].",
+        "I need [[thick, reinforced construction]].",
+        "It has to [[provide solid core support]].",
+        "I\u2019m comfortable spending [[around $80, up to $120 max]].",
+        "I strongly prefer [[leather over synthetic materials]].",
+        "I don\u2019t care about [[how it looks day to day]].",
+        "I want to avoid [[weak or unreliable buckles]]."
+      ]
+    },
+    {
+      "id": "belt_007",
+      "gender": "female",
+      "background": "Works in a professional office and values accessories that look polished without being trendy.",
+      "ground_truth_need": "She wants a professional-looking leather belt suitable for office wear, with durability as the top concern since previous belts cracked quickly. Appearance matters, but only after quality and construction. She prefers slim belts in black or brown with understated hardware. Her ideal budget is $50, with a hard maximum of $80 if the belt clearly lasts longer. Comfort around the waist is important for all-day wear, and she dislikes oversized buckles or glossy finishes.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "What matters most is [[long-term durability for daily office wear]].",
+        "I want [[a professional, polished look]].",
+        "I prefer [[a slimmer belt profile]].",
+        "I\u2019m aiming for [[about $50, with $80 as my max]].",
+        "It needs to [[be comfortable all day]].",
+        "I like [[black or brown neutral tones]].",
+        "I want to avoid [[flashy or glossy hardware]]."
+      ]
+    },
+    {
+      "id": "belt_008",
+      "gender": "male",
+      "background": "Enjoys outdoor activities and wants gear that transitions between travel and light hiking.",
+      "ground_truth_need": "He is looking for a versatile belt that can handle outdoor use like hiking while still being acceptable for casual city wear. Comfort and adjustability are top priorities, especially during long walks. Durability is important but secondary to comfort. He prefers a low-profile buckle that will not jab when wearing a backpack. His target budget is $40, with a hard cap of $70. Materials can be nylon or leather, but the belt must not be overly bulky or bright.",
+      "context_trail": [
+        "I need a belt.",
+        "My main priority is [[comfort during long periods of walking]].",
+        "I want [[easy adjustability throughout the day]].",
+        "A big plus would be [[a low-profile buckle]].",
+        "I\u2019m trying to stay [[around $40, max $70]].",
+        "It should [[handle light outdoor use]].",
+        "I\u2019m open to [[nylon or leather]].",
+        "I want to avoid [[bulky or brightly colored designs]]."
+      ]
+    },
+    {
+      "id": "belt_009",
+      "gender": "unspecified",
+      "background": "Values ethical consumption and prefers fewer, better-made items over fast fashion.",
+      "ground_truth_need": "They want a belt that aligns with ethical values while still being durable enough for daily work wear. Material integrity and cruelty-free or non-animal options are important, though longevity remains the top priority. The belt should look simple and professional, suitable for an office environment. Their target budget is $60, with a hard maximum of $90 if the materials and construction justify it. Comfort matters, and they dislike belts that crack, peel, or feel plasticky.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The most important thing is [[that it lasts a long time without peeling]].",
+        "I strongly prefer [[cruelty-free or non-animal materials]].",
+        "It needs to [[look appropriate for work]].",
+        "My budget is [[around $60, with $90 as a cap]].",
+        "I want [[materials that feel solid, not plasticky]].",
+        "Comfort is important for [[daily wear]].",
+        "I don\u2019t want [[anything overly trendy]]."
+      ]
+    },
+    {
+      "id": "belt_010",
+      "gender": "male",
+      "background": "Prefers classic menswear and wants accessories that match both jeans and business-casual outfits.",
+      "ground_truth_need": "He needs a versatile leather belt that works equally well with jeans and business-casual clothing. Durability is the primary concern after multiple belts showed wear within a year. The belt should be medium brown, with a classic buckle design that does not scratch easily. His target budget is $65, with a hard maximum of $90. Comfort and flexibility are important, but he prioritizes construction quality over softness. He dislikes ratchet mechanisms and prefers traditional holes.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The key thing for me is [[durability with near-daily use]].",
+        "I want [[something that works with jeans and business casual]].",
+        "I prefer [[a classic medium brown leather]].",
+        "I\u2019m aiming for [[around $65, max $90]].",
+        "I want [[a traditional buckle with holes]].",
+        "It should [[feel comfortable but not flimsy]].",
+        "I want to avoid [[ratchet-style mechanisms]]."
+      ]
+    },
+    {
+      "id": "belt_011",
+      "gender": "male",
+      "background": "Has sensitive skin and pays close attention to materials that come into contact with his body.",
+      "ground_truth_need": "He needs a belt that will not cause skin irritation, making nickel-free or non-reactive hardware the top priority. Durability is also important, but only if the materials are safe for his skin. The belt should be simple and suitable for everyday wear with jeans or slacks. His target budget is $50, with a hard limit of $80. He prefers leather but is open to alternatives if they avoid allergens. He dislikes cheap coatings that wear off and expose metal underneath.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My biggest concern is [[avoiding nickel or allergenic metals]].",
+        "It still needs to [[hold up well over time]].",
+        "I want [[a simple, everyday style]].",
+        "I\u2019m looking to spend [[around $50, up to $80]].",
+        "I prefer [[leather if it\u2019s skin-safe]].",
+        "I\u2019m open to [[alternative materials]].",
+        "I want to avoid [[coatings that wear off]]."
+      ]
+    },
+    {
+      "id": "belt_012",
+      "gender": "female",
+      "background": "Frequently travels and values accessories that are discreet and functional.",
+      "ground_truth_need": "She wants a belt designed for travel that can discreetly carry small essentials while remaining comfortable under clothing. Security and concealment are the top priorities, outweighing appearance. The belt must be comfortable for long wear and not bulky. Her target budget is $40, with a hard cap of $70. Durability is important but secondary to comfort and discretion. She prefers neutral colors and dislikes stiff materials that dig into her waist.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The most important thing is [[being able to conceal small items securely]].",
+        "It needs to [[stay comfortable under clothing]].",
+        "I want [[a low-profile, discreet design]].",
+        "My budget is [[around $40, max $70]].",
+        "It should [[hold up to frequent travel]].",
+        "I prefer [[neutral colors]].",
+        "I want to avoid [[stiff or bulky materials]]."
+      ]
+    },
+    {
+      "id": "belt_013",
+      "gender": "male",
+      "background": "Likes modern conveniences and prefers accessories that are easy to adjust throughout the day.",
+      "ground_truth_need": "He is looking for a ratchet-style belt that offers precise adjustability, which is his top priority for comfort. Durability is important, but only if the mechanism is reliable and long-lasting. The belt should look professional enough for work and casual enough for daily wear. His target budget is $55, with a hard maximum of $85. He prefers black leather and dislikes bulky buckles or noisy mechanisms.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "What matters most is [[easy, precise adjustability]].",
+        "It also needs to [[last without the mechanism failing]].",
+        "I want [[a professional-looking design]].",
+        "I\u2019m aiming for [[around $55, max $85]].",
+        "I prefer [[black leather]].",
+        "Comfort is important for [[all-day wear]].",
+        "I want to avoid [[bulky or noisy buckles]]."
+      ]
+    },
+    {
+      "id": "belt_014",
+      "gender": "male",
+      "background": "Practices minimalism and wants one belt that covers most situations.",
+      "ground_truth_need": "He wants a single, high-quality belt that can replace multiple cheaper ones, making versatility and durability the top priorities. The belt should work with both casual and semi-formal outfits. He prefers natural leather with a classic appearance. His target budget is $70, with a hard maximum of $100. Comfort matters, but he is willing to compromise slightly if it improves longevity. He dislikes visible branding and novelty buckles.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[having one belt that replaces several others]].",
+        "It needs to [[be durable enough for years of use]].",
+        "I want [[a style that works in many settings]].",
+        "My budget is [[around $70, with $100 as a cap]].",
+        "I prefer [[natural leather]].",
+        "I\u2019m okay with [[a short break-in period]].",
+        "I want to avoid [[visible logos or gimmicks]]."
+      ]
+    },
+    {
+      "id": "belt_015",
+      "gender": "female",
+      "background": "Balances casual and professional outfits and wants accessories that transition smoothly between them.",
+      "ground_truth_need": "She is looking for a durable belt that can be worn with both work attire and casual outfits, with longevity as the main concern. The belt should be slim and understated, ideally in black. Her target budget is $50, with a hard maximum of $75. Comfort is important, especially for sitting long hours. She dislikes belts that stretch out or lose shape and prefers classic hardware.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The most important thing is [[durability across daily wear]].",
+        "I need [[something that works for work and casual outfits]].",
+        "I prefer [[a slim, understated design]].",
+        "I\u2019m aiming for [[about $50, max $75]].",
+        "Comfort matters for [[long hours of sitting]].",
+        "I like [[classic black leather]].",
+        "I want to avoid [[belts that stretch or warp]]."
+      ]
+    },
+    {
+      "id": "belt_016",
+      "gender": "male",
+      "background": "Enjoys buying gear that lasts decades and is willing to pay more upfront.",
+      "ground_truth_need": "He wants the most durable belt possible, ideally one that could last a lifetime. Longevity and construction quality are absolute dealbreakers, outweighing all other considerations. He prefers thick, full-grain leather with minimal stitching and a robust buckle. His target budget is $90, with a hard maximum of $150 for exceptional craftsmanship. Appearance should be timeless and simple. Comfort matters, but he expects the belt to soften over time rather than immediately.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My absolute priority is [[maximum lifespan, ideally decades]].",
+        "I want [[top-tier construction and materials]].",
+        "I prefer [[thick, full-grain leather]].",
+        "I\u2019m prepared to spend [[around $90, up to $150]].",
+        "I want [[a timeless, simple look]].",
+        "I\u2019m okay with [[a long break-in period]].",
+        "I want to avoid [[decorative stitching or trends]]."
+      ]
+    },
+    {
+      "id": "belt_017",
+      "gender": "unspecified",
+      "background": "Frequently fluctuates in weight and values flexibility in clothing accessories.",
+      "ground_truth_need": "They want a belt that can accommodate frequent size changes without needing replacement. Adjustability is the top priority, followed by durability. The belt should be comfortable and suitable for everyday wear. Their target budget is $45, with a hard maximum of $70. Appearance is secondary, but they prefer neutral colors. They dislike belts with limited hole options that quickly become unusable.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The most important thing is [[flexible sizing for weight changes]].",
+        "It still needs to [[hold up over time]].",
+        "Comfort is important for [[daily wear]].",
+        "I\u2019m aiming for [[around $45, max $70]].",
+        "I prefer [[neutral, low-key colors]].",
+        "I\u2019m open to [[non-traditional sizing systems]].",
+        "I want to avoid [[belts with very few holes]]."
+      ]
+    },
+    {
+      "id": "belt_018",
+      "gender": "male",
+      "background": "Spends time both outdoors and in casual social settings, wanting minimal gear changes.",
+      "ground_truth_need": "He is looking for a belt that can handle outdoor activities like camping while still being presentable for casual social settings. Durability is the main priority, followed by comfort during movement. The belt should have a low-profile buckle and not be overly long or floppy. His target budget is $50, with a hard maximum of $80. He is flexible on materials but dislikes bright colors or loud designs.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[durability for outdoor use]].",
+        "It also needs to [[stay comfortable when moving a lot]].",
+        "I want [[a low-profile buckle]].",
+        "I\u2019m looking to spend [[around $50, max $80]].",
+        "It should [[look okay in casual settings]].",
+        "I\u2019m open to [[different materials]].",
+        "I want to avoid [[bright or flashy designs]]."
+      ]
+    },
+    {
+      "id": "belt_019",
+      "gender": "female",
+      "background": "Prefers classic accessories and dislikes frequently replacing wardrobe staples.",
+      "ground_truth_need": "She wants a classic black leather belt that will not peel, crack, or show wear quickly. Longevity is the top priority, followed by a timeless appearance suitable for many outfits. Her target budget is $55, with a hard maximum of $85. Comfort is important, especially around the buckle area. She dislikes oversized hardware and belts that rely on surface coatings rather than solid leather.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The most important thing is [[a belt that doesn\u2019t peel or crack]].",
+        "I want [[a timeless black leather look]].",
+        "Comfort matters, especially [[around the buckle]].",
+        "My budget is [[around $55, with $85 max]].",
+        "I prefer [[solid leather over coated materials]].",
+        "I like [[subtle, classic hardware]].",
+        "I want to avoid [[oversized buckles]]."
+      ]
+    },
+    {
+      "id": "belt_020",
+      "gender": "male",
+      "background": "Wants a reliable everyday belt and dislikes constantly shopping for replacements.",
+      "ground_truth_need": "He is searching for a dependable everyday belt that balances durability, comfort, and price. Longevity is the top concern, but he is price-conscious and wants clear value. The belt should work with jeans and casual pants, ideally in brown. His target budget is $40, with a hard maximum of $65. Comfort matters, but he prioritizes a belt that will not stretch or deform. He dislikes flashy designs and novelty buckles.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The biggest thing for me is [[not having to replace it every year]].",
+        "I want [[good value for the price]].",
+        "It should [[work well with jeans]].",
+        "I\u2019m trying to stay [[around $40, max $65]].",
+        "I prefer [[a brown, everyday look]].",
+        "Comfort is important for [[daily use]].",
+        "I want to avoid [[flashy or novelty buckles]]."
+      ]
+    },
+    {
+      "id": "belt_021",
+      "gender": "male",
+      "background": "Commutes by bike and spends weekends hiking, preferring functional gear that doesn\u2019t snag or jab when moving.",
+      "ground_truth_need": "He needs a low-profile, highly adjustable belt for active use that stays comfortable under a backpack hip belt and while cycling. Comfort while moving is the top priority, followed by a buckle that won\u2019t dig into his stomach. Durability matters because he wears it most days, but he\u2019s fine with synthetic webbing if it performs better than leather outdoors. Target budget is $35 with a hard max of $60. He prefers muted colors and wants the tail end managed so it doesn\u2019t flap. He dislikes heavy metal buckles for comfort reasons rather than security.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[comfort when I\u2019m moving around a lot]].",
+        "I need [[a low-profile buckle that won\u2019t jab me]].",
+        "I want [[easy micro-adjustments during the day]].",
+        "I\u2019m trying to keep it [[around $35 with a hard max of $60]].",
+        "I\u2019d prefer [[a webbing or performance material]].",
+        "I want [[a way to keep the loose end from flapping]].",
+        "I like [[muted, non-bright colors]]."
+      ]
+    },
+    {
+      "id": "belt_022",
+      "gender": "female",
+      "background": "Travels internationally for work and tries to keep her carry-on minimal, prioritizing discreet security for valuables.",
+      "ground_truth_need": "She wants a money belt-style solution that looks like a normal belt but includes a secure hidden pocket for a phone card, cash, and a key. Theft-resistance is the dealbreaker, especially closure security and concealment under clothing. Comfort comes next because she\u2019ll wear it for full travel days, and bulk must be minimal. Target budget is $45 with a hard maximum of $80 if it\u2019s truly secure and durable. She prefers neutral colors and smooth hardware that won\u2019t print under tops. She dislikes noisy zippers and stiff materials.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The main thing I need is [[a hidden compartment to carry essentials discreetly]].",
+        "It has to [[feel comfortable for all-day travel]].",
+        "I really want [[a low-bulk design that won\u2019t show under clothes]].",
+        "I\u2019m looking to spend [[around $45, with $80 as my max]].",
+        "I prefer [[neutral colors like black or tan]].",
+        "I want [[a closure that feels hard to tamper with]].",
+        "I\u2019d like to avoid [[noisy zippers or crinkly fabric]]."
+      ]
+    },
+    {
+      "id": "belt_023",
+      "gender": "male",
+      "background": "Works on his feet in a trade role and changes layers often, needing quick adjustments without fuss.",
+      "ground_truth_need": "He needs a belt for work that can be re-adjusted quickly and reliably throughout the day, with the buckle mechanism being the main dealbreaker. He prefers a clip-style or seatbelt-style buckle for ease, and durability is critical because cheap buckles have slipped or worn out in the past. Comfort matters, but he\u2019ll accept a firmer strap if it stays secure. Target budget is $40 with a hard max of $75. He prefers a plain look suitable for workwear and doesn\u2019t want extra-long tails hanging down.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My biggest priority is [[quick, easy readjustment during the day]].",
+        "I strongly prefer [[a secure clip-style buckle]].",
+        "It needs [[a buckle that won\u2019t slip under tension]].",
+        "I\u2019m aiming for [[about $40, with $75 as my max]].",
+        "I want [[a plain, work-appropriate look]].",
+        "I\u2019d like [[a strap that doesn\u2019t stretch out]].",
+        "I want to avoid [[a long loose tail hanging down]]."
+      ]
+    },
+    {
+      "id": "belt_024",
+      "gender": "unspecified",
+      "background": "Dresses in business formal most weekdays and wants accessories that look sharp without constant replacement.",
+      "ground_truth_need": "They need a stylish brown leather belt suitable for business formal outfits, with appearance and polish as the top priority. Quality is close behind because they don\u2019t want a belt that scuffs, peels, or looks tired quickly. The belt should have refined edges and a classic buckle finish that stays presentable. Target budget is $85 with a hard maximum of $140 for a noticeably better belt. Availability in Europe/UK is important for convenient purchase and returns. They dislike chunky casual belts and visible branding.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a business-formal look that stays polished]].",
+        "I need [[brown leather that looks refined, not rugged]].",
+        "I want [[a finish that resists scuffs and peeling]].",
+        "My budget is [[around $85, with $140 as a hard max]].",
+        "It should be [[easy to buy and return within Europe/UK]].",
+        "I prefer [[a classic, understated buckle]].",
+        "I want to avoid [[big logos or loud branding]]."
+      ]
+    },
+    {
+      "id": "belt_025",
+      "gender": "male",
+      "background": "Has a small capsule wardrobe and wants one belt that matches both black and brown shoes without fussing.",
+      "ground_truth_need": "He wants a reversible belt that genuinely lasts, since previous reversible belts cracked at the fold and the swivel hardware loosened. True durability is the dealbreaker, especially at the reversible mechanism. Versatility across black and brown outfits is next, and the belt should still look professional for work. Target budget is $60 with a hard maximum of $95 if the reversible construction is proven. He prefers a sleek buckle and minimal thickness. He dislikes belts that feel plasticky or have painted surfaces that chip.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The most important thing is [[a reversible belt that doesn\u2019t fall apart at the twist mechanism]].",
+        "I need [[black and brown in one belt]].",
+        "It should [[look professional enough for work]].",
+        "I\u2019m targeting [[about $60, with $95 as a hard maximum]].",
+        "I prefer [[a sleek, low-profile buckle]].",
+        "I want [[real material that won\u2019t crack or peel]].",
+        "I\u2019d like [[minimal thickness so it fits dress pants loops]]."
+      ]
+    },
+    {
+      "id": "belt_026",
+      "gender": "female",
+      "background": "Buys gifts thoughtfully and wants something practical that won\u2019t look worn after a few months of everyday use.",
+      "ground_truth_need": "She is buying a men\u2019s leather belt as a gift and wants reliable long-term durability as the top priority because the recipient wears a belt daily. The belt should have a classic, broadly appealing style and a buckle finish that won\u2019t scratch easily. She wants a reputable brand with consistent sizing and easy exchanges. Target budget is $70 with a hard max of $110 if it\u2019s a clear step up in quality. She prefers a medium-brown or black option and dislikes novelty buckles or large logos.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The main thing is [[it needs to be truly durable for daily wear]].",
+        "I want [[a classic style that works for most outfits]].",
+        "I\u2019d like [[a brand with reliable sizing and easy exchanges]].",
+        "My budget is [[around $70, with $110 as my max]].",
+        "I prefer [[a medium-brown or black color]].",
+        "I want [[hardware that won\u2019t scratch up quickly]].",
+        "I want to avoid [[novelty buckles or big logos]]."
+      ]
+    },
+    {
+      "id": "belt_027",
+      "gender": "male",
+      "background": "Works at a desk but walks a lot during the day and prefers small comfort upgrades that reduce fiddling with clothing.",
+      "ground_truth_need": "He wants a professional-looking ratchet belt primarily for the fine-grained fit and comfort, which is his top priority. The ratchet mechanism must be reliable and not slip, since cheap ratchets have failed before. He needs a clean, office-appropriate appearance in black. Target budget is $55 with a hard max of $90 for a higher-quality mechanism. He prefers a low-profile buckle and a strap that won\u2019t crease badly. He dislikes overly stiff belts that feel restrictive when sitting.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a ratchet system that gives a perfect fit]].",
+        "I need [[a mechanism that won\u2019t slip or fail]].",
+        "It should [[look professional for the office]].",
+        "I\u2019m aiming for [[around $55, with $90 as a hard max]].",
+        "I prefer [[black as the main color]].",
+        "I want [[a low-profile buckle]].",
+        "I\u2019d like [[something comfortable for sitting at a desk]]."
+      ]
+    },
+    {
+      "id": "belt_028",
+      "gender": "female",
+      "background": "Has a metal allergy and shops carefully to avoid skin reactions, preferring simple wardrobe staples.",
+      "ground_truth_need": "She needs a belt with truly nickel-free hardware because contact reactions are severe, making this the non-negotiable dealbreaker. She still wants a belt that lasts and doesn\u2019t peel, but allergen safety comes first. The style should be simple and suitable for everyday outfits, ideally black. Target budget is $35 with a hard max of $65, since she doesn\u2019t want to pay a premium just to avoid irritation. She prefers smooth edges and a buckle finish that won\u2019t wear through coatings over time.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My biggest requirement is [[a genuinely nickel-free buckle]].",
+        "I also need [[materials that won\u2019t peel or crack quickly]].",
+        "I prefer [[a simple everyday style]].",
+        "I\u2019m trying to keep it [[around $35, with $65 as my max]].",
+        "I\u2019d like [[black as the primary color]].",
+        "I want [[smooth edges that don\u2019t irritate skin]].",
+        "I want to avoid [[thin coatings that wear off the hardware]]."
+      ]
+    },
+    {
+      "id": "belt_029",
+      "gender": "male",
+      "background": "Lifts weights consistently and wants dependable training gear that won\u2019t fail mid-set.",
+      "ground_truth_need": "He needs a powerlifting belt that is safe and durable under heavy loads, with buckle reliability as the top dealbreaker after a past buckle failure. He wants a stiff, supportive belt appropriate for squats and deadlifts, preferably leather. Comfort is secondary to stability. Target budget is $95 with a hard maximum of $140 if it\u2019s a proven belt that can last many years. He prefers consistent sizing guidance and does not care about aesthetics. He dislikes flimsy prongs and weak levers.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[a buckle that won\u2019t fail under heavy lifts]].",
+        "I need [[serious stiffness and support for powerlifting]].",
+        "I prefer [[leather construction]].",
+        "I\u2019m budgeting [[around $95, with $140 as a hard max]].",
+        "I want [[clear sizing guidance so I don\u2019t guess wrong]].",
+        "I don\u2019t care about [[how stylish it looks]].",
+        "I want to avoid [[cheap prongs or weak levers]]."
+      ]
+    },
+    {
+      "id": "belt_030",
+      "gender": "unspecified",
+      "background": "Values local production and tries to buy fewer items by choosing repairable, long-lasting accessories.",
+      "ground_truth_need": "They want an American-made leather belt with a clean, minimalist aesthetic and a flat plaque-style buckle. Build quality is the top priority, especially leather that won\u2019t split or peel, and hardware that stays solid. Supporting local manufacturing is strongly preferred but not above basic durability and style. Target budget is $55 with a hard max of $85 if the craftsmanship is noticeably better. They want customization options like length or buckle choice. They dislike overly glossy finishes and loud branding.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[high-quality construction that won\u2019t peel or split]].",
+        "I really want [[a flat, plaque-style buckle look]].",
+        "I\u2019d prefer [[made in the USA if possible]].",
+        "I\u2019m aiming for [[about $55, with $85 as my max]].",
+        "I\u2019d like [[some customization options]].",
+        "I prefer [[a minimalist style]].",
+        "I want to avoid [[shiny finishes and big branding]]."
+      ]
+    },
+    {
+      "id": "belt_031",
+      "gender": "male",
+      "background": "Spends long days in business attire and wants dependable accessories that don\u2019t show wear quickly.",
+      "ground_truth_need": "He needs two high-quality leather belts\u2014one black and one brown\u2014for office use, with durability and low visible wear as the main priorities. He wants leather that holds its finish, edges that don\u2019t fuzz, and a buckle that stays presentable. He\u2019s willing to pay for quality but wants to avoid extreme luxury pricing. Target spend is $160 total, with a hard max of $240 for both belts combined. He prefers classic sizing with traditional holes, and he dislikes trendy buckles or overly thick straps that look casual.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[a belt that won\u2019t look worn and beat up quickly]].",
+        "I need [[both black and brown options]].",
+        "It should [[fit a professional office wardrobe]].",
+        "I\u2019m budgeting [[about $160 total, with $240 as the hard max]].",
+        "I prefer [[traditional holes instead of special mechanisms]].",
+        "I want [[edges that don\u2019t fray or fuzz]].",
+        "I want to avoid [[thick, overly casual straps]]."
+      ]
+    },
+    {
+      "id": "belt_032",
+      "gender": "male",
+      "background": "Frequently travels and hikes light trails, wanting one belt that\u2019s comfortable and easy at airport scanners.",
+      "ground_truth_need": "He needs a lightweight belt with a non-metal buckle so airport security is painless, making non-metal hardware the dealbreaker. Comfort and low weight are next because he wears it while traveling and walking. It should still be durable enough for frequent use and hold pants securely. Target budget is $30 with a hard max of $55. He prefers a simple look in neutral colors and wants a buckle that feels sturdy rather than brittle. He dislikes belts that loosen over time or slip unexpectedly.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The biggest thing is [[a non-metal buckle for airport security]].",
+        "I want [[something lightweight for travel]].",
+        "It needs [[comfort for long walking days]].",
+        "I\u2019m trying to spend [[around $30, max $55]].",
+        "I prefer [[neutral colors]].",
+        "I want [[a buckle that feels sturdy, not brittle]].",
+        "I need [[it to stay tight without slipping]]."
+      ]
+    },
+    {
+      "id": "belt_033",
+      "gender": "female",
+      "background": "Works in hospitality and needs accessories that can handle constant motion while still looking neat.",
+      "ground_truth_need": "She needs a belt that stays secure and looks tidy through active shifts, with slippage and loosening being the main dealbreaker. Durability is important because she wears it most days, and she wants materials that won\u2019t crack or peel. The belt should look simple and professional in black. Target budget is $40 with a hard max of $70. Comfort matters around the waist for long shifts. She dislikes oversized buckles and belts that stretch out and lose shape.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main concern is [[a belt that won\u2019t loosen or slip during a shift]].",
+        "I need [[durable material that won\u2019t peel]].",
+        "It should [[look professional and simple]].",
+        "I\u2019m aiming for [[around $40, with $70 as my max]].",
+        "I prefer [[black as the color]].",
+        "Comfort matters for [[long hours on my feet]].",
+        "I want to avoid [[stretchy belts that lose shape]]."
+      ]
+    },
+    {
+      "id": "belt_034",
+      "gender": "unspecified",
+      "background": "Has a fluctuating waist size and wants accessories that adapt without needing to buy new ones often.",
+      "ground_truth_need": "They want a belt with interchangeable buckles and flexible sizing, because their waist size changes and they prefer not to replace the whole belt. Adjustability and easy resizing are the top priorities, while durability is next so the strap and hardware don\u2019t wear out quickly. They prefer a plaque-buckle style and a leather strap that doesn\u2019t crack. Target budget is $50 with a hard max of $90, since they want decent quality but not an extravagant spend. They dislike complicated buckle swaps and belts that show holes stretching out.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[flexible sizing since my waist isn\u2019t consistent]].",
+        "I want [[interchangeable buckles]].",
+        "I prefer [[a plaque-buckle style]].",
+        "I\u2019m aiming for [[around $50, with $90 as my max]].",
+        "I need [[a strap that won\u2019t crack or peel]].",
+        "I want [[buckle swaps to be straightforward]].",
+        "I\u2019d like to avoid [[holes that stretch out and look messy]]."
+      ]
+    },
+    {
+      "id": "belt_035",
+      "gender": "male",
+      "background": "Lives in a small apartment and prioritizes multi-use items that reduce clutter and frequent purchases.",
+      "ground_truth_need": "He needs a belt that can serve both casual and slightly dressy situations, with versatility as the top requirement since he wants to own fewer accessories. Durability is next because he wears belts nearly every day. He\u2019s flexible on material but wants something that doesn\u2019t look cheap. Target budget is $45 with a hard max of $75. He prefers a medium-width belt that fits most pants and a classic buckle style. He dislikes overly formal shiny leather and also dislikes tactical-looking belts for office settings.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[one belt that works for casual and nicer outfits]].",
+        "I need [[durability for near-daily use]].",
+        "I want [[a look that doesn\u2019t seem cheap]].",
+        "I\u2019m budgeting [[around $45, with $75 as my max]].",
+        "I prefer [[a medium width that fits most belt loops]].",
+        "I like [[a classic, simple buckle]].",
+        "I want to avoid [[anything overly formal or overly tactical]]."
+      ]
+    },
+    {
+      "id": "belt_036",
+      "gender": "female",
+      "background": "Prefers cruelty-free products and tries to avoid animal-derived materials in daily wardrobe staples.",
+      "ground_truth_need": "She wants a durable belt for work that avoids animal products, making cruelty-free materials the main dealbreaker. She still needs something that won\u2019t crack, peel, or look ragged quickly, and she prefers a simple style that works with business-casual outfits. Target budget is $35 with a hard max of $65. Comfort matters for all-day wear, and she prefers neutral colors like black. She dislikes plasticky shine and cheap faux leather that flakes.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main requirement is [[a cruelty-free, non-animal material]].",
+        "It needs [[durability so it doesn\u2019t flake or crack]].",
+        "I want [[a simple business-casual look]].",
+        "I\u2019m aiming for [[around $35, with $65 as my max]].",
+        "I prefer [[neutral colors like black]].",
+        "Comfort matters for [[wearing it all day]].",
+        "I want to avoid [[shiny, plasticky finishes]]."
+      ]
+    },
+    {
+      "id": "belt_037",
+      "gender": "male",
+      "background": "Carries a multitool for work and gets annoyed when gear shifts around while walking or bending.",
+      "ground_truth_need": "He wants a belt setup that keeps a multitool sheath stable, with stability against flopping being the top priority. He\u2019s open to either a sturdier belt or a better belt-compatible sheath attachment, but the belt must be rigid enough to prevent sagging. Durability is important since this is daily work gear. Target budget is $40 with a hard max of $80. Comfort matters but he prioritizes function. He prefers a plain, workwear look and dislikes overly wide belts that won\u2019t fit standard loops.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My biggest issue is [[keeping a multitool sheath from flopping around]].",
+        "I need [[a belt that\u2019s rigid enough to stay stable]].",
+        "It should [[hold up to daily work use]].",
+        "I\u2019m aiming for [[around $40, with $80 as my max]].",
+        "I want [[a plain, no-frills look]].",
+        "Comfort matters, but I can accept [[a firmer belt]].",
+        "I want to avoid [[belts that are too wide for normal loops]]."
+      ]
+    },
+    {
+      "id": "belt_038",
+      "gender": "unspecified",
+      "background": "Likes western-inspired casual outfits and prefers accessories that develop character rather than looking worn out fast.",
+      "ground_truth_need": "They want a sturdy leather belt that ages nicely, with leather quality being the top priority so it patinas instead of peeling. Durability is close behind because they wear it frequently. They prefer a classic buckle style and a medium-brown tone. Target budget is $60 with a hard max of $100 if the leather is clearly better grade. Comfort is important, especially flexibility after break-in. They dislike painted finishes and belts made from multiple thin layers stitched together.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[high-quality leather that patinas instead of peeling]].",
+        "I need [[durability for frequent wear]].",
+        "I want [[a medium-brown color]].",
+        "My budget is [[around $60, with $100 as the hard max]].",
+        "I prefer [[a classic buckle style]].",
+        "I\u2019m fine with [[a break-in period for flexibility]].",
+        "I want to avoid [[belts made from thin layers stitched together]]."
+      ]
+    },
+    {
+      "id": "belt_039",
+      "gender": "male",
+      "background": "Works in tech and sits most of the day, preferring comfortable basics over rigid accessories.",
+      "ground_truth_need": "He needs a comfortable everyday belt that doesn\u2019t dig in while sitting, with comfort as the main priority. He still wants decent durability because he wears it almost daily, but he\u2019s willing to trade some ruggedness for comfort. He prefers a simple look that works with jeans and chinos, ideally black. Target budget is $30 with a hard max of $55. He dislikes heavy buckles and overly stiff leather, and he wants a belt that stays adjusted without constant tightening.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[comfort while sitting for long hours]].",
+        "I still need [[something that won\u2019t fall apart with daily wear]].",
+        "I prefer [[a simple look for jeans and chinos]].",
+        "I\u2019m aiming for [[around $30, with $55 as my max]].",
+        "I\u2019d like [[black as the color]].",
+        "I want to avoid [[heavy or bulky buckles]].",
+        "I need [[it to stay adjusted without constant retightening]]."
+      ]
+    },
+    {
+      "id": "belt_040",
+      "gender": "female",
+      "background": "Attends formal events occasionally but mostly wears smart-casual outfits and wants one belt that looks consistently neat.",
+      "ground_truth_need": "She wants a slim leather belt that looks clean and elegant, with appearance as the top priority because it\u2019s part of her outfit rather than purely functional. It still needs to be durable enough to avoid cracking or peeling, since she\u2019s tired of belts that look worn quickly. She prefers black with a subtle metal buckle in a classic shape. Target budget is $50 with a hard max of $90 if the finish and construction are noticeably better. Comfort is important, and she dislikes thick belts that bunch at belt loops.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a sleek look that stays neat and put-together]].",
+        "I want [[a slim profile]].",
+        "It should [[avoid cracking or peeling over time]].",
+        "I\u2019m aiming for [[around $50, with $90 as my max]].",
+        "I prefer [[black leather]].",
+        "I want [[a classic, subtle buckle shape]].",
+        "I want to avoid [[thick belts that bunch in belt loops]]."
+      ]
+    },
+    {
+      "id": "belt_041",
+      "gender": "male",
+      "background": "Wears workwear most days and is tired of belts that deform, wanting something dependable without looking tactical.",
+      "ground_truth_need": "He needs a durable everyday belt for jeans that won\u2019t stretch, kink, or ride up after months of use, with shape retention as the top priority. He prefers real leather or a similarly rigid material and wants a buckle that won\u2019t bend or loosen. Target budget is $50 with a hard maximum of $85 if it clearly lasts multiple years. He wants a medium-brown tone and a classic buckle suitable for casual dinners. Comfort matters but is secondary to structural stability. He dislikes overly thick belts that feel bulky and belts with flashy branding.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt that keeps its shape and doesn\u2019t kink]].",
+        "I need [[something sturdy enough for daily jeans wear]].",
+        "I prefer [[real leather or a similarly rigid material]].",
+        "My budget is [[around $50, with $85 as the hard max]].",
+        "I\u2019d like [[a medium-brown color]].",
+        "I want [[a buckle that won\u2019t loosen over time]].",
+        "I want to avoid [[flashy branding]]."
+      ]
+    },
+    {
+      "id": "belt_042",
+      "gender": "female",
+      "background": "Has a small capsule wardrobe and wants one understated belt that works with most outfits without constant replacement.",
+      "ground_truth_need": "She wants a simple black belt that looks clean and lasts, with durability as the dealbreaker because previous belts cracked and peeled quickly. She prefers genuine leather or a durable alternative that doesn\u2019t flake. The buckle should be discreet and not overly shiny. Target budget is $40 with a hard max of $70 for noticeably better construction. Comfort is important for all-day wear, and she prefers a slimmer width that fits most pants. She dislikes oversized hardware and belts that look cheap after a short time.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The most important thing is [[durability so it doesn\u2019t peel or crack]].",
+        "I want [[a simple black look that matches most outfits]].",
+        "I prefer [[a discreet buckle]].",
+        "I\u2019m aiming for [[around $40, with $70 as my max]].",
+        "It needs to [[feel comfortable all day]].",
+        "I\u2019d like [[a slimmer width]].",
+        "I want to avoid [[oversized or overly shiny hardware]]."
+      ]
+    },
+    {
+      "id": "belt_043",
+      "gender": "male",
+      "background": "Frequently flies for work and wants clothing that makes airport routines faster, without sacrificing everyday durability.",
+      "ground_truth_need": "He needs a belt that can go through metal detectors without removal, so non-metal hardware is the top requirement. It must still be durable for daily wear and look acceptable with business-casual outfits. Comfort and low weight matter because he travels with minimal luggage. Target budget is $35 with a hard maximum of $65. He prefers neutral colors and a simple design. He dislikes brittle-feeling buckles and belts that slip or gradually loosen during the day.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[a non-metal buckle so airport security is easy]].",
+        "It still needs [[durability for everyday use]].",
+        "I want [[a simple business-casual appearance]].",
+        "I\u2019m aiming for [[around $35, with $65 as my max]].",
+        "I prefer [[something lightweight]].",
+        "I like [[neutral colors]].",
+        "I want to avoid [[buckles that feel brittle or slip]]."
+      ]
+    },
+    {
+      "id": "belt_044",
+      "gender": "non-binary",
+      "background": "Prefers androgynous basics and wants accessories that fit a range of outfits without needing multiple belts.",
+      "ground_truth_need": "They want a versatile belt that works with jeans and dress pants, with versatility as the primary driver. Durability is second because they wear it frequently and dislike replacing accessories yearly. They prefer a clean design with minimal branding and a moderate width that fits most belt loops. Target budget is $45 with a hard max of $80. They are open to leather or webbing as long as it looks neat. Comfort matters, and they dislike thick belts that create bulk at the waist.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt that works across casual and dressier outfits]].",
+        "I need [[durability so I\u2019m not replacing it often]].",
+        "I want [[a clean, minimal design]].",
+        "I\u2019m aiming for [[around $45, with $80 as my max]].",
+        "I prefer [[a moderate width that fits most loops]].",
+        "I\u2019m open to [[leather or webbing if it looks neat]].",
+        "I want to avoid [[anything too thick or bulky]]."
+      ]
+    },
+    {
+      "id": "belt_045",
+      "gender": "male",
+      "background": "Likes modern clothing convenience and adjusts his belt often, especially after meals or long commutes.",
+      "ground_truth_need": "He wants a ratchet belt primarily for micro-adjustability, making fit precision the top priority. The ratchet mechanism must be reliable and not strip, since he\u2019s had cheap systems fail. He needs a professional look for office wear, preferably black. Target budget is $60 with a hard max of $95 for a better mechanism and strap. Comfort while sitting is important, and he prefers a low-profile buckle. He dislikes loud branding and belts with thick, rigid straps that pinch.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a ratchet belt with precise, easy adjustment]].",
+        "I need [[a mechanism that won\u2019t strip or fail]].",
+        "It should [[look professional for the office]].",
+        "My budget is [[around $60, with $95 as the max]].",
+        "I prefer [[black as the color]].",
+        "I want [[a low-profile buckle]].",
+        "I want to avoid [[thick straps that pinch when sitting]]."
+      ]
+    },
+    {
+      "id": "belt_046",
+      "gender": "female",
+      "background": "Works in retail on her feet and wants a belt that remains comfortable and tidy through long shifts.",
+      "ground_truth_need": "She needs a belt that stays secure all day without loosening, making hold strength the top priority. Durability is next because she wears it nearly daily and has had belts stretch out. She prefers a simple black belt that looks presentable with a uniform. Target budget is $30 with a hard maximum of $55. Comfort is important at the waist, and she wants a buckle that doesn\u2019t snag clothing. She dislikes belts that warp or develop creases quickly.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The most important thing is [[that it stays tight and doesn\u2019t loosen]].",
+        "I need [[durability so it won\u2019t stretch out]].",
+        "I prefer [[a simple black style]].",
+        "I\u2019m aiming for [[around $30, with $55 as my max]].",
+        "Comfort matters for [[wearing it through long shifts]].",
+        "I want [[a buckle that won\u2019t snag my clothes]].",
+        "I want to avoid [[warping or deep creases]]."
+      ]
+    },
+    {
+      "id": "belt_047",
+      "gender": "male",
+      "background": "Does heavy strength training and prefers buying one piece of gym gear that lasts years rather than replacing cheap items.",
+      "ground_truth_need": "He needs a weightlifting belt intended to last 10+ years, with long-term durability as the dealbreaker. The belt must provide consistent support and have robust hardware that won\u2019t bend or snap. He prefers leather for stiffness and longevity. Target budget is $90 with a hard max of $130 if the belt is proven and well-made. Comfort is secondary to stability, and he wants clear sizing guidance. He dislikes flimsy prongs and overly soft belts that collapse under load.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[a lifting belt that can last for many years]].",
+        "I need [[strong support and stiffness]].",
+        "I want [[hardware that won\u2019t bend or snap]].",
+        "My budget is [[around $90, with $130 as my max]].",
+        "I prefer [[leather construction]].",
+        "I want [[clear sizing guidance]].",
+        "I want to avoid [[soft belts that collapse under load]]."
+      ]
+    },
+    {
+      "id": "belt_048",
+      "gender": "unspecified",
+      "background": "Often buys locally made goods and likes the idea of customizing small details to match personal style.",
+      "ground_truth_need": "They want a customizable leather belt, with customization being the top priority because they want the right length, hole spacing, and buckle style. Durability matters next, specifically avoiding belts that peel or are made from bonded layers. The belt should be simple enough for everyday use and available with neutral colors. Target budget is $70 with a hard maximum of $110 for handmade or made-to-order work. They prefer understated branding and a buckle finish that doesn\u2019t scratch easily. Comfort is a bonus but not the main driver.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[customization like length and buckle options]].",
+        "It needs [[durability so it won\u2019t peel or split]].",
+        "I want [[a simple everyday style]].",
+        "I\u2019m budgeting [[around $70, with $110 as the max]].",
+        "I prefer [[neutral colors]].",
+        "I\u2019d like [[minimal branding]].",
+        "I want [[hardware that resists scratches]]."
+      ]
+    },
+    {
+      "id": "belt_049",
+      "gender": "male",
+      "background": "Price-conscious but wears a belt daily and wants to stop cycling through cheap replacements every few months.",
+      "ground_truth_need": "He needs a leather belt that lasts for daily wear, with value-for-money as the top priority because he\u2019s tired of frequent replacements but can\u2019t justify luxury pricing. Durability is next, especially avoiding peeling and weak buckles. He prefers plain brown leather and a traditional buckle. Target budget is $35 with a hard maximum of $60. Comfort matters moderately, and he wants a belt that fits well without looking overly rugged. He dislikes cloth belts and belts with flashy designs.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[staying within a tight budget]].",
+        "I still need [[something that lasts for daily wear]].",
+        "I want [[plain brown leather]].",
+        "I\u2019m aiming for [[about $35, with $60 as my max]].",
+        "I prefer [[a traditional buckle and holes]].",
+        "I don\u2019t want [[cloth or webbing]].",
+        "I want to avoid [[flashy designs]]."
+      ]
+    },
+    {
+      "id": "belt_050",
+      "gender": "female",
+      "background": "Works in a corporate environment and prefers accessories that remain subtle and professional for years.",
+      "ground_truth_need": "She wants a professional leather belt with minimal wear over time, with appearance retention as the main priority because scuffs and peeling quickly make her outfits look sloppy. Durability is next, including leather quality and edge finishing. She prefers black and a classic buckle shape with a modest shine. Target budget is $75 with a hard maximum of $120 for a belt that stays polished. Comfort matters for long days, and she prefers a medium-slim width. She dislikes oversized buckles and visible stitching contrasts.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt that stays polished without showing wear]].",
+        "I need [[high-quality leather and clean edge finishing]].",
+        "I want [[a professional black style]].",
+        "My budget is [[around $75, with $120 as my max]].",
+        "I prefer [[a medium-slim width]].",
+        "I want [[a classic buckle shape]].",
+        "I want to avoid [[oversized buckles or contrast stitching]]."
+      ]
+    },
+    {
+      "id": "belt_051",
+      "gender": "male",
+      "background": "Stands and crouches a lot at work and gets irritated by belts that dig in or loosen throughout the day.",
+      "ground_truth_need": "He needs a belt that stays comfortable while bending and crouching, making comfort under movement the top requirement. It must also stay secure and not loosen, since he can\u2019t constantly adjust it at work. He prefers a low-profile buckle and a strap that doesn\u2019t crease badly. Target budget is $45 with a hard maximum of $80. He\u2019s open to leather or sturdy webbing, but wants a plain look that works with jeans. He dislikes overly stiff belts and large buckles.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[comfort when I\u2019m bending and moving]].",
+        "I need [[it to stay secure without loosening]].",
+        "I prefer [[a low-profile buckle]].",
+        "I\u2019m aiming for [[around $45, with $80 as my max]].",
+        "I want [[a plain look for jeans]].",
+        "I\u2019m open to [[leather or sturdy webbing]].",
+        "I want to avoid [[overly stiff straps]]."
+      ]
+    },
+    {
+      "id": "belt_052",
+      "gender": "unspecified",
+      "background": "Has sensitive skin and is careful about metal contact, preferring items that don\u2019t rely on coatings.",
+      "ground_truth_need": "They need a belt with non-reactive hardware, prioritizing allergy-safe metal as the dealbreaker. Durability is next because they don\u2019t want to repeatedly buy belts only to find coatings wear off and cause irritation. They prefer a simple style for daily wear with neutral colors. Target budget is $40 with a hard max of $70. Comfort matters and they want smooth edges. They dislike hardware marketed as \u201cnickel-free\u201d when it\u2019s just coated and wears through quickly.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main requirement is [[allergy-safe hardware that won\u2019t irritate my skin]].",
+        "I need [[a buckle that isn\u2019t just coated metal]].",
+        "It should [[hold up well over time]].",
+        "I\u2019m aiming for [[around $40, with $70 as my max]].",
+        "I prefer [[neutral colors]].",
+        "Comfort matters, especially [[smooth edges]].",
+        "I want to avoid [[vague \u201cnickel-free\u201d claims that don\u2019t last]]."
+      ]
+    },
+    {
+      "id": "belt_053",
+      "gender": "male",
+      "background": "Wants a rugged belt for everyday wear and prefers simple gear that can be repaired rather than replaced.",
+      "ground_truth_need": "He wants a full-grain leather belt that\u2019s genuinely sturdy, with leather quality as the top priority because he\u2019s replacing belts that are layered and stitched together. He wants a robust buckle that won\u2019t wear through plating or loosen. The belt is for everyday jeans and occasional nicer outings, so it should look classic and not overly ornate. Target budget is $65 with a hard maximum of $110 for a belt that can last years. He prefers brown and dislikes overly thin straps and decorative embossing.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[full-grain, solid leather rather than layered material]].",
+        "I need [[a buckle that won\u2019t wear out or loosen]].",
+        "It should [[work for everyday jeans]].",
+        "My budget is [[around $65, with $110 as my max]].",
+        "I prefer [[brown leather]].",
+        "I want [[a classic, simple look]].",
+        "I want to avoid [[thin straps and decorative embossing]]."
+      ]
+    },
+    {
+      "id": "belt_054",
+      "gender": "female",
+      "background": "Prefers travel-friendly clothing and dislikes fiddly accessories that slow her down during trips.",
+      "ground_truth_need": "She needs a lightweight belt for travel that can pass through airport security easily, with non-metal hardware as the top requirement. Comfort is next because she wears it on long travel days. The belt must hold securely and not slip, even with walking and sitting. Target budget is $25 with a hard max of $50. She prefers a minimalist look in black or gray. She dislikes bulky buckles and belts with long, dangling ends.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt I can wear through airport security]].",
+        "I need [[lightweight comfort for long travel days]].",
+        "It should [[stay secure without slipping]].",
+        "I\u2019m aiming for [[around $25, with $50 as my max]].",
+        "I prefer [[a minimalist look]].",
+        "I like [[black or gray tones]].",
+        "I want to avoid [[bulky buckles and dangling belt tails]]."
+      ]
+    },
+    {
+      "id": "belt_055",
+      "gender": "male",
+      "background": "Wears a belt daily for work and social outings, and wants one that looks good without paying luxury prices.",
+      "ground_truth_need": "He wants a high-quality leather belt that is versatile for both office and casual settings, with durability as the top priority because he wears it daily. The belt should resist peeling and have hardware that doesn\u2019t scratch or fade quickly. Target budget is $70 with a hard maximum of $110, since he\u2019s willing to pay for quality but not premium designer pricing. He prefers black and brown options but would start with one belt first. He dislikes flashy logos and overly thick belts that look casual.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The most important thing is [[durability for everyday use]].",
+        "I need [[something that works for office and casual outfits]].",
+        "I want [[leather that won\u2019t peel]].",
+        "My budget is [[around $70, with $110 as my max]].",
+        "I\u2019d prefer [[black, and maybe brown later]].",
+        "I want [[hardware that doesn\u2019t scratch easily]].",
+        "I want to avoid [[flashy logos or overly thick straps]]."
+      ]
+    },
+    {
+      "id": "belt_056",
+      "gender": "non-binary",
+      "background": "Tries to buy sustainable products and prefers repairing or maintaining items rather than throwing them away.",
+      "ground_truth_need": "They want a belt that can last many years and ideally be maintained or repaired, making long-term durability the primary goal. They prefer materials that age well and avoid flaking finishes. Ethical sourcing is a secondary preference, but not above durability. Target budget is $60 with a hard max of $95. They want a minimalist look that works with jeans and dress pants. Comfort matters, and they dislike overly stiff belts that never soften.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[a belt that can last for years, not months]].",
+        "I prefer [[materials that age well instead of flaking]].",
+        "I\u2019d like [[something that can be maintained or repaired]].",
+        "I\u2019m aiming for [[around $60, with $95 as my max]].",
+        "I want [[a minimalist look]].",
+        "I prefer [[something that works with jeans and dress pants]].",
+        "I want to avoid [[belts that stay painfully stiff forever]]."
+      ]
+    },
+    {
+      "id": "belt_057",
+      "gender": "male",
+      "background": "Plays golf on weekends and backpacks a few times a year, wanting a belt that won\u2019t jab under a pack.",
+      "ground_truth_need": "He needs a belt with a low-profile buckle that stays comfortable under a backpack hip belt, making buckle comfort the top priority. It should also look presentable enough for the golf course. Durability matters because he uses it for travel and outdoor weekends, but he\u2019s flexible on material. Target budget is $40 with a hard max of $75. He wants a strap length that doesn\u2019t flop out of loops. He dislikes bright colors and bulky D-rings.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[a low-profile buckle that won\u2019t jab me]].",
+        "I need [[something comfortable under a backpack]].",
+        "It should [[look decent for golf]].",
+        "I\u2019m aiming for [[around $40, with $75 as my max]].",
+        "I want [[a strap that doesn\u2019t flop out of belt loops]].",
+        "I prefer [[subtle, non-bright colors]].",
+        "I want to avoid [[D-ring or bulky buckle styles]]."
+      ]
+    },
+    {
+      "id": "belt_058",
+      "gender": "female",
+      "background": "Often wears high-waisted jeans and wants a belt that sits comfortably without creasing or rolling at the waist.",
+      "ground_truth_need": "She needs a belt that sits comfortably on high-waisted jeans without rolling or creasing, making comfort and shape retention the top priorities. She prefers leather but wants something that stays flexible enough to conform without digging in. Target budget is $45 with a hard maximum of $80. She prefers black with a modest buckle and a slim-to-medium width. Durability matters, especially avoiding peeling finishes. She dislikes overly stiff belts and thick buckles that create a bulge under tops.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[comfort with high-waisted jeans]].",
+        "I need [[a belt that won\u2019t roll or crease badly]].",
+        "I prefer [[a slim-to-medium width]].",
+        "I\u2019m aiming for [[around $45, with $80 as my max]].",
+        "I\u2019d like [[black as the color]].",
+        "I want [[a buckle that stays subtle under tops]].",
+        "I want to avoid [[peeling or flaking finishes]]."
+      ]
+    },
+    {
+      "id": "belt_059",
+      "gender": "male",
+      "background": "Likes classic denim and wears a belt most days, wanting something that looks better over time rather than worse.",
+      "ground_truth_need": "He wants a sturdy leather belt that develops a nice patina instead of cracking, with leather quality as the top priority. Durability is next since he wears it daily with jeans. He prefers a medium-brown color and a simple buckle in a brushed finish that won\u2019t look scratched immediately. Target budget is $70 with a hard max of $120 for excellent leather. Comfort matters but he expects a break-in. He dislikes painted edges and belts that are laminated or stitched from multiple layers.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[leather that ages into a patina instead of cracking]].",
+        "I need [[durability for daily jeans wear]].",
+        "I prefer [[a medium-brown color]].",
+        "My budget is [[around $70, with $120 as my max]].",
+        "I want [[a simple brushed-finish buckle]].",
+        "I\u2019m fine with [[a break-in period]].",
+        "I want to avoid [[laminated or multi-layer belts]]."
+      ]
+    },
+    {
+      "id": "belt_060",
+      "gender": "unspecified",
+      "background": "Prefers buying fewer, better items and wants a straightforward belt that is clearly higher quality than mall brands.",
+      "ground_truth_need": "They need a durable black leather belt because their current one peeled quickly, with durability as the dealbreaker. They also care about the buckle finish staying intact and not scratching or flaking. The belt should be simple for everyday wear and appropriate for work. Target budget is $65 with a hard max of $85. They prefer a classic silver-tone buckle and minimal branding. Comfort matters moderately, and they dislike belts that feel like painted plastic rather than real leather.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a black belt that won\u2019t peel quickly]].",
+        "I need [[a buckle finish that doesn\u2019t scratch or flake]].",
+        "It should [[look appropriate for work]].",
+        "I\u2019m aiming for [[around $65, with $85 as my max]].",
+        "I prefer [[a classic silver-tone buckle]].",
+        "I want [[a simple, no-logo design]].",
+        "I want to avoid [[that painted-plastic look]]."
+      ]
+    },
+    {
+      "id": "belt_061",
+      "gender": "male",
+      "background": "Wears work boots and jeans daily and wants one dependable belt that won\u2019t look trashed after a season.",
+      "ground_truth_need": "He needs a rugged everyday belt with long-term durability as the clear dealbreaker, because his belts tend to split at holes and the buckle area wears out. He prefers thick, single-piece leather that won\u2019t peel, and a buckle that stays tight and doesn\u2019t bend. Target budget is $60 with a hard maximum of $95 if it\u2019s demonstrably tougher. He prefers a plain brown belt that still looks decent at dinner. Comfort matters, but he\u2019s willing to break it in. He dislikes decorative stitching, giant buckles, and glossy finishes.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt that won\u2019t split or wear out quickly]].",
+        "I prefer [[thick, single-piece leather]].",
+        "I need [[a buckle that won\u2019t bend or loosen]].",
+        "My budget is [[around $60, with $95 as my max]].",
+        "I\u2019d like [[a plain brown color]].",
+        "I\u2019m fine with [[a break-in period]].",
+        "I want to avoid [[big buckles and decorative details]]."
+      ]
+    },
+    {
+      "id": "belt_062",
+      "gender": "female",
+      "background": "Travels often and wants simple accessories that reduce friction, especially at airports and during long walking days.",
+      "ground_truth_need": "She needs a travel belt that can pass through security without removal, making non-metal parts the dealbreaker. Comfort for long travel days is next, and the belt should be lightweight and not bulky. Durability matters because she\u2019ll wear it frequently, but she values comfort over maximum ruggedness. Target budget is $30 with a hard maximum of $55. She prefers neutral tones and a low-profile buckle. She dislikes belts that slip and belts with long tails that flap or pop out of loops.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[a belt that\u2019s easy at airport security]].",
+        "I need [[non-metal components]].",
+        "Comfort matters for [[long travel days]].",
+        "I\u2019m aiming for [[around $30, with $55 as my max]].",
+        "I prefer [[a low-profile buckle]].",
+        "I want [[neutral colors]].",
+        "I want to avoid [[slipping and flappy belt tails]]."
+      ]
+    },
+    {
+      "id": "belt_063",
+      "gender": "male",
+      "background": "Wears dress slacks most weekdays and wants accessories that stay sharp and professional without constant upkeep.",
+      "ground_truth_need": "He wants a sleek black dress belt that stays polished, with appearance retention as the top priority because scuffed edges and worn buckle plating ruin his look. Durability is next, focusing on leather that won\u2019t crack and edges that won\u2019t fray. The buckle should be understated and remain scratch-resistant. Target budget is $85 with a hard maximum of $140. He prefers a slim width suitable for dress loops. Comfort matters moderately, and he dislikes oversized buckles and visible branding.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a polished dress look that stays sharp]].",
+        "I need [[leather and edges that won\u2019t scuff up quickly]].",
+        "I prefer [[a slim width for dress slacks]].",
+        "My budget is [[around $85, with $140 as my max]].",
+        "I want [[an understated, classic buckle]].",
+        "I\u2019d like [[a buckle finish that resists scratches]].",
+        "I want to avoid [[visible logos or oversized hardware]]."
+      ]
+    },
+    {
+      "id": "belt_064",
+      "gender": "non-binary",
+      "background": "Enjoys minimalist style and wants one belt that works year-round with both jeans and tailored pants.",
+      "ground_truth_need": "They need a versatile belt with a clean aesthetic, with versatility across outfits as the top requirement. Durability is second because they wear it frequently and dislike belts that peel or stretch. They prefer a simple buckle, neutral colors, and a medium width that fits most loops. Target budget is $50 with a hard maximum of $90 for a noticeably better belt. They are open to leather or high-quality webbing as long as it looks refined. Comfort matters, and they dislike bulky buckles and stiff straps.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt that works with lots of different outfits]].",
+        "I need [[durability so it won\u2019t peel or stretch out]].",
+        "I want [[a clean, minimalist look]].",
+        "I\u2019m aiming for [[around $50, with $90 as my max]].",
+        "I prefer [[neutral colors]].",
+        "I\u2019d like [[a simple buckle]].",
+        "I want to avoid [[bulky buckles or overly stiff straps]]."
+      ]
+    },
+    {
+      "id": "belt_065",
+      "gender": "male",
+      "background": "Works in food service and needs quick adjustments while staying comfortable through long shifts.",
+      "ground_truth_need": "He needs a belt that is easy to adjust quickly and stays secure, making adjustability the top priority. Durability is next because constant bending and movement wears belts out. He prefers a clip-style buckle that\u2019s fast to set and doesn\u2019t slip. Target budget is $35 with a hard maximum of $65. He wants a plain black belt that looks professional with a uniform. Comfort matters at the waist, and he dislikes belts with long loose ends or buckles that dig in.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[easy, quick adjustment during the day]].",
+        "I need [[a buckle that stays secure and doesn\u2019t slip]].",
+        "I prefer [[a clip-style buckle]].",
+        "I\u2019m aiming for [[around $35, with $65 as my max]].",
+        "I want [[a plain black look]].",
+        "Comfort matters for [[long shifts]].",
+        "I want to avoid [[long loose ends and digging buckles]]."
+      ]
+    },
+    {
+      "id": "belt_066",
+      "gender": "female",
+      "background": "Has a strong metal allergy and avoids accessories that rely on surface coatings that can wear off over time.",
+      "ground_truth_need": "She needs a belt with truly nickel-free hardware, with allergy safety as the dealbreaker because even minor contact causes irritation. She still wants something durable that won\u2019t peel or crack, but safety comes first. She prefers a simple black belt for everyday outfits. Target budget is $40 with a hard maximum of $75. Comfort matters, and she wants smooth edges. She dislikes vague claims and prefers hardware that is inherently non-reactive rather than plated.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top requirement is [[hardware that\u2019s truly nickel-free]].",
+        "I need [[the buckle to be non-reactive, not just coated]].",
+        "It should [[hold up without peeling or cracking]].",
+        "I\u2019m aiming for [[around $40, with $75 as my max]].",
+        "I prefer [[a simple black style]].",
+        "Comfort matters, especially [[smooth edges]].",
+        "I want to avoid [[vague \u201cnickel-free\u201d marketing]]."
+      ]
+    },
+    {
+      "id": "belt_067",
+      "gender": "male",
+      "background": "Strength trains regularly and wants a belt that offers consistent support without needing frequent replacement.",
+      "ground_truth_need": "He needs a powerlifting belt with consistent stiffness and long-term durability as the top priority, because cheap belts soften and fail quickly. Buckle reliability is next since he\u2019s concerned about hardware failure under load. He prefers leather and a fit that\u2019s easy to dial in. Target budget is $100 with a hard maximum of $150 for a proven belt. Comfort is secondary to support. He dislikes flimsy prongs and belts that stretch at the holes.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a lifting belt that stays stiff and supportive]].",
+        "I need [[hardware that won\u2019t fail under load]].",
+        "I prefer [[leather construction]].",
+        "My budget is [[around $100, with $150 as my max]].",
+        "I want [[a fit that\u2019s easy to dial in]].",
+        "I don\u2019t care about [[looks or style]].",
+        "I want to avoid [[holes stretching out or flimsy prongs]]."
+      ]
+    },
+    {
+      "id": "belt_068",
+      "gender": "unspecified",
+      "background": "Prefers cruelty-free products and wants work accessories that align with their values while still lasting.",
+      "ground_truth_need": "They need a belt made from non-animal materials, making cruelty-free construction the dealbreaker. Durability is next because they\u2019ve had faux-leather belts flake and crack. The belt should look simple and professional for work. Target budget is $35 with a hard maximum of $70 if the material is proven to last. Comfort matters for daily wear, and they prefer neutral colors. They dislike shiny plasticky finishes and large buckles.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main requirement is [[a non-animal, cruelty-free material]].",
+        "I need [[durability so it doesn\u2019t flake or crack]].",
+        "It should [[look professional for work]].",
+        "I\u2019m aiming for [[around $35, with $70 as my max]].",
+        "I prefer [[neutral colors]].",
+        "Comfort matters for [[daily wear]].",
+        "I want to avoid [[shiny plasticky finishes and big buckles]]."
+      ]
+    },
+    {
+      "id": "belt_069",
+      "gender": "male",
+      "background": "Wants to stop buying cheap belts and is willing to pay more, but still compares value across brands.",
+      "ground_truth_need": "He needs a durable leather belt for everyday use, with durability as the primary requirement because his belts peel and delaminate. He wants quality leather and a robust buckle, plus a classic look that works with jeans and business casual. Target budget is $75 with a hard maximum of $110. He prefers brown but is open to black. Comfort matters, but he prioritizes longevity. He dislikes belts that rely on surface paint, and he wants minimal branding.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "The most important thing is [[a belt that won\u2019t delaminate or peel]].",
+        "I need [[quality leather construction]].",
+        "I want [[a buckle that holds up and doesn\u2019t wear out]].",
+        "My budget is [[around $75, with $110 as my max]].",
+        "I prefer [[a classic look for jeans and business casual]].",
+        "I\u2019d like [[brown, but black is okay too]].",
+        "I want to avoid [[big logos or painted finishes]]."
+      ]
+    },
+    {
+      "id": "belt_070",
+      "gender": "female",
+      "background": "Maintains a minimalist closet and prefers one belt that covers travel, errands, and occasional office days.",
+      "ground_truth_need": "She needs a versatile belt that stays comfortable and looks neat across different outfits, with versatility as the top priority. Comfort is second because she wears it for long days and dislikes stiff belts. Durability matters but is slightly lower priority than fit and comfort. Target budget is $45 with a hard maximum of $80. She prefers a simple black belt with understated hardware. She dislikes thick belts and buckles that create a bulge under tops.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[one belt that works in lots of situations]].",
+        "I need [[comfort for long days of wear]].",
+        "I want [[a neat, simple look]].",
+        "I\u2019m aiming for [[around $45, with $80 as my max]].",
+        "I prefer [[black as the color]].",
+        "I want [[understated hardware]].",
+        "I want to avoid [[thick belts and bulky buckles]]."
+      ]
+    },
+    {
+      "id": "belt_071",
+      "gender": "male",
+      "background": "Wears uniforms and gear at work and wants accessories that are fast to adjust and won\u2019t come undone.",
+      "ground_truth_need": "He needs a belt that stays secure and doesn\u2019t pop open, with security/locking reliability as the top requirement. Adjustability is next because he frequently changes layers. He prefers a clip-type buckle and a strap that doesn\u2019t stretch. Target budget is $45 with a hard maximum of $80. He wants a plain look and does not need the belt to support heavy tools. Comfort matters, but he prioritizes stability and a buckle that won\u2019t loosen over time.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a buckle that won\u2019t come undone]].",
+        "I need [[easy readjustment for changing layers]].",
+        "I prefer [[a clip-type buckle]].",
+        "My budget is [[around $45, with $80 as my max]].",
+        "I want [[a strap that doesn\u2019t stretch]].",
+        "I prefer [[a plain look]].",
+        "I don\u2019t need [[anything meant for heavy tool carrying]]."
+      ]
+    },
+    {
+      "id": "belt_072",
+      "gender": "female",
+      "background": "Likes classic outfits and wants a belt that looks good with dresses and trousers without feeling bulky.",
+      "ground_truth_need": "She needs a slim, classic belt that stays presentable, with style and proportional fit as the top priority because bulky belts overwhelm her outfits. Durability is next because she\u2019s tired of faux leather cracking. She prefers black leather with a small, discreet buckle. Target budget is $50 with a hard maximum of $90 for better construction. Comfort matters at the waist. She dislikes large logos and shiny, attention-grabbing hardware.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a slim belt that looks proportional on outfits]].",
+        "I need [[durability so it won\u2019t crack or peel]].",
+        "I prefer [[a discreet, smaller buckle]].",
+        "My budget is [[around $50, with $90 as my max]].",
+        "I\u2019d like [[black as the color]].",
+        "Comfort matters for [[wearing it all day]].",
+        "I want to avoid [[big logos and shiny hardware]]."
+      ]
+    },
+    {
+      "id": "belt_073",
+      "gender": "male",
+      "background": "Works in an office but likes weekend minimalism, wanting one belt that doesn\u2019t require thinking about matching.",
+      "ground_truth_need": "He wants a high-quality belt that works in most settings, with versatility as the top requirement. Durability is second because he wears it often and wants to stop replacing belts frequently. He prefers a simple, classic style and is open to buying two colors eventually, but wants one to start. Target budget is $60 with a hard maximum of $100. He dislikes ratchet mechanisms and prefers traditional holes. Comfort matters moderately, and he dislikes overly stiff dress belts for casual wear.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt that works in most situations]].",
+        "I need [[durability so I\u2019m not replacing it often]].",
+        "I want [[a simple, classic look]].",
+        "I\u2019m aiming for [[around $60, with $100 as my max]].",
+        "I prefer [[traditional holes, not ratchets]].",
+        "I\u2019d like [[a neutral color to start]].",
+        "I want to avoid [[overly stiff dress-only belts]]."
+      ]
+    },
+    {
+      "id": "belt_074",
+      "gender": "unspecified",
+      "background": "Prefers local or small-batch goods and is willing to pay extra for craftsmanship that\u2019s clearly better than chain stores.",
+      "ground_truth_need": "They want a handcrafted leather belt, with craftsmanship and material quality as the top priority because mass-market belts have peeled and failed. Durability is next, focusing on solid leather and strong stitching or minimal seams. They\u2019d like a simple buckle style and the option to customize hole spacing or length. Target budget is $80 with a hard max of $130. They prefer black or dark brown and minimal branding. Comfort matters but is secondary to build quality and finish.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[handcrafted quality that beats mass-market belts]].",
+        "I need [[solid leather that won\u2019t peel]].",
+        "I\u2019d like [[the option to customize sizing details]].",
+        "My budget is [[around $80, with $130 as my max]].",
+        "I want [[a simple buckle style]].",
+        "I prefer [[black or dark brown]].",
+        "I want to avoid [[visible branding]]."
+      ]
+    },
+    {
+      "id": "belt_075",
+      "gender": "male",
+      "background": "Commutes and travels frequently and wants a belt that never becomes a hassle at security checkpoints.",
+      "ground_truth_need": "He needs a belt that can reliably pass through airport security without removal, making non-metal hardware the top requirement. The belt must still be durable for daily use and comfortable for long periods of sitting and walking. Target budget is $40 with a hard maximum of $70. He prefers a neutral look suitable for travel and casual workdays. He dislikes brittle buckles and belts that loosen during the day. Lightweight construction is a plus.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[airport-friendly non-metal hardware]].",
+        "I need [[durability for daily wear]].",
+        "Comfort matters for [[sitting and walking all day]].",
+        "I\u2019m aiming for [[around $40, with $70 as my max]].",
+        "I prefer [[a neutral travel-friendly look]].",
+        "I want [[a buckle that doesn\u2019t feel brittle]].",
+        "I need [[it to stay tight without loosening]]."
+      ]
+    },
+    {
+      "id": "belt_076",
+      "gender": "female",
+      "background": "Shops carefully due to sensitive skin and prefers accessories that don\u2019t irritate or cause reactions after hours of wear.",
+      "ground_truth_need": "She needs a belt whose buckle and any metal parts won\u2019t irritate her skin, with allergen safety as the dealbreaker. She prefers nickel-free or non-metal hardware and wants the belt to be durable enough not to peel or crack. Target budget is $35 with a hard maximum of $70. She wants a simple black style suitable for work and casual wear. Comfort matters, especially around the buckle. She dislikes cheap coatings that wear off and expose reactive metal.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main requirement is [[hardware that won\u2019t irritate my skin]].",
+        "I need [[nickel-free or non-metal components]].",
+        "It should [[hold up without peeling]].",
+        "I\u2019m aiming for [[around $35, with $70 as my max]].",
+        "I prefer [[a simple black style]].",
+        "Comfort matters for [[wearing it all day]].",
+        "I want to avoid [[coatings that wear off quickly]]."
+      ]
+    },
+    {
+      "id": "belt_077",
+      "gender": "male",
+      "background": "Likes precision fit and dislikes belts with fixed holes, adjusting frequently throughout the day.",
+      "ground_truth_need": "He wants a ratchet belt for its fine-grained fit, with micro-adjustability as the top priority. Reliability of the ratchet mechanism is second, since he\u2019s worried about stripping teeth or slipping. He wants a professional style for office wear, ideally black. Target budget is $50 with a hard maximum of $85. Comfort while sitting matters. He dislikes loud logos and bulky buckles that protrude under shirts.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[micro-adjustability without relying on fixed holes]].",
+        "I need [[a ratchet that won\u2019t slip or strip]].",
+        "It should [[look professional]].",
+        "I\u2019m aiming for [[around $50, with $85 as my max]].",
+        "I prefer [[black]].",
+        "Comfort matters when [[sitting for long periods]].",
+        "I want to avoid [[bulky buckles and loud logos]]."
+      ]
+    },
+    {
+      "id": "belt_078",
+      "gender": "female",
+      "background": "Prefers eco-conscious purchases and wants fewer replacements, choosing accessories that are durable and responsibly made.",
+      "ground_truth_need": "She wants a durable leather belt that\u2019s responsibly made, with longevity as the top priority because she\u2019s tired of belts looking ragged quickly. She would strongly prefer local or ethically produced options, but will compromise if durability and style are clearly better. She prefers a flat, understated buckle and a minimalist black or dark brown look. Target budget is $50 with a hard maximum of $90. Comfort matters for daily wear. She dislikes flashy buckles and belts with painted surfaces that chip.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt that stays durable for years]].",
+        "I\u2019d really like [[responsible or local production]].",
+        "I prefer [[a flat, understated buckle]].",
+        "I\u2019m aiming for [[around $50, with $90 as my max]].",
+        "I want [[a minimalist look]].",
+        "Comfort matters for [[daily wear]].",
+        "I want to avoid [[painted finishes that chip]]."
+      ]
+    },
+    {
+      "id": "belt_079",
+      "gender": "male",
+      "background": "Wears belts nearly every day and wants to stay within a modest budget while still getting a noticeable upgrade in quality.",
+      "ground_truth_need": "He needs a leather belt that lasts longer than cheap mall belts, with budget as the top priority because he\u2019s cost-conscious but tired of frequent replacements. Durability is second, focusing on leather that won\u2019t peel and a buckle that doesn\u2019t wear down quickly. He prefers a simple style in brown or black and wants something versatile for casual and work settings. Target budget is $45 with a hard max of $75. Comfort matters, and he dislikes cloth belts and flashy designs.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[keeping the cost reasonable]].",
+        "I still need [[a belt that lasts longer than cheap ones]].",
+        "I want [[leather rather than cloth]].",
+        "I\u2019m aiming for [[around $45, with $75 as my max]].",
+        "I prefer [[a simple brown or black look]].",
+        "It should [[work for casual and work outfits]].",
+        "I want to avoid [[flashy designs]]."
+      ]
+    },
+    {
+      "id": "belt_080",
+      "gender": "unspecified",
+      "background": "Has a curated wardrobe and wants matching accessories for work, preferring a belt that stays understated and durable.",
+      "ground_truth_need": "They need a quality belt for office use, with durability and minimal visible wear as the top priorities. They prefer black or dark brown leather and a classic buckle finish that doesn\u2019t scratch easily. Target budget is $80 with a hard maximum of $130, wanting a clear step above chain-store belts but not luxury designer pricing. Comfort matters, but they prioritize a clean look and good finishing. They dislike overly thick straps, big logos, and buckles that discolor over time.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[durability that doesn\u2019t show wear quickly]].",
+        "I want [[an office-appropriate style]].",
+        "I prefer [[black or dark brown leather]].",
+        "My budget is [[around $80, with $130 as my max]].",
+        "I want [[a buckle finish that resists scratches]].",
+        "I\u2019d like [[clean, high-quality finishing]].",
+        "I want to avoid [[thick straps and visible logos]]."
+      ]
+    },
+    {
+      "id": "belt_081",
+      "gender": "male",
+      "background": "Works in maintenance and wears the same jeans daily, wanting a belt that doesn\u2019t feel disposable after a few months.",
+      "ground_truth_need": "He needs a highly durable everyday belt that can handle constant movement and minor abrasion, with longevity as the dealbreaker because his belts crack and split near the buckle. He prefers thick, single-piece leather or an equivalently tough material and wants hardware that won\u2019t bend or loosen. Target budget is $55 with a hard maximum of $90 if the build quality is clearly superior. He wants a plain, work-appropriate look in brown. Comfort is important but secondary to durability, and he dislikes flashy buckles or stitched-together layered straps.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt that won\u2019t crack or split with daily wear]].",
+        "I prefer [[a thick, single-piece strap rather than layered material]].",
+        "I need [[hardware that won\u2019t bend or loosen]].",
+        "I\u2019m aiming for [[around $55, with $90 as my max]].",
+        "I want [[a plain brown look]].",
+        "Comfort matters, but I can accept [[a firmer belt]].",
+        "I want to avoid [[flashy buckles or loud branding]]."
+      ]
+    },
+    {
+      "id": "belt_082",
+      "gender": "female",
+      "background": "Frequently attends conferences and likes minimizing hassle while traveling, especially when moving through security checkpoints.",
+      "ground_truth_need": "She needs a travel belt that can go through airport security without removal, making non-metal components the dealbreaker. Comfort is next because she wears it for long days of walking and sitting. It should be lightweight, secure, and not slip as she moves. Target budget is $30 with a hard maximum of $60. She prefers neutral colors and a low-profile buckle that won\u2019t print under tops. She dislikes brittle-feeling buckles and overly bulky straps.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[being able to wear it through airport security]].",
+        "I need [[non-metal parts on the buckle]].",
+        "Comfort matters for [[long travel days]].",
+        "My budget is [[around $30, with $60 as my max]].",
+        "I want [[a low-profile buckle]].",
+        "I prefer [[neutral colors]].",
+        "I want to avoid [[brittle-feeling buckles or bulky straps]]."
+      ]
+    },
+    {
+      "id": "belt_083",
+      "gender": "non-binary",
+      "background": "Prefers minimalist clothing and wants accessories that look clean and work across casual and professional outfits.",
+      "ground_truth_need": "They want a versatile belt that works with jeans and dress pants, with versatility as the top priority. Durability is second because they wear it frequently and hate peeling finishes. They prefer a simple, understated buckle and neutral colors. Target budget is $50 with a hard maximum of $85. They are open to leather or high-quality webbing so long as it looks refined. Comfort matters for all-day wear, and they dislike bulky buckles and thick straps that create waist bulk.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt that works with both casual and dressier outfits]].",
+        "I need [[durability so it won\u2019t peel or delaminate]].",
+        "I want [[a simple, understated buckle]].",
+        "I\u2019m aiming for [[around $50, with $85 as my max]].",
+        "I prefer [[neutral colors]].",
+        "I\u2019m open to [[leather or refined webbing]].",
+        "I want to avoid [[bulky buckles and thick straps]]."
+      ]
+    },
+    {
+      "id": "belt_084",
+      "gender": "male",
+      "background": "Sits at a desk all day and wants a belt that adjusts easily without pinching after meals or long meetings.",
+      "ground_truth_need": "He wants a ratchet belt for micro-adjustability, making precise fit the dealbreaker. The mechanism must be reliable and not slip, since he has had cheap systems fail. He needs a professional look in black for office wear. Target budget is $55 with a hard maximum of $90. Comfort while sitting matters, and he prefers a low-profile buckle. He dislikes noisy mechanisms and large logos, and he wants the strap to resist creasing.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[micro-adjustability for a precise fit]].",
+        "I need [[a ratchet mechanism that won\u2019t slip]].",
+        "It should [[look professional in the office]].",
+        "I\u2019m aiming for [[around $55, with $90 as my max]].",
+        "I prefer [[black as the color]].",
+        "I want [[a low-profile buckle]].",
+        "I want to avoid [[noisy mechanisms or big logos]]."
+      ]
+    },
+    {
+      "id": "belt_085",
+      "gender": "female",
+      "background": "Has sensitive skin and avoids accessories that cause irritation, preferring simple basics she can wear daily.",
+      "ground_truth_need": "She needs a belt with truly nickel-free hardware as a dealbreaker due to skin reactions. Durability is second because she doesn\u2019t want to pay for something that peels or cracks quickly. She prefers a simple black belt that works for work and casual wear. Target budget is $35 with a hard maximum of $70. Comfort matters, especially around the buckle area, and she wants smooth edges. She dislikes plated hardware that wears through and triggers irritation later.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top requirement is [[a genuinely nickel-free buckle]].",
+        "I need [[hardware that isn\u2019t just coated]].",
+        "It should [[hold up without peeling or cracking]].",
+        "My budget is [[around $35, with $70 as my max]].",
+        "I prefer [[a simple black style]].",
+        "Comfort matters for [[all-day wear]].",
+        "I want to avoid [[rough edges around the waist]]."
+      ]
+    },
+    {
+      "id": "belt_086",
+      "gender": "male",
+      "background": "Strength trains multiple times a week and wants dependable gear that doesn\u2019t fail under heavy loads.",
+      "ground_truth_need": "He needs a powerlifting belt that remains stiff and supportive over years, with safety and durability under load as the dealbreaker. Hardware reliability is second because he worries about buckles failing mid-lift. He prefers leather and a consistent fit. Target budget is $100 with a hard maximum of $150 for proven quality. Comfort is secondary to support, and aesthetics do not matter. He dislikes flimsy prongs and belts that soften quickly.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a lifting belt that\u2019s safe and durable under heavy load]].",
+        "I need [[hardware that won\u2019t fail]].",
+        "I prefer [[stiff leather support]].",
+        "My budget is [[around $100, with $150 as my max]].",
+        "I want [[a fit that stays consistent]].",
+        "I don\u2019t care about [[appearance or style]].",
+        "I want to avoid [[belts that soften quickly]]."
+      ]
+    },
+    {
+      "id": "belt_087",
+      "gender": "unspecified",
+      "background": "Likes traveling light and wants discreet ways to carry essentials without advertising valuables.",
+      "ground_truth_need": "They want a belt that discreetly carries small valuables under clothing, with concealment and security as the dealbreaker. Comfort is second because it must be wearable all day without rubbing. Bulk must be minimal so it doesn\u2019t print under tops. Target budget is $45 with a hard maximum of $80. Durability matters but is below security and comfort. They prefer neutral colors and a quiet closure. They dislike noisy zippers and stiff materials that dig in.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My top priority is [[a hidden pocket for carrying essentials discreetly]].",
+        "I need [[comfort for all-day wear]].",
+        "I want [[a low-bulk design that won\u2019t show through clothing]].",
+        "I\u2019m aiming for [[around $45, with $80 as my max]].",
+        "I prefer [[neutral colors]].",
+        "I want [[a quiet, secure closure]].",
+        "I want to avoid [[stiff materials and noisy zippers]]."
+      ]
+    },
+    {
+      "id": "belt_088",
+      "gender": "male",
+      "background": "Wears business casual at work and jeans on weekends, wanting a belt that doesn\u2019t look worn out quickly.",
+      "ground_truth_need": "He needs a versatile leather belt that resists visible wear, with appearance retention as the top priority because scuffed edges and peeling finishes bother him. Durability is second, focusing on solid leather rather than bonded material. He prefers a classic buckle and a simple design that works in many settings. Target budget is $70 with a hard maximum of $110. Comfort matters moderately, and he dislikes thick, overly casual belts. He wants minimal branding and a buckle finish that won\u2019t scratch easily.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt that stays looking clean without visible wear]].",
+        "I need [[real leather that won\u2019t peel]].",
+        "It should [[work for both business casual and jeans]].",
+        "My budget is [[around $70, with $110 as my max]].",
+        "I want [[a classic buckle]].",
+        "I prefer [[minimal branding]].",
+        "I want to avoid [[thick, overly casual straps]]."
+      ]
+    },
+    {
+      "id": "belt_089",
+      "gender": "female",
+      "background": "Prefers cruelty-free shopping and wants a work belt that aligns with her values without falling apart.",
+      "ground_truth_need": "She needs a non-animal belt for daily work wear, with cruelty-free materials as the dealbreaker. Durability is second because she has had faux materials flake and crack. She wants a simple professional look in black or dark neutral tones. Target budget is $30 with a hard maximum of $65 if it\u2019s proven to last. Comfort matters for all-day wear, and she prefers understated hardware. She dislikes glossy, plasticky finishes and bulky buckles.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main requirement is [[a cruelty-free, non-animal material]].",
+        "I need [[durability so it won\u2019t flake or crack]].",
+        "It should [[look professional for work]].",
+        "I\u2019m aiming for [[around $30, with $65 as my max]].",
+        "I prefer [[black or dark neutral colors]].",
+        "Comfort matters for [[wearing it all day]].",
+        "I want to avoid [[glossy finishes and bulky buckles]]."
+      ]
+    },
+    {
+      "id": "belt_090",
+      "gender": "male",
+      "background": "Works outdoors and wants a belt that stays put and doesn\u2019t deform when he\u2019s bending, lifting, or climbing.",
+      "ground_truth_need": "He needs a belt that stays secure without loosening, with hold strength as the dealbreaker because his belts slip and his pants sag while working. Durability is second because daily wear is rough. He\u2019s open to leather or a sturdy friction webbing belt as long as it holds reliably. Target budget is $40 with a hard maximum of $75. He prefers a plain look and a buckle that won\u2019t jab. He dislikes long belt tails and hardware that scratches easily.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt that won\u2019t loosen or slip]].",
+        "I need [[durability for rough daily use]].",
+        "I\u2019m open to [[a friction-style webbing belt]].",
+        "I\u2019m aiming for [[around $40, with $75 as my max]].",
+        "I want [[a buckle that doesn\u2019t jab]].",
+        "I prefer [[a plain, workwear look]].",
+        "I want to avoid [[long dangling belt tails]]."
+      ]
+    },
+    {
+      "id": "belt_091",
+      "gender": "unspecified",
+      "background": "Prefers tailored clothing and wants accessories that fit neatly without extra bulk or awkward belt tails.",
+      "ground_truth_need": "They need a belt that fits neatly in slimmer belt loops, with low bulk and clean fit as the dealbreaker because bulky belts look sloppy with tailored pants. Durability is second to avoid peeling and cracked finishes. They prefer a minimalist design with a small buckle and neutral colors. Target budget is $60 with a hard maximum of $100. Comfort matters, especially while sitting. They dislike oversized buckles, thick straps, and loud branding.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a low-bulk belt that fits neatly in slimmer loops]].",
+        "I need [[a strap that won\u2019t peel or crack]].",
+        "I prefer [[a small, minimalist buckle]].",
+        "I\u2019m aiming for [[around $60, with $100 as my max]].",
+        "I want [[neutral colors]].",
+        "Comfort matters when [[sitting for long periods]].",
+        "I want to avoid [[oversized hardware and loud branding]]."
+      ]
+    },
+    {
+      "id": "belt_092",
+      "gender": "male",
+      "background": "Has fluctuating weight and hates belts with too few holes, preferring flexible sizing without constant replacements.",
+      "ground_truth_need": "He needs a belt that accommodates size changes easily, with sizing flexibility as the dealbreaker. He prefers either many closely spaced holes or a continuous-adjust system, but wants it to look normal for everyday wear. Durability is second because he\u2019s tired of belts cracking and peeling. Target budget is $45 with a hard maximum of $80. He prefers a simple black or brown belt and a modest buckle. Comfort matters, and he dislikes belts that stretch out and become misshapen.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[flexible sizing as my waist changes]].",
+        "I want [[more adjustability than a few fixed holes]].",
+        "It needs [[durability so it won\u2019t peel]].",
+        "My budget is [[around $45, with $80 as my max]].",
+        "I prefer [[a simple black or brown look]].",
+        "Comfort matters for [[daily wear]].",
+        "I want to avoid [[belts that stretch and get misshapen]]."
+      ]
+    },
+    {
+      "id": "belt_093",
+      "gender": "female",
+      "background": "Wants a dependable everyday belt and is frustrated by low-quality faux leather that looks worn almost immediately.",
+      "ground_truth_need": "She needs a black belt that won\u2019t peel or chip, with material durability as the dealbreaker because her recent belts deteriorated quickly. She prefers genuine leather or a high-quality alternative that doesn\u2019t rely on surface paint. She wants a discreet buckle and a clean style that works for everyday outfits. Target budget is $50 with a hard maximum of $85. Comfort matters around the waist, and she prefers a slim-to-medium width. She dislikes flashy branding and oversized buckles.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt that won\u2019t peel or chip]].",
+        "I prefer [[a solid material rather than painted surfaces]].",
+        "I want [[a discreet buckle]].",
+        "I\u2019m aiming for [[around $50, with $85 as my max]].",
+        "I prefer [[black as the color]].",
+        "Comfort matters for [[daily wear]].",
+        "I want to avoid [[oversized buckles and loud logos]]."
+      ]
+    },
+    {
+      "id": "belt_094",
+      "gender": "male",
+      "background": "Wants a belt for both casual wear and occasional formal events, preferring a classic look without paying designer prices.",
+      "ground_truth_need": "He needs a versatile leather belt that works with jeans and dress shoes, with versatility as the top priority so he can own fewer accessories. Durability is second because he wears it often and hates cracking finishes. He prefers a classic buckle and neutral colors, ideally black or medium brown. Target budget is $60 with a hard maximum of $100. Comfort matters moderately. He dislikes ratchet mechanisms and novelty buckles, and he wants minimal branding.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[one belt that works for casual and formal outfits]].",
+        "I need [[durability so it won\u2019t crack or peel]].",
+        "I prefer [[a classic buckle style]].",
+        "My budget is [[around $60, with $100 as my max]].",
+        "I prefer [[black or medium brown]].",
+        "I want [[minimal branding]].",
+        "I want to avoid [[ratchets and novelty buckles]]."
+      ]
+    },
+    {
+      "id": "belt_095",
+      "gender": "unspecified",
+      "background": "Carries a multitool daily and wants a belt setup that keeps gear stable instead of shifting around while walking.",
+      "ground_truth_need": "They need a belt that keeps a multitool sheath stable, with rigidity and stability as the dealbreaker because the sheath flops and twists on softer belts. Durability is second since it\u2019s daily gear. They prefer a belt that fits standard loops and isn\u2019t overly wide. Target budget is $40 with a hard maximum of $85. Comfort matters but is secondary to stability. They prefer a plain look and dislike overly bulky belts that feel awkward when sitting.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt that keeps a multitool sheath from flopping]].",
+        "I need [[rigidity for stability]].",
+        "It should [[hold up to daily use]].",
+        "I\u2019m aiming for [[around $40, with $85 as my max]].",
+        "I want [[a width that fits normal belt loops]].",
+        "I prefer [[a plain, no-frills style]].",
+        "I want to avoid [[bulky belts that feel awkward when sitting]]."
+      ]
+    },
+    {
+      "id": "belt_096",
+      "gender": "female",
+      "background": "Lives in Europe and wants a stylish belt that still holds up, preferring convenient ordering and returns.",
+      "ground_truth_need": "She needs a stylish belt available in Europe with a polished appearance as the dealbreaker, since she wants it for office outfits and events. Durability is second, focusing on material quality that won\u2019t peel and a buckle finish that stays nice. She prefers a modern look and is interested in an automatic/ratchet-style buckle if it remains sleek. Target budget is $70 with a hard maximum of $120. Comfort matters for long days. She dislikes loud branding and overly casual, thick straps.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a stylish, polished look]].",
+        "I need [[something readily available in Europe]].",
+        "It should [[be durable and not peel]].",
+        "My budget is [[around $70, with $120 as my max]].",
+        "I\u2019m interested in [[a sleek automatic/ratchet buckle]].",
+        "Comfort matters for [[all-day wear]].",
+        "I want to avoid [[thick straps and big logos]]."
+      ]
+    },
+    {
+      "id": "belt_097",
+      "gender": "male",
+      "background": "Wears dress clothes for client meetings and wants a belt that looks understated but doesn\u2019t feel cheap.",
+      "ground_truth_need": "He needs a black dress belt that looks refined, with professional appearance as the dealbreaker because shiny or bulky belts look off with suits. Durability is second because he wants it to stay presentable without cracking or fraying edges. He prefers a slim width and a classic buckle with a finish that resists scratching. Target budget is $85 with a hard maximum of $140. Comfort matters moderately. He dislikes visible branding and belts with thick, casual stitching.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a refined dress-belt look for meetings]].",
+        "I need [[a slim width that fits dress loops]].",
+        "It should [[stay presentable without cracking or fraying]].",
+        "I\u2019m aiming for [[around $85, with $140 as my max]].",
+        "I want [[a classic buckle style]].",
+        "I\u2019d like [[a buckle finish that resists scratches]].",
+        "I want to avoid [[branding and thick casual stitching]]."
+      ]
+    },
+    {
+      "id": "belt_098",
+      "gender": "female",
+      "background": "Prefers one-belt solutions and is tired of reversible belts that fail at the swivel or crease points.",
+      "ground_truth_need": "She needs a durable reversible belt, with durability at the reversible mechanism as the dealbreaker because previous twist hardware loosened and the belt cracked at the fold. Versatility across black and brown outfits is second. She wants a sleek buckle and a strap thin enough for dress pants loops. Target budget is $60 with a hard maximum of $95. Comfort matters, and she dislikes plasticky finishes and peeling surfaces. Branding should be minimal and the belt should look professional.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a reversible belt that doesn\u2019t fail at the twist mechanism]].",
+        "I need [[black and brown in one]].",
+        "It should [[look professional]].",
+        "My budget is [[around $60, with $95 as my max]].",
+        "I prefer [[a sleek buckle]].",
+        "I want [[a thinner strap for dress loops]].",
+        "I want to avoid [[plasticky finishes and peeling]]."
+      ]
+    },
+    {
+      "id": "belt_099",
+      "gender": "non-binary",
+      "background": "Tries to avoid overconsumption and wants a belt that can be adjusted and maintained rather than replaced.",
+      "ground_truth_need": "They need a long-lasting belt with maintainability as a major goal, with longevity as the dealbreaker because they want to stop replacing accessories every year. Material quality is second, prioritizing a strap that won\u2019t peel and hardware that stays tight. They prefer a minimalist look and neutral colors. Target budget is $65 with a hard maximum of $110 for clearly better craftsmanship. Comfort matters, especially for daily wear. They dislike gimmicky buckles and loud branding.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a belt that lasts for years, not months]].",
+        "I need [[materials that won\u2019t peel or delaminate]].",
+        "I want [[hardware that stays tight over time]].",
+        "I\u2019m aiming for [[around $65, with $110 as my max]].",
+        "I prefer [[a minimalist look]].",
+        "I want [[neutral colors]].",
+        "I want to avoid [[gimmicky buckles and loud branding]]."
+      ]
+    },
+    {
+      "id": "belt_100",
+      "gender": "male",
+      "background": "Wants a straightforward upgrade from chain-store belts and is willing to spend more if it clearly prevents peeling and buckle wear.",
+      "ground_truth_need": "He needs a durable black leather belt for near-daily wear, with material durability as the dealbreaker because his belts peel quickly and look terrible. Buckle durability is second since he\u2019s had finishes scratch and wear down. He wants a simple style that works with jeans and casual office outfits. Target budget is $75 with a hard maximum of $100. Comfort matters moderately. He dislikes flashy logos, oversized buckles, and anything that looks like painted plastic rather than real leather.",
+      "context_trail": [
+        "I\u2019m looking for a belt.",
+        "My main priority is [[a black belt that won\u2019t peel quickly]].",
+        "I need [[a buckle that doesn\u2019t scratch or wear down fast]].",
+        "It should [[work with jeans and casual office outfits]].",
+        "My budget is [[around $75, with $100 as my max]].",
+        "I want [[a simple, classic look]].",
+        "Comfort matters for [[daily wear]].",
+        "I want to avoid [[flashy logos or painted-plastic finishes]]."
+      ]
+    }
+  ]
+}

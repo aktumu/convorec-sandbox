@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "trimmer_001",
+      "gender": "male",
+      "background": "Works a desk job and maintains a short beard weekly as part of a low-maintenance personal grooming routine.",
+      "ground_truth_need": "He wants a durable electric beard trimmer that can reliably maintain short stubble without snagging or uneven cuts. His primary requirement is long-term reliability, since he is tired of replacing broken trimmers every couple of years. A consistent motor and sturdy guards are dealbreakers. Budget-wise, he is willing to pay more upfront if it clearly translates into longevity, targeting around $80 with a hard maximum of $120. Secondary preferences include easy cleaning and availability of replacement parts, while flashy accessories or excessive attachments are unnecessary.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[something that won\u2019t break or lose power after a year or two]].",
+        "I really need [[consistent cutting without snagging on short stubble]].",
+        "I want [[solid guards that don\u2019t wobble or pop off during use]].",
+        "I\u2019m aiming to spend [[around $80, but no more than $120 if it\u2019s truly worth it]].",
+        "It would be nice if [[cleaning and maintenance were simple]].",
+        "I\u2019d prefer [[not having tons of unnecessary attachments]].",
+        "Availability of [[replacement parts over time would be a bonus]]."
+      ]
+    },
+    {
+      "id": "trimmer_002",
+      "gender": "male",
+      "background": "Travels frequently for work and needs grooming tools that fit easily into a carry-on bag.",
+      "ground_truth_need": "He needs a compact, cordless beard trimmer that travels well and has durable attachments that won\u2019t snap in a suitcase. Portability and attachment durability are his top concerns, as broken plastic guards have ruined past trips. Battery performance matters more than raw power, as long as it can handle light-to-medium beard maintenance. His target budget is $60, with a hard cap at $100, and he will only exceed the target if durability is clearly better. Secondary preferences include USB charging and a protective case, while corded-only models are a non-starter.",
+      "context_trail": [
+        "I want to buy a beard trimmer.",
+        "The most important thing is [[that it\u2019s compact and easy to travel with]].",
+        "I can\u2019t deal with [[attachments that crack or break easily]].",
+        "I strongly prefer [[cordless use with decent battery life]].",
+        "My budget is [[around $60, with $100 as a hard limit]].",
+        "It would help if [[charging worked over USB]].",
+        "I\u2019d like [[a case to protect it in my bag]].",
+        "I don\u2019t need [[professional-level power or size]]."
+      ]
+    },
+    {
+      "id": "trimmer_003",
+      "gender": "male",
+      "background": "Keeps a full beard and enjoys dialing in precise lengths for a polished appearance.",
+      "ground_truth_need": "He is looking for a high-quality beard trimmer that offers very fine length adjustments so he can maintain an exact beard length. Precision is the top priority, especially small incremental settings that actually work consistently. He is willing to spend more for accuracy and build quality, targeting $90 with a hard ceiling of $150. Durability and smooth cutting are important, but secondary to precision control. He dislikes bulky designs and trimmers that jump between lengths, and he does not care about body-grooming features.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My biggest need is [[very precise length adjustments that actually work]].",
+        "I want [[consistent results without the length shifting mid-trim]].",
+        "I\u2019m okay paying more for [[solid build quality and accuracy]].",
+        "My budget is [[around $90, with a max of $150]].",
+        "I prefer [[a slimmer, less bulky design]].",
+        "I don\u2019t need [[extra attachments for body grooming]].",
+        "Smooth cutting without [[pulling or irritation]] matters to me."
+      ]
+    },
+    {
+      "id": "trimmer_004",
+      "gender": "female",
+      "background": "Shops for grooming tools as practical gifts and values items that feel substantial and long-lasting.",
+      "ground_truth_need": "She wants to buy a beard trimmer as a gift and is focused on overall quality and durability rather than specific styling features. The trimmer should feel well-made and not flimsy, as longevity is the main signal of value for her. She expects to spend around $100 and would stretch to $150 if the quality is obvious. Ease of use is important since it\u2019s a gift, while niche features or professional complexity are drawbacks. Brand reputation matters somewhat, but only insofar as it reflects build quality.",
+      "context_trail": [
+        "I\u2019m looking to buy a beard trimmer.",
+        "What matters most is [[that it feels solid and well-built in hand]].",
+        "I want [[something that will last for years without breaking]].",
+        "Since it\u2019s a gift, [[ease of use is important]].",
+        "I expect to spend [[around $100, maybe up to $150 for real quality]].",
+        "I\u2019d rather avoid [[overly complicated professional tools]].",
+        "A decent [[brand reputation helps my confidence]].",
+        "I don\u2019t care about [[lots of extra features or gimmicks]]."
+      ]
+    },
+    {
+      "id": "trimmer_005",
+      "gender": "male",
+      "background": "Maintains stubble and dislikes wet shaving due to sensitive skin and irritation.",
+      "ground_truth_need": "He needs a beard trimmer that can cut extremely close to the skin without causing irritation, as razors lead to razor burn. The ability to trim down very short safely is his top priority. Reliability is also important, as dull blades quickly become painful. His budget target is $70 with a hard maximum of $110, justified only if comfort and closeness are superior. He prefers corded or cordless equally, but refuses trimmers known for snagging or weak motors.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My top priority is [[being able to trim very close without razor burn]].",
+        "I can\u2019t tolerate [[blades that snag or pull hair]].",
+        "I want [[reliable performance as the trimmer ages]].",
+        "I\u2019m aiming for [[about $70, with $110 as the absolute max]].",
+        "I don\u2019t mind [[corded or cordless options]].",
+        "Comfort matters more to me than [[styling versatility]].",
+        "I want to avoid [[cheap motors that lose power]]."
+      ]
+    },
+    {
+      "id": "trimmer_006",
+      "gender": "male",
+      "background": "Keeps beard, nose hair, and neckline tidy with a single grooming tool.",
+      "ground_truth_need": "He wants an all-in-one trimmer that can handle beard trimming, stubble maintenance, and nose hair without needing separate devices. Versatility is the key driver, but only if quality remains high across functions. He has had bad experiences with weak, multi-purpose gadgets, so performance consistency is a dealbreaker. Budget-wise, he is comfortable around $80 and will not exceed $130. Secondary preferences include easy switching between attachments and compact storage, while disposable or ultra-cheap models are off the table.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "The most important thing is [[handling beard, stubble, and nose hair in one tool]].",
+        "I need [[consistent performance across all attachments]].",
+        "I don\u2019t want [[flimsy multi-purpose gadgets]].",
+        "My budget is [[around $80, with a hard cap of $130]].",
+        "Switching attachments should be [[quick and straightforward]].",
+        "I\u2019d prefer [[compact storage rather than bulky cases]].",
+        "I\u2019m not interested in [[ultra-cheap disposable models]]."
+      ]
+    },
+    {
+      "id": "trimmer_007",
+      "gender": "male",
+      "background": "Lives in a small apartment and values easy cleanup after grooming.",
+      "ground_truth_need": "He is looking for a beard trimmer that minimizes mess, ideally with some form of hair capture to reduce sink cleanup. Cleanliness is his primary motivator, followed by consistent trimming performance. He is willing to trade off some power for easier cleanup. His target budget is $75, with a hard maximum of $120. Secondary considerations include easy emptying and maintenance, while extreme precision or professional-grade motors are not priorities.",
+      "context_trail": [
+        "I need a beard trimmer.",
+        "My main concern is [[keeping hair from making a mess everywhere]].",
+        "I still need [[reliable trimming performance]].",
+        "I\u2019m okay sacrificing some power for [[easier cleanup]].",
+        "I\u2019m looking to spend [[around $75, max $120]].",
+        "It should be [[easy to empty and clean]].",
+        "I don\u2019t need [[barber-level precision]].",
+        "Low maintenance matters more than [[extra styling features]]."
+      ]
+    },
+    {
+      "id": "trimmer_008",
+      "gender": "male",
+      "background": "Keeps hair very short and occasionally uses the same tool for head maintenance.",
+      "ground_truth_need": "He needs a powerful trimmer that can handle both beard trimming and maintaining a closely shaved head. Power and motor strength are the most important factors, especially without guards. He has experienced painful pulling from underpowered trimmers. Budget is flexible, with a target of $100 and a hard max of $160 if performance is clearly superior. Secondary preferences include durability and comfort in hand, while ultra-lightweight or travel-focused designs are unnecessary.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "The top priority is [[strong cutting power without pulling hair]].",
+        "I need it to [[work well for both beard and head maintenance]].",
+        "Weak motors that cause pain are [[a dealbreaker]].",
+        "I\u2019m comfortable spending [[around $100, up to $160 for quality]].",
+        "Durability matters more than [[being lightweight]].",
+        "It should feel [[comfortable and stable in hand]].",
+        "Travel features aren\u2019t as important as [[raw performance]]."
+      ]
+    },
+    {
+      "id": "trimmer_009",
+      "gender": "male",
+      "background": "Minimalist who dislikes clutter and losing small accessories.",
+      "ground_truth_need": "He wants a simple, well-built beard trimmer with as few attachments as possible, while still covering basic trimming needs. Simplicity and reliability are his top concerns, as losing accessories has made past purchases frustrating. Budget is moderate, targeting $70 with a hard ceiling of $120. He prefers fewer length settings that are clearly marked and solidly built. He dislikes kits with many niche add-ons and does not need body grooming features.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My biggest priority is [[a simple design with minimal attachments]].",
+        "I want [[reliable performance without extra clutter]].",
+        "Losing small parts has been [[a constant annoyance]].",
+        "I\u2019m aiming for [[about $70, with $120 as the max]].",
+        "Clear and sturdy [[length settings are important]].",
+        "I don\u2019t want [[large grooming kits with lots of extras]].",
+        "Beard trimming matters more than [[body-grooming versatility]]."
+      ]
+    },
+    {
+      "id": "trimmer_010",
+      "gender": "male",
+      "background": "Budget-conscious shopper replacing frequently failing low-cost trimmers.",
+      "ground_truth_need": "He needs a beard trimmer that represents a meaningful step up in durability from cheap models without becoming overly expensive. Value for money is his main concern, balancing cost against lifespan. He targets $50 and will not go beyond $80 under any circumstances. Reliability and decent blade sharpness are required, while premium materials or brand prestige are unnecessary. He is willing to compromise on features if it keeps costs down.",
+      "context_trail": [
+        "I need a beard trimmer.",
+        "My top concern is [[getting the best durability for the price]].",
+        "I don\u2019t want [[another cheap trimmer that dies quickly]].",
+        "Sharp blades that stay sharp are [[non-negotiable]].",
+        "My budget is [[around $50, with $80 as a hard limit]].",
+        "I\u2019m willing to skip [[premium materials or branding]].",
+        "Fewer features are fine if [[it lasts longer]].",
+        "I just need something [[reliable and functional]]."
+      ]
+    },
+    {
+      "id": "trimmer_011",
+      "gender": "male",
+      "background": "Keeps a medium-length beard and trims it every couple of weeks.",
+      "ground_truth_need": "He is looking for a beard trimmer that can handle medium-length beards without bogging down, while still offering adjustable length control. Balanced performance is his main requirement, not extreme closeness or bulk removal. His target budget is $90 with a hard cap of $140. Durability and guard stability matter, but he does not need professional-level precision. He dislikes trimmers that feel underpowered or inconsistent across passes.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "The most important thing is [[handling medium-length beards without struggling]].",
+        "I want [[adjustable length control that\u2019s easy to use]].",
+        "Underpowered trimmers are [[a dealbreaker for me]].",
+        "I\u2019m planning to spend [[around $90, max $140]].",
+        "Guard stability is more important than [[ultra-fine precision]].",
+        "I prefer consistent results over [[fast trimming speed]].",
+        "Professional branding isn\u2019t necessary if [[performance is solid]]."
+      ]
+    },
+    {
+      "id": "trimmer_012",
+      "gender": "male",
+      "background": "Uses grooming tools for both beard maintenance and light body grooming.",
+      "ground_truth_need": "He wants a versatile trimmer that can safely be used on the beard and sensitive areas without causing nicks. Safety and comfort are top priorities, especially protective guards or foils. Budget is mid-range, targeting $85 with a hard maximum of $130. Durability matters, but not at the expense of comfort. He prefers cordless operation and is wary of aggressive blades designed only for facial hair.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "My main priority is [[safe use on both beard and sensitive areas]].",
+        "Comfort and protection are [[more important than raw power]].",
+        "I need [[guards or foils that prevent nicks]].",
+        "My budget is [[around $85, with $130 as the max]].",
+        "I prefer [[cordless operation]].",
+        "Durability matters as long as [[comfort isn\u2019t compromised]].",
+        "I want to avoid [[overly aggressive cutting blades]]."
+      ]
+    },
+    {
+      "id": "trimmer_013",
+      "gender": "male",
+      "background": "Keeps facial hair short and trims several times a week.",
+      "ground_truth_need": "He needs a trimmer that performs smoothly and consistently with frequent use, without heating up or dulling quickly. Reliability under frequent trimming is the top concern. Budget target is $75, with a strict maximum of $110. Battery longevity over time is more important than fast charging. He dislikes trimmers that feel fine initially but degrade within months.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "The most important thing is [[consistent performance with frequent use]].",
+        "I need [[blades that don\u2019t dull quickly]].",
+        "Trimmers that degrade fast are [[a dealbreaker]].",
+        "I\u2019m aiming for [[about $75, max $110]].",
+        "Long-term battery health matters more than [[quick charging]].",
+        "I don\u2019t need [[lots of accessories]].",
+        "Smooth operation matters more than [[high-end aesthetics]]."
+      ]
+    },
+    {
+      "id": "trimmer_014",
+      "gender": "male",
+      "background": "Prefers corded tools and values uninterrupted power during grooming.",
+      "ground_truth_need": "He wants a corded beard trimmer to avoid battery degradation and inconsistent power. Continuous, reliable power is his top priority. He is flexible on budget, targeting $90 with a hard limit of $150. Durability and motor strength matter more than portability. He is open to heavier designs if it improves performance and longevity, and he dislikes cordless models that weaken over time.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[consistent power without relying on batteries]].",
+        "I prefer [[corded operation for reliability]].",
+        "Battery degradation has been [[a big frustration]].",
+        "I\u2019m planning to spend [[around $90, up to $150]].",
+        "Durability matters more than [[being lightweight]].",
+        "I\u2019m okay with [[a heavier design]].",
+        "Portability is less important than [[long-term performance]]."
+      ]
+    },
+    {
+      "id": "trimmer_015",
+      "gender": "male",
+      "background": "Recently upgraded other personal care tools and wants a matching quality level.",
+      "ground_truth_need": "He is seeking a beard trimmer that feels premium and performs consistently, matching the quality of other upgraded grooming tools he owns. Overall quality perception is the top driver. Budget is relatively high, targeting $120 with a hard maximum of $180. Durability and smooth operation matter, while extreme specialization is unnecessary. He dislikes products that look premium but feel cheap in use.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "The most important thing is [[overall premium build and feel]].",
+        "I want [[performance that matches the price]].",
+        "I hate products that [[feel cheap despite high cost]].",
+        "My budget is [[around $120, max $180]].",
+        "Durability matters more than [[having niche features]].",
+        "Smooth operation is more important than [[extreme power]].",
+        "I don\u2019t need [[professional-only specialization]]."
+      ]
+    },
+    {
+      "id": "trimmer_016",
+      "gender": "male",
+      "background": "Maintains beard and neckline but rarely changes styles.",
+      "ground_truth_need": "He wants a dependable beard trimmer that does one job well: maintaining a consistent length and cleaning up edges. Simplicity and reliability are key, with no need for advanced styling. Budget target is $60 with a hard max of $100. He values sturdy construction and predictable results over versatility. He dislikes complex adjustment systems and excessive accessories.",
+      "context_trail": [
+        "I need a beard trimmer.",
+        "My main priority is [[reliable, consistent trimming at one length]].",
+        "I don\u2019t need [[advanced styling features]].",
+        "Sturdy construction is [[more important than versatility]].",
+        "My budget is [[around $60, max $100]].",
+        "Simple controls matter more than [[lots of settings]].",
+        "I prefer predictable results over [[experimentation]].",
+        "Extra accessories would just [[go unused]]."
+      ]
+    },
+    {
+      "id": "trimmer_017",
+      "gender": "male",
+      "background": "Grooms infrequently but expects tools to work flawlessly when needed.",
+      "ground_truth_need": "He needs a trimmer that works reliably even if it sits unused for long periods. Dependability after storage is his top concern, as past trimmers failed after inactivity. Budget target is $70 with a hard limit of $120. Battery health and corrosion resistance matter more than daily performance. He prefers straightforward designs without fragile components.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My top concern is [[reliable performance even after long storage]].",
+        "I\u2019ve had issues with [[trimmers failing after sitting unused]].",
+        "Battery reliability over time is [[important to me]].",
+        "I\u2019m aiming for [[around $70, with $120 max]].",
+        "Simple designs are better than [[fragile components]].",
+        "Corrosion resistance matters more than [[extra features]].",
+        "I just want it to [[work when I need it]]."
+      ]
+    },
+    {
+      "id": "trimmer_018",
+      "gender": "male",
+      "background": "Enjoys experimenting with beard styles but dislikes constant replacements.",
+      "ground_truth_need": "He wants a versatile beard trimmer that supports experimenting with different lengths while remaining durable. Flexibility is important, but not at the expense of build quality. Budget target is $90 with a hard maximum of $140. He needs reliable guards and adjustments that hold their setting. He dislikes cheap-feeling mechanisms and trimmers that wear out quickly with frequent adjustments.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "The most important thing is [[versatility for different beard lengths]].",
+        "I need [[adjustments that stay locked in place]].",
+        "Cheap-feeling mechanisms are [[a dealbreaker]].",
+        "My budget is [[around $90, max $140]].",
+        "Durability matters with [[frequent style changes]].",
+        "I want flexibility without [[constant replacements]].",
+        "Looks matter less than [[solid construction]]."
+      ]
+    },
+    {
+      "id": "trimmer_019",
+      "gender": "male",
+      "background": "Sensitive skin makes grooming comfort a top concern.",
+      "ground_truth_need": "He needs a beard trimmer that minimizes irritation and discomfort, especially around the neck. Comfort is the primary driver, even over power or speed. Budget target is $80 with a hard cap of $130. Smooth blades and gentle guards are essential. He is willing to compromise on trimming speed or versatility if it means a more comfortable experience.",
+      "context_trail": [
+        "I need a beard trimmer.",
+        "My main priority is [[minimizing irritation on sensitive skin]].",
+        "Smooth blades matter more than [[fast trimming]].",
+        "Discomfort around the neck is [[a dealbreaker]].",
+        "I\u2019m aiming to spend [[around $80, max $130]].",
+        "I\u2019m willing to sacrifice [[speed for comfort]].",
+        "Gentle guards are more important than [[versatility]].",
+        "I want grooming to feel [[painless and controlled]]."
+      ]
+    },
+    {
+      "id": "trimmer_020",
+      "gender": "male",
+      "background": "Practical buyer replacing a long-serving trimmer that finally failed.",
+      "ground_truth_need": "He is replacing a trimmer that lasted nearly a decade and wants something with similar longevity. Longevity and proven reliability are his top priorities. Budget is flexible, targeting $100 with a hard maximum of $160. He values known quality over experimenting with new or trendy designs. Secondary preferences include consistent power and solid materials, while novelty features are irrelevant.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[finding something that will last many years]].",
+        "I value [[proven reliability over new trends]].",
+        "Consistent power matters more than [[extra features]].",
+        "My budget is [[around $100, with $160 as the max]].",
+        "Solid materials are more important than [[flashy design]].",
+        "I prefer trusted quality over [[experimenting with unknown brands]].",
+        "I just want a [[long-term replacement, not a stopgap]]."
+      ]
+    },
+    {
+      "id": "trimmer_021",
+      "gender": "female",
+      "background": "Owns a small yard and trims hedges a few times each season, preferring straightforward tools over gas maintenance.",
+      "ground_truth_need": "She needs a hedge trimmer that is durable and dependable for seasonal hedge maintenance, with enough cutting capacity for moderately thick branches. Her top priority is reliability and build quality because her last trimmer died unexpectedly. She prefers corded electric for consistent power but is open to battery if runtime is genuinely adequate. She is targeting $150 and will not exceed $200. Secondary preferences include manageable weight, comfortable grip, and easy-to-find replacement blades or service, while overly loud or high-vibration models are a strong dislike.",
+      "context_trail": [
+        "I\u2019m looking for a hedge trimmer.",
+        "My main priority is [[something that won\u2019t suddenly die after a season or two]].",
+        "I\u2019d prefer [[corded electric power for steady performance]].",
+        "It needs to handle [[branches up to about an inch without bogging down]].",
+        "My budget is [[around $150, with $200 as the absolute max]].",
+        "I care about [[reasonable weight so my arms don\u2019t fatigue]].",
+        "A comfortable grip with [[low vibration would be great]].",
+        "Easy access to [[replacement parts or servicing is a bonus]]."
+      ]
+    },
+    {
+      "id": "trimmer_022",
+      "gender": "male",
+      "background": "Maintains a short beard and clean neckline weekly, using simple grooming habits before work.",
+      "ground_truth_need": "He wants a dedicated edging/neck trimmer that is precise and durable, since his current tool has become unreliable and inconsistent. Precision for clean lines is most important, followed by a strong, steady motor that doesn\u2019t tug hair. He is not interested in many attachments\u2014just a trimmer that does edging well. Budget target is $90 with a hard cap of $120. Secondary preferences include easy blade cleaning and a compact stand or dock, while fragile guards and gimmicky accessories are disliked.",
+      "context_trail": [
+        "I\u2019m looking for a neck trimmer.",
+        "The most important thing is [[clean, precise edging for my hairline and neckline]].",
+        "I need [[a motor that won\u2019t slow down or tug]].",
+        "I\u2019d rather have [[a simple tool without tons of attachments]].",
+        "My budget is [[around $90, and I won\u2019t go past $120]].",
+        "It should be [[easy to clean the blade area]].",
+        "A small [[charging stand or dock would help]].",
+        "I want to avoid [[flimsy guards that feel cheap]]."
+      ]
+    },
+    {
+      "id": "trimmer_023",
+      "gender": "unspecified",
+      "background": "Cares for an elderly family member\u2019s garden and prioritizes tools that are easy to handle for aging hands.",
+      "ground_truth_need": "They need a powered pole trimmer/saw that is easy for an older adult to use safely, with manageable weight and straightforward controls. Ease of handling is the top priority, followed by reliable cutting performance for annual pruning of small to medium branches. Budget is flexible because it\u2019s a gift, targeting $200 with a hard maximum of $300. Secondary preferences include good balance, a comfortable grip, and simple maintenance, while overly heavy, complicated, or high-kickback tools are unacceptable.",
+      "context_trail": [
+        "I\u2019m looking for a pole trimmer.",
+        "My top priority is [[something lightweight and easy to handle for an older user]].",
+        "It needs [[safe, predictable cutting without feeling jumpy]].",
+        "I\u2019d like [[good reach for annual pruning around the yard]].",
+        "My budget is [[around $200, with $300 as the max]].",
+        "Simple controls and [[easy maintenance matter]].",
+        "Better balance and [[comfortable grip would help a lot]].",
+        "I want to avoid [[tools that feel heavy or complicated]]."
+      ]
+    },
+    {
+      "id": "trimmer_024",
+      "gender": "female",
+      "background": "Enjoys at-home nail care and prefers buying fewer, higher-quality tools that last for years.",
+      "ground_truth_need": "She wants a buy-it-for-life nail trimmer set, focusing on a high-quality toenail clipper and a smaller clipper for fingernails. The top priority is clean, effortless cutting on thicker nails without bending or dulling. She prefers sturdy metal construction and alignment that stays true. Budget target is $35 with a hard max of $60. Secondary preferences include a straight-edge option for toes, a comfortable lever action, and corrosion resistance, while flimsy drugstore clippers that twist or tear nails are a dealbreaker.",
+      "context_trail": [
+        "I\u2019m looking for nail trimmers.",
+        "My biggest need is [[a clipper that cleanly cuts thick toenails without tearing]].",
+        "I also want [[a smaller clipper that\u2019s precise for fingernails]].",
+        "Sturdy all-metal build is [[non-negotiable for me]].",
+        "My budget is [[$35 or so, with $60 as the hard max]].",
+        "I\u2019d like [[a straight-edge option for toenails]].",
+        "Smooth lever action with [[good grip would be ideal]].",
+        "I want [[corrosion resistance so it stays nice]]."
+      ]
+    },
+    {
+      "id": "trimmer_025",
+      "gender": "male",
+      "background": "Lives in a shared house and prefers quiet tools that won\u2019t disturb roommates during early-morning grooming.",
+      "ground_truth_need": "He needs a cordless beard trimmer that is quieter than typical models while still giving an even trim at short lengths. Low noise is his top priority, followed by consistent cutting that doesn\u2019t require multiple passes. He targets $60 and won\u2019t exceed $100. Secondary preferences include stable guards, simple cleaning, and decent battery life, while overly loud, rattly builds and messy trimming are disliked.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My top priority is [[a quieter trimmer that won\u2019t wake up roommates]].",
+        "I need [[an even cut at short lengths without lots of passes]].",
+        "I want [[guards that stay stable while trimming]].",
+        "My budget is [[around $60, with $100 as the max]].",
+        "Easy cleanup is important since [[I share the bathroom]].",
+        "I\u2019d like [[battery life that covers a few weeks of trims]].",
+        "I want to avoid [[rattly, cheap-feeling builds]]."
+      ]
+    },
+    {
+      "id": "trimmer_026",
+      "gender": "male",
+      "background": "Maintains beard at one consistent length and travels occasionally, preferring reliable tools over fancy kits.",
+      "ground_truth_need": "He wants a beard trimmer that excels at maintaining a consistent medium-short length with minimal fuss. Consistency at a specific guard length is the top priority, and he strongly dislikes trimmers where guards flex and change the effective length. Budget target is $80 with a hard max of $130. Secondary preferences include durable attachments, a rechargeable battery, and a compact footprint, while huge multi-attachment kits and delicate plastic combs are a turnoff.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "The most important thing is [[keeping one consistent beard length every time]].",
+        "I can\u2019t deal with [[guards that flex and change the cut]].",
+        "I want [[attachments that won\u2019t break with normal use]].",
+        "My budget is [[around $80, with $130 as the hard limit]].",
+        "Rechargeable battery is preferred so [[I\u2019m not buying disposables]].",
+        "I\u2019d like [[a compact design that\u2019s easy to store]].",
+        "I\u2019m not interested in [[giant kits with lots of extras]]."
+      ]
+    },
+    {
+      "id": "trimmer_027",
+      "gender": "female",
+      "background": "Has chronic shoulder discomfort and needs lightweight yard tools for small maintenance tasks.",
+      "ground_truth_need": "She needs a lightweight grass/weed trimmer that is easy to hold and operate without aggravating neck or shoulder pain. Low weight and ergonomics are the top priorities, followed by a simple on/off control that\u2019s easy to manage. Budget target is $120 with a hard maximum of $180. Secondary preferences include sufficient power for edging along paths, low vibration, and easy line replacement, while heavy, awkward, or high-kickback tools are unacceptable.",
+      "context_trail": [
+        "I\u2019m looking for a weed trimmer.",
+        "My main priority is [[a really lightweight trimmer that won\u2019t strain my shoulders]].",
+        "I need [[simple, easy-to-reach on/off controls]].",
+        "It should be able to [[edge along paths and under shrubs]].",
+        "My budget is [[around $120, with $180 as the max]].",
+        "Low vibration is important because [[my neck is sensitive]].",
+        "I\u2019d like [[easy line replacement without fiddly steps]].",
+        "I want to avoid [[bulky models that feel awkward to handle]]."
+      ]
+    },
+    {
+      "id": "trimmer_028",
+      "gender": "male",
+      "background": "Keeps a cat at home and wants to reduce grooming costs with occasional DIY trimming.",
+      "ground_truth_need": "He needs cordless pet clippers that can safely trim a long-haired cat\u2019s paw fur and occasional body trimming without snagging. Safety and gentle cutting are the top priorities, including low heat buildup and a quieter motor to avoid stressing the pet. Budget target is $60 with a hard max of $120 if durability is clearly better. Secondary preferences include easy cleaning of fur from the blades and a compact design, while loud, hot-running, or tuggy clippers are a dealbreaker.",
+      "context_trail": [
+        "I\u2019m looking for pet trimmers.",
+        "My top priority is [[gentle trimming that won\u2019t snag or hurt my cat]].",
+        "I need [[a quieter motor so it doesn\u2019t scare him]].",
+        "Low heat buildup is [[really important for safety]].",
+        "My budget is [[around $60, with $120 as the max]].",
+        "I\u2019d like [[cordless use for easier handling]].",
+        "Easy blade cleaning is important because [[fur clogs everything]].",
+        "I want to avoid [[clippers that feel loud and tuggy]]."
+      ]
+    },
+    {
+      "id": "trimmer_029",
+      "gender": "male",
+      "background": "Uses a trimmer for both beard maintenance and basic body grooming, favoring practical reliability over novelty.",
+      "ground_truth_need": "He needs a trimmer that can do double duty for beard and body grooming with minimal risk of nicks. The most important requirement is safe trimming on sensitive areas, followed closely by consistent motor power that doesn\u2019t fade mid-session. Budget target is $90 with a hard cap of $140. Secondary preferences include durable guards, water-rinse cleaning, and battery reliability, while overly sharp, aggressive blades and fragile attachments are strong dislikes.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "My main priority is [[safe grooming for both beard and body]].",
+        "I need [[steady power that doesn\u2019t fade while trimming]].",
+        "Durable guards are [[a dealbreaker for me]].",
+        "My budget is [[around $90, with $140 as the max]].",
+        "I\u2019d like [[easy rinse-cleaning under water]].",
+        "Long-term battery reliability is [[more important than fast charging]].",
+        "I want to avoid [[aggressive blades that cause nicks]]."
+      ]
+    },
+    {
+      "id": "trimmer_030",
+      "gender": "unspecified",
+      "background": "Lives in a condo with a small garden strip and wants a low-hassle edging tool for quick touch-ups.",
+      "ground_truth_need": "They need an electric line trimmer primarily for edging along paths and under hedges, and they are replacing midrange tools that burned out prematurely. Reliability and motor longevity are the top priorities. They prefer electric (corded or battery) to avoid gas maintenance. Budget target is $130 with a hard maximum of $200. Secondary preferences include easy line feeding, good balance, and simple storage, while constant line breakage and overheating are dealbreakers.",
+      "context_trail": [
+        "I\u2019m looking for a line trimmer.",
+        "My top priority is [[a motor that won\u2019t burn out after light seasonal use]].",
+        "I prefer [[electric over gas so maintenance stays simple]].",
+        "It mainly needs to [[edge along paths and under hedges]].",
+        "My budget is [[around $130, with $200 as the max]].",
+        "I want [[easy line feeding that doesn\u2019t jam constantly]].",
+        "Good balance matters so [[it\u2019s not awkward to maneuver]].",
+        "I want to avoid [[overheating and frequent line breakage]]."
+      ]
+    },
+    {
+      "id": "trimmer_031",
+      "gender": "male",
+      "background": "Likes a clean bathroom and prefers grooming routines that minimize hair mess and cleanup time.",
+      "ground_truth_need": "He wants a beard trimmer that captures hair during trimming to reduce sink and counter cleanup. Mess reduction is the primary driver, but he still needs solid trimming performance at short-to-medium lengths. Budget target is $85 with a hard cap of $130. Secondary preferences include easy emptying, washable components, and stable length settings, while loud suction, fragile parts, or hard-to-clean chambers are strong dislikes.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "The most important thing is [[reducing cleanup by capturing hair as I trim]].",
+        "I still need [[a solid, even trim at my usual lengths]].",
+        "It should be [[easy to empty and clean out]].",
+        "My budget is [[around $85, with $130 as the max]].",
+        "Washable parts would help so [[maintenance stays simple]].",
+        "I want [[stable length settings that don\u2019t drift]].",
+        "I\u2019d like to avoid [[noisy or flimsy suction designs]]."
+      ]
+    },
+    {
+      "id": "trimmer_032",
+      "gender": "male",
+      "background": "Shaves his head very short and needs a tool that won\u2019t nick or pull during frequent touch-ups.",
+      "ground_truth_need": "He needs a trimmer suitable for near-bald head maintenance and occasional beard cleanup, prioritizing close cutting without painful pulling. Close, comfortable cutting is the top priority, followed by guard stability when he does use attachments. Budget target is $110 with a hard max of $170. Secondary preferences include strong motor performance, easy blade maintenance, and good grip, while trimmers that cut skin easily or lose sharpness quickly are unacceptable.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "My main priority is [[close head trimming without painful pulling]].",
+        "I need [[guards that stay firmly in place when I use them]].",
+        "A strong motor is [[important so it doesn\u2019t bog down]].",
+        "My budget is [[around $110, with $170 as the max]].",
+        "I want [[blades that stay sharp and don\u2019t irritate skin]].",
+        "Good grip matters so [[I can control angles easily]].",
+        "Easy blade care is a plus because [[I trim often]]."
+      ]
+    },
+    {
+      "id": "trimmer_033",
+      "gender": "male",
+      "background": "Works in a trade job and prefers rugged tools that can survive drops and daily handling.",
+      "ground_truth_need": "He needs a durable electric shaver/trimmer combo that can survive occasional drops without breaking guards or housings. Ruggedness is the top priority, followed by having usable attachments for face shaving and beard trimming. Budget target is $150 with a hard maximum of $200, justified by durability. Secondary preferences include a secure attachment mechanism, easy cleaning, and a charging base, while brittle plastics and loose-fitting heads are dealbreakers.",
+      "context_trail": [
+        "I\u2019m looking for a shaver and trimmer.",
+        "My top priority is [[rugged durability that can survive a drop]].",
+        "I need [[secure attachments that don\u2019t feel loose]].",
+        "It should cover [[both face shaving and beard trimming]].",
+        "My budget is [[around $150, with $200 as the max]].",
+        "Easy cleaning is important because [[I use it often]].",
+        "A charging base would be nice so [[it\u2019s always ready]].",
+        "I want to avoid [[brittle plastic guards that snap]]."
+      ]
+    },
+    {
+      "id": "trimmer_034",
+      "gender": "non-binary",
+      "background": "Keeps a neat stubble look and values precise, repeatable results for professional video calls.",
+      "ground_truth_need": "They want a trimmer that can reliably maintain very short stubble with fine control, avoiding the too-long/too-short problem. Precise short settings are the top priority, followed by smooth, irritation-free trimming on frequent use. Budget target is $95 with a hard maximum of $150. Secondary preferences include stable length adjustment, compact storage, and reasonable noise, while jumpy length dials and guards that shift are dealbreakers.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "My main priority is [[very short stubble settings with fine control]].",
+        "I need [[repeatable results that don\u2019t swing too long or too short]].",
+        "Smooth trimming without [[irritation on frequent use matters]].",
+        "My budget is [[around $95, with $150 as the max]].",
+        "I want [[a length adjustment that stays locked]].",
+        "Reasonable noise is a plus because [[I trim early]].",
+        "I want to avoid [[guards that shift and change the cut]]."
+      ]
+    },
+    {
+      "id": "trimmer_035",
+      "gender": "male",
+      "background": "Lives in Europe and buys gadgets that must work reliably across voltage standards for travel.",
+      "ground_truth_need": "He needs a clipper/trimmer that can operate safely on European power and also be usable when traveling to regions with different voltage and frequency. Power compatibility is the top priority, followed by professional-grade durability for lineups and close trimming. Budget target is $120 with a hard cap of $200. Secondary preferences include a solid cord, stable blades, and easy servicing, while fragile adapters and devices that overheat on converters are unacceptable.",
+      "context_trail": [
+        "I\u2019m looking for a clipper or trimmer.",
+        "My top priority is [[safe voltage compatibility for use in Europe and while traveling]].",
+        "I need [[durable, professional-feeling build quality]].",
+        "It should work well for [[close trimming and lineups]].",
+        "My budget is [[around $120, with $200 as the max]].",
+        "I want [[a reliable cord and power stability]].",
+        "Easy servicing is important because [[I want it to last]].",
+        "I want to avoid [[devices that overheat on adapters]]."
+      ]
+    },
+    {
+      "id": "trimmer_036",
+      "gender": "female",
+      "background": "Keeps a few mature trees maintained yearly and prefers manual tools that feel dependable and safe.",
+      "ground_truth_need": "She wants a quality manual pole pruner/trimmer with telescoping reach, combining a saw for larger branches and a rope-actuated lopper for smaller cuts. Cutting effectiveness and sturdy construction are top priorities, since cheaper tools flex and feel unsafe overhead. Budget target is $90 with a hard max of $160 depending on reach and build. Secondary preferences include comfortable rope action, secure locking poles, and manageable weight, while unstable telescoping joints and dull saw teeth are dealbreakers.",
+      "context_trail": [
+        "I\u2019m looking for a manual pole trimmer.",
+        "My main priority is [[sturdy construction that doesn\u2019t flex overhead]].",
+        "I need [[secure telescoping locks that won\u2019t slip]].",
+        "It should include [[both a saw and a rope lopper function]].",
+        "My budget is [[around $90, with $160 as the max]].",
+        "Comfortable rope action matters so [[my hands don\u2019t cramp]].",
+        "Manageable weight is important because [[I use it above shoulder height]].",
+        "I want to avoid [[dull saw teeth that struggle on branches]]."
+      ]
+    },
+    {
+      "id": "trimmer_037",
+      "gender": "male",
+      "background": "Prefers buying one reliable grooming device rather than juggling separate tools for beard and shaving.",
+      "ground_truth_need": "He wants a two-in-one electric shaver and trimmer that switches easily between shaving and detail trimming, replacing an older unit that gradually failed. Quick mode switching is the top priority, followed by durability and consistent performance over years. Budget target is $120 with a hard max of $180. Secondary preferences include a sturdy flip-out or integrated trimmer mechanism, simple charging, and easy cleaning, while flimsy hinges and weak trimmer attachments are dealbreakers.",
+      "context_trail": [
+        "I\u2019m looking for an electric shaver and trimmer.",
+        "My top priority is [[easy switching between shaving and trimming in one device]].",
+        "I need [[a durable mechanism that won\u2019t loosen over time]].",
+        "Consistent performance over years is [[more important than extra features]].",
+        "My budget is [[around $120, with $180 as the max]].",
+        "Simple charging matters because [[I don\u2019t want proprietary hassles]].",
+        "Easy cleaning is important so [[I actually maintain it]].",
+        "I want to avoid [[flimsy flip-out parts that feel fragile]]."
+      ]
+    },
+    {
+      "id": "trimmer_038",
+      "gender": "male",
+      "background": "Maintains short beard and moustache on a student budget, aiming for solid value without frequent replacements.",
+      "ground_truth_need": "He needs a beard-and-moustache trimmer that lasts longer than the cheapest options, with dependable performance on short facial hair. Price sensitivity is high, so budget is a primary driver, but he still wants something that won\u2019t die within weeks. Target budget is $40 with a hard max of $70. Secondary preferences include reliable battery life, decent guards, and smooth trimming without pain, while premium kits and high-end pricing are not acceptable.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[keeping the cost low while still getting something dependable]].",
+        "My budget is [[about $40, and $70 is the absolute max]].",
+        "I really need [[it to last longer than the cheapest trimmers]].",
+        "Smooth trimming without [[snagging is important]].",
+        "Reliable battery life matters because [[I don\u2019t want constant charging]].",
+        "I want [[guards that don\u2019t feel flimsy]].",
+        "I\u2019m not interested in [[premium kits or fancy extras]]."
+      ]
+    },
+    {
+      "id": "trimmer_039",
+      "gender": "female",
+      "background": "Does careful at-home grooming and prefers tools that are easy to maintain and don\u2019t rust in a humid bathroom.",
+      "ground_truth_need": "She wants a high-quality hair clipper or beard trimmer for occasional personal use that won\u2019t rust, break, or become unusable due to lost fragile attachments. Durability and corrosion resistance are top priorities, followed by a sensible set of attachments that are sturdy and replaceable. Budget target is $90 with a hard maximum of $120, and she will only go higher if it truly lasts. Secondary preferences include easy cleaning and a storage solution that keeps parts together, while cheap, rust-prone materials are a dealbreaker.",
+      "context_trail": [
+        "I\u2019m looking for clippers or a beard trimmer.",
+        "My top priority is [[durability that won\u2019t rust or fall apart over time]].",
+        "I need [[attachments that are sturdy and not easy to lose]].",
+        "Replaceable parts are important because [[I want it to last]].",
+        "My budget is [[around $90, with $120 as the max]].",
+        "Easy cleaning matters since [[it\u2019ll live in a humid bathroom]].",
+        "Some kind of storage is helpful so [[everything stays together]].",
+        "I want to avoid [[cheap materials that corrode quickly]]."
+      ]
+    },
+    {
+      "id": "trimmer_040",
+      "gender": "male",
+      "background": "Grooms facial hair weekly and values a tool that feels professional without being overly complicated.",
+      "ground_truth_need": "He needs a beard trimmer that feels like a step up from basic consumer models, offering strong performance and reliability without requiring a barber\u2019s toolkit. Overall performance and longevity are the top priorities, followed by stable guard systems and consistent motor power. Budget target is $100 with a hard cap of $160. Secondary preferences include comfortable handling, straightforward maintenance, and minimal but useful accessories, while overly complex kits and tools that require frequent oiling to avoid snagging are disliked.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[professional-feeling performance that lasts]].",
+        "I need [[a consistent motor that doesn\u2019t fade mid-trim]].",
+        "Guard stability is [[a dealbreaker for me]].",
+        "My budget is [[around $100, with $160 as the max]].",
+        "Comfortable handling matters because [[I use it weekly]].",
+        "I prefer [[straightforward maintenance without constant fuss]].",
+        "I don\u2019t want [[an overly complex kit with tons of extras]]."
+      ]
+    },
+    {
+      "id": "trimmer_041",
+      "gender": "male",
+      "background": "Keeps a short beard and moustache and trims before work several times a week.",
+      "ground_truth_need": "He wants a reliable electric beard trimmer that performs consistently on short facial hair without snagging. His top priority is smooth cutting, since past trimmers became painful as blades dulled. He targets a budget of $70 with a hard maximum of $110, willing to pay more only if comfort is clearly better. Secondary preferences include decent battery life, simple length adjustment, and easy cleaning. He dislikes overly aggressive blades, flimsy guards, and trimmers that feel underpowered after a few months.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[smooth cutting that doesn\u2019t snag or hurt]].",
+        "I need [[reliable performance over time, not just when it\u2019s new]].",
+        "Simple, stable [[length adjustment is important]].",
+        "My budget is [[around $70, with $110 as the hard max]].",
+        "Decent battery life matters because [[I trim often]].",
+        "Easy cleaning is a plus so [[maintenance stays quick]].",
+        "I want to avoid [[aggressive blades that irritate skin]]."
+      ]
+    },
+    {
+      "id": "trimmer_042",
+      "gender": "female",
+      "background": "Maintains hedges around her home twice a year and prefers dependable corded tools.",
+      "ground_truth_need": "She needs a corded hedge trimmer that will reliably handle seasonal hedge work without overheating or failing. Durability is the most important factor, as her previous trimmer stopped working unexpectedly. She prefers corded electric for consistent power and minimal maintenance. Budget target is $140 with a hard cap of $200. Secondary preferences include manageable weight, good blade sharpness, and a comfortable grip, while noisy motors and excessive vibration are strong dislikes.",
+      "context_trail": [
+        "I\u2019m looking for a hedge trimmer.",
+        "My top priority is [[long-term reliability without sudden failures]].",
+        "I prefer [[corded electric power for steady cutting]].",
+        "It should handle [[moderately thick hedge branches]].",
+        "My budget is [[around $140, with $200 as the max]].",
+        "Reasonable weight matters so [[my arms don\u2019t tire quickly]].",
+        "Low vibration would help for [[more comfortable use]].",
+        "I want to avoid [[overly loud or rattly motors]]."
+      ]
+    },
+    {
+      "id": "trimmer_043",
+      "gender": "male",
+      "background": "Frequently travels for work and grooms beard and hair on the road.",
+      "ground_truth_need": "He wants a portable, cordless beard and hair trimmer that survives frequent packing and unpacking. Attachment durability is the top priority because plastic combs have snapped in his luggage before. Budget target is $75 with a hard max of $120. Secondary preferences include compact size, decent battery life, and universal charging. He dislikes large corded models, brittle accessories, and tools that require proprietary chargers.",
+      "context_trail": [
+        "I\u2019m looking for a portable trimmer.",
+        "My main priority is [[attachments that won\u2019t break during travel]].",
+        "I need [[a compact size that fits easily in luggage]].",
+        "Cordless use is important so [[I\u2019m not hunting for outlets]].",
+        "My budget is [[around $75, with $120 as the max]].",
+        "Decent battery life matters for [[multi-day trips]].",
+        "Universal charging would help because [[I carry fewer cables]].",
+        "I want to avoid [[bulky corded designs]]."
+      ]
+    },
+    {
+      "id": "trimmer_044",
+      "gender": "male",
+      "background": "Keeps a full beard and trims bulk rather than shaving close.",
+      "ground_truth_need": "He needs a beard trimmer or clipper that can remove bulk from a longer beard without cutting too close. Guard length range and power are top priorities, ensuring it doesn\u2019t bog down in thick hair. Budget target is $100 with a hard cap of $160. Secondary preferences include durable guards, strong motor performance, and comfortable handling. He dislikes tiny detail trimmers and tools that only work well for stubble.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[removing bulk from a longer beard]].",
+        "I need [[guards long enough to avoid cutting too short]].",
+        "Strong motor power matters so [[it doesn\u2019t bog down]].",
+        "My budget is [[around $100, with $160 as the max]].",
+        "Durable guards are important for [[thick hair use]].",
+        "Comfortable handling helps because [[trims take time]].",
+        "I want to avoid [[tiny detail trimmers meant only for stubble]]."
+      ]
+    },
+    {
+      "id": "trimmer_045",
+      "gender": "male",
+      "background": "Keeps beard at stubble length and wants very fine length control.",
+      "ground_truth_need": "He wants a stubble trimmer with very short, precise length increments so he can maintain a consistent look. Precision at sub-millimeter adjustments is the top priority. Budget target is $85 with a hard max of $140. Secondary preferences include smooth trimming, stable adjustment mechanisms, and low irritation. He dislikes trimmers that jump between lengths or feel imprecise.",
+      "context_trail": [
+        "I\u2019m looking for a stubble trimmer.",
+        "My main priority is [[very fine length control for short stubble]].",
+        "I need [[adjustments that don\u2019t jump between settings]].",
+        "Smooth trimming matters because [[I use it frequently]].",
+        "My budget is [[around $85, with $140 as the max]].",
+        "Low irritation is important for [[neck and jawline areas]].",
+        "Stable adjustment mechanisms help with [[consistent results]].",
+        "I want to avoid [[imprecise or loose dials]]."
+      ]
+    },
+    {
+      "id": "trimmer_046",
+      "gender": "female",
+      "background": "Maintains trees annually and prefers tools that feel safe and predictable.",
+      "ground_truth_need": "She needs a powered pole trimmer for pruning tree branches once or twice a year, prioritizing safety and ease of control. Predictable cutting and manageable weight are top priorities. Budget target is $180 with a hard max of $260. Secondary preferences include good reach, balanced design, and low vibration, while heavy or unwieldy tools are unacceptable.",
+      "context_trail": [
+        "I\u2019m looking for a pole trimmer.",
+        "My main priority is [[safe, predictable control while cutting overhead]].",
+        "Manageable weight matters so [[it\u2019s not exhausting to use]].",
+        "I need [[enough reach for annual tree pruning]].",
+        "My budget is [[around $180, with $260 as the max]].",
+        "Good balance helps with [[steady handling]].",
+        "Low vibration is important for [[comfort and control]].",
+        "I want to avoid [[heavy, unwieldy designs]]."
+      ]
+    },
+    {
+      "id": "trimmer_047",
+      "gender": "male",
+      "background": "Keeps beard short and also uses the same tool for trimming head hair.",
+      "ground_truth_need": "He wants a versatile trimmer that can handle both beard trimming and very short head hair without pulling. Power and blade quality are top priorities, followed by guard stability. Budget target is $110 with a hard cap of $170. Secondary preferences include easy blade maintenance and good grip, while underpowered motors and flimsy guards are dealbreakers.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "My main priority is [[strong cutting power without pulling hair]].",
+        "I need [[it to work for both beard and head trimming]].",
+        "Guard stability is important so [[length stays consistent]].",
+        "My budget is [[around $110, with $170 as the max]].",
+        "Easy blade maintenance helps because [[I use it often]].",
+        "Good grip matters for [[controlling angles]].",
+        "I want to avoid [[underpowered motors]]."
+      ]
+    },
+    {
+      "id": "trimmer_048",
+      "gender": "male",
+      "background": "Prefers simple grooming routines and replaces tools only when they completely fail.",
+      "ground_truth_need": "He wants a basic, no-nonsense beard trimmer that lasts for years without complicated features. Longevity and simplicity are top priorities. Budget target is $60 with a hard max of $100. Secondary preferences include straightforward cleaning, decent battery life, and solid construction. He dislikes feature-heavy kits and fragile plastic parts.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My top priority is [[long-term reliability without extra complexity]].",
+        "I prefer [[a simple, no-frills design]].",
+        "Solid construction matters so [[it doesn\u2019t feel disposable]].",
+        "My budget is [[around $60, with $100 as the max]].",
+        "Easy cleaning is helpful because [[I keep maintenance minimal]].",
+        "Decent battery life is enough since [[I trim infrequently]].",
+        "I want to avoid [[feature-heavy kits]]."
+      ]
+    },
+    {
+      "id": "trimmer_049",
+      "gender": "male",
+      "background": "Maintains beard and nose hair and prefers one compact grooming solution.",
+      "ground_truth_need": "He wants a trimmer that can handle beard trimming and nose hair without needing separate devices. Versatility is the top priority, but only if attachments are reliable. Budget target is $80 with a hard max of $130. Secondary preferences include easy attachment changes, compact storage, and gentle trimming, while weak motors and fragile add-ons are dealbreakers.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "My main priority is [[handling beard and nose hair in one device]].",
+        "I need [[attachments that actually work reliably]].",
+        "Easy attachment changes help because [[I switch often]].",
+        "My budget is [[around $80, with $130 as the max]].",
+        "Gentle trimming matters for [[sensitive areas]].",
+        "Compact storage is nice so [[it doesn\u2019t clutter my space]].",
+        "I want to avoid [[weak motors with gimmicky add-ons]]."
+      ]
+    },
+    {
+      "id": "trimmer_050",
+      "gender": "female",
+      "background": "Shops carefully and prefers tools that feel premium and well-engineered.",
+      "ground_truth_need": "She wants a beard trimmer as a gift that feels substantial and high quality, signaling durability and value. Build quality is the top priority, followed by ease of use for the recipient. Budget target is $110 with a hard max of $160. Secondary preferences include brand reputation and simple maintenance, while flimsy designs and confusing controls are disliked.",
+      "context_trail": [
+        "I\u2019m looking to buy a beard trimmer.",
+        "My main priority is [[a solid, premium-feeling build]].",
+        "I want [[something that will last for years]].",
+        "Ease of use matters since [[it\u2019s a gift]].",
+        "My budget is [[around $110, with $160 as the max]].",
+        "Brand reputation helps me feel [[confident in the purchase]].",
+        "Simple maintenance is a plus so [[it stays usable]].",
+        "I want to avoid [[flimsy or confusing designs]]."
+      ]
+    },
+    {
+      "id": "trimmer_051",
+      "gender": "male",
+      "background": "Maintains facial hair daily and values comfort over speed.",
+      "ground_truth_need": "He needs a beard trimmer that prioritizes comfort for daily use, minimizing irritation and heat buildup. Comfort is the top priority, even if trimming takes longer. Budget target is $90 with a hard max of $140. Secondary preferences include smooth blades, low vibration, and reliable power, while aggressive cutting and noisy motors are dealbreakers.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[maximum comfort for daily trimming]].",
+        "Smooth blades matter more than [[fast cutting speed]].",
+        "Low vibration is important because [[I trim every day]].",
+        "My budget is [[around $90, with $140 as the max]].",
+        "Reliable power helps keep [[the experience consistent]].",
+        "Quiet operation is a bonus for [[early mornings]].",
+        "I want to avoid [[aggressive or harsh cutting]]."
+      ]
+    },
+    {
+      "id": "trimmer_052",
+      "gender": "male",
+      "background": "Keeps a trimmed beard and occasionally travels internationally.",
+      "ground_truth_need": "He wants a trimmer that works reliably across different voltages or can be easily charged worldwide. Power compatibility is the top priority. Budget target is $100 with a hard max of $160. Secondary preferences include durable construction, cordless operation, and decent trimming performance, while devices that require fragile adapters are unacceptable.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "My main priority is [[reliable use across different countries]].",
+        "I need [[charging or power that works internationally]].",
+        "Durable construction matters because [[I travel often]].",
+        "My budget is [[around $100, with $160 as the max]].",
+        "Cordless use is preferred so [[it\u2019s easier on the road]].",
+        "Consistent trimming performance is important for [[regular grooming]].",
+        "I want to avoid [[fragile power adapters]]."
+      ]
+    },
+    {
+      "id": "trimmer_053",
+      "gender": "male",
+      "background": "Keeps beard neat and prefers tools with minimal upkeep.",
+      "ground_truth_need": "He needs a beard trimmer that requires minimal maintenance, especially little or no oiling, while still staying sharp. Low maintenance is the top priority. Budget target is $75 with a hard max of $120. Secondary preferences include consistent trimming, washable components, and decent battery life. He dislikes tools that require frequent oiling or complicated care routines.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[very low maintenance requirements]].",
+        "I prefer [[blades that stay sharp without constant oiling]].",
+        "Washable components help keep [[cleaning simple]].",
+        "My budget is [[around $75, with $120 as the max]].",
+        "Consistent trimming performance matters for [[regular use]].",
+        "Decent battery life is enough since [[I trim weekly]].",
+        "I want to avoid [[complicated care routines]]."
+      ]
+    },
+    {
+      "id": "trimmer_054",
+      "gender": "female",
+      "background": "Maintains garden edges and dislikes frequent line replacement.",
+      "ground_truth_need": "She needs a weed trimmer or trimmer head that minimizes constant line replacement, as this has been her biggest frustration. Line durability is the top priority, followed by reliable cutting for light edging work. Budget target is $90 with a hard max of $150. Secondary preferences include easy installation and compatibility with common trimmers, while fragile lines and heads that wear quickly are unacceptable.",
+      "context_trail": [
+        "I\u2019m looking for a weed trimmer solution.",
+        "My main priority is [[reducing how often the line needs replacing]].",
+        "It should still [[cut cleanly around edges]].",
+        "Easy installation matters so [[setup isn\u2019t a hassle]].",
+        "My budget is [[around $90, with $150 as the max]].",
+        "Compatibility with common trimmers helps because [[I don\u2019t want to swap tools]].",
+        "Durability matters more than [[being lightweight]].",
+        "I want to avoid [[lines or heads that wear out fast]]."
+      ]
+    },
+    {
+      "id": "trimmer_055",
+      "gender": "male",
+      "background": "Keeps beard trimmed short and dislikes messy cleanup after grooming.",
+      "ground_truth_need": "He wants a beard trimmer that minimizes mess, ideally with built-in hair capture or at least controlled cutting. Cleanliness is the top priority, followed by reliable trimming at short lengths. Budget target is $85 with a hard max of $130. Secondary preferences include easy emptying and washable parts, while designs that scatter hair everywhere are dealbreakers.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[keeping hair from making a mess]].",
+        "I still need [[clean trimming at short lengths]].",
+        "Easy emptying is important so [[cleanup is fast]].",
+        "My budget is [[around $85, with $130 as the max]].",
+        "Washable parts help because [[I rinse things often]].",
+        "Reliable performance matters for [[regular grooming]].",
+        "I want to avoid [[designs that scatter hair everywhere]]."
+      ]
+    },
+    {
+      "id": "trimmer_056",
+      "gender": "male",
+      "background": "Has owned several cheap trimmers and wants a noticeable upgrade.",
+      "ground_truth_need": "He wants a beard trimmer that clearly outperforms budget models in durability and performance. Overall upgrade in quality is the top priority. Budget target is $100 with a hard max of $160. Secondary preferences include strong motor performance, sturdy guards, and comfortable handling, while trimmers that feel only marginally better than cheap ones are unacceptable.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[a noticeable upgrade from cheap models]].",
+        "Strong motor performance matters so [[it feels powerful]].",
+        "Sturdy guards are important for [[consistent results]].",
+        "My budget is [[around $100, with $160 as the max]].",
+        "Comfortable handling helps because [[I use it regularly]].",
+        "Long-term durability matters more than [[extra features]].",
+        "I want to avoid [[tools that feel barely better than budget ones]]."
+      ]
+    },
+    {
+      "id": "trimmer_057",
+      "gender": "female",
+      "background": "Does occasional personal grooming and prefers compact, easy-to-store tools.",
+      "ground_truth_need": "She needs a compact trimmer that is easy to store and use occasionally without fuss. Small size and simplicity are top priorities. Budget target is $50 with a hard max of $90. Secondary preferences include reliable performance when needed, easy cleaning, and decent battery life, while bulky designs and complex controls are disliked.",
+      "context_trail": [
+        "I\u2019m looking for a small trimmer.",
+        "My main priority is [[compact size that\u2019s easy to store]].",
+        "Simple controls matter because [[I use it infrequently]].",
+        "Reliable performance is important so [[it works when I need it]].",
+        "My budget is [[around $50, with $90 as the max]].",
+        "Easy cleaning helps keep [[maintenance simple]].",
+        "Decent battery life is enough for [[occasional use]].",
+        "I want to avoid [[bulky or complicated designs]]."
+      ]
+    },
+    {
+      "id": "trimmer_058",
+      "gender": "male",
+      "background": "Keeps beard neat and trims body hair with the same tool.",
+      "ground_truth_need": "He wants a versatile trimmer that can handle beard trimming and light body grooming safely. Safety on sensitive areas is the top priority, followed by consistent power. Budget target is $95 with a hard max of $150. Secondary preferences include durable guards, easy cleaning, and cordless operation, while overly sharp blades and flimsy attachments are dealbreakers.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "My main priority is [[safe trimming on both beard and body]].",
+        "Consistent power matters so [[it doesn\u2019t stall mid-use]].",
+        "Durable guards are important for [[sensitive areas]].",
+        "My budget is [[around $95, with $150 as the max]].",
+        "Cordless use helps with [[maneuverability]].",
+        "Easy cleaning matters because [[I use it in different areas]].",
+        "I want to avoid [[overly sharp blades]]."
+      ]
+    },
+    {
+      "id": "trimmer_059",
+      "gender": "male",
+      "background": "Prefers professional-grade tools and is willing to pay more for longevity.",
+      "ground_truth_need": "He wants a professional-grade beard trimmer or clipper that is built to last for many years. Longevity and build quality are the top priorities. Budget target is $130 with a hard max of $200. Secondary preferences include strong motor performance, serviceability, and solid materials, while consumer-grade flimsiness and disposable designs are unacceptable.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[professional-grade durability]].",
+        "I want [[something built to last many years]].",
+        "Strong motor performance matters for [[consistent cutting]].",
+        "My budget is [[around $130, with $200 as the max]].",
+        "Serviceability is important because [[I plan to keep it long-term]].",
+        "Solid materials matter more than [[lightweight design]].",
+        "I want to avoid [[consumer-grade flimsiness]]."
+      ]
+    },
+    {
+      "id": "trimmer_060",
+      "gender": "male",
+      "background": "Keeps beard tidy and wants predictable results with minimal adjustment.",
+      "ground_truth_need": "He needs a beard trimmer that delivers predictable, repeatable results without constant tweaking. Consistency is the top priority, followed by reliable guard performance. Budget target is $80 with a hard max of $130. Secondary preferences include comfortable handling, decent battery life, and straightforward cleaning, while finicky adjustment systems and loose guards are dealbreakers.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[predictable, repeatable trimming results]].",
+        "I need [[guards that stay firmly in place]].",
+        "Simple adjustment matters because [[I don\u2019t want to fiddle]].",
+        "My budget is [[around $80, with $130 as the max]].",
+        "Comfortable handling helps with [[control during trims]].",
+        "Decent battery life is enough for [[regular use]].",
+        "I want to avoid [[finicky or loose adjustment systems]]."
+      ]
+    },
+    {
+      "id": "trimmer_061",
+      "gender": "male",
+      "background": "Keeps a beard year-round and trims it weekly, preferring tools that feel sturdy and predictable.",
+      "ground_truth_need": "He wants a dependable beard trimmer that delivers consistent results week after week without sudden drops in power. Reliability is the top priority, driven by frustration with trimmers that weaken over time. He targets a budget of $85 with a hard maximum of $130, willing to pay more only if longevity is clear. Secondary preferences include stable guards, smooth cutting without pulling, and easy cleaning. He dislikes gimmicky features, weak batteries, and flimsy plastic components.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[consistent performance over the long term]].",
+        "I need [[power that doesn\u2019t fade after a few months]].",
+        "Stable guards matter so [[the length stays predictable]].",
+        "My budget is [[around $85, with $130 as the hard max]].",
+        "Smooth cutting is important because [[I trim regularly]].",
+        "Easy cleaning helps keep [[maintenance quick]].",
+        "I want to avoid [[gimmicky or fragile features]]."
+      ]
+    },
+    {
+      "id": "trimmer_062",
+      "gender": "female",
+      "background": "Maintains shrubs and hedges around her property and prefers tools that feel safe and controllable.",
+      "ground_truth_need": "She needs a hedge trimmer that balances cutting power with control, since she is uncomfortable with overly aggressive tools. Safety and controllability are the top priorities, followed by sufficient power for routine hedge maintenance. Budget target is $150 with a hard cap of $220. Secondary preferences include manageable weight, comfortable grip, and moderate noise levels, while heavy, jumpy, or high-vibration trimmers are dealbreakers.",
+      "context_trail": [
+        "I\u2019m looking for a hedge trimmer.",
+        "My main priority is [[feeling in control and safe while trimming]].",
+        "It still needs [[enough power for regular hedge work]].",
+        "Manageable weight matters so [[it\u2019s not tiring to use]].",
+        "My budget is [[around $150, with $220 as the max]].",
+        "A comfortable grip helps with [[steady handling]].",
+        "Lower noise is important because [[I work near neighbors]].",
+        "I want to avoid [[high vibration or jumpy tools]]."
+      ]
+    },
+    {
+      "id": "trimmer_063",
+      "gender": "male",
+      "background": "Keeps beard very short and trims every couple of days due to fast growth.",
+      "ground_truth_need": "He wants a beard trimmer that excels at frequent, very short trims without causing irritation. Comfort during frequent use is the top priority, followed by precise short-length settings. Budget target is $75 with a hard maximum of $120. Secondary preferences include smooth blades, low heat buildup, and consistent motor performance. He dislikes trimmers that feel fine initially but quickly become harsh or irritating.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[comfort for very frequent trimming]].",
+        "I need [[precise settings for very short lengths]].",
+        "Smooth blades matter because [[I trim every couple of days]].",
+        "My budget is [[around $75, with $120 as the max]].",
+        "Low heat buildup is important for [[skin comfort]].",
+        "Consistent power helps keep [[results even]].",
+        "I want to avoid [[harsh or irritating cutting]]."
+      ]
+    },
+    {
+      "id": "trimmer_064",
+      "gender": "male",
+      "background": "Maintains a beard and moustache and dislikes clutter from unused grooming accessories.",
+      "ground_truth_need": "He needs a beard trimmer that does a few core tasks very well without coming with excessive accessories. Simplicity is the top priority, driven by frustration with losing attachments. Budget target is $70 with a hard cap of $110. Secondary preferences include reliable trimming performance, sturdy guards, and compact storage, while large kits with many niche parts are a strong dislike.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[a simple setup without lots of attachments]].",
+        "Reliable trimming performance matters so [[it just works]].",
+        "Sturdy guards are important for [[consistent length]].",
+        "My budget is [[around $70, with $110 as the max]].",
+        "Compact storage helps because [[space is limited]].",
+        "Easy cleaning is a plus for [[low maintenance]].",
+        "I want to avoid [[big kits with unused extras]]."
+      ]
+    },
+    {
+      "id": "trimmer_065",
+      "gender": "female",
+      "background": "Cares for a small yard and prefers electric tools that start easily and run consistently.",
+      "ground_truth_need": "She wants an electric line trimmer for light yard edging that is reliable and easy to start every time. Dependable operation is the top priority, followed by ease of use. Budget target is $120 with a hard maximum of $180. Secondary preferences include lightweight design, simple line feeding, and manageable noise levels. She dislikes trimmers that stall, overheat, or require frequent troubleshooting.",
+      "context_trail": [
+        "I\u2019m looking for a line trimmer.",
+        "My main priority is [[reliable operation every time I use it]].",
+        "Easy startup matters because [[I don\u2019t want hassle]].",
+        "Lightweight design helps with [[easy maneuvering]].",
+        "My budget is [[around $120, with $180 as the max]].",
+        "Simple line feeding is important for [[quick edging]].",
+        "Reasonable noise matters since [[neighbors are close]].",
+        "I want to avoid [[stalling or overheating issues]]."
+      ]
+    },
+    {
+      "id": "trimmer_066",
+      "gender": "male",
+      "background": "Keeps beard and sideburns neatly edged and values clean lines over versatility.",
+      "ground_truth_need": "He wants a precision trimmer focused on edging and detailing, not full beard shaping. Precision is the top priority, especially for sharp lines around the beard and hairline. Budget target is $90 with a hard cap of $130. Secondary preferences include a steady motor, comfortable grip, and easy blade cleaning. He dislikes bulky multi-purpose trimmers and tools with sloppy blade alignment.",
+      "context_trail": [
+        "I\u2019m looking for a precision trimmer.",
+        "My main priority is [[sharp, clean lines for edging]].",
+        "A steady motor matters so [[lines don\u2019t wobble]].",
+        "Comfortable grip helps with [[fine control]].",
+        "My budget is [[around $90, with $130 as the max]].",
+        "Easy blade cleaning helps maintain [[precision over time]].",
+        "Compact size matters more than [[extra features]].",
+        "I want to avoid [[bulky or imprecise tools]]."
+      ]
+    },
+    {
+      "id": "trimmer_067",
+      "gender": "male",
+      "background": "Trims beard and head hair at home to save money on barbers.",
+      "ground_truth_need": "He needs a versatile clipper/trimmer that can handle both beard trimming and basic head haircuts. Versatility is the top priority, followed by enough power to cut thicker hair. Budget target is $100 with a hard max of $160. Secondary preferences include durable guards, decent battery life, and easy cleaning. He dislikes underpowered trimmers and attachments that flex or crack.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "My main priority is [[one tool that works for beard and head hair]].",
+        "I need [[enough power for thicker hair]].",
+        "Durable guards are important so [[they don\u2019t flex]].",
+        "My budget is [[around $100, with $160 as the max]].",
+        "Decent battery life helps with [[longer sessions]].",
+        "Easy cleaning matters for [[regular use]].",
+        "I want to avoid [[weak motors]]."
+      ]
+    },
+    {
+      "id": "trimmer_068",
+      "gender": "female",
+      "background": "Buys grooming tools as gifts and looks for items that signal quality and longevity.",
+      "ground_truth_need": "She wants to buy a beard trimmer as a gift that clearly feels high quality and long-lasting. Perceived build quality is the top priority, followed by ease of use for the recipient. Budget target is $100 with a hard cap of $150. Secondary preferences include reputable brand image and simple maintenance, while cheap-feeling plastics and confusing controls are dealbreakers.",
+      "context_trail": [
+        "I\u2019m looking to buy a beard trimmer.",
+        "My main priority is [[a build that feels solid and premium]].",
+        "Longevity matters because [[it\u2019s meant to last years]].",
+        "Ease of use is important since [[it\u2019s a gift]].",
+        "My budget is [[around $100, with $150 as the max]].",
+        "Brand reputation helps signal [[overall quality]].",
+        "Simple upkeep is a plus so [[it stays usable]].",
+        "I want to avoid [[cheap or flimsy designs]]."
+      ]
+    },
+    {
+      "id": "trimmer_069",
+      "gender": "male",
+      "background": "Keeps beard tidy but trims infrequently, expecting the tool to work after long storage.",
+      "ground_truth_need": "He needs a beard trimmer that performs reliably even if it sits unused for months. Reliability after storage is the top priority. Budget target is $65 with a hard cap of $110. Secondary preferences include good battery health, corrosion resistance, and straightforward operation. He dislikes tools that fail or have dead batteries after periods of inactivity.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[reliable performance after long storage]].",
+        "I need [[battery health that doesn\u2019t degrade quickly]].",
+        "Corrosion resistance matters because [[it sits unused]].",
+        "My budget is [[around $65, with $110 as the max]].",
+        "Simple operation helps when [[I haven\u2019t used it in months]].",
+        "Consistent cutting matters for [[occasional trims]].",
+        "I want to avoid [[dead or failing units after storage]]."
+      ]
+    },
+    {
+      "id": "trimmer_070",
+      "gender": "male",
+      "background": "Keeps beard and moustache neat and prefers tools that require little learning curve.",
+      "ground_truth_need": "He wants a beard trimmer that is intuitive and easy to use, with predictable results right away. Ease of use is the top priority, followed by reliable trimming performance. Budget target is $80 with a hard max of $130. Secondary preferences include stable guards, comfortable handling, and simple cleaning. He dislikes complex controls and finicky adjustment systems.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[simple, intuitive operation]].",
+        "I need [[predictable results without fiddling]].",
+        "Stable guards matter so [[the length is consistent]].",
+        "My budget is [[around $80, with $130 as the max]].",
+        "Comfortable handling helps with [[control]].",
+        "Easy cleaning keeps [[maintenance low]].",
+        "I want to avoid [[complicated controls]]."
+      ]
+    },
+    {
+      "id": "trimmer_071",
+      "gender": "female",
+      "background": "Maintains yard edges and wants a trimmer head that lasts longer than standard line.",
+      "ground_truth_need": "She needs a durable trimmer head or line solution that significantly reduces how often it must be replaced. Line longevity is the top priority, driven by frustration with frequent breakage. Budget target is $70 with a hard cap of $120. Secondary preferences include compatibility with common trimmers, easy installation, and effective cutting. She dislikes fragile line systems and heads that wear out quickly.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer head or line.",
+        "My main priority is [[longer-lasting line that doesn\u2019t snap constantly]].",
+        "Compatibility matters so [[it fits common trimmers]].",
+        "Easy installation helps because [[I don\u2019t want hassle]].",
+        "My budget is [[around $70, with $120 as the max]].",
+        "Effective cutting is important for [[clean edges]].",
+        "Durability matters more than [[being lightweight]].",
+        "I want to avoid [[systems that wear out fast]]."
+      ]
+    },
+    {
+      "id": "trimmer_072",
+      "gender": "male",
+      "background": "Maintains a beard and wants to avoid buying separate tools for grooming.",
+      "ground_truth_need": "He wants a single trimmer that can handle beard trimming, stubble maintenance, and light body grooming. All-in-one capability is the top priority, but only if quality remains high. Budget target is $95 with a hard max of $150. Secondary preferences include safe guards, consistent power, and easy attachment changes. He dislikes weak motors and gimmicky attachments.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "My main priority is [[one tool that covers multiple grooming needs]].",
+        "I need [[attachments that actually work well]].",
+        "Consistent power matters so [[performance doesn\u2019t drop]].",
+        "My budget is [[around $95, with $150 as the max]].",
+        "Safe guards are important for [[sensitive areas]].",
+        "Easy attachment changes help with [[convenience]].",
+        "I want to avoid [[gimmicky or weak add-ons]]."
+      ]
+    },
+    {
+      "id": "trimmer_073",
+      "gender": "male",
+      "background": "Prefers premium grooming tools and is willing to pay for long-term reliability.",
+      "ground_truth_need": "He wants a high-end beard trimmer that clearly outperforms midrange models in durability and feel. Premium build quality is the top priority, followed by strong and consistent motor performance. Budget target is $140 with a hard max of $220. Secondary preferences include serviceability and solid materials, while disposable-feeling designs are unacceptable.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[premium build quality and durability]].",
+        "I want [[motor performance that feels powerful and steady]].",
+        "Longevity matters more than [[extra features]].",
+        "My budget is [[around $140, with $220 as the max]].",
+        "Serviceability is important because [[I want it long-term]].",
+        "Solid materials matter more than [[light weight]].",
+        "I want to avoid [[disposable-feeling designs]]."
+      ]
+    },
+    {
+      "id": "trimmer_074",
+      "gender": "female",
+      "background": "Maintains small trees yearly and prefers manual tools that feel safe overhead.",
+      "ground_truth_need": "She needs a manual pole trimmer that feels sturdy and predictable when cutting overhead. Structural stability is the top priority, followed by effective cutting for branches of varying thickness. Budget target is $85 with a hard max of $150. Secondary preferences include secure telescoping locks, comfortable grip, and manageable weight. She dislikes flexing poles and dull cutting edges.",
+      "context_trail": [
+        "I\u2019m looking for a manual pole trimmer.",
+        "My main priority is [[a sturdy pole that doesn\u2019t flex overhead]].",
+        "Secure telescoping locks matter so [[it stays at length]].",
+        "Effective cutting is important for [[clean branch removal]].",
+        "My budget is [[around $85, with $150 as the max]].",
+        "Comfortable grip helps with [[control]].",
+        "Manageable weight matters because [[I work above shoulder height]].",
+        "I want to avoid [[dull or unstable tools]]."
+      ]
+    },
+    {
+      "id": "trimmer_075",
+      "gender": "male",
+      "background": "Keeps beard tidy and values tools that don\u2019t require frequent replacement.",
+      "ground_truth_need": "He wants a beard trimmer that clearly lasts longer than the cheap models he has replaced every year. Longevity is the top priority, driven by frustration with frequent failures. Budget target is $90 with a hard max of $140. Secondary preferences include consistent power, durable blades, and stable guards. He dislikes short-lived batteries and dull blades.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[something that lasts well beyond a year]].",
+        "I need [[consistent power over time]].",
+        "Durable blades matter so [[they stay sharp]].",
+        "My budget is [[around $90, with $140 as the max]].",
+        "Stable guards help with [[consistent length]].",
+        "Easy maintenance keeps [[ownership simple]].",
+        "I want to avoid [[short-lived batteries]]."
+      ]
+    },
+    {
+      "id": "trimmer_076",
+      "gender": "female",
+      "background": "Uses a trimmer occasionally and prefers tools that are quiet and unobtrusive.",
+      "ground_truth_need": "She wants a beard or personal trimmer that operates quietly and smoothly, minimizing noise and vibration. Low noise is the top priority, followed by gentle cutting performance. Budget target is $65 with a hard max of $110. Secondary preferences include compact size, easy cleaning, and decent battery life. She dislikes loud motors and rattling designs.",
+      "context_trail": [
+        "I\u2019m looking for a small trimmer.",
+        "My main priority is [[quiet operation with low vibration]].",
+        "Gentle cutting matters because [[I have sensitive skin]].",
+        "Compact size helps with [[easy storage]].",
+        "My budget is [[around $65, with $110 as the max]].",
+        "Easy cleaning helps keep [[maintenance simple]].",
+        "Decent battery life is enough for [[occasional use]].",
+        "I want to avoid [[loud or rattly motors]]."
+      ]
+    },
+    {
+      "id": "trimmer_077",
+      "gender": "male",
+      "background": "Maintains beard and neckline carefully and wants crisp results every time.",
+      "ground_truth_need": "He needs a trimmer that excels at clean edging and precise control for beard lines. Precision is the top priority, followed by consistent motor speed. Budget target is $95 with a hard max of $150. Secondary preferences include comfortable handling, easy blade cleaning, and compact form factor. He dislikes tools that wander or snag during edging.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "My main priority is [[precise control for clean beard lines]].",
+        "Consistent motor speed matters so [[lines stay sharp]].",
+        "Comfortable handling helps with [[fine movements]].",
+        "My budget is [[around $95, with $150 as the max]].",
+        "Easy blade cleaning helps maintain [[precision]].",
+        "Compact form factor is useful for [[detail work]].",
+        "I want to avoid [[snagging or wandering cuts]]."
+      ]
+    },
+    {
+      "id": "trimmer_078",
+      "gender": "male",
+      "background": "Keeps beard at medium length and trims occasionally, preferring straightforward tools.",
+      "ground_truth_need": "He wants a beard trimmer that handles medium-length beards reliably without overcomplication. Balanced performance is the top priority, ensuring it neither bogs down nor cuts unevenly. Budget target is $75 with a hard max of $120. Secondary preferences include durable guards, decent battery life, and easy cleaning. He dislikes trimmers optimized only for stubble or very long hair.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[reliable trimming for medium-length beards]].",
+        "I need [[even cutting without bogging down]].",
+        "Durable guards matter for [[consistent results]].",
+        "My budget is [[around $75, with $120 as the max]].",
+        "Decent battery life helps with [[occasional trims]].",
+        "Easy cleaning keeps [[maintenance low]].",
+        "I want to avoid [[tools meant only for stubble]]."
+      ]
+    },
+    {
+      "id": "trimmer_079",
+      "gender": "female",
+      "background": "Manages yard maintenance and prefers tools that require minimal upkeep.",
+      "ground_truth_need": "She wants an electric hedge or line trimmer that requires little ongoing maintenance and works reliably season after season. Low maintenance is the top priority, followed by dependable cutting performance. Budget target is $140 with a hard max of $210. Secondary preferences include easy storage, reasonable noise levels, and manageable weight. She dislikes gas engines and tools that require frequent adjustments.",
+      "context_trail": [
+        "I\u2019m looking for a yard trimmer.",
+        "My main priority is [[minimal maintenance over the years]].",
+        "Reliable cutting matters so [[it works each season]].",
+        "Electric power is preferred because [[gas is a hassle]].",
+        "My budget is [[around $140, with $210 as the max]].",
+        "Easy storage helps when [[space is limited]].",
+        "Manageable weight matters for [[ease of use]].",
+        "I want to avoid [[frequent adjustments or tuning]]."
+      ]
+    },
+    {
+      "id": "trimmer_080",
+      "gender": "male",
+      "background": "Keeps beard neat and values tools that feel dependable and straightforward.",
+      "ground_truth_need": "He needs a beard trimmer that delivers consistent, no-nonsense performance without unnecessary complexity. Dependability is the top priority, followed by predictable length control. Budget target is $80 with a hard max of $130. Secondary preferences include comfortable grip, decent battery life, and easy cleaning. He dislikes over-engineered designs and fragile components.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[dependable, no-nonsense performance]].",
+        "I need [[predictable length control]].",
+        "Comfortable grip matters for [[easy handling]].",
+        "My budget is [[around $80, with $130 as the max]].",
+        "Decent battery life helps with [[regular grooming]].",
+        "Easy cleaning keeps [[maintenance simple]].",
+        "I want to avoid [[over-engineered or fragile designs]]."
+      ]
+    },
+    {
+      "id": "trimmer_081",
+      "gender": "male",
+      "background": "Keeps a neat beard for work and trims every week as part of a consistent routine.",
+      "ground_truth_need": "He wants a beard trimmer that delivers consistent, repeatable results with minimal fuss. Reliability is the top priority because he dislikes tools that work well at first and then degrade. His target budget is $85 with a hard maximum of $130, only justified if durability is clearly better. Secondary preferences include stable guards, smooth cutting without pulling, and easy cleaning. He dislikes trimmers with loose adjustment mechanisms, weak batteries, or flashy but fragile features.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[consistent results every time I trim]].",
+        "I need [[performance that doesn\u2019t degrade over time]].",
+        "Stable guards matter so [[the length stays accurate]].",
+        "My budget is [[around $85, with $130 as the max]].",
+        "Smooth cutting helps because [[I trim weekly]].",
+        "Easy cleaning keeps [[maintenance quick]].",
+        "I want to avoid [[loose or flimsy adjustment parts]]."
+      ]
+    },
+    {
+      "id": "trimmer_082",
+      "gender": "female",
+      "background": "Maintains hedges around her home and prefers tools that feel safe and manageable.",
+      "ground_truth_need": "She needs a hedge trimmer that feels controlled and balanced, prioritizing safety over raw power. Predictable handling is the top priority, followed by enough cutting ability for routine hedge maintenance. Her target budget is $160 with a hard cap of $230. Secondary preferences include manageable weight, low vibration, and a comfortable grip. She dislikes aggressive, jumpy trimmers and anything that feels difficult to control.",
+      "context_trail": [
+        "I\u2019m looking for a hedge trimmer.",
+        "My main priority is [[feeling safe and in control while trimming]].",
+        "It still needs [[enough power for normal hedge work]].",
+        "Manageable weight matters so [[it\u2019s not tiring to use]].",
+        "My budget is [[around $160, with $230 as the max]].",
+        "Low vibration helps with [[steady handling]].",
+        "A comfortable grip matters for [[longer sessions]].",
+        "I want to avoid [[jumpy or overly aggressive tools]]."
+      ]
+    },
+    {
+      "id": "trimmer_083",
+      "gender": "male",
+      "background": "Keeps facial hair short and trims frequently due to fast regrowth.",
+      "ground_truth_need": "He wants a beard trimmer optimized for very frequent use, prioritizing comfort and skin friendliness. Comfort is the top priority, even more than speed or power. His target budget is $75 with a hard max of $120. Secondary preferences include precise short-length settings, smooth blades, and low heat buildup. He dislikes harsh cutters and trimmers that become irritating after repeated use.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[comfort for frequent trimming]].",
+        "I need [[precise control at short lengths]].",
+        "Smooth blades matter because [[I trim every few days]].",
+        "My budget is [[around $75, with $120 as the max]].",
+        "Low heat buildup helps avoid [[skin irritation]].",
+        "Consistent power keeps [[results even]].",
+        "I want to avoid [[harsh or scratchy cutting]]."
+      ]
+    },
+    {
+      "id": "trimmer_084",
+      "gender": "male",
+      "background": "Prefers minimal grooming setups and dislikes managing lots of accessories.",
+      "ground_truth_need": "He needs a beard trimmer that focuses on core performance without excessive attachments. Simplicity is the top priority, driven by frustration with losing or ignoring extra parts. Budget target is $70 with a hard cap of $110. Secondary preferences include reliable trimming performance, sturdy guards, and compact storage. He dislikes oversized kits and complicated adjustment systems.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[a simple design without extra attachments]].",
+        "Reliable trimming matters so [[it just works]].",
+        "Sturdy guards help with [[consistent length]].",
+        "My budget is [[around $70, with $110 as the max]].",
+        "Compact storage is useful because [[space is limited]].",
+        "Easy cleaning helps keep [[maintenance low]].",
+        "I want to avoid [[big kits with unused parts]]."
+      ]
+    },
+    {
+      "id": "trimmer_085",
+      "gender": "female",
+      "background": "Does light yard edging and wants tools that start easily and run reliably.",
+      "ground_truth_need": "She wants an electric line trimmer that works reliably every time without troubleshooting. Dependable startup is the top priority, followed by sufficient cutting power for light edging. Budget target is $120 with a hard max of $180. Secondary preferences include lightweight design, simple line feeding, and manageable noise. She dislikes stalling, overheating, and complex maintenance.",
+      "context_trail": [
+        "I\u2019m looking for a line trimmer.",
+        "My main priority is [[reliable startup every time]].",
+        "It needs [[enough power for basic edging]].",
+        "Lightweight design helps with [[easy handling]].",
+        "My budget is [[around $120, with $180 as the max]].",
+        "Simple line feeding matters for [[quick jobs]].",
+        "Reasonable noise is important because [[neighbors are nearby]].",
+        "I want to avoid [[stalling or overheating issues]]."
+      ]
+    },
+    {
+      "id": "trimmer_086",
+      "gender": "male",
+      "background": "Maintains crisp beard lines and focuses on precision over versatility.",
+      "ground_truth_need": "He wants a precision trimmer dedicated to edging and detailing, prioritizing accuracy above all else. Precision is the top priority, followed by steady motor speed for clean lines. Budget target is $95 with a hard cap of $150. Secondary preferences include comfortable grip, easy blade cleaning, and compact size. He dislikes bulky multi-purpose trimmers and tools that wander while edging.",
+      "context_trail": [
+        "I\u2019m looking for a precision trimmer.",
+        "My main priority is [[sharp, accurate edging]].",
+        "Steady motor speed matters so [[lines stay clean]].",
+        "Comfortable grip helps with [[fine control]].",
+        "My budget is [[around $95, with $150 as the max]].",
+        "Easy blade cleaning helps maintain [[accuracy]].",
+        "Compact size matters for [[detail work]].",
+        "I want to avoid [[bulky or wandering cutters]]."
+      ]
+    },
+    {
+      "id": "trimmer_087",
+      "gender": "male",
+      "background": "Cuts his own hair and beard at home to avoid barber visits.",
+      "ground_truth_need": "He needs a versatile clipper/trimmer that can handle both beard trimming and basic haircuts. Versatility is the top priority, followed by enough power to cut thicker hair. Budget target is $100 with a hard max of $160. Secondary preferences include durable guards, decent battery life, and easy cleaning. He dislikes weak motors and attachments that flex or crack.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "My main priority is [[one tool for beard and haircuts]].",
+        "I need [[enough power for thick hair]].",
+        "Durable guards help with [[consistent results]].",
+        "My budget is [[around $100, with $160 as the max]].",
+        "Decent battery life supports [[longer sessions]].",
+        "Easy cleaning matters for [[regular use]].",
+        "I want to avoid [[underpowered motors]]."
+      ]
+    },
+    {
+      "id": "trimmer_088",
+      "gender": "female",
+      "background": "Buys grooming tools as practical gifts and values perceived quality.",
+      "ground_truth_need": "She wants a beard trimmer as a gift that clearly signals durability and quality when held. Build quality is the top priority, followed by ease of use for the recipient. Budget target is $105 with a hard cap of $160. Secondary preferences include brand reputation and simple upkeep. She dislikes flimsy plastics and confusing controls.",
+      "context_trail": [
+        "I\u2019m looking to buy a beard trimmer.",
+        "My main priority is [[a solid, high-quality feel]].",
+        "Longevity matters because [[it\u2019s meant to last]].",
+        "Ease of use is important since [[it\u2019s a gift]].",
+        "My budget is [[around $105, with $160 as the max]].",
+        "Brand reputation helps indicate [[reliability]].",
+        "Simple maintenance keeps [[ownership easy]].",
+        "I want to avoid [[cheap-feeling designs]]."
+      ]
+    },
+    {
+      "id": "trimmer_089",
+      "gender": "male",
+      "background": "Trims infrequently and expects tools to work after long periods of storage.",
+      "ground_truth_need": "He needs a beard trimmer that works reliably even if it sits unused for months. Reliability after storage is the top priority. Budget target is $65 with a hard cap of $110. Secondary preferences include good battery health, corrosion resistance, and simple controls. He dislikes dead batteries and seized parts after inactivity.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[reliable performance after sitting unused]].",
+        "Battery health matters so [[it still turns on]].",
+        "Corrosion resistance helps because [[it\u2019s stored long-term]].",
+        "My budget is [[around $65, with $110 as the max]].",
+        "Simple controls help when [[I don\u2019t use it often]].",
+        "Consistent cutting matters for [[occasional trims]].",
+        "I want to avoid [[dead units after storage]]."
+      ]
+    },
+    {
+      "id": "trimmer_090",
+      "gender": "male",
+      "background": "Keeps beard tidy and wants tools that are easy to learn and use.",
+      "ground_truth_need": "He wants a beard trimmer that is intuitive and straightforward, producing predictable results without trial and error. Ease of use is the top priority, followed by reliable trimming performance. Budget target is $80 with a hard max of $130. Secondary preferences include stable guards, comfortable grip, and easy cleaning. He dislikes complicated controls and finicky adjustments.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[simple, intuitive operation]].",
+        "I need [[predictable results without fiddling]].",
+        "Stable guards help with [[consistent length]].",
+        "My budget is [[around $80, with $130 as the max]].",
+        "Comfortable grip helps with [[control]].",
+        "Easy cleaning keeps [[maintenance low]].",
+        "I want to avoid [[complicated controls]]."
+      ]
+    },
+    {
+      "id": "trimmer_091",
+      "gender": "female",
+      "background": "Maintains yard edges and is frustrated by frequent trimmer line breakage.",
+      "ground_truth_need": "She wants a durable trimmer head or line system that significantly reduces how often it needs replacing. Line longevity is the top priority. Budget target is $75 with a hard cap of $120. Secondary preferences include compatibility with common trimmers, easy installation, and clean cutting. She dislikes fragile lines and systems that wear out quickly.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer head or line.",
+        "My main priority is [[line that lasts much longer]].",
+        "Compatibility matters so [[it fits standard trimmers]].",
+        "Easy installation helps avoid [[extra hassle]].",
+        "My budget is [[around $75, with $120 as the max]].",
+        "Clean cutting is important for [[neat edges]].",
+        "Durability matters more than [[weight]].",
+        "I want to avoid [[systems that wear out fast]]."
+      ]
+    },
+    {
+      "id": "trimmer_092",
+      "gender": "male",
+      "background": "Prefers owning one grooming tool instead of several specialized devices.",
+      "ground_truth_need": "He wants a single trimmer that can handle beard trimming, stubble, and light body grooming. All-in-one functionality is the top priority, provided quality is not compromised. Budget target is $95 with a hard cap of $150. Secondary preferences include safe guards, consistent power, and easy attachment changes. He dislikes weak motors and gimmicky accessories.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "My main priority is [[one tool that covers multiple grooming tasks]].",
+        "I need [[attachments that actually work well]].",
+        "Consistent power matters so [[performance stays even]].",
+        "My budget is [[around $95, with $150 as the max]].",
+        "Safe guards are important for [[sensitive areas]].",
+        "Easy attachment changes help with [[convenience]].",
+        "I want to avoid [[gimmicky add-ons]]."
+      ]
+    },
+    {
+      "id": "trimmer_093",
+      "gender": "male",
+      "background": "Invests in premium tools and prefers long-term ownership over frequent upgrades.",
+      "ground_truth_need": "He wants a premium beard trimmer that clearly outlasts midrange consumer models. Longevity and build quality are the top priorities. Budget target is $145 with a hard max of $230. Secondary preferences include strong motor performance, serviceability, and solid materials. He dislikes disposable-feeling designs and short product lifespans.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[long-term durability]].",
+        "I want [[build quality that feels premium]].",
+        "Strong motor performance matters for [[consistent cutting]].",
+        "My budget is [[around $145, with $230 as the max]].",
+        "Serviceability matters because [[I plan to keep it]].",
+        "Solid materials are more important than [[lightweight design]].",
+        "I want to avoid [[disposable-feeling tools]]."
+      ]
+    },
+    {
+      "id": "trimmer_094",
+      "gender": "female",
+      "background": "Maintains small trees and prefers manual tools that feel stable overhead.",
+      "ground_truth_need": "She needs a manual pole trimmer that feels rigid and secure when cutting overhead. Structural stability is the top priority. Budget target is $90 with a hard max of $155. Secondary preferences include secure telescoping locks, effective cutting, and comfortable grip. She dislikes flexing poles and dull blades.",
+      "context_trail": [
+        "I\u2019m looking for a manual pole trimmer.",
+        "My main priority is [[a rigid pole that doesn\u2019t flex]].",
+        "Secure locks matter so [[it stays extended]].",
+        "Effective cutting helps with [[clean branch removal]].",
+        "My budget is [[around $90, with $155 as the max]].",
+        "Comfortable grip improves [[control]].",
+        "Manageable weight matters for [[overhead work]].",
+        "I want to avoid [[dull or unstable tools]]."
+      ]
+    },
+    {
+      "id": "trimmer_095",
+      "gender": "male",
+      "background": "Has replaced several cheap trimmers and wants one that lasts noticeably longer.",
+      "ground_truth_need": "He wants a beard trimmer that clearly lasts longer than the budget models he has been replacing every year. Longevity is the top priority. Budget target is $95 with a hard max of $150. Secondary preferences include consistent power, durable blades, and stable guards. He dislikes batteries that die quickly and blades that dull fast.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[something that lasts several years]].",
+        "Consistent power matters so [[performance stays steady]].",
+        "Durable blades help with [[long-term sharpness]].",
+        "My budget is [[around $95, with $150 as the max]].",
+        "Stable guards matter for [[reliable length]].",
+        "Easy maintenance keeps [[ownership simple]].",
+        "I want to avoid [[short-lived batteries]]."
+      ]
+    },
+    {
+      "id": "trimmer_096",
+      "gender": "female",
+      "background": "Uses a trimmer occasionally and prefers quiet, gentle operation.",
+      "ground_truth_need": "She wants a small personal trimmer that runs quietly and smoothly, prioritizing comfort and low noise. Quiet operation is the top priority. Budget target is $65 with a hard max of $115. Secondary preferences include gentle cutting, compact size, and easy cleaning. She dislikes loud motors and rattling parts.",
+      "context_trail": [
+        "I\u2019m looking for a small trimmer.",
+        "My main priority is [[quiet, low-vibration operation]].",
+        "Gentle cutting matters because [[my skin is sensitive]].",
+        "Compact size helps with [[easy storage]].",
+        "My budget is [[around $65, with $115 as the max]].",
+        "Easy cleaning keeps [[maintenance simple]].",
+        "Decent battery life is enough for [[occasional use]].",
+        "I want to avoid [[loud or rattly designs]]."
+      ]
+    },
+    {
+      "id": "trimmer_097",
+      "gender": "male",
+      "background": "Keeps beard lines sharp and values precision tools over multipurpose devices.",
+      "ground_truth_need": "He needs a trimmer that excels at precision edging and detailing, prioritizing accuracy and control. Precision is the top priority, followed by consistent motor speed. Budget target is $100 with a hard max of $155. Secondary preferences include comfortable grip, easy blade maintenance, and compact form factor. He dislikes trimmers that snag or drift during line work.",
+      "context_trail": [
+        "I\u2019m looking for a trimmer.",
+        "My main priority is [[precise edging and detail work]].",
+        "Consistent motor speed matters so [[lines stay crisp]].",
+        "Comfortable grip helps with [[fine movements]].",
+        "My budget is [[around $100, with $155 as the max]].",
+        "Easy blade maintenance helps maintain [[accuracy]].",
+        "Compact size is useful for [[detail areas]].",
+        "I want to avoid [[snagging or drifting cuts]]."
+      ]
+    },
+    {
+      "id": "trimmer_098",
+      "gender": "male",
+      "background": "Keeps beard at medium length and trims only occasionally.",
+      "ground_truth_need": "He wants a beard trimmer that reliably handles medium-length beards without overcomplicating the process. Balanced performance is the top priority. Budget target is $75 with a hard max of $120. Secondary preferences include durable guards, decent battery life, and easy cleaning. He dislikes trimmers designed only for stubble or extremely long hair.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[reliable trimming for medium-length beards]].",
+        "Even cutting matters so [[results look neat]].",
+        "Durable guards help with [[consistent length]].",
+        "My budget is [[around $75, with $120 as the max]].",
+        "Decent battery life is enough for [[occasional trims]].",
+        "Easy cleaning keeps [[maintenance low]].",
+        "I want to avoid [[tools meant only for stubble]]."
+      ]
+    },
+    {
+      "id": "trimmer_099",
+      "gender": "female",
+      "background": "Manages yard maintenance and prefers electric tools with minimal upkeep.",
+      "ground_truth_need": "She wants an electric yard trimmer that requires little maintenance and works reliably each season. Low upkeep is the top priority, followed by dependable cutting performance. Budget target is $145 with a hard max of $220. Secondary preferences include easy storage, manageable weight, and reasonable noise. She dislikes gas engines and tools that need frequent tuning.",
+      "context_trail": [
+        "I\u2019m looking for a yard trimmer.",
+        "My main priority is [[minimal maintenance over time]].",
+        "Reliable cutting matters so [[it works every season]].",
+        "Electric power is preferred because [[gas is inconvenient]].",
+        "My budget is [[around $145, with $220 as the max]].",
+        "Easy storage helps when [[space is limited]].",
+        "Manageable weight matters for [[ease of use]].",
+        "I want to avoid [[frequent adjustments or tuning]]."
+      ]
+    },
+    {
+      "id": "trimmer_100",
+      "gender": "male",
+      "background": "Keeps beard tidy and prefers dependable tools with straightforward design.",
+      "ground_truth_need": "He needs a beard trimmer that delivers dependable, predictable performance without unnecessary complexity. Dependability is the top priority, followed by stable length control. Budget target is $80 with a hard max of $130. Secondary preferences include comfortable grip, decent battery life, and easy cleaning. He dislikes over-engineered designs and fragile components.",
+      "context_trail": [
+        "I\u2019m looking for a beard trimmer.",
+        "My main priority is [[dependable, straightforward performance]].",
+        "I need [[stable length control]].",
+        "Comfortable grip matters for [[easy handling]].",
+        "My budget is [[around $80, with $130 as the max]].",
+        "Decent battery life helps with [[regular grooming]].",
+        "Easy cleaning keeps [[maintenance simple]].",
+        "I want to avoid [[overly complex or fragile designs]]."
+      ]
+    }
+  ]
+}

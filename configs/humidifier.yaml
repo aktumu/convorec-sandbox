@@ -1,0 +1,37 @@
+category: humidifier
+display_name: Humidifier
+
+catalog_path: data/categories/humidifier/products.jsonl
+questions_path: data/categories/humidifier/questions.yaml
+index_dir: data/categories/humidifier/index
+
+# Initial recommendations, also added to every recommendation candidate pool.
+default_slate:
+  - B0C2C9NHZW
+  - B09KT9ZK7Q
+  - B0FZF3R335
+
+scrape:
+  seed_queries:
+    - "humidifier"
+    - "cool mist humidifier"
+    - "humidifier for bedroom"
+    - "evaporative humidifier"
+    - "warm mist humidifier"
+    - "whole house humidifier"
+    - "cordless humidifier"
+    - "small bedroom top fill cool mist humidifier"
+    - "quiet nursery cool mist humidifier with lights off"
+    - "easy clean humidifier with wide tank opening"
+    - "evaporative bedroom humidifier with washable filter"
+    - "large room evaporative console humidifier"
+    - "large capacity cool mist humidifier with humidistat"
+    - "warm and cool mist humidifier"
+    - "portable travel cool mist humidifier"
+    - "rechargeable cordless cool mist humidifier with stable base"
+    - "cool mist humidifier with tip over shutoff and secured tank"
+    - "long runtime top fill humidifier"
+    - "small room basic cool mist humidifier"
+    - "cool mist humidifier with cord routing or cord storage"
+  target_products: 100
+  reviews_per_product: 8

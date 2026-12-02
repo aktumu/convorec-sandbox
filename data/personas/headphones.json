@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "headphones_001",
+      "gender": "male",
+      "background": "Plays PC games most evenings after work and lives in an apartment where late-night noise needs to stay contained.",
+      "ground_truth_need": "He needs over-ear headphones primarily for PC gaming, especially shooters where positional audio matters. Comfort over long sessions is critical, as he often plays for several hours straight, and durability is a dealbreaker after past headsets failed within a year. He prefers wired headphones to avoid latency and battery concerns, and is fine using a separate microphone if it improves sound quality. His target budget is around $120, with a hard maximum of $180 if the build quality is clearly better. Surround sound virtualization is a plus but not mandatory, and he dislikes flashy RGB-heavy designs.",
+      "context_trail": [
+        "I\u2019m looking for a new pair of headphones for gaming.",
+        "My top priority is [[clear positional audio so I can easily hear footsteps and direction in shooters]].",
+        "I also need [[them to stay comfortable during long gaming sessions without causing pressure or heat buildup]].",
+        "I\u2019ve had gear break on me before, so [[durability matters more to me than fancy features]].",
+        "I prefer [[wired headphones to avoid latency and battery issues while gaming]].",
+        "I\u2019m aiming for [[a budget around $120, though I could stretch to $180 for something that lasts]].",
+        "I don\u2019t mind [[using a separate mic instead of an all-in-one gaming headset]].",
+        "I\u2019d rather avoid [[overly flashy or RGB-heavy designs]] if possible."
+      ]
+    },
+    {
+      "id": "headphones_002",
+      "gender": "female",
+      "background": "Commutes daily by train and listens to podcasts and audiobooks during travel and chores.",
+      "ground_truth_need": "She wants a simple, durable pair of headphones mainly for podcasts and spoken content rather than music. Sound quality only needs to be clear for voices, but reliability is crucial since she has experienced frequent cable failures and dead earbuds. Inline controls with a microphone are required for call handling and playback control on her phone. She prefers lightweight on-ear or in-ear designs that are easy to carry. Her target budget is $40, with a hard cap at $60, and she strongly prefers value and longevity over brand prestige or enhanced bass.",
+      "context_trail": [
+        "I need a new pair of headphones.",
+        "The most important thing for me is [[that they don\u2019t break after a few months of normal use]].",
+        "I mainly listen to spoken content, so [[clear voice audio is more important than rich music sound]].",
+        "I need [[inline controls with a mic for calls and playback on my phone]].",
+        "I want [[something lightweight that\u2019s easy to carry during my commute]].",
+        "My budget is [[ideally around $40 and definitely no more than $60]].",
+        "I\u2019m fine with [[either on-ear or in-ear styles as long as they\u2019re comfortable]].",
+        "Brand names don\u2019t matter to me, and [[I don\u2019t care about extra bass or fancy tuning]]."
+      ]
+    },
+    {
+      "id": "headphones_003",
+      "gender": "unspecified",
+      "background": "Exercises several times a week at the gym and outdoors, mostly listening to podcasts while moving.",
+      "ground_truth_need": "They are looking for in-ear wireless headphones suitable for workouts, with a strong emphasis on durability and sweat resistance. Sound quality is secondary, as the primary use is podcasts rather than music. The headphones must stay securely in place during running and strength training, and controls should be simple enough to use while moving. Battery life should comfortably last multiple workouts between charges. Their target budget is about $70, with a hard limit of $100, since they are tired of replacing expensive pairs every few months.",
+      "context_trail": [
+        "I\u2019m looking for headphones for working out.",
+        "My biggest concern is [[that they can handle sweat and frequent exercise without failing]].",
+        "I need [[a secure fit that won\u2019t fall out while running or lifting]].",
+        "Since I mostly listen to podcasts, [[sound quality just needs to be clear, not amazing]].",
+        "I want [[enough battery life to get through several workouts between charges]].",
+        "I\u2019m trying to keep my budget [[around $70, with $100 as a hard maximum]].",
+        "Wireless is important because [[I don\u2019t want cords getting in the way at the gym]].",
+        "Simple controls matter, so [[I can pause or skip without pulling out my phone]]."
+      ]
+    },
+    {
+      "id": "headphones_004",
+      "gender": "male",
+      "background": "Works from home and takes frequent video calls while also listening to music during focused work.",
+      "ground_truth_need": "He needs over-ear Bluetooth headphones suitable for long hours at a desk, prioritizing comfort and microphone quality for calls. Active noise cancellation is useful to block household noise but is less important than all-day wearability. He values a neutral, non-fatiguing sound profile and stable Bluetooth performance with a laptop and phone. Battery life should last a full workday. His target budget is $200, with a hard cap of $300 if the comfort and mic quality are significantly better. He prefers understated designs and replaceable ear pads.",
+      "context_trail": [
+        "I\u2019m looking for over-ear headphones for daily use.",
+        "The most important thing is [[being comfortable enough to wear for hours during work calls]].",
+        "I really need [[a good microphone so I sound clear on video meetings]].",
+        "I\u2019d like [[reliable Bluetooth that works smoothly with both my laptop and phone]].",
+        "Noise cancellation is helpful, but [[it\u2019s a bonus rather than a must-have]].",
+        "I\u2019m aiming for [[around $200, but I could go up to $300 for a clear upgrade]].",
+        "I prefer [[a neutral sound that doesn\u2019t cause listening fatigue]].",
+        "I\u2019d rather have [[a simple, low-key design with replaceable ear pads]]."
+      ]
+    },
+    {
+      "id": "headphones_005",
+      "gender": "female",
+      "background": "Travels frequently by plane and bus and values quiet, uninterrupted listening time.",
+      "ground_truth_need": "She wants portable over-ear headphones primarily for travel, with strong noise isolation or active noise cancellation to reduce engine and crowd noise. Comfort is essential for multi-hour flights, and the headphones should fold or pack easily. Sound quality should be balanced and pleasant, but she is not an audiophile. Wireless use is preferred, though wired backup is a plus. Her target budget is $150, with a strict maximum of $200, and she prioritizes effective noise reduction over premium materials or brand prestige.",
+      "context_trail": [
+        "I\u2019m looking for headphones for traveling.",
+        "The main thing I need is [[strong noise reduction for planes and buses]].",
+        "They also have to be [[comfortable enough to wear for long flights]].",
+        "I\u2019d like [[something that packs down easily in a carry-on]].",
+        "Wireless is preferable, but [[having a wired option would be nice as a backup]].",
+        "My budget is [[around $150, and I can\u2019t go over $200]].",
+        "I\u2019m not chasing audiophile sound, just [[a balanced and pleasant listening experience]].",
+        "I care more about function than looks, so [[brand prestige isn\u2019t important to me]]."
+      ]
+    },
+    {
+      "id": "headphones_006",
+      "gender": "male",
+      "background": "College student who uses headphones daily for studying in cafes and watching videos.",
+      "ground_truth_need": "He needs affordable over-ear headphones that can block out ambient noise in public study spaces. Durability is important because he carries them in a backpack every day. Sound quality should be good enough for videos and casual music listening, but he is not picky. He prefers wired headphones to avoid charging and reduce cost. His target budget is $50, with a hard maximum of $75 if the build quality is noticeably better. He dislikes overly bulky designs and wants something low-profile.",
+      "context_trail": [
+        "I\u2019m looking for some headphones for everyday use.",
+        "My top priority is [[blocking out background noise when I\u2019m studying in cafes]].",
+        "I need [[something durable enough to survive daily backpack use]].",
+        "I\u2019m okay with [[decent, not amazing, sound for videos and music]].",
+        "I prefer [[wired headphones so I don\u2019t have to worry about charging]].",
+        "I\u2019m trying to stay [[around $50, with $75 as my absolute max]].",
+        "I don\u2019t want [[anything too bulky or heavy on my head]].",
+        "A simple look matters, so [[I\u2019d like a low-profile design]]."
+      ]
+    },
+    {
+      "id": "headphones_007",
+      "gender": "non-binary",
+      "background": "Produces music at home and spends time mixing and editing audio on a computer.",
+      "ground_truth_need": "They are looking for wired over-ear studio headphones for mixing and critical listening. Accurate, neutral sound reproduction is the most important factor, with minimal coloration. Comfort is also important for long sessions, but portability is less relevant since they will mostly stay at a desk. Build quality should be solid, with replaceable cables or ear pads preferred. Their target budget is $250, with a hard cap of $350 for a noticeable improvement in sound accuracy. They do not need a microphone or wireless features.",
+      "context_trail": [
+        "I\u2019m looking for a good pair of headphones.",
+        "The most important thing for me is [[accurate, neutral sound for mixing and editing]].",
+        "I\u2019ll be wearing them for hours, so [[long-session comfort really matters]].",
+        "I want [[a solid build with replaceable parts like cables or ear pads]].",
+        "Wireless features aren\u2019t needed, as [[I prefer a wired connection for reliability]].",
+        "My budget target is [[around $250, with $350 as a hard limit]].",
+        "Portability isn\u2019t a concern since [[they\u2019ll mostly stay at my desk]].",
+        "I don\u2019t need extras like mics, so [[simple studio-focused design is ideal]]."
+      ]
+    },
+    {
+      "id": "headphones_008",
+      "gender": "female",
+      "background": "Often falls asleep listening to calming audio and ASMR at night.",
+      "ground_truth_need": "She needs headphones specifically for sleeping, prioritizing comfort when lying on her side. Bulky ear cups or rigid earbuds are unacceptable, as they cause pain after short periods. Sound quality just needs to be clear and soft, not powerful. Wired or wireless are both acceptable, but controls should be minimal to avoid accidental presses. Her target budget is $60, with a hard cap of $90. Durability matters moderately, but comfort and sleep suitability are the true dealbreakers.",
+      "context_trail": [
+        "I\u2019m looking for headphones to use at night.",
+        "The most important thing is [[being comfortable to wear while sleeping on my side]].",
+        "I need [[something that isn\u2019t bulky or painful against my ears]].",
+        "Sound quality just needs to be [[clear and gentle for ASMR and calming audio]].",
+        "I don\u2019t mind wired or wireless, but [[simple controls are better to avoid misclicks]].",
+        "I\u2019m hoping to spend [[around $60, and no more than $90]].",
+        "I\u2019d like [[a lightweight design that doesn\u2019t shift much overnight]].",
+        "Durability matters some, but [[comfort is far more important than longevity]]."
+      ]
+    },
+    {
+      "id": "headphones_009",
+      "gender": "male",
+      "background": "Listens to music and videos casually at home and wants something that lasts longer than cheap pairs.",
+      "ground_truth_need": "He wants a general-purpose pair of headphones that prioritize durability after many low-cost models failed with one side cutting out. Sound quality should be enjoyable but not audiophile-level. He is open to either over-ear headphones or earbuds, as long as they are comfortable. Wired is preferred for simplicity and longevity. His target budget is $50, with a hard maximum of $80 if the build quality is significantly better. He dislikes fragile cables and poor strain relief.",
+      "context_trail": [
+        "I\u2019m looking for some reliable headphones.",
+        "The biggest issue I want to avoid is [[one side dying after a few months]].",
+        "I want [[something built to last, even if it\u2019s not fancy]].",
+        "Sound quality should be [[good enough for music and videos, nothing extreme]].",
+        "I\u2019m open to styles, but [[comfort is important either way]].",
+        "My budget is [[around $50, with $80 as a hard cap]].",
+        "I prefer [[wired headphones for simplicity and reliability]].",
+        "I really want [[strong cables or strain relief to prevent breakage]]."
+      ]
+    },
+    {
+      "id": "headphones_010",
+      "gender": "female",
+      "background": "Uses public transportation daily and wants discreet, practical audio gear while traveling.",
+      "ground_truth_need": "She is looking for compact headphones with inline controls that allow her to pause or change tracks without pulling out her phone. Durability is important, as she travels frequently and wants something that won\u2019t fall apart. Sound quality is secondary to convenience and low-profile appearance. She prefers wired headphones to avoid theft concerns associated with expensive wireless models. Her target budget is $30, with a strict maximum of $50, and she actively avoids flashy or attention-grabbing designs.",
+      "context_trail": [
+        "I want to buy some headphones.",
+        "My main priority is [[inline controls so I can manage audio without pulling out my phone]].",
+        "I need [[something durable enough for daily commuting]].",
+        "I prefer [[a low-key look that doesn\u2019t draw attention]].",
+        "Sound quality isn\u2019t critical, just [[good enough for everyday listening]].",
+        "I\u2019m trying to stay [[around $30, and I won\u2019t go over $50]].",
+        "I\u2019d rather stick with [[wired headphones to keep things simple]].",
+        "I don\u2019t want [[anything flashy or expensive-looking]]."
+      ]
+    },
+    {
+      "id": "headphones_011",
+      "gender": "male",
+      "background": "Watches movies late at night at home and wants immersive sound without disturbing others.",
+      "ground_truth_need": "He wants over-ear headphones for home entertainment, mainly movies and shows, with an immersive soundstage. Comfort is important for long viewing sessions, and wireless connectivity is preferred to move around freely. Battery life should last several evenings between charges. He is not focused on studio accuracy, but wants rich, engaging sound. His target budget is $180, with a hard cap of $250 if the experience feels significantly more cinematic. Noise cancellation is optional.",
+      "context_trail": [
+        "I\u2019m looking for headphones for watching movies.",
+        "The most important thing is [[an immersive sound that makes movies feel engaging]].",
+        "I need [[them to be comfortable for long viewing sessions]].",
+        "Wireless matters because [[I like to move around without a cable]].",
+        "I want [[battery life that lasts several evenings between charges]].",
+        "My budget is [[around $180, with $250 as the maximum]].",
+        "I\u2019m not chasing perfect accuracy, just [[rich and enjoyable sound]].",
+        "Noise cancelling would be nice, but [[it\u2019s not a deciding factor]]."
+      ]
+    },
+    {
+      "id": "headphones_012",
+      "gender": "female",
+      "background": "Works in a noisy office and needs help focusing during the day.",
+      "ground_truth_need": "She needs headphones that significantly reduce surrounding noise so she can concentrate at work. Comfort is important since she wears them for several hours at a time. Sound quality is secondary to noise reduction, as she often listens to low-volume background audio or nothing at all. She prefers over-ear designs for isolation. Her target budget is $120, with a hard maximum of $180, and she values effectiveness over brand or style.",
+      "context_trail": [
+        "I\u2019m looking for headphones for work.",
+        "My top priority is [[reducing surrounding noise so I can focus]].",
+        "I need [[something comfortable enough to wear for hours]].",
+        "Sound quality isn\u2019t critical, as [[I mostly need quiet rather than music]].",
+        "I prefer [[over-ear designs for better isolation]].",
+        "My budget is [[around $120, with $180 as a hard limit]].",
+        "I care more about performance than looks, so [[style isn\u2019t important]].",
+        "Brand doesn\u2019t matter as long as [[the noise reduction actually works]]."
+      ]
+    },
+    {
+      "id": "headphones_013",
+      "gender": "male",
+      "background": "Has a large head and spends much of the day on calls between phone and laptop.",
+      "ground_truth_need": "He is searching for Bluetooth headphones that are genuinely comfortable for a larger head size, as many models feel too tight after an hour. Call quality is very important, with a clear and reliable microphone. Multi-device connectivity is highly desirable for switching between phone and laptop. Sound quality for music is less critical. His target budget is $300, with a hard cap of $600 if comfort and call performance are excellent. He dislikes compact designs that clamp tightly.",
+      "context_trail": [
+        "I\u2019m looking for wireless headphones.",
+        "The most important thing is [[a comfortable fit that doesn\u2019t feel tight on a larger head]].",
+        "I really need [[a clear, reliable microphone for frequent calls]].",
+        "Bluetooth is required, especially [[easy switching between phone and laptop]].",
+        "Music sound quality is secondary, as [[calls are my main use]].",
+        "My budget is [[around $300, but I could go up to $600 for the right fit]].",
+        "I want [[ear cups that don\u2019t clamp or create pressure points]].",
+        "I tend to avoid [[small or compact designs]] because they\u2019re uncomfortable."
+      ]
+    },
+    {
+      "id": "headphones_014",
+      "gender": "female",
+      "background": "Buys tech gifts for family members and wants something sturdy for a child.",
+      "ground_truth_need": "She is looking for headphones that can withstand rough handling by a child, including drops and bending. Sound quality just needs to be acceptable for videos and casual listening. Comfort and size should suit a younger user, without excessive clamping force. Wired headphones are preferred to avoid charging issues. Her target budget is $40, with a hard maximum of $70, and durability is far more important than sound or advanced features.",
+      "context_trail": [
+        "I\u2019m looking for headphones for a kid.",
+        "The most important thing is [[that they can survive being dropped or handled roughly]].",
+        "Sound quality only needs to be [[good enough for videos and casual use]].",
+        "I\u2019d like [[a comfortable fit that isn\u2019t too tight]].",
+        "I prefer [[wired headphones so there\u2019s no charging to worry about]].",
+        "I\u2019m aiming for [[around $40, with $70 as the max]].",
+        "Fancy features aren\u2019t needed, just [[something simple and tough]].",
+        "I don\u2019t care about brand, as long as [[they last longer than cheap kids\u2019 headphones]]."
+      ]
+    },
+    {
+      "id": "headphones_015",
+      "gender": "male",
+      "background": "Enjoys bass-heavy music at home and wants a long-lasting, premium-feeling setup.",
+      "ground_truth_need": "He wants over-ear headphones that deliver strong, satisfying bass while still sounding clear. Durability is very important, as he is tired of replacing broken headphones. Comfort matters for extended listening sessions, mostly at home. Wireless is optional, but he is open to either wired or wireless if sound quality is not compromised. His target budget is $300, with a hard cap of $500, and he prioritizes build quality and bass performance over portability.",
+      "context_trail": [
+        "I\u2019m looking for high-quality headphones.",
+        "My top priority is [[deep, powerful bass that still sounds clean]].",
+        "I really care about [[durability so they last for years]].",
+        "Comfort matters because [[I listen for long sessions at home]].",
+        "I\u2019m open to wired or wireless, as long as [[sound quality isn\u2019t sacrificed]].",
+        "My budget is [[around $300, with $500 as the absolute max]].",
+        "Portability isn\u2019t important since [[they\u2019ll mostly stay at home]].",
+        "I care more about performance than looks, so [[design is secondary]]."
+      ]
+    },
+    {
+      "id": "headphones_016",
+      "gender": "female",
+      "background": "Uses headphones mainly at the gym and during outdoor runs in varied weather.",
+      "ground_truth_need": "She needs wireless sport headphones that are resistant to sweat and light rain. A secure fit is essential to prevent them from falling out during movement. Sound quality should be energetic but does not need to be studio-level. Battery life should comfortably last several workouts. Her target budget is $100, with a hard cap of $150 if durability and fit are clearly superior. She dislikes headphones that feel loose or fragile.",
+      "context_trail": [
+        "I\u2019m looking for headphones for workouts.",
+        "The most important thing is [[sweat and water resistance for outdoor exercise]].",
+        "I need [[a secure fit that won\u2019t loosen while running]].",
+        "Sound quality should be [[fun and motivating, not perfectly accurate]].",
+        "Battery life matters because [[I don\u2019t want to charge after every workout]].",
+        "My budget is [[around $100, with $150 as the maximum]].",
+        "Wireless is essential so [[cords don\u2019t get in the way]].",
+        "I want [[something that feels sturdy, not flimsy]]."
+      ]
+    },
+    {
+      "id": "headphones_017",
+      "gender": "male",
+      "background": "Uses headphones casually for YouTube, gaming, and general computer use.",
+      "ground_truth_need": "He wants affordable over-ear headphones that can handle everyday use without breaking. Sound quality should be decent for videos and games, but he is not picky. Comfort is important for multi-hour sessions, though extreme plushness is not required. He prefers wired headphones to keep costs down. His target budget is $60, with a hard maximum of $100 if the headphones are clearly more durable and comfortable than cheaper options.",
+      "context_trail": [
+        "I\u2019m looking for over-ear headphones.",
+        "My main concern is [[getting something that doesn\u2019t break after a year]].",
+        "Sound quality should be [[good enough for games and videos]].",
+        "I need [[reasonable comfort for a few hours at a time]].",
+        "I prefer [[wired headphones to keep things simple and cheap]].",
+        "My budget is [[around $60, with $100 as a hard limit]].",
+        "I don\u2019t need premium features, just [[solid everyday performance]].",
+        "I\u2019d like [[a straightforward design without gimmicks]]."
+      ]
+    },
+    {
+      "id": "headphones_018",
+      "gender": "female",
+      "background": "Frequently flies for work and wants reliable audio gear for travel days.",
+      "ground_truth_need": "She is searching for wireless noise-cancelling headphones that are comfortable and easy to use while traveling. Noise cancellation effectiveness is important to reduce plane noise, but comfort during long flights is equally critical. Battery life should last a full travel day. Sound quality should be balanced and non-fatiguing. Her target budget is $200, with a hard cap of $300 if the comfort and noise cancelling are significantly better. She prefers well-known, reliable designs.",
+      "context_trail": [
+        "I\u2019m looking for wireless headphones for travel.",
+        "The most important thing is [[effective noise cancelling on flights]].",
+        "They also need to be [[comfortable enough for long travel days]].",
+        "Battery life matters so [[they last an entire day of travel]].",
+        "Sound should be [[balanced and easy to listen to for hours]].",
+        "My budget is [[around $200, with $300 as the max]].",
+        "I want [[something reliable that won\u2019t glitch while traveling]].",
+        "I prefer [[established designs over experimental features]]."
+      ]
+    },
+    {
+      "id": "headphones_019",
+      "gender": "male",
+      "background": "Takes online classes and attends virtual meetings from a shared living space.",
+      "ground_truth_need": "He needs a headset or headphones with a microphone for PC use, prioritizing comfort and durability. Clear voice pickup is important for classes and meetings, while sound quality for music is secondary. He often wears them for several hours at a time. Wired connectivity is preferred for stability. His target budget is $100, with a hard maximum of $150 if the headset is significantly more comfortable and durable than cheaper options.",
+      "context_trail": [
+        "I\u2019m looking for headphones or a headset for my PC.",
+        "The most important thing is [[comfort during long online classes]].",
+        "I need [[a clear microphone for calls and meetings]].",
+        "Durability matters because [[I use them almost every day]].",
+        "Sound quality for music is secondary, just [[clear audio for voices]].",
+        "My budget is [[around $100, with $150 as the max]].",
+        "I prefer [[wired connections for reliability]].",
+        "I want [[something that won\u2019t feel cheap or flimsy]]."
+      ]
+    },
+    {
+      "id": "headphones_020",
+      "gender": "female",
+      "background": "Listens to music casually and wants a good value wireless option without overspending.",
+      "ground_truth_need": "She is looking for wireless headphones or earbuds that offer good value for money, balancing sound quality, durability, and price. She does not expect them to last forever, but wants to avoid models that feel disposable. Comfort for everyday listening is important, but she does not need advanced features. Her target budget is $50, with a hard cap of $100 if the quality jump is noticeable. She prefers simple, reliable designs over feature-heavy ones.",
+      "context_trail": [
+        "I\u2019m looking for wireless headphones.",
+        "My main goal is [[getting the best value for the money]].",
+        "I want [[something that feels durable, not disposable]].",
+        "Sound quality should be [[good enough for casual music listening]].",
+        "Comfort matters for everyday use, but [[I don\u2019t need luxury padding]].",
+        "My budget is [[around $50, with $100 as the absolute max]].",
+        "I prefer [[simple, reliable designs over lots of extra features]].",
+        "I\u2019m fine with earbuds or headphones, as long as [[they\u2019re easy to use]]."
+      ]
+    },
+    {
+      "id": "headphones_021",
+      "gender": "unspecified",
+      "background": "Rides the subway daily and wants a dependable way to listen privately without annoying nearby passengers.",
+      "ground_truth_need": "They need portable noise-cancelling over-ear headphones for commuting and occasional flights. The top priority is strong noise reduction, followed closely by minimal sound leakage so people nearby aren\u2019t disturbed. Comfort matters because they wear headphones for 2\u20133 hours at a time, and they dislike in-ear monitors due to ear soreness. Wireless is preferred for convenience, but a wired option is helpful if the battery dies. Target budget is $120 with a hard maximum of $160; they\u2019ll pay up to the cap only if noise cancelling and leakage control are clearly better. They prefer a simple look and a case for travel.",
+      "context_trail": [
+        "I\u2019m looking for noise-cancelling headphones.",
+        "My biggest priority is [[strong noise cancelling for commuting and flights]].",
+        "I also really need [[very low sound leakage so I don\u2019t bother people nearby]].",
+        "Comfort matters because [[I\u2019ll wear them for a few hours at a time]].",
+        "I can\u2019t do earbuds, so [[please keep it over-ear rather than in-ear]].",
+        "My budget is [[about $120, with $160 as my hard maximum]].",
+        "Wireless would be ideal, but [[a wired backup option would be helpful]].",
+        "I\u2019d prefer [[a travel-friendly design with a case]] if possible."
+      ]
+    },
+    {
+      "id": "headphones_022",
+      "gender": "male",
+      "background": "Spends evenings gaming with friends and wants reliable chat audio without replacing headsets every year.",
+      "ground_truth_need": "He wants a wired PC gaming headset or headphones-plus-mic setup with strong durability as the top driver, since past headsets cracked at the yokes or developed channel dropouts. Comfort is next because he plays in long sessions, and he needs a clear microphone for voice chat. He values accurate imaging for competitive games but does not need virtual surround gimmicks. Target budget is $90 with a hard cap of $140 if the construction and comfort are notably better. He prefers replaceable ear pads and a non-flashy design.",
+      "context_trail": [
+        "I need headphones for gaming.",
+        "The main thing I care about is [[durability so they don\u2019t fall apart within a year]].",
+        "I also need [[comfort for long sessions without a painful clamp]].",
+        "A must for me is [[a clear mic for voice chat with friends]].",
+        "For competitive play, I want [[good imaging to pinpoint footsteps]].",
+        "My budget is [[around $90, and I can stretch to $140 if it\u2019s truly sturdier]].",
+        "I\u2019d like [[replaceable ear pads]] to extend lifespan.",
+        "I prefer [[a simple look without flashy gamer styling]]."
+      ]
+    },
+    {
+      "id": "headphones_023",
+      "gender": "female",
+      "background": "Does daily strength training and wants wireless audio that won\u2019t fail from sweat and repeated use.",
+      "ground_truth_need": "She needs workout-oriented wireless earbuds that emphasize sweat resistance and durability, as she has had multiple pairs lose volume or cut out after months. Fit security is critical for lifts and treadmill sessions, and she prefers ear hooks or stabilizers. She listens mostly to podcasts and pop playlists, so sound quality should be solid but not audiophile-focused. Battery life should last at least a week of workouts between charges. Target budget is $80 with a hard cap of $130 for a proven durable option. She wants onboard controls and decent call mic quality.",
+      "context_trail": [
+        "I\u2019m looking for wireless earbuds for the gym.",
+        "My top priority is [[sweat resistance and durability for frequent workouts]].",
+        "I also need [[a really secure fit so they won\u2019t fall out while lifting]].",
+        "Battery matters because [[I want multiple workouts before needing to recharge]].",
+        "Since I mix podcasts and music, [[clear mids and voices are more important than huge bass]].",
+        "My budget is [[about $80, with $130 as my hard cap]].",
+        "I\u2019d like [[easy onboard controls]] so I don\u2019t touch my phone mid-set.",
+        "If possible, I want [[a decent mic for quick calls]] too."
+      ]
+    },
+    {
+      "id": "headphones_024",
+      "gender": "male",
+      "background": "Works on a laptop in shared spaces and wants quiet, stable audio for long focus blocks.",
+      "ground_truth_need": "He wants over-ear Bluetooth headphones for work and study, prioritizing comfort for long wear first and stable connectivity second. Active noise cancellation is desirable but not the top priority; he mostly needs consistent performance without dropouts or lag. He prefers a neutral-to-warm sound for fatigue-free listening. He values replaceable ear pads and a sturdy headband, having had hinges snap before. Target budget is $180 with a hard maximum of $260 if the comfort and connection stability are excellent. Multipoint is a nice-to-have for phone and laptop.",
+      "context_trail": [
+        "I\u2019m looking for Bluetooth headphones.",
+        "The most important thing is [[comfort for wearing them for hours at a time]].",
+        "I also need [[a stable connection with minimal dropouts or lag]].",
+        "Noise cancelling is nice, but [[it\u2019s secondary to comfort and reliability]].",
+        "I prefer [[a neutral-to-warm sound that doesn\u2019t get fatiguing]].",
+        "My budget is [[around $180, and $260 is my absolute max]].",
+        "I\u2019d like [[replaceable ear pads]] so they last longer.",
+        "Multipoint would help, so [[switching between laptop and phone is a plus]]."
+      ]
+    },
+    {
+      "id": "headphones_025",
+      "gender": "female",
+      "background": "Uses an iPhone daily and wants a dependable wired setup with controls for podcasts and calls.",
+      "ground_truth_need": "She needs wired earbuds or lightweight on-ear headphones that are durable and include inline mic plus volume and playback controls compatible with her phone. Her main complaint is cables failing near the plug or strain points, so strong strain relief and a robust cable are key. Sound quality is less important than clear voice and reliable controls for podcasts. Comfort is important for long listening, but she\u2019s flexible on style if they stay put. Target budget is $35 with a hard maximum of $60; she wants reliability over brand prestige.",
+      "context_trail": [
+        "I\u2019m looking for wired headphones for my phone.",
+        "The most important thing is [[durability, especially around the plug and cable strain points]].",
+        "I need [[inline mic and controls for calls and playback]].",
+        "I mostly listen to podcasts, so [[clear voice audio matters more than booming bass]].",
+        "I want [[a comfortable fit for long listening]] without soreness.",
+        "My budget is [[about $35, with $60 as the hard max]].",
+        "I\u2019d really like [[good strain relief or a reinforced cable]] to prevent failures.",
+        "I don\u2019t care about brand, just [[something reliable and low-fuss]]."
+      ]
+    },
+    {
+      "id": "headphones_026",
+      "gender": "non-binary",
+      "background": "DJ\u2019s small events and also uses the same headphones for commuting and casual listening.",
+      "ground_truth_need": "They want compact, durable on-ear or over-ear headphones suitable for DJ cueing, meaning good isolation and the ability to handle frequent on/off use. Durability is paramount because the headphones get tossed in bags and used in crowded booths. They prefer swiveling earcups and a sturdy hinge design. Sound should have punchy bass but not muddy mids. A detachable or replaceable cable is strongly preferred. Target budget is $150 with a hard maximum of $220 if the build is clearly tour-ready. They prefer understated styling.",
+      "context_trail": [
+        "I\u2019m looking for a durable pair of headphones.",
+        "My top priority is [[a rugged build that can handle being packed and used constantly]].",
+        "I need [[good isolation for DJ cueing in loud spaces]].",
+        "For usability, I want [[swiveling earcups or a DJ-friendly fold/swivel design]].",
+        "I prefer [[a detachable or replaceable cable]] since cables are what usually fail.",
+        "My budget is [[around $150, with $220 as my hard limit]].",
+        "Sound-wise, I want [[punchy bass without muddy vocals]].",
+        "I\u2019d like [[a low-key design]] that doesn\u2019t look flashy."
+      ]
+    },
+    {
+      "id": "headphones_027",
+      "gender": "male",
+      "background": "Lives in a small apartment and watches TV late at night without waking others.",
+      "ground_truth_need": "He needs wireless headphones for a home theater setup, prioritizing low latency and stable connection to avoid audio delay with video. Comfort is important for multi-hour movies, and he wants a warm, cinematic sound rather than clinical accuracy. Battery life should cover several nights between charges. He prefers an easy-to-use transmitter/receiver setup if needed. Target budget is $170 with a hard maximum of $250 for a system that reliably avoids lip-sync issues. Noise cancelling is not necessary, and he prefers over-ear.",
+      "context_trail": [
+        "I\u2019m looking for wireless headphones for watching TV.",
+        "The most important thing is [[low latency so the audio matches the video]].",
+        "I also need [[a stable connection that doesn\u2019t cut out across the room]].",
+        "Comfort matters because [[I\u2019ll wear them through full movies]].",
+        "I want [[a warm, cinematic sound]] rather than studio-flat tuning.",
+        "My budget is [[around $170, with $250 as my max]].",
+        "I\u2019d like [[battery life that covers multiple evenings]] between charges.",
+        "I prefer [[over-ear headphones]] instead of earbuds."
+      ]
+    },
+    {
+      "id": "headphones_028",
+      "gender": "female",
+      "background": "Has frequent headaches and is cautious about anything that feels tight or creates pressure during listening.",
+      "ground_truth_need": "She wants over-ear noise-cancelling headphones but is very sensitive to clamping force and pressure, which can trigger headaches. Comfort is the top priority, followed by the ability to reduce noise in open offices and transit. She prefers lighter headphones with roomy earcups and breathable pads. Sound quality should be pleasant and balanced, not overly bright. Target budget is $200 with a hard maximum of $320 if comfort is exceptional. She prefers wireless, but wired backup is a plus. She dislikes aggressive ANC pressure sensations.",
+      "context_trail": [
+        "I\u2019m looking for noise-cancelling headphones.",
+        "My biggest requirement is [[comfort that won\u2019t trigger headaches from clamping or pressure]].",
+        "I still need [[good noise reduction for offices and commuting]].",
+        "I\u2019d like [[lightweight headphones with roomy earcups]] if possible.",
+        "I prefer [[balanced sound that isn\u2019t too bright]].",
+        "My budget is [[around $200, with $320 as the absolute max]].",
+        "Wireless is preferred, but [[a wired option is a helpful backup]].",
+        "I\u2019m sensitive to ANC pressure, so [[less \u201ceardrum suction\u201d feeling is important]]."
+      ]
+    },
+    {
+      "id": "headphones_029",
+      "gender": "male",
+      "background": "Takes care of a long commute and wants headphones that feel like a long-term purchase rather than disposable tech.",
+      "ground_truth_need": "He wants durable over-ear Bluetooth headphones under $100 that can last at least a few years, with particular concern about headband hinges and earcup joints breaking. He wants decent battery life and dependable Bluetooth range for moving around the house. Sound quality should be clear and enjoyable, but he\u2019s not chasing premium audiophile tuning. He prefers replaceable ear pads and a detachable cable for wired use. Target budget is $75 with a hard cap of $100; staying under the cap is important, but he\u2019ll pay for sturdier construction.",
+      "context_trail": [
+        "I\u2019m looking for over-ear Bluetooth headphones.",
+        "The most important thing is [[durability, especially the headband and earcup joints]].",
+        "I want [[battery life that easily gets me through a few days of use]].",
+        "Bluetooth should be dependable, so [[good range around the house matters]].",
+        "Sound just needs to be [[clear and enjoyable, not audiophile-perfect]].",
+        "My budget is [[ideally $75 and absolutely under $100]].",
+        "I\u2019d like [[replaceable ear pads]] to extend the lifespan.",
+        "A detachable cable would help, so [[wired mode as a backup is a plus]]."
+      ]
+    },
+    {
+      "id": "headphones_030",
+      "gender": "female",
+      "background": "Uses headphones while traveling and at the library and dislikes disturbing other people nearby.",
+      "ground_truth_need": "She wants wireless headphones or earbuds with strong noise leakage control and enough comfort to wear in bed. Durability matters because she has had expensive pairs crack or fail. Battery life should be long, and basic controls for calls and music are appreciated. She is not focused on heavy waterproofing, but a bit of sweat resistance is fine. Target budget is $90 with a hard cap of $140; she wants it affordable enough that replacement wouldn\u2019t be devastating. She prefers a secure, comfortable fit and stable connectivity.",
+      "context_trail": [
+        "I\u2019m looking for wireless headphones or earbuds.",
+        "My top priority is [[low sound leakage so I don\u2019t bother others on trains or in the library]].",
+        "I also need [[comfort, including being able to wear them in bed]].",
+        "I want [[strong durability so they don\u2019t crack or fail quickly]].",
+        "Battery life is important because [[I want long time between charges]].",
+        "My budget is [[around $90, with $140 as the hard max]].",
+        "Controls are a bonus, so [[call and music controls would be nice]].",
+        "I\u2019d like [[stable wireless connectivity]] without random dropouts."
+      ]
+    },
+    {
+      "id": "headphones_031",
+      "gender": "male",
+      "background": "Plays games on Xbox and PC and needs a headset that won\u2019t cause pain during long sessions.",
+      "ground_truth_need": "He needs a comfortable gaming headset with a built-in mic that works with Xbox controllers and also functions on PC. Comfort is the primary driver because tight headsets cause headaches quickly. Durability is next, as he\u2019s had headbands loosen or crack. He wants clear chat audio and decent game sound, but doesn\u2019t require extreme bass or virtual surround. Target budget is 160 AUD with a hard cap of 220 AUD for a clearly more comfortable fit. He prefers closed-back to avoid disturbing others.",
+      "context_trail": [
+        "I\u2019m looking for gaming headphones with a mic.",
+        "The main thing I need is [[a comfortable fit that doesn\u2019t squeeze my head or cause headaches]].",
+        "They must be [[compatible with Xbox as well as PC]].",
+        "I want [[a solid built-in microphone for voice chat]].",
+        "Durability matters because [[I\u2019ve had headsets break or loosen over time]].",
+        "My budget is [[about 160 AUD, with 220 AUD as a hard limit]].",
+        "I\u2019d prefer [[closed-back isolation]] so I\u2019m not bothering others nearby.",
+        "I don\u2019t need gimmicks, just [[good, straightforward game audio]]."
+      ]
+    },
+    {
+      "id": "headphones_032",
+      "gender": "unspecified",
+      "background": "Drives often and relies on an aux cable for podcasts and music on a smartphone.",
+      "ground_truth_need": "They want a durable 3.5mm auxiliary cable for a car, because prior cables failed near the connector and caused crackling and cutouts. Flexibility and strain relief are top priorities, including resilience to being bent, pulled, or sat on. The cable should be a practical length for car use and have solid connector housings. Audio quality just needs to be clean and stable. Target budget is $12 with a hard cap of $25; they\u2019ll pay more only if durability is clearly improved. They prefer a simple, no-frills option.",
+      "context_trail": [
+        "I need a new aux cable for my car.",
+        "The most important thing is [[durability right behind the connector where my cables always fail]].",
+        "I want [[good flexibility and strain relief to prevent crackling and cutouts]].",
+        "It should survive car life, so [[being able to handle getting bent or sat on matters]].",
+        "I don\u2019t need fancy audio, just [[a stable, clean connection]].",
+        "My budget is [[around $12, but I\u2019ll go up to $25 if it truly lasts]].",
+        "I\u2019d like [[sturdy connector housings]] rather than cheap thin ones.",
+        "I prefer [[a straightforward, no-gimmicks cable]] that just works."
+      ]
+    },
+    {
+      "id": "headphones_033",
+      "gender": "female",
+      "background": "Enjoys long walks with music and is tired of cords snagging on jackets and bags.",
+      "ground_truth_need": "She wants wireless over-ear headphones that can also be used wired when needed, mainly for music and videos. Durability is a key concern because her previous models developed loose joints and intermittent audio. Comfort is important for multi-hour wear, and she prefers a moderate clamp with soft pads. Battery life should be decent, but she is fine charging a couple times a week. Target budget is $70 with a hard maximum of $110 if the build and comfort are clearly better. Noise cancelling is optional, and she prefers a clean, non-flashy style.",
+      "context_trail": [
+        "I\u2019m looking for wireless over-ear headphones.",
+        "The most important thing for me is [[durability so the headband and joints don\u2019t get loose or fail]].",
+        "I\u2019d like [[the option to use them wired as well as wireless]].",
+        "Comfort matters because [[I wear headphones for a long walk or a few hours at a time]].",
+        "Battery life should be solid, but [[I don\u2019t need the absolute longest runtime]].",
+        "My budget is [[around $70, with $110 as my hard maximum]].",
+        "Noise cancelling would be nice, but [[it\u2019s not required]].",
+        "I prefer [[a simple, non-flashy look]]."
+      ]
+    },
+    {
+      "id": "headphones_034",
+      "gender": "male",
+      "background": "Wants a comfortable wireless headset for long calls and has had problems with bad Bluetooth mic performance.",
+      "ground_truth_need": "He needs Bluetooth headphones primarily for calls, with microphone quality as the top priority, followed by comfort for hours of use. He also wants multipoint so he can switch between phone and laptop, and he prefers over-ear with larger earcups. Noise cancellation is optional. He has tried models that fit but had terrible mic performance, so he\u2019s focused on clear voice pickup in typical home environments. Target budget is $250 with a hard cap of $450 if the mic and comfort are truly excellent. He prefers reliable controls and a sturdy headband.",
+      "context_trail": [
+        "I\u2019m looking for Bluetooth headphones for calls.",
+        "My top requirement is [[excellent microphone quality so I sound clear on calls]].",
+        "Comfort is next because [[I wear them for hours]].",
+        "I\u2019d like [[multipoint switching between my phone and laptop]].",
+        "I prefer [[over-ear headphones with larger earcups]] for fit.",
+        "My budget is [[around $250, with $450 as the hard max]].",
+        "Noise cancelling is optional, so [[it\u2019s a nice-to-have not a must]].",
+        "I want [[a sturdy headband and reliable controls]] for daily use."
+      ]
+    },
+    {
+      "id": "headphones_035",
+      "gender": "female",
+      "background": "Needs to listen quietly at night and is sensitive to peeling pads and materials that degrade quickly.",
+      "ground_truth_need": "She wants over-ear headphones for evening use, prioritizing comfort and long-term materials that won\u2019t peel or flake. Durability is important, especially ear pads and headband covering, because she\u2019s had synthetic leather crack and shed. Sound quality should be good for games and streaming, with clear dialogue and decent bass. She is open to wired or wireless, but wants a model with replaceable pads. Target budget is $140 with a hard cap of $200. She prefers a comfortable clamp and minimal fatigue.",
+      "context_trail": [
+        "I\u2019m looking for over-ear headphones.",
+        "My biggest priority is [[comfortable long wear without pressure or fatigue]].",
+        "I also need [[materials that won\u2019t peel or flake after months]].",
+        "Replaceable parts matter, so [[I want ear pads that can be swapped]].",
+        "I use them for streaming and games, so [[clear dialogue and balanced sound is important]].",
+        "My budget is [[around $140, with $200 as the maximum]].",
+        "I\u2019m flexible on wired vs wireless, but [[either way it must feel durable]].",
+        "I prefer [[a moderate clamp rather than a super tight fit]]."
+      ]
+    },
+    {
+      "id": "headphones_036",
+      "gender": "male",
+      "background": "Wants to upgrade from bargain earbuds and is willing to spend more if the headphones genuinely last.",
+      "ground_truth_need": "He is looking for durable, high-quality headphones with a strong value-to-performance ratio. His biggest frustration is cheap pairs losing sound in one ear or developing cable issues. He prefers over-ear for comfort and sound, and he wants a sturdy build with replaceable cable if wired. He enjoys bass but doesn\u2019t want it to overwhelm vocals. Wireless is a maybe, but he worries about sacrificing audio quality and longevity. Target budget is $120 with a hard cap of $220 if durability and sound are clearly superior. He values proven reliability over trendy brands.",
+      "context_trail": [
+        "I\u2019m looking for a good pair of headphones.",
+        "The most important thing is [[that they last and don\u2019t lose audio in one ear]].",
+        "I prefer [[over-ear comfort]] instead of earbuds.",
+        "I want [[a sturdy build with fewer fragile parts]].",
+        "Sound-wise, I like bass but [[I don\u2019t want it to drown out vocals]].",
+        "My budget is [[around $120, with $220 as a hard cap if it\u2019s truly better]].",
+        "If they\u2019re wired, I\u2019d like [[a replaceable cable]] because cables fail first.",
+        "I\u2019m open to wireless, but [[only if it doesn\u2019t noticeably sacrifice sound or reliability]]."
+      ]
+    },
+    {
+      "id": "headphones_037",
+      "gender": "non-binary",
+      "background": "Uses a laptop for games and music and wants a headset that looks normal outside gaming contexts.",
+      "ground_truth_need": "They need over-ear wired headphones with a microphone, primarily for gaming and calls, but they want a subtle appearance suitable for public or casual use. Comfort for long sessions is important, especially earcup depth and clamp. Mic clarity matters, but they don\u2019t need broadcast quality. They prefer durable construction with solid yokes and a cable that won\u2019t fray quickly. Target budget is $150 with a hard max of $200 if it meets the look-and-comfort needs. They dislike garish \u201cgamer\u201d styling and want a clean profile.",
+      "context_trail": [
+        "I\u2019m looking for over-ear headphones with a mic.",
+        "My top priority is [[a normal, low-key look instead of flashy gamer styling]].",
+        "I also need [[comfort for long sessions, especially not-too-tight clamping]].",
+        "I want [[a clear mic for calls and gaming chat]].",
+        "Durability matters, so [[sturdy yokes and joints are important]].",
+        "My budget is [[around $150, with $200 as the max if it\u2019s worth it]].",
+        "I prefer [[wired]] for reliability and simplicity.",
+        "I\u2019d like [[a cable that won\u2019t fray or fail quickly]]."
+      ]
+    },
+    {
+      "id": "headphones_038",
+      "gender": "female",
+      "background": "Studies in busy places and wants a quiet bubble without caring about music performance.",
+      "ground_truth_need": "She wants headphones primarily to block out noise while studying in cafes and public spaces, and she does not listen to music much. The key requirement is effective noise reduction, either via isolation or ANC, without needing premium sound. Comfort matters for long sessions, and she prefers over-ear for better blocking. She wants a budget-friendly option since audio fidelity is not the goal. Target budget is $70 with a hard cap of $120 if it significantly improves noise blocking. She prefers simple controls and minimal sound leakage.",
+      "context_trail": [
+        "I\u2019m looking for headphones to help me study.",
+        "The most important thing is [[blocking a lot of background noise in cafes]].",
+        "Sound quality isn\u2019t a priority because [[I don\u2019t really listen to music]].",
+        "I need [[comfort for long study sessions]].",
+        "I prefer [[over-ear headphones]] for better noise blocking.",
+        "My budget is [[around $70, and $120 is my absolute max]].",
+        "I\u2019d like [[simple controls]] that don\u2019t require fiddling.",
+        "I also want [[low leakage]] so I\u2019m not bothering anyone nearby."
+      ]
+    },
+    {
+      "id": "headphones_039",
+      "gender": "male",
+      "background": "Owns wired headphones he loves and wants a reliable way to make them wireless without ruining the experience.",
+      "ground_truth_need": "He wants to convert a favorite wired pair into a wireless setup using a Bluetooth receiver/adapter that is durable and doesn\u2019t introduce noticeable audio dropouts. Connection stability is the top priority, since past cheap Bluetooth gadgets lagged or stuttered. He also wants decent battery life and a compact form factor that clips on or fits in a pocket. Sound quality should remain clean for everyday listening, and the adapter must be compatible with a standard 3.5mm output. Target budget is $35 with a hard cap of $70 if it\u2019s demonstrably more reliable. He prefers simple controls and a sturdy build.",
+      "context_trail": [
+        "I\u2019m looking for a way to use my wired headphones wirelessly.",
+        "The most important thing is [[a stable Bluetooth connection without lag or stuttering]].",
+        "I want [[something durable that won\u2019t break after a few months]].",
+        "Battery life matters because [[I don\u2019t want to charge it constantly]].",
+        "It should be practical, so [[a compact clip-on or pocketable design is ideal]].",
+        "My budget is [[around $35, with $70 as a hard max for proven reliability]].",
+        "I need [[a standard 3.5mm output]] to work with my headphones.",
+        "I\u2019d like [[simple controls]] for play/pause and volume."
+      ]
+    },
+    {
+      "id": "headphones_040",
+      "gender": "unspecified",
+      "background": "Likes immersive audio for travel and wants something compact yet spacious-sounding for music and movies.",
+      "ground_truth_need": "They want over-ear headphones that provide a wide soundstage and engaging listening for travel, while still being portable. Noise reduction is important for planes and trains, so active noise cancellation or strong isolation is a major requirement. They also care about packability, wanting cups that fold flat or a compact case. Comfort for long trips matters, and they prefer a balanced tuning that keeps detail without harshness. Target budget is $200 with a hard maximum of $250. Wireless is preferred, and they want reasonable durability for frequent packing.",
+      "context_trail": [
+        "I\u2019m looking for over-ear headphones for travel.",
+        "My top priority is [[strong noise reduction for planes and trains]].",
+        "I also want [[a wide soundstage that feels spacious and immersive]].",
+        "Packability matters, so [[they need to fold flat or fit in a compact case]].",
+        "I need [[comfort for long trips]] without hot spots.",
+        "My budget is [[around $200, with $250 as the hard max]].",
+        "Wireless is preferred, but [[it has to be reliable on the go]].",
+        "I want [[durability for frequent packing and unpacking]]."
+      ]
+    },
+    {
+      "id": "headphones_041",
+      "gender": "male",
+      "background": "Works as a delivery driver and often listens to podcasts and jazz during long shifts in all weather conditions.",
+      "ground_truth_need": "He needs wireless earbuds that stay secure during walking, biking, and brief running while being highly sweat- and rain-resistant. Battery life is important because he can\u2019t recharge frequently during shifts. He also dislikes earbuds that fall out when turning his head quickly or talking. Sound quality should favor clear voice and clean midrange for podcasts and jazz, with a balanced tuning. Target budget is $90 with a hard cap of $140 if durability and secure fit are excellent. He prefers earbuds that turn on and pair quickly without fiddly controls.",
+      "context_trail": [
+        "I\u2019m looking for wireless earbuds for work.",
+        "My top priority is [[earbuds that stay secure no matter how fast I move]].",
+        "I also need [[sweat and rain resistance because of outdoor shifts]].",
+        "Battery life matters because [[I can\u2019t recharge during a long shift]].",
+        "I want [[clear voice and mids for podcasts and jazz]] more than heavy bass.",
+        "My budget is [[about $90, with a hard cap of $140]].",
+        "I\u2019d prefer [[quick pairing and easy on/off without fiddly controls]].",
+        "I dislike [[earbuds that fall out when turning my head quickly]]."
+      ]
+    },
+    {
+      "id": "headphones_042",
+      "gender": "female",
+      "background": "A student attending online classes and recording voice notes in a noisy dorm room.",
+      "ground_truth_need": "She needs comfortable on-ear headphones with a built-in microphone that provides strong voice pickup and decent noise isolation to block ambient dorm noise. Durability is important since she uses them daily, and she dislikes headphones that pinch or become uncomfortable after an hour. Wireless would be useful, but she\u2019s okay with wired if it significantly improves audio reliability. Her target budget is $70, with a hard cap of $120 for a headset that handles classes and recordings without static or dropouts. She prefers simple, reliable controls and a foldable design for transport.",
+      "context_trail": [
+        "I\u2019m looking for headphones with a microphone.",
+        "My main concern is [[comfortable fit that doesn\u2019t pinch after an hour]].",
+        "I also need [[a strong mic that picks up my voice clearly]].",
+        "I want [[good noise isolation to reduce dorm noise when studying]].",
+        "Durability matters because [[I use them every day for classes]].",
+        "My budget is [[about $70, with a $120 hard cap]].",
+        "Wireless is nice, but [[I\u2019m okay with wired for reliability]].",
+        "A foldable design is great, so [[I can carry them easily]]."
+      ]
+    },
+    {
+      "id": "headphones_043",
+      "gender": "non-binary",
+      "background": "Uses headphones mostly for creative sound design projects and reference mixing at a desk.",
+      "ground_truth_need": "They want open-back over-ear studio headphones with highly accurate, flat frequency response for detailed sound design and reference mixing. Comfort for long sessions is a must, and they dislike headphones that feel heavy or clamp tightly. Detachable cables and replaceable ear pads are key for longevity. They have no need for wireless or active noise cancellation. Their target budget is $300 with a hard cap of $450 if there\u2019s a significant step up in accuracy and build. They prefer subtle, professional design over flashy colors.",
+      "context_trail": [
+        "I\u2019m looking for studio headphones.",
+        "My top priority is [[accurate, flat sound for mixing and design]].",
+        "I also need [[comfort for sessions that last multiple hours]].",
+        "I want [[detachable cables and replaceable ear pads for longevity]].",
+        "I don\u2019t need [[wireless or noise cancellation features]].",
+        "My budget is [[around $300, with $450 as the hard cap]].",
+        "I prefer [[a subtle, professional design]].",
+        "I dislike [[heavy or overly tight headphones]]."
+      ]
+    },
+    {
+      "id": "headphones_044",
+      "gender": "male",
+      "background": "Lives with roommates and wants robust headphones to avoid volume battles at night.",
+      "ground_truth_need": "He wants over-ear wireless headphones for late-night listening, prioritizing strong battery life so they last through multiple sessions without frequent charging. Comfortable earpads and a snug but not tight fit are key to long listening. Active noise cancelling is helpful to mask ambient noise, but sound quality that delivers rich bass for music is equally important for enjoyment. He is fine with either a subtle design or moderate branding. Target budget is $160 with a hard cap of $250 for a noticeably superior experience.",
+      "context_trail": [
+        "I need wireless headphones for music.",
+        "My biggest priority is [[long battery life for multiple sessions without charging]].",
+        "I also want [[rich bass that enhances my music]].",
+        "Noise cancelling would help, so [[I can mask ambient noise at night]].",
+        "Comfort matters because [[I listen for a few hours at a time]].",
+        "My budget is [[about $160, with a hard cap of $250]].",
+        "I\u2019m okay with [[moderate branding and design]].",
+        "I prefer [[a snug but not too tight fit]]."
+      ]
+    },
+    {
+      "id": "headphones_045",
+      "gender": "female",
+      "background": "Teaches fitness classes and streams music between sessions on her phone.",
+      "ground_truth_need": "She needs wireless sport headphones with strong sweat resistance and a secure fit that stays put during dynamic movement and routines. Simple, reliable controls that work with her phone during classes are essential. Sound quality should be energetic and clear, especially for vocal cues in fitness instruction. Battery life needs to support multiple classes per day. Her target budget is $100 with a hard cap of $160 for exceptional performance and comfort. She prefers wireless earbuds with ear hooks for extra stability.",
+      "context_trail": [
+        "I\u2019m looking for wireless sport headphones.",
+        "My main requirement is [[sweat resistance that can handle intense classes]].",
+        "I also need [[a secure fit that won\u2019t move during workouts]].",
+        "Battery life matters because [[I have multiple classes per day]].",
+        "I want [[energetic and clear sound for fitness playlists and cues]].",
+        "My budget is [[about $100, with $160 as the hard cap]].",
+        "I prefer [[wireless earbuds with ear hooks]].",
+        "Simple, reliable controls are important, so [[I can skip tracks quickly]]."
+      ]
+    },
+    {
+      "id": "headphones_046",
+      "gender": "male",
+      "background": "Commutes by bike daily and listens to podcasts and news while navigating city traffic.",
+      "ground_truth_need": "He needs lightweight wireless headphones or earbuds that allow situational awareness while riding, so complete isolation is not desired. The top priority is a secure, stable fit that won\u2019t fall out with head movement or bumps. Durability and sweat resistance matter due to daily outdoor use. Sound quality should emphasize clear speech rather than heavy bass. Battery life should comfortably last a full workday. Target budget is $80 with a hard cap of $130 if the fit and durability are clearly superior. He prefers simple controls he can operate without looking.",
+      "context_trail": [
+        "I\u2019m looking for headphones for my commute.",
+        "My top priority is [[a secure fit that won\u2019t fall out while biking]].",
+        "I also need [[some situational awareness instead of total isolation]].",
+        "Durability matters because [[I use them outdoors every day]].",
+        "I mainly listen to podcasts, so [[clear speech is more important than bass]].",
+        "My budget is [[around $80, with $130 as my hard cap]].",
+        "Battery life should be good enough for [[a full day without recharging]].",
+        "I want [[simple controls I can use without looking]]."
+      ]
+    },
+    {
+      "id": "headphones_047",
+      "gender": "female",
+      "background": "Works long hours in an open office and struggles to focus with constant background chatter.",
+      "ground_truth_need": "She wants over-ear noise-cancelling headphones primarily for office use. The most important factor is effective noise reduction that minimizes voices. Comfort is next, as she wears them most of the workday. Sound quality should be balanced and unobtrusive, suitable for background music. Wireless is preferred, but stability is more important than features. Battery life should last at least a full workday. Target budget is $200 with a hard maximum of $300 if noise cancelling performance is noticeably better.",
+      "context_trail": [
+        "I\u2019m looking for noise-cancelling headphones for work.",
+        "My biggest priority is [[strong noise cancelling that reduces voices]].",
+        "Comfort matters because [[I\u2019ll wear them most of the workday]].",
+        "I want [[balanced sound that works well for background music]].",
+        "Wireless is preferred, but [[connection stability is more important than features]].",
+        "My budget is [[around $200, with $300 as the hard max]].",
+        "Battery life should cover [[a full workday without charging]].",
+        "I prefer [[simple controls that don\u2019t distract me]]."
+      ]
+    },
+    {
+      "id": "headphones_048",
+      "gender": "non-binary",
+      "background": "Produces podcasts at home and needs reliable monitoring without breaking the bank.",
+      "ground_truth_need": "They need closed-back wired headphones for podcast editing and monitoring, prioritizing clear vocal reproduction. Comfort for multi-hour sessions is essential, especially earcup depth and padding. Durability matters, with a strong preference for replaceable cables. They do not need wireless, ANC, or boosted bass. Their target budget is $120 with a hard cap of $180 if build quality and comfort are clearly improved. They prefer a neutral, professional sound and understated design.",
+      "context_trail": [
+        "I\u2019m looking for headphones for podcast work.",
+        "The most important thing is [[clear and accurate vocal reproduction]].",
+        "I also need [[comfort for long editing sessions]].",
+        "Durability matters, so [[a replaceable cable is important]].",
+        "I want [[closed-back isolation for monitoring]].",
+        "My budget is [[around $120, with $180 as the hard max]].",
+        "I don\u2019t need extra features like [[wireless or noise cancelling]].",
+        "I prefer [[a neutral, professional sound profile]]."
+      ]
+    },
+    {
+      "id": "headphones_049",
+      "gender": "female",
+      "background": "Travels frequently for work and wants dependable audio for flights and hotels.",
+      "ground_truth_need": "She is looking for compact wireless over-ear headphones with effective noise cancelling for flights. Comfort is critical for long travel days, and the headphones must pack easily into carry-on luggage. Sound quality should be pleasant and non-fatiguing. Battery life should last at least one long-haul flight. Target budget is $180 with a hard maximum of $260 if portability and comfort are clearly better. She values reliability and easy pairing over advanced customization.",
+      "context_trail": [
+        "I\u2019m looking for headphones for travel.",
+        "My top priority is [[noise cancelling for long flights]].",
+        "Comfort matters because [[I wear them for hours while traveling]].",
+        "I want [[a compact design that packs easily]].",
+        "Sound should be [[pleasant and non-fatiguing]].",
+        "My budget is [[around $180, with $260 as my hard cap]].",
+        "Battery life needs to last [[at least a long flight]].",
+        "I value [[reliable pairing over lots of customization]]."
+      ]
+    },
+    {
+      "id": "headphones_050",
+      "gender": "male",
+      "background": "Games casually on console and PC and dislikes replacing cheap headsets every year.",
+      "ground_truth_need": "He wants a durable wired gaming headset with a built-in mic, prioritizing long-term build quality. Comfort is important for multi-hour sessions, especially earcup padding. Sound quality should be clear for games and chat, but he doesn\u2019t need audiophile tuning. He prefers a simple design without RGB. Target budget is $100 with a hard cap of $160 if the headset clearly lasts longer than budget models.",
+      "context_trail": [
+        "I\u2019m looking for a gaming headset.",
+        "The most important thing is [[durability so it lasts more than a year]].",
+        "Comfort matters because [[I game for several hours at a time]].",
+        "I need [[a built-in mic for chat]].",
+        "Sound just needs to be [[clear for games and voice]].",
+        "My budget is [[around $100, with $160 as the hard max]].",
+        "I prefer [[wired reliability over wireless]].",
+        "I want [[a simple design without flashy RGB]]."
+      ]
+    },
+    {
+      "id": "headphones_051",
+      "gender": "female",
+      "background": "Listens to audiobooks daily and values comfort over technical sound quality.",
+      "ground_truth_need": "She wants lightweight over-ear or on-ear headphones optimized for spoken content. Comfort is the top priority, especially avoiding pressure points. Sound quality should emphasize clarity in voices. Wireless is preferred for convenience, but long battery life is more important. Target budget is $70 with a hard cap of $120 if comfort is significantly better. She prefers intuitive controls and a non-bulky design.",
+      "context_trail": [
+        "I\u2019m looking for headphones for audiobooks.",
+        "My top priority is [[all-day comfort without pressure points]].",
+        "I want [[clear voice reproduction for spoken content]].",
+        "Wireless is convenient, but [[battery life matters more]].",
+        "I\u2019d like [[lightweight headphones that don\u2019t feel bulky]].",
+        "My budget is [[around $70, with $120 as my max]].",
+        "I want [[simple, intuitive controls]].",
+        "I don\u2019t need [[heavy bass or advanced features]]."
+      ]
+    },
+    {
+      "id": "headphones_052",
+      "gender": "male",
+      "background": "Enjoys critical music listening at home and wants a neutral, honest sound.",
+      "ground_truth_need": "He is looking for wired over-ear headphones with a neutral sound signature for focused music listening. Sound accuracy is the top priority, followed by comfort for long sessions. Build quality matters, with a preference for replaceable parts. He does not want wireless or ANC. Target budget is $250 with a hard cap of $400 if the sonic improvement is significant. He prefers understated aesthetics.",
+      "context_trail": [
+        "I\u2019m looking for headphones for music listening.",
+        "The most important thing is [[accurate, neutral sound]].",
+        "Comfort matters because [[I listen for long sessions]].",
+        "I want [[a solid build with replaceable parts]].",
+        "I don\u2019t need [[wireless or noise cancelling]].",
+        "My budget is [[around $250, with $400 as the hard max]].",
+        "I prefer [[over-ear wired headphones]].",
+        "I like [[simple, understated aesthetics]]."
+      ]
+    },
+    {
+      "id": "headphones_053",
+      "gender": "female",
+      "background": "Exercises at the gym and has gone through multiple earbuds that failed from sweat.",
+      "ground_truth_need": "She needs wireless workout earbuds with a heavy emphasis on sweat resistance and durability. Secure fit is critical so they stay put during cardio and lifting. Sound quality should be energetic but does not need to be perfect. Battery life should cover several gym sessions. Target budget is $90 with a hard cap of $150 if sweat resistance and fit are clearly better.",
+      "context_trail": [
+        "I\u2019m looking for earbuds for the gym.",
+        "My top priority is [[strong sweat resistance so they don\u2019t fail]].",
+        "I also need [[a secure fit during workouts]].",
+        "Sound should be [[energetic and motivating]].",
+        "Battery life matters because [[I want multiple sessions per charge]].",
+        "My budget is [[around $90, with $150 as the max]].",
+        "Wireless is required so [[cords don\u2019t get in the way]].",
+        "I prefer [[durable earbuds that don\u2019t feel flimsy]]."
+      ]
+    },
+    {
+      "id": "headphones_054",
+      "gender": "male",
+      "background": "Works remotely and switches between calls, music, and videos throughout the day.",
+      "ground_truth_need": "He wants wireless over-ear headphones that balance comfort and microphone quality for work calls. Comfort is the top priority, especially clamping force. Mic clarity is next, followed by stable Bluetooth performance. Sound quality for music is secondary. Battery life should last a full day. Target budget is $220 with a hard cap of $350 if comfort and mic quality are excellent.",
+      "context_trail": [
+        "I\u2019m looking for wireless headphones for work.",
+        "My biggest priority is [[comfort for wearing them all day]].",
+        "I need [[a clear microphone for calls]].",
+        "Bluetooth should be [[stable and reliable]].",
+        "Sound quality is secondary, just [[pleasant for music and videos]].",
+        "My budget is [[around $220, with $350 as the max]].",
+        "Battery life should last [[a full workday]].",
+        "I want [[easy controls for calls and playback]]."
+      ]
+    },
+    {
+      "id": "headphones_055",
+      "gender": "female",
+      "background": "Shares a home office and wants quiet, focused listening without disturbing others.",
+      "ground_truth_need": "She is looking for closed-back over-ear headphones that minimize sound leakage. Comfort is important for long use, and sound quality should be clear for music and calls. Wireless is preferred but not mandatory. Target budget is $120 with a hard cap of $180 if isolation is clearly better.",
+      "context_trail": [
+        "I\u2019m looking for headphones for my home office.",
+        "My top priority is [[low sound leakage so I don\u2019t disturb others]].",
+        "Comfort matters because [[I wear them for long stretches]].",
+        "Sound quality should be [[clear for music and calls]].",
+        "Wireless is preferred, but [[it\u2019s not a strict requirement]].",
+        "My budget is [[around $120, with $180 as the hard max]].",
+        "I want [[closed-back isolation]].",
+        "I prefer [[a simple, professional look]]."
+      ]
+    },
+    {
+      "id": "headphones_056",
+      "gender": "male",
+      "background": "Listens to metal music and wants earbuds that can handle high energy tracks.",
+      "ground_truth_need": "He wants wired or wireless in-ear headphones with strong clarity and fast response for metal music. Secure fit is important, and durability matters because he listens daily. He prefers punchy bass that doesn\u2019t muddy guitars. Target budget is $60 with a hard cap of $100 if sound quality is noticeably better.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "The most important thing is [[clear, fast sound for metal music]].",
+        "I need [[a secure fit that stays in place]].",
+        "Durability matters because [[I use them every day]].",
+        "I want [[punchy bass without muddy guitars]].",
+        "My budget is [[around $60, with $100 as the max]].",
+        "I\u2019m open to wired or wireless, but [[reliability matters more]].",
+        "I don\u2019t need [[extra features beyond good sound]]."
+      ]
+    },
+    {
+      "id": "headphones_057",
+      "gender": "female",
+      "background": "Falls asleep to calming audio and needs something gentle and unobtrusive.",
+      "ground_truth_need": "She wants headphones suitable for sleeping, prioritizing comfort when lying on her side. Bulky designs are a dealbreaker. Sound quality just needs to be soft and clear. Wireless is preferred to avoid cords. Target budget is $50 with a hard cap of $90.",
+      "context_trail": [
+        "I\u2019m looking for headphones for sleeping.",
+        "My biggest priority is [[comfort when lying on my side]].",
+        "I need [[a low-profile design that isn\u2019t bulky]].",
+        "Sound should be [[soft and clear, not powerful]].",
+        "Wireless is preferred so [[cords don\u2019t get in the way]].",
+        "My budget is [[around $50, with $90 as the hard max]].",
+        "I want [[lightweight materials]].",
+        "I don\u2019t need [[high volume or heavy bass]]."
+      ]
+    },
+    {
+      "id": "headphones_058",
+      "gender": "male",
+      "background": "Wants a dependable pair of headphones for general use that won\u2019t break quickly.",
+      "ground_truth_need": "He wants over-ear headphones with an emphasis on durability and value. Sound quality should be good enough for music and videos. Comfort is important but secondary to longevity. Wired is preferred. Target budget is $50 with a hard cap of $80.",
+      "context_trail": [
+        "I\u2019m looking for some reliable headphones.",
+        "My main concern is [[durability so they don\u2019t break quickly]].",
+        "Sound quality should be [[good enough for everyday use]].",
+        "Comfort matters, but [[it\u2019s not the top priority]].",
+        "I prefer [[wired headphones]].",
+        "My budget is [[around $50, with $80 as the max]].",
+        "I want [[solid build quality]].",
+        "I don\u2019t need [[premium features]]."
+      ]
+    },
+    {
+      "id": "headphones_059",
+      "gender": "female",
+      "background": "Uses public transport daily and dislikes bulky, attention-grabbing headphones.",
+      "ground_truth_need": "She wants compact headphones or earbuds that are discreet and comfortable for commuting. Durability and ease of use matter. Sound quality should be balanced for music and podcasts. Target budget is $60 with a hard cap of $100.",
+      "context_trail": [
+        "I\u2019m looking for headphones for commuting.",
+        "My top priority is [[a compact, discreet design]].",
+        "Comfort matters because [[I wear them every day]].",
+        "Durability is important since [[I carry them in my bag]].",
+        "Sound quality should be [[balanced for music and podcasts]].",
+        "My budget is [[around $60, with $100 as the max]].",
+        "I prefer [[easy, simple controls]].",
+        "I don\u2019t want [[bulky or flashy headphones]]."
+      ]
+    },
+    {
+      "id": "headphones_060",
+      "gender": "non-binary",
+      "background": "Enjoys late-night gaming sessions and wants to avoid disturbing others at home.",
+      "ground_truth_need": "They want closed-back over-ear headphones with good isolation for gaming at night. Comfort for long sessions is critical. Sound quality should support games and music, but extreme bass is not required. Wired is preferred for latency reasons. Target budget is $130 with a hard cap of $200.",
+      "context_trail": [
+        "I\u2019m looking for headphones for gaming.",
+        "My biggest priority is [[good isolation so I don\u2019t disturb others]].",
+        "Comfort matters because [[I play for long sessions]].",
+        "Sound quality should be [[clear for games and music]].",
+        "I prefer [[wired headphones to avoid latency]].",
+        "My budget is [[around $130, with $200 as the hard max]].",
+        "I want [[closed-back over-ear design]].",
+        "I don\u2019t need [[extra gaming gimmicks]]."
+      ]
+    },
+    {
+      "id": "headphones_061",
+      "gender": "female",
+      "background": "Works in a busy coffee shop and wants personal audio that survives constant packing, spills nearby, and daily use.",
+      "ground_truth_need": "She needs durable wired earbuds for podcasts during breaks and commutes, with a strong focus on cable longevity because her past pairs failed near the plug. Inline mic and controls are required for quick calls and pausing without handling her phone. Comfort matters for 1\u20132 hour stretches, but extreme audiophile sound is not important. She prefers a low-profile look and dislikes stiff cables that kink. Target budget is $30 with a hard maximum of $55; she\u2019ll only pay more if the cable and strain relief are clearly reinforced.",
+      "context_trail": [
+        "I\u2019m looking for a new pair of headphones.",
+        "My biggest priority is [[a cable that won\u2019t fail near the plug or split at strain points]].",
+        "I need [[inline mic and controls]] for calls and quick playback.",
+        "I mainly listen to podcasts, so [[clear voice audio matters more than big bass]].",
+        "Comfort matters because [[I wear them for an hour or two at a time]].",
+        "My budget is [[around $30, with $55 as my hard max]].",
+        "I prefer [[a low-profile look]] that doesn\u2019t stand out.",
+        "I\u2019d like [[a flexible cable that doesn\u2019t kink easily]]."
+      ]
+    },
+    {
+      "id": "headphones_062",
+      "gender": "male",
+      "background": "Plays competitive shooters on PC and streams occasionally from a small apartment late at night.",
+      "ground_truth_need": "He wants closed-back wired over-ear headphones for competitive gaming where imaging and directional cues are critical. Comfort is important for long sessions, especially avoiding clamp headaches. Durability is a dealbreaker after multiple headsets cracked at the yokes. He\u2019s fine using a separate mic if it improves sound. He prefers minimal latency and reliable positioning over bass-heavy tuning. Target budget is $140 with a hard cap of $220 if the build and comfort are clearly superior. He dislikes flashy RGB styling.",
+      "context_trail": [
+        "I\u2019m looking for headphones for gaming.",
+        "My top priority is [[excellent imaging so I can pinpoint footsteps and direction]].",
+        "I need [[closed-back isolation]] for late-night sessions.",
+        "Comfort matters because [[tight headsets give me headaches]].",
+        "Durability is crucial, so [[sturdy hinges and yokes matter a lot]].",
+        "My budget is [[around $140, with $220 as my hard cap]].",
+        "I\u2019m fine with [[using a separate mic]] instead of a headset.",
+        "I want [[a simple design without RGB]] or loud gamer styling."
+      ]
+    },
+    {
+      "id": "headphones_063",
+      "gender": "non-binary",
+      "background": "Travels for work twice a month and spends long hours on planes, trains, and in hotels.",
+      "ground_truth_need": "They need over-ear wireless noise-cancelling headphones for travel, prioritizing noise reduction on flights. Comfort for multi-hour wear is essential, and they want minimal sound leakage for quiet train rides. They prefer a foldable or compact design with a protective case. Battery life should last a full travel day. Sound should be balanced and not overly bright. Target budget is $180 with a hard maximum of $260 if ANC and comfort are clearly better.",
+      "context_trail": [
+        "I\u2019m looking for noise-cancelling headphones.",
+        "The most important thing is [[strong noise cancelling for flights]].",
+        "Comfort matters because [[I wear them for hours while traveling]].",
+        "I need [[low sound leakage]] on trains and in lounges.",
+        "I\u2019d like [[a compact foldable design with a case]].",
+        "My budget is [[around $180, with $260 as the hard max]].",
+        "Battery life should cover [[a full travel day without dying]].",
+        "I prefer [[balanced sound that isn\u2019t overly bright]]."
+      ]
+    },
+    {
+      "id": "headphones_064",
+      "gender": "female",
+      "background": "Runs outdoors and uses audio to stay motivated, but keeps ruining earbuds with sweat and rain.",
+      "ground_truth_need": "She needs wireless workout earbuds that are highly sweat- and water-resistant and won\u2019t fail after a few months. Secure fit is critical for running, ideally with ear hooks or stabilizers. Battery life should last at least several runs per charge. Sound quality should be energetic but doesn\u2019t need to be perfect. She values durability over fancy app features. Target budget is $90 with a hard cap of $150 if the build and water protection are proven.",
+      "context_trail": [
+        "I\u2019m looking for earbuds for running.",
+        "My top priority is [[strong sweat and water resistance so they don\u2019t die quickly]].",
+        "I need [[a secure fit that won\u2019t fall out while running]].",
+        "Battery life matters because [[I want multiple runs per charge]].",
+        "I prefer [[ear hooks or stabilizers]] for extra security.",
+        "My budget is [[around $90, with $150 as my hard max]].",
+        "Sound should be motivating, but [[durability matters more than perfect audio]].",
+        "I don\u2019t care much about apps, so [[simple reliable performance is best]]."
+      ]
+    },
+    {
+      "id": "headphones_065",
+      "gender": "male",
+      "background": "Works from home and spends most of the day in meetings, switching between phone and laptop constantly.",
+      "ground_truth_need": "He wants over-ear Bluetooth headphones mainly for calls, with microphone quality as the top priority and comfort as a close second. Multipoint switching between laptop and phone is highly desired. Stable Bluetooth and low dropouts matter more than extra sound modes. He prefers a neutral-to-warm sound for casual music between meetings. Replaceable ear pads are a plus for longevity. Target budget is $250 with a hard maximum of $450 if the mic and comfort are clearly exceptional.",
+      "context_trail": [
+        "I\u2019m looking for Bluetooth headphones for work calls.",
+        "My main requirement is [[a great microphone so my voice sounds clear on calls]].",
+        "Comfort matters because [[I wear them for hours every day]].",
+        "I want [[easy switching between my phone and laptop]] without hassle.",
+        "Connection stability is important, so [[I want minimal dropouts]].",
+        "My budget is [[around $250, with $450 as my hard max]].",
+        "For music, I prefer [[a neutral-to-warm sound]].",
+        "I\u2019d like [[replaceable ear pads]] to keep them going longer."
+      ]
+    },
+    {
+      "id": "headphones_066",
+      "gender": "female",
+      "background": "Studies in libraries and cafes and wants a quiet bubble without caring much about music fidelity.",
+      "ground_truth_need": "She wants over-ear headphones that block a lot of ambient noise so she can study in public. Comfort is important for long sessions, and she prefers closed-back designs. She does not need premium music sound, but wants clear audio for videos and occasional playlists. Wireless is optional; she\u2019ll choose what fits the budget and lasts. Target budget is $80 with a hard cap of $140 if the noise blocking is noticeably better. She prefers a simple, discreet look.",
+      "context_trail": [
+        "I\u2019m looking for headphones for studying.",
+        "My top priority is [[blocking a lot of background noise in public spaces]].",
+        "Comfort matters because [[I wear them for long study sessions]].",
+        "I prefer [[over-ear closed-back headphones]] for better isolation.",
+        "Sound quality can be basic, but [[clear audio for videos is important]].",
+        "My budget is [[around $80, with $140 as the hard max]].",
+        "Wireless is optional, so [[either wired or wireless is fine]].",
+        "I\u2019d like [[a discreet design]] that doesn\u2019t look flashy."
+      ]
+    },
+    {
+      "id": "headphones_067",
+      "gender": "male",
+      "background": "Watches movies late at night and wants immersive sound without waking anyone in the house.",
+      "ground_truth_need": "He needs wireless over-ear headphones for TV and movies, with low latency as the primary requirement to avoid lip-sync issues. Comfort is important for long films, and he wants a rich, cinematic sound rather than analytic tuning. Connection stability across a living room matters. Battery life should cover multiple evenings. Target budget is $170 with a hard maximum of $260 if latency and reliability are clearly better. ANC is not required.",
+      "context_trail": [
+        "I\u2019m looking for wireless headphones for watching TV.",
+        "The most important thing is [[low latency so the audio matches the video]].",
+        "I need [[a stable connection across the room]].",
+        "Comfort matters because [[I wear them through full movies]].",
+        "I prefer [[a rich, cinematic sound]] for films.",
+        "My budget is [[around $170, with $260 as my hard max]].",
+        "Battery life should cover [[multiple evenings]] without constant charging.",
+        "I don\u2019t need ANC, so [[noise cancelling isn\u2019t important to me]]."
+      ]
+    },
+    {
+      "id": "headphones_068",
+      "gender": "female",
+      "background": "Uses headphones while traveling in crowded cities and wants simple, reliable controls without pulling out her phone.",
+      "ground_truth_need": "She needs wired earbuds with inline controls for volume and playback so she can manage audio discreetly. Durability is key because her cables frequently fray or fail, and she wants reinforced strain relief. She listens mostly to podcasts and light music, so clear vocals are more important than heavy bass. Comfort matters, but she\u2019s flexible if they stay put. Target budget is $25 with a hard maximum of $45. She prefers understated, non-touristy styling.",
+      "context_trail": [
+        "I\u2019m looking for wired earbuds.",
+        "My top priority is [[inline controls for volume and playback without touching my phone]].",
+        "I really need [[durability so the cable doesn\u2019t fray or fail]].",
+        "Since I listen to podcasts, [[clear vocals matter most]].",
+        "I prefer [[reinforced strain relief]] near the plug and earbuds.",
+        "My budget is [[around $25, with $45 as the hard max]].",
+        "Comfort matters, so [[they shouldn\u2019t hurt after an hour]].",
+        "I want [[an understated look]] that doesn\u2019t stand out."
+      ]
+    },
+    {
+      "id": "headphones_069",
+      "gender": "non-binary",
+      "background": "Makes electronic music at home and needs dependable monitoring for long creative sessions.",
+      "ground_truth_need": "They want wired studio headphones for mixing and production, prioritizing accurate, detailed sound with good separation. Comfort is essential for long sessions, and durability matters with a preference for replaceable pads and cable. They do not need a microphone, wireless features, or ANC. Target budget is $220 with a hard maximum of $350 if the sonic accuracy is noticeably better. They prefer a professional, low-key design and are okay with open- or closed-back depending on accuracy.",
+      "context_trail": [
+        "I\u2019m looking for studio headphones.",
+        "My top priority is [[accurate, detailed sound for mixing and production]].",
+        "Comfort matters because [[I wear them for long sessions]].",
+        "I want [[replaceable pads and a replaceable cable]] for longevity.",
+        "I don\u2019t need [[wireless or noise cancelling]].",
+        "My budget is [[around $220, with $350 as the hard max]].",
+        "I prefer [[a professional, low-key design]].",
+        "I\u2019m fine with open or closed, but [[clarity and separation matter most]]."
+      ]
+    },
+    {
+      "id": "headphones_070",
+      "gender": "male",
+      "background": "Has a large head and struggles with tight headphones during long listening and work sessions.",
+      "ground_truth_need": "He needs over-ear Bluetooth headphones that fit comfortably on a larger head, as tight clamping causes discomfort quickly. Comfort is the primary driver, followed by a clear microphone for calls. He wants stable connectivity and would like multipoint switching. ANC is optional. Sound quality should be pleasant for music and videos. Target budget is $280 with a hard maximum of $600 if fit and mic quality are truly solved. He prefers roomy earcups and soft padding.",
+      "context_trail": [
+        "I\u2019m looking for wireless over-ear headphones.",
+        "My biggest priority is [[a comfortable fit for a larger head without tight clamping]].",
+        "I also need [[a good mic for frequent calls]].",
+        "Bluetooth should be reliable, so [[stable connectivity matters]].",
+        "Multipoint would help, so [[easy switching between devices is a plus]].",
+        "My budget is [[around $280, with $600 as the hard max]].",
+        "I\u2019d like [[roomy earcups with soft padding]].",
+        "ANC is optional, so [[noise cancelling isn\u2019t a dealbreaker]]."
+      ]
+    },
+    {
+      "id": "headphones_071",
+      "gender": "female",
+      "background": "Buys tech for a household with kids and wants headphones that survive drops, bends, and rough handling.",
+      "ground_truth_need": "She needs tough, simple headphones for a child, prioritizing durability above all. Comfort matters but is secondary, and sound quality just needs to be acceptable for videos and music. She prefers wired to avoid charging and lost pairing. A flexible headband and reinforced cable are desirable. Target budget is $40 with a hard maximum of $75 if the build is significantly sturdier. She prefers a lightweight design and easy-to-clean materials.",
+      "context_trail": [
+        "I\u2019m looking for headphones for a child.",
+        "The most important thing is [[durability that can handle drops and rough use]].",
+        "I prefer [[wired headphones so there\u2019s no charging or pairing issues]].",
+        "Comfort matters, but [[it just needs to be decent for kids]].",
+        "Sound quality only needs to be [[good enough for videos and music]].",
+        "My budget is [[around $40, with $75 as the hard max]].",
+        "I\u2019d like [[a flexible headband]] that won\u2019t snap easily.",
+        "Easy upkeep matters, so [[materials that wipe clean are a plus]]."
+      ]
+    },
+    {
+      "id": "headphones_072",
+      "gender": "male",
+      "background": "Uses headphones daily for YouTube and casual gaming and wants something affordable that won\u2019t fail quickly.",
+      "ground_truth_need": "He wants over-ear headphones that are durable and a good value, because cheap pairs keep losing audio in one ear. Comfort is moderately important for a few hours at a time. Sound quality should be decent for videos and games, not necessarily studio-accurate. He prefers wired for simplicity and to avoid charging. Target budget is $60 with a hard maximum of $100 if the build quality is clearly better. He dislikes bulky, heavy designs.",
+      "context_trail": [
+        "I\u2019m looking for over-ear headphones.",
+        "My top priority is [[durability so I don\u2019t end up with one dead side again]].",
+        "I want [[good value for the money]] rather than premium branding.",
+        "Sound quality should be [[decent for videos and games]].",
+        "I prefer [[wired headphones]] to keep it simple.",
+        "My budget is [[around $60, with $100 as the hard max]].",
+        "Comfort matters because [[I wear them for a few hours at a time]].",
+        "I\u2019d rather avoid [[bulky or heavy designs]]."
+      ]
+    },
+    {
+      "id": "headphones_073",
+      "gender": "female",
+      "background": "Takes long train rides and wants to listen quietly without bothering nearby riders.",
+      "ground_truth_need": "She needs closed-back headphones with minimal sound leakage for commuting, prioritizing low leakage first and comfort second. Noise isolation is important but doesn\u2019t have to be top-tier ANC. She prefers wireless for convenience but is okay with wired if it\u2019s quieter and more reliable. Sound should be balanced for mixed use (podcasts and music). Target budget is $100 with a hard maximum of $160 if leakage control is notably better. She prefers a simple, non-flashy style.",
+      "context_trail": [
+        "I\u2019m looking for headphones for commuting.",
+        "My biggest priority is [[very low sound leakage so I don\u2019t disturb other passengers]].",
+        "Comfort matters because [[I wear them for long rides]].",
+        "I want [[good isolation]] even if it\u2019s not extreme noise cancelling.",
+        "Wireless is preferred, but [[wired is fine if it\u2019s quieter and reliable]].",
+        "My budget is [[around $100, with $160 as the hard max]].",
+        "Sound should be [[balanced for podcasts and music]].",
+        "I prefer [[a simple look]] without flashy styling."
+      ]
+    },
+    {
+      "id": "headphones_074",
+      "gender": "non-binary",
+      "background": "Works in shared spaces and wants a single pair of headphones for calls, focus, and occasional gaming.",
+      "ground_truth_need": "They want over-ear headphones that are comfortable for long wear and have a good microphone for calls. They prefer wireless with stable connectivity and low latency for occasional gaming or video. Noise cancelling is helpful but secondary to comfort and mic performance. Sound should be pleasant and not fatiguing. Target budget is $180 with a hard maximum of $280 if the mic and comfort are clearly better. They\u2019d like multipoint switching and replaceable ear pads.",
+      "context_trail": [
+        "I\u2019m looking for over-ear headphones for everyday use.",
+        "My top priority is [[comfort for long stretches without pressure points]].",
+        "I also need [[a good mic for work calls]].",
+        "Wireless is preferred, but [[stable connectivity matters most]].",
+        "Low latency would help because [[I sometimes game or watch videos]].",
+        "My budget is [[around $180, with $280 as the hard max]].",
+        "Noise cancelling is nice, but [[it\u2019s not my main driver]].",
+        "I\u2019d like [[multipoint and replaceable ear pads]] if possible."
+      ]
+    },
+    {
+      "id": "headphones_075",
+      "gender": "female",
+      "background": "Is sensitive to pressure and gets headaches from tight headbands, but still needs quiet for commuting.",
+      "ground_truth_need": "She wants over-ear headphones that reduce noise for commuting while prioritizing comfort that won\u2019t trigger headaches. She is sensitive to clamp force and the \u201cpressure\u201d sensation from strong ANC. She prefers lightweight designs with roomy earcups and soft pads. Wireless is preferred, and sound quality should be balanced and not harsh. Target budget is $200 with a hard maximum of $320 if comfort is exceptional. She values easy controls and reliable pairing.",
+      "context_trail": [
+        "I\u2019m looking for over-ear headphones.",
+        "My biggest requirement is [[a comfortable fit that won\u2019t trigger headaches from clamping]].",
+        "I still want [[good noise reduction for commuting]].",
+        "I\u2019m sensitive to ANC pressure, so [[less \u201cpressure feeling\u201d is important]].",
+        "I prefer [[lightweight headphones with roomy earcups]].",
+        "My budget is [[around $200, with $320 as the hard max]].",
+        "Sound should be [[balanced and not harsh]].",
+        "I want [[reliable pairing and easy controls]]."
+      ]
+    },
+    {
+      "id": "headphones_076",
+      "gender": "male",
+      "background": "Uses an older sound setup and wants surround-style headphones for late-night gaming without blasting speakers.",
+      "ground_truth_need": "He wants a comfortable, durable gaming headset or headphones setup that supports positional cues and virtual surround for immersive late-night play. Comfort and durability are top priorities, especially ear pads that won\u2019t peel quickly. He prefers wired connections with optional optical/analog compatibility, but can adapt if needed. Target budget is $150 with a hard maximum of $220 if comfort and build are clearly better. He values long-term wearability more than flashy features and wants a solid, non-rattly construction.",
+      "context_trail": [
+        "I\u2019m looking for headphones for gaming at night.",
+        "My top priority is [[comfort and wearability for long sessions]].",
+        "I also need [[durability so pads and joints don\u2019t fall apart]].",
+        "I\u2019d like [[good positional audio or virtual surround]] for immersion.",
+        "I prefer [[wired connections]] for consistent performance.",
+        "My budget is [[around $150, with $220 as the hard max]].",
+        "I\u2019d like [[pads that don\u2019t peel quickly]] if possible.",
+        "I want [[solid build quality without rattles or flimsy parts]]."
+      ]
+    },
+    {
+      "id": "headphones_077",
+      "gender": "female",
+      "background": "Uses a phone without a headphone jack and wants a reliable path to listening without constant replacements.",
+      "ground_truth_need": "She needs over-ear Bluetooth headphones for everyday listening and travel, prioritizing reliable Bluetooth performance and decent battery life. Comfort is important, and she prefers a secure but not tight fit. She does not require noise cancelling. Sound quality should be good enough for mixed use but doesn\u2019t need to be premium. Target budget is $85 with a hard maximum of $120 because she doesn\u2019t want an expensive item that\u2019s costly to replace. She values durability in hinges and headband joints.",
+      "context_trail": [
+        "I\u2019m looking for Bluetooth headphones.",
+        "My biggest priority is [[reliable Bluetooth that doesn\u2019t cut out or glitch]].",
+        "Battery life matters because [[I don\u2019t want to charge constantly]].",
+        "Comfort is important, so [[they shouldn\u2019t feel tight on my head]].",
+        "I don\u2019t need ANC, so [[noise cancelling isn\u2019t required]].",
+        "My budget is [[around $85, with $120 as the hard max]].",
+        "Sound quality should be [[good enough for everyday listening]].",
+        "I want [[durable hinges and headband joints]] that won\u2019t loosen quickly."
+      ]
+    },
+    {
+      "id": "headphones_078",
+      "gender": "non-binary",
+      "background": "Shares an apartment and wants a quiet setup for late-night listening and relaxation without disturbing roommates.",
+      "ground_truth_need": "They want closed-back over-ear headphones that minimize sound leakage and provide decent isolation for late-night use. Comfort is important for long listening, and they prefer a breathable pad material to avoid heat buildup. Sound should be balanced with clear mids for dialogue and podcasts. They are open to wired or wireless, but reliability and durability matter more than features. Target budget is $110 with a hard maximum of $170 if leakage control and comfort are clearly improved.",
+      "context_trail": [
+        "I\u2019m looking for over-ear headphones.",
+        "The most important thing is [[minimal sound leakage so I don\u2019t bother my roommates]].",
+        "I also need [[good isolation for late-night use]].",
+        "Comfort matters because [[I wear them for long stretches]].",
+        "I\u2019d like [[breathable pads]] so my ears don\u2019t get too hot.",
+        "My budget is [[around $110, with $170 as the hard max]].",
+        "Sound should be [[balanced with clear mids for dialogue]].",
+        "I\u2019m open to wired or wireless, but [[reliability matters most]]."
+      ]
+    },
+    {
+      "id": "headphones_079",
+      "gender": "male",
+      "background": "Buys midrange tech and is frustrated by Bluetooth lag and dropouts when watching videos on a laptop.",
+      "ground_truth_need": "He wants Bluetooth headphones that do not suffer noticeable lag when watching video and that maintain a stable connection without periodic stutters. Comfort is important for long viewing sessions. Sound quality should be enjoyable but is secondary to connection behavior. He prefers over-ear for comfort. Battery life should be solid, but he\u2019s fine charging a few times a week. Target budget is $120 with a hard maximum of $200 if latency and stability are demonstrably better than cheap sets. He prefers simple controls and a durable headband.",
+      "context_trail": [
+        "I\u2019m looking for Bluetooth headphones.",
+        "My top priority is [[no noticeable lag or delay when watching videos]].",
+        "I also need [[a stable connection without random stutters]].",
+        "Comfort matters because [[I wear them for long viewing sessions]].",
+        "Sound quality is secondary, just [[pleasant for music and shows]].",
+        "My budget is [[around $120, with $200 as the hard max]].",
+        "I prefer [[over-ear headphones]] for comfort.",
+        "I\u2019d like [[simple controls and a durable headband]]."
+      ]
+    },
+    {
+      "id": "headphones_080",
+      "gender": "female",
+      "background": "Frequently packs headphones into a bag and wants a sturdy setup that can be repaired instead of replaced.",
+      "ground_truth_need": "She wants over-ear headphones with strong durability and easy-to-replace wear parts. The top priority is robust construction at the hinges and headband, followed by replaceable ear pads and a detachable cable to avoid total failure when a cord breaks. Comfort is important for long commutes, and she prefers a balanced sound. Wireless is optional, but longevity matters more than convenience features. Target budget is $150 with a hard maximum of $230 if the design is genuinely serviceable and built to last.",
+      "context_trail": [
+        "I\u2019m looking for over-ear headphones.",
+        "My top priority is [[a sturdy build at the hinges and headband that won\u2019t crack easily]].",
+        "I want [[replaceable ear pads]] so wear doesn\u2019t end the headphones.",
+        "A big deal for me is [[a detachable cable]] so a bad cord doesn\u2019t ruin everything.",
+        "Comfort matters because [[I\u2019ll use them on long commutes]].",
+        "My budget is [[around $150, with $230 as my hard max]].",
+        "I prefer [[balanced sound]] rather than extreme bass.",
+        "Wireless is optional, but [[repairability matters more than extra features]]."
+      ]
+    },
+    {
+      "id": "headphones_081",
+      "gender": "male",
+      "background": "Commutes daily by bus and wants simple audio gear that works reliably without constant charging.",
+      "ground_truth_need": "He needs wired earbuds mainly for podcasts and news during commuting. Reliability and cable durability are the most important factors because previous earbuds failed at the plug. Inline controls are required for pausing and taking calls. Sound quality just needs to be clear for voices, not music-focused. Comfort matters for up to an hour at a time, but he is flexible on fit style. Target budget is $20 with a hard cap of $40; he wants the cheapest option that doesn\u2019t feel disposable.",
+      "context_trail": [
+        "I\u2019m looking for wired earbuds.",
+        "My top priority is [[durability so the cable doesn\u2019t break quickly]].",
+        "I need [[inline controls for calls and playback]].",
+        "I mostly listen to podcasts, so [[clear voices matter more than music tuning]].",
+        "Comfort matters because [[I wear them during my commute]].",
+        "My budget is [[around $20, with $40 as the hard max]].",
+        "I prefer [[a simple, no-frills design]].",
+        "I don\u2019t care about brand, just [[something that works every day]]."
+      ]
+    },
+    {
+      "id": "headphones_082",
+      "gender": "female",
+      "background": "Works in a shared apartment and wants quiet listening while studying and relaxing.",
+      "ground_truth_need": "She wants closed-back over-ear headphones that minimize sound leakage to avoid disturbing roommates. Comfort is important for long study sessions, and she prefers lightweight designs. Sound quality should be balanced for music and videos, but she is not an audiophile. Wireless is preferred for convenience, but she\u2019ll accept wired if it improves value. Target budget is $90 with a hard cap of $140 if isolation and comfort are clearly better.",
+      "context_trail": [
+        "I\u2019m looking for headphones for home use.",
+        "My biggest priority is [[low sound leakage so I don\u2019t disturb roommates]].",
+        "Comfort matters because [[I wear them for long study sessions]].",
+        "I want [[balanced sound for music and videos]].",
+        "Wireless is convenient, but [[it\u2019s not required]].",
+        "My budget is [[around $90, with $140 as the hard max]].",
+        "I\u2019d like [[a lightweight design]].",
+        "I prefer [[a simple, clean look]]."
+      ]
+    },
+    {
+      "id": "headphones_083",
+      "gender": "non-binary",
+      "background": "Records voiceovers at home and needs accurate monitoring without spending studio-level money.",
+      "ground_truth_need": "They need closed-back wired headphones for voice recording and editing, prioritizing clear midrange and vocal accuracy. Comfort is essential for long editing sessions, and durability matters because they use them daily. Replaceable cables and pads are strongly preferred. They do not need wireless or ANC features. Target budget is $130 with a hard cap of $200 if clarity and build quality are significantly better. They prefer a neutral, professional sound profile.",
+      "context_trail": [
+        "I\u2019m looking for headphones for voice work.",
+        "The most important thing is [[clear, accurate mids for vocals]].",
+        "Comfort matters because [[I edit for hours at a time]].",
+        "I want [[closed-back isolation]] for recording.",
+        "Durability matters, so [[replaceable cables and pads are important]].",
+        "My budget is [[around $130, with $200 as the hard max]].",
+        "I don\u2019t need [[wireless or noise cancelling]].",
+        "I prefer [[a neutral, professional sound]]."
+      ]
+    },
+    {
+      "id": "headphones_084",
+      "gender": "male",
+      "background": "Plays console games casually and wants something comfortable that doesn\u2019t look overly gamer-themed.",
+      "ground_truth_need": "He wants over-ear headphones with a microphone for console gaming and chat, prioritizing comfort above all else. Durability is important, as he dislikes headsets that crack or peel. Sound quality should be clear for games and voice, but he doesn\u2019t need competitive-level tuning. He prefers wired for simplicity and compatibility. Target budget is $80 with a hard cap of $130 if comfort and build quality are clearly better. He wants a subtle design without RGB.",
+      "context_trail": [
+        "I\u2019m looking for headphones for console gaming.",
+        "My top priority is [[comfort so I can play for hours]].",
+        "I need [[a built-in mic for voice chat]].",
+        "Durability matters because [[I don\u2019t want them cracking or peeling]].",
+        "Sound just needs to be [[clear for games and chat]].",
+        "My budget is [[around $80, with $130 as the hard max]].",
+        "I prefer [[wired headphones]] for simplicity.",
+        "I want [[a subtle design without flashy gamer looks]]."
+      ]
+    },
+    {
+      "id": "headphones_085",
+      "gender": "female",
+      "background": "Travels frequently on trains and wants lightweight audio gear she can carry all day.",
+      "ground_truth_need": "She wants compact wireless earbuds for commuting, prioritizing comfort and portability. Secure fit matters so they don\u2019t fall out when walking. Sound quality should be balanced for music and podcasts. Battery life should last at least a full day of commuting. Target budget is $70 with a hard cap of $120 if comfort and battery life are clearly better. She prefers discreet designs that don\u2019t draw attention.",
+      "context_trail": [
+        "I\u2019m looking for wireless earbuds.",
+        "My top priority is [[comfort for wearing them throughout the day]].",
+        "I need [[a secure fit so they don\u2019t fall out while walking]].",
+        "Sound should be [[balanced for music and podcasts]].",
+        "Battery life matters because [[I need them to last all day]].",
+        "My budget is [[around $70, with $120 as the hard max]].",
+        "I prefer [[compact, easy-to-carry earbuds]].",
+        "I want [[a discreet look that doesn\u2019t stand out]]."
+      ]
+    },
+    {
+      "id": "headphones_086",
+      "gender": "male",
+      "background": "Works out at home and wants over-ear headphones that stay comfortable during long sessions.",
+      "ground_truth_need": "He wants over-ear wireless headphones for workouts and casual listening, prioritizing comfort and clamp force so they don\u2019t feel tight or slip. Sweat resistance is important but doesn\u2019t need to be extreme. Sound quality should be energetic. Battery life should cover several sessions. Target budget is $120 with a hard cap of $180 if comfort is noticeably better. He prefers simple controls and a sturdy headband.",
+      "context_trail": [
+        "I\u2019m looking for wireless headphones for workouts.",
+        "My biggest priority is [[comfortable fit that doesn\u2019t feel tight or slip]].",
+        "I want [[sound that feels energetic and motivating]].",
+        "Sweat resistance matters because [[I use them during workouts]].",
+        "Battery life should cover [[several sessions per charge]].",
+        "My budget is [[around $120, with $180 as the hard max]].",
+        "I prefer [[simple, easy-to-use controls]].",
+        "I want [[a sturdy headband]] that doesn\u2019t creak or flex."
+      ]
+    },
+    {
+      "id": "headphones_087",
+      "gender": "female",
+      "background": "Listens to calming music and white noise to relax in the evenings.",
+      "ground_truth_need": "She wants over-ear headphones for relaxation at home, prioritizing comfort and soft padding. Sound quality should be gentle and non-fatiguing, not overly bassy. She prefers wireless to avoid cords while relaxing. Battery life should last multiple evenings. Target budget is $100 with a hard cap of $160 if comfort and sound smoothness are clearly better. She dislikes heavy or tight designs.",
+      "context_trail": [
+        "I\u2019m looking for headphones for relaxing at home.",
+        "My top priority is [[comfortable, soft padding for long listening]].",
+        "I want [[gentle, non-fatiguing sound]].",
+        "Wireless is preferred so [[cords don\u2019t get in the way]].",
+        "Battery life should cover [[multiple evenings of use]].",
+        "My budget is [[around $100, with $160 as the hard max]].",
+        "I don\u2019t want [[heavy headphones]].",
+        "I prefer [[a relaxed, not tight fit]]."
+      ]
+    },
+    {
+      "id": "headphones_088",
+      "gender": "non-binary",
+      "background": "Creates videos at home and needs reliable audio monitoring for editing and playback.",
+      "ground_truth_need": "They want closed-back wired headphones for video editing, prioritizing clear dialogue and consistent sound. Comfort is important for long editing sessions, and durability matters for daily use. Replaceable cables are preferred. They do not need wireless or ANC. Target budget is $150 with a hard cap of $230 if build quality and comfort are noticeably better. They prefer a neutral sound that doesn\u2019t exaggerate bass.",
+      "context_trail": [
+        "I\u2019m looking for headphones for video editing.",
+        "The most important thing is [[clear dialogue reproduction]].",
+        "Comfort matters because [[I edit for long periods]].",
+        "I want [[closed-back isolation]] for focused work.",
+        "Durability matters, so [[a replaceable cable is important]].",
+        "My budget is [[around $150, with $230 as the hard max]].",
+        "I don\u2019t need [[wireless or ANC features]].",
+        "I prefer [[a neutral sound without boosted bass]]."
+      ]
+    },
+    {
+      "id": "headphones_089",
+      "gender": "male",
+      "background": "Commutes by train and often falls asleep listening to podcasts or audiobooks.",
+      "ground_truth_need": "He wants comfortable headphones for commuting and light sleep, prioritizing comfort when leaning against a seat. Low sound leakage is important so he doesn\u2019t disturb others. Sound quality just needs to be clear for voices. Wireless is preferred for convenience. Target budget is $60 with a hard cap of $100 if comfort is clearly better. He dislikes bulky designs.",
+      "context_trail": [
+        "I\u2019m looking for headphones for commuting.",
+        "My top priority is [[comfort when resting my head against a seat]].",
+        "I need [[low sound leakage so I don\u2019t bother others]].",
+        "I mostly listen to podcasts, so [[clear voice audio matters most]].",
+        "Wireless is preferred for [[easy use on the train]].",
+        "My budget is [[around $60, with $100 as the hard max]].",
+        "I want [[a lightweight, non-bulky design]].",
+        "I don\u2019t need [[powerful bass or loud volume]]."
+      ]
+    },
+    {
+      "id": "headphones_090",
+      "gender": "female",
+      "background": "Uses headphones while cleaning and doing chores around the house.",
+      "ground_truth_need": "She wants wireless headphones with strong battery life so she can move around freely while doing chores. Comfort is important, and she prefers a secure fit that doesn\u2019t slip when bending. Sound quality should be enjoyable for music and podcasts. Durability matters, but she doesn\u2019t need rugged sports models. Target budget is $80 with a hard cap of $140 if battery life and comfort are clearly better.",
+      "context_trail": [
+        "I\u2019m looking for wireless headphones.",
+        "My top priority is [[long battery life so I don\u2019t have to recharge often]].",
+        "Comfort matters because [[I wear them while moving around]].",
+        "I need [[a secure fit that doesn\u2019t slip when bending]].",
+        "Sound quality should be [[enjoyable for music and podcasts]].",
+        "My budget is [[around $80, with $140 as the hard max]].",
+        "I want [[easy-to-use controls]].",
+        "I don\u2019t need [[rugged sports-specific features]]."
+      ]
+    },
+    {
+      "id": "headphones_091",
+      "gender": "male",
+      "background": "Enjoys bass-heavy genres and wants a fun listening experience without breaking the bank.",
+      "ground_truth_need": "He wants over-ear headphones with strong bass emphasis for music enjoyment. Comfort matters for longer listening sessions, but sound fun is more important than accuracy. Durability is moderately important. Wireless is preferred, but wired is acceptable if it improves bass performance. Target budget is $100 with a hard cap of $180 if bass quality is clearly better. He likes bold sound but not uncomfortable fit.",
+      "context_trail": [
+        "I\u2019m looking for headphones for music.",
+        "My top priority is [[powerful, fun bass]].",
+        "Comfort matters because [[I listen for long sessions]].",
+        "I want [[sound that feels energetic rather than neutral]].",
+        "Wireless is preferred, but [[wired is fine if it sounds better]].",
+        "My budget is [[around $100, with $180 as the hard max]].",
+        "Durability matters, but [[it\u2019s not my main concern]].",
+        "I don\u2019t want [[an overly tight clamp]]."
+      ]
+    },
+    {
+      "id": "headphones_092",
+      "gender": "female",
+      "background": "Works long hours at a desk and wants headphones that won\u2019t cause fatigue.",
+      "ground_truth_need": "She wants over-ear headphones for office work, prioritizing comfort and low fatigue. Noise isolation is helpful but not necessarily ANC. Sound quality should be smooth and balanced for all-day listening. Wireless is preferred, but stability is more important. Target budget is $180 with a hard cap of $260 if comfort is clearly better.",
+      "context_trail": [
+        "I\u2019m looking for headphones for office work.",
+        "My biggest priority is [[all-day comfort without fatigue]].",
+        "I want [[smooth, balanced sound]].",
+        "Some isolation is helpful, but [[ANC isn\u2019t required]].",
+        "Wireless is preferred, but [[stability matters more]].",
+        "My budget is [[around $180, with $260 as the hard max]].",
+        "I prefer [[over-ear headphones]].",
+        "I want [[easy, intuitive controls]]."
+      ]
+    },
+    {
+      "id": "headphones_093",
+      "gender": "non-binary",
+      "background": "Uses headphones while traveling internationally and values consistency across devices.",
+      "ground_truth_need": "They want wireless over-ear headphones with reliable multipoint connectivity for switching between phone, tablet, and laptop. Comfort for long flights is critical, and noise reduction is important but not the only factor. Sound quality should be balanced. Battery life should last a long-haul flight. Target budget is $220 with a hard cap of $320 if multipoint and comfort are excellent.",
+      "context_trail": [
+        "I\u2019m looking for wireless headphones for travel.",
+        "My top priority is [[reliable multipoint switching between devices]].",
+        "Comfort matters because [[I wear them on long flights]].",
+        "I want [[good noise reduction for planes]].",
+        "Sound quality should be [[balanced for mixed content]].",
+        "My budget is [[around $220, with $320 as the hard max]].",
+        "Battery life should last [[a full long-haul flight]].",
+        "I want [[consistent performance across devices]]."
+      ]
+    },
+    {
+      "id": "headphones_094",
+      "gender": "male",
+      "background": "Uses headphones mostly at night and wants something comfortable and quiet for others.",
+      "ground_truth_need": "He wants closed-back over-ear headphones that minimize sound leakage during late-night listening. Comfort is important for long sessions, and sound quality should be clear for movies and music. Wired is preferred to avoid charging. Target budget is $70 with a hard cap of $120 if isolation and comfort are clearly better.",
+      "context_trail": [
+        "I\u2019m looking for headphones for night use.",
+        "My top priority is [[low sound leakage so I don\u2019t wake anyone]].",
+        "Comfort matters because [[I wear them for long sessions]].",
+        "Sound quality should be [[clear for movies and music]].",
+        "I prefer [[wired headphones]] to avoid charging.",
+        "My budget is [[around $70, with $120 as the hard max]].",
+        "I want [[closed-back isolation]].",
+        "I don\u2019t need [[advanced features]]."
+      ]
+    },
+    {
+      "id": "headphones_095",
+      "gender": "female",
+      "background": "Listens to music casually and wants something stylish but still practical.",
+      "ground_truth_need": "She wants wireless headphones that look good and feel comfortable for everyday listening. Comfort is the top priority, followed by sound quality that is pleasant for pop and indie music. Battery life should be solid for daily use. Durability matters but isn\u2019t the main driver. Target budget is $90 with a hard cap of $150 if design and comfort are clearly better.",
+      "context_trail": [
+        "I\u2019m looking for wireless headphones.",
+        "My biggest priority is [[comfort for everyday listening]].",
+        "I also care about [[a stylish design I actually like wearing]].",
+        "Sound quality should be [[pleasant for pop and indie music]].",
+        "Battery life should handle [[daily use without stress]].",
+        "My budget is [[around $90, with $150 as the hard max]].",
+        "Durability matters, but [[it\u2019s not my top concern]].",
+        "I prefer [[a lightweight feel]]."
+      ]
+    },
+    {
+      "id": "headphones_096",
+      "gender": "male",
+      "background": "Wants headphones mainly for phone calls and online meetings.",
+      "ground_truth_need": "He needs wireless headphones with excellent microphone clarity for calls and meetings. Comfort is important for long conversations. Sound quality for music is secondary. He wants stable Bluetooth and easy controls. Target budget is $150 with a hard cap of $280 if mic quality is outstanding.",
+      "context_trail": [
+        "I\u2019m looking for headphones for calls.",
+        "My top priority is [[clear microphone quality]].",
+        "Comfort matters because [[I\u2019m on long calls]].",
+        "Bluetooth should be [[stable and reliable]].",
+        "Sound quality is secondary, just [[good enough for music]].",
+        "My budget is [[around $150, with $280 as the hard max]].",
+        "I want [[easy call controls]].",
+        "I prefer [[over-ear headphones]]."
+      ]
+    },
+    {
+      "id": "headphones_097",
+      "gender": "female",
+      "background": "Exercises outdoors and wants earbuds that stay put and survive weather.",
+      "ground_truth_need": "She needs wireless workout earbuds that are water-resistant and secure for outdoor exercise. Fit security is the top priority. Sound quality should be energetic. Battery life should support multiple workouts. Target budget is $85 with a hard cap of $140 if durability and fit are clearly better.",
+      "context_trail": [
+        "I\u2019m looking for workout earbuds.",
+        "My top priority is [[a secure fit that won\u2019t fall out outdoors]].",
+        "I need [[water resistance for rain and sweat]].",
+        "Sound should be [[energetic and motivating]].",
+        "Battery life should cover [[several workouts]].",
+        "My budget is [[around $85, with $140 as the hard max]].",
+        "Wireless is required so [[cords don\u2019t get in the way]].",
+        "I want [[durable earbuds that don\u2019t feel fragile]]."
+      ]
+    },
+    {
+      "id": "headphones_098",
+      "gender": "non-binary",
+      "background": "Uses headphones for a mix of studying, gaming, and casual listening at home.",
+      "ground_truth_need": "They want over-ear headphones that balance comfort and versatility. Comfort is the top priority, followed by decent sound for mixed use. Durability matters because they use them daily. Wired is preferred for reliability. Target budget is $90 with a hard cap of $150 if comfort and build are clearly better.",
+      "context_trail": [
+        "I\u2019m looking for over-ear headphones.",
+        "My biggest priority is [[comfort for long, mixed-use sessions]].",
+        "I want [[sound that works well for games, videos, and music]].",
+        "Durability matters because [[I use them every day]].",
+        "I prefer [[wired reliability]].",
+        "My budget is [[around $90, with $150 as the hard max]].",
+        "I don\u2019t need [[specialized gaming features]].",
+        "I like [[a simple, versatile design]]."
+      ]
+    },
+    {
+      "id": "headphones_099",
+      "gender": "male",
+      "background": "Listens to audio while working on DIY projects and wants something tough.",
+      "ground_truth_need": "He wants headphones that can handle dust, occasional drops, and rough handling during DIY work. Durability is the top priority. Comfort matters but is secondary. Sound quality should be clear for music and podcasts. Wired is preferred so he doesn\u2019t worry about charging. Target budget is $60 with a hard cap of $100 if build quality is significantly better.",
+      "context_trail": [
+        "I\u2019m looking for tough headphones.",
+        "My top priority is [[durability to handle drops and rough use]].",
+        "Comfort matters, but [[it\u2019s not as important as toughness]].",
+        "Sound quality should be [[clear for music and podcasts]].",
+        "I prefer [[wired headphones]] for simplicity.",
+        "My budget is [[around $60, with $100 as the hard max]].",
+        "I want [[solid construction]] that doesn\u2019t feel flimsy.",
+        "I don\u2019t need [[premium sound features]]."
+      ]
+    },
+    {
+      "id": "headphones_100",
+      "gender": "female",
+      "background": "Uses headphones occasionally and wants a straightforward, hassle-free option.",
+      "ground_truth_need": "She wants simple headphones for occasional use, prioritizing ease of use and comfort. Sound quality just needs to be acceptable. She prefers wireless for convenience but doesn\u2019t want to manage complex settings. Battery life should be reasonable. Target budget is $50 with a hard cap of $90 because she doesn\u2019t use them often. She values simplicity and reliability over advanced features.",
+      "context_trail": [
+        "I\u2019m looking for simple headphones.",
+        "My top priority is [[easy, hassle-free use]].",
+        "Comfort matters because [[I don\u2019t want them annoying to wear]].",
+        "Sound quality just needs to be [[acceptable for casual listening]].",
+        "Wireless is preferred so [[there are fewer cables to deal with]].",
+        "My budget is [[around $50, with $90 as the hard max]].",
+        "Battery life should be [[reasonable for occasional use]].",
+        "I don\u2019t want [[advanced features or complex apps]]."
+      ]
+    }
+  ]
+}

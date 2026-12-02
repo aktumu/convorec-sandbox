@@ -1,0 +1,73 @@
+category: bag
+display_name: Bag
+
+catalog_path: data/categories/bag/products.jsonl
+questions_path: data/categories/bag/questions.yaml
+index_dir: data/categories/bag/index
+
+# Fixed turn-zero assortment shown before any preferences are elicited.
+default_slate:
+  - B00DUGZFWY
+  - B06XZTZ7GB
+  - B0FDGHH62N
+
+scrape:
+  # Broad categories first; specialized persona needs follow.
+  seed_queries:
+    - "bag"
+    - "backpack"
+    - "tote bag"
+    - "messenger bag"
+    - "duffel bag"
+    - "crossbody bag"
+    - "laptop work bag"
+    - "insulated lunch bag"
+    - "soft insulated cooler bag"
+    - "bicycle pannier bag"
+    - "bicycle frame bag"
+    - "front rack touring pannier small waterproof"
+    - "padded ski bag 180cm"
+    - "underseat spinner rolling travel bag"
+    - "heavy duty rolling backpack"
+    - "rolling duffel bag"
+    - "garment travel bag"
+    - "padded camera backpack laptop compartment"
+    - "discreet padded camera shoulder bag"
+    - "running hydration waist pack"
+    - "14 inch padded laptop sleeve"
+    - "padded tablet sleeve accessory pocket"
+    - "heavy punching bag"
+    - "adult bean bag chair washable cover"
+    - "waterproof commuter backpack"
+    - "waterproof cycling messenger bag reflective"
+    - "gym bag shoe compartment"
+    - "work gym laptop bag wet compartment"
+    - "weekender travel bag"
+    - "hiking daypack"
+    - "diaper bag"
+    - "black leather laptop messenger bag"
+    - "black leather zip messenger tablet bag"
+    - "sand proof beach bag wet compartment"
+    - "toiletry bag"
+    - "laundry backpack bag"
+    - "saltwater fishing tackle bag"
+    - "heavy duty tool bag"
+    - "yoga mat bag"
+    - "tech organizer pouch"
+    - "clear stadium bag"
+    - "reusable grocery bags"
+    - "padded guitar pedal gear bag"
+    - "rigid art portfolio bag"
+    - "OverBoard waterproof messenger bag"
+    - "RAINS messenger laptop bag"
+    - "Timbuk2 Classic messenger bag"
+    - "Osprey Daylite hiking backpack"
+    - "MATEIN laptop travel backpack"
+    - "Lowepro camera shoulder bag"
+    - "Travelon anti theft crossbody bag"
+    - "Samsonite leather slim briefcase"
+    - "OGIO gym laptop bag"
+    - "Bogg beach tote bag"
+    - "Herschel laptop backpack"
+  target_products: 300
+  reviews_per_product: 8

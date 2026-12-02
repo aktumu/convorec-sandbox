@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "comforter_001",
+      "gender": "female",
+      "background": "Lives in a warm desert climate apartment and values a plush bed feel without overheating most nights.",
+      "ground_truth_need": "Needs a king-size comforter that feels fluffy and smooth but stays genuinely cool for a hot sleeper. The top priority is breathability and moisture management; anything that traps heat is a dealbreaker. Second priority is a soft outer fabric (no scratchy shell), ideally cotton sateen or similar. Third is maintaining loft without shifting or clumping over time, preferably baffle-box construction. Wants something durable enough for years of use and occasional washing, but not necessarily heirloom. Budget target is $250 with a hard max of $300; willing to pay more for cooling performance.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My main priority is [[cooling and breathability so I don\u2019t overheat]].",
+        "I also need [[a soft, smooth outer fabric that won\u2019t feel scratchy]].",
+        "It should have [[baffle-box or similar construction so the fill doesn\u2019t shift]].",
+        "I\u2019d prefer [[a king size that fully covers the sides of the bed]].",
+        "I want [[something that keeps its loft and doesn\u2019t go flat quickly]].",
+        "I need to stay within [[about $250 target and $300 max]].",
+        "I\u2019d like [[materials that won\u2019t feel plasticky, like avoiding cheap poly shells]]."
+      ]
+    },
+    {
+      "id": "comforter_002",
+      "gender": "male",
+      "background": "Shares a larger new bed with a partner and wants a long-lasting upgrade after several disappointing bedding purchases.",
+      "ground_truth_need": "Wants a high-quality comforter for a newly upsized bed, prioritizing long-term durability and consistent comfort. Dealbreaker is rapid breakdown: clumping fill, seams failing, or losing loft within a couple of seasons. Prefers down or a down-alternative that mimics down\u2019s drape, but is open if performance is comparable and it\u2019s easier to care for. Needs even fill distribution so it doesn\u2019t migrate to one side, ideally with baffles. Should tolerate careful washing or at least spot cleaning without falling apart. Budget target is $200\u2013$250 with a hard max of $300; willing to compromise on brand prestige for reliability.",
+      "context_trail": [
+        "I need a comforter.",
+        "The biggest thing is [[it has to hold up for years without falling apart]].",
+        "I want [[even fill that doesn\u2019t migrate to one side]].",
+        "I\u2019m looking for [[a down feel, either real down or a strong alternative]].",
+        "Ideally it has [[baffle construction so it won\u2019t clump]].",
+        "I need [[something that won\u2019t be ruined by careful washing]].",
+        "My limit is [[around $300 max, ideally less]].",
+        "I\u2019d prefer [[a balanced, year-round warmth rather than super heavy winter weight]]."
+      ]
+    },
+    {
+      "id": "comforter_003",
+      "gender": "non-binary",
+      "background": "Lives in a small UK flat and prefers researching purchases carefully to avoid misleading marketing and markups.",
+      "ground_truth_need": "Seeks a down duvet/comforter available in the UK with honest specs and strong value, prioritizing trustworthy sourcing and performance claims. The top priority is avoiding misleading advertising: wants clear fill type, fill power (or equivalent), and construction details. Second priority is warmth suited to a mild-to-cool climate without overheating, aiming for an all-season weight. Third is durability and craftsmanship, including stitch quality and baffle-box design to prevent shifting. Prefers reputable down (e.g., goose down) but is open to alternatives if transparency is better. Budget target is \u00a3200\u2013\u00a3300 with a hard cap around \u00a3350, prioritizing verifiable quality over hype.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My top concern is [[clear, trustworthy specs instead of vague marketing]].",
+        "I need [[UK availability with reasonable shipping and returns]].",
+        "I want [[an all-season warmth level that won\u2019t overheat me]].",
+        "It should have [[baffle-box style construction to keep fill in place]].",
+        "I\u2019m leaning toward [[goose down or a comparable high-performance fill]].",
+        "My budget is [[about \u00a3300, with \u00a3350 as the hard ceiling]].",
+        "I\u2019d prefer [[a shell fabric that feels smooth, not noisy or crunchy]]."
+      ]
+    },
+    {
+      "id": "comforter_004",
+      "gender": "female",
+      "background": "Sleeps in a cool bedroom most nights and enjoys natural fibers, but dislikes complicated care routines.",
+      "ground_truth_need": "Wants a wool comforter for a bedroom that sits around 50\u00b0F most of the year, prioritizing comfortable temperature regulation without the \u201csweaty\u201d feeling. The biggest priority is breathable, steady warmth that works across seasons; doesn\u2019t want heavy down-like heat spikes. Second priority is reputable build quality so it lasts several years without matting or bunching. Third is ease of care: would strongly prefer washable or at least low-fuss maintenance with clear instructions. Prefers natural materials and avoids down. Budget target is $250 with a hard max of $300; willing to pay near the cap for proven wool quality.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main thing is [[wool fill for steady, breathable warmth]].",
+        "I need [[it to work year-round in a room around 50\u00b0F]].",
+        "I want [[a reputable, well-made option that won\u2019t mat quickly]].",
+        "Ideally it\u2019s [[washable or at least easy to maintain]].",
+        "I\u2019d like [[a comfortable loft\u2014not paper-thin]].",
+        "My spending limit is [[$300 max, preferably closer to $250]].",
+        "I\u2019m trying to avoid [[anything that feels overly synthetic or plasticky]]."
+      ]
+    },
+    {
+      "id": "comforter_005",
+      "gender": "male",
+      "background": "Budget-conscious renter outfitting a first adult bedroom setup and wants good value without endless shopping research.",
+      "ground_truth_need": "Needs a great-value comforter that feels comfortable and survives regular use, prioritizing price-performance above all. Dealbreaker is paying premium money for something that pills, flattens, or feels rough within months. Wants a straightforward recommendation that avoids confusing marketing. Second priority is a comfortable hand-feel (soft shell fabric) rather than crunchy microfiber. Third is all-season usability in a moderately heated apartment, avoiding extreme warmth. Accepts synthetic fill if it feels decent and lasts. Budget target is $120 with a hard max of $180; would only stretch if durability is clearly better and warranties/returns are strong.",
+      "context_trail": [
+        "I want to buy a comforter.",
+        "My biggest priority is [[great value for the money]].",
+        "I need [[a soft feel that doesn\u2019t come off scratchy]].",
+        "I want [[something that won\u2019t go flat or pill quickly]].",
+        "It should be [[comfortable for year-round use]].",
+        "I\u2019d like [[simple, clear product details without hype]].",
+        "My budget is [[around $120, hard max $180]].",
+        "I prefer [[easy care, like machine-washable if possible]]."
+      ]
+    },
+    {
+      "id": "comforter_006",
+      "gender": "female",
+      "background": "Shares a bed with a partner who likes fluffy bedding, but she tends to sleep warm and wakes up sweaty.",
+      "ground_truth_need": "Looking for a king comforter that keeps both sleepers comfortable, prioritizing cooling performance to stop nighttime overheating. Dealbreaker is heavy, heat-trapping fill that causes sweating. Second priority is loft and \u201cfluffy\u201d appearance to satisfy partner preferences while still feeling breathable. Third is moisture-wicking or at least quick-drying shell materials; dislikes clingy synthetic shells. Would accept down alternative if it sleeps cooler and stays evenly distributed. Needs durable stitching and minimal fill shifting. Budget target is $275 with a firm max of $325; willing to spend near max for a noticeable cooling upgrade.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[it has to sleep cool for a hot sleeper]].",
+        "I also want [[a fluffy, lofty look rather than flat bedding]].",
+        "I need [[materials that handle moisture and don\u2019t feel clammy]].",
+        "It should be [[king size for two people]].",
+        "I want [[even fill distribution so it doesn\u2019t bunch up]].",
+        "I can spend [[about $275, with $325 as my max]].",
+        "I\u2019d prefer [[a soft shell fabric, not noisy microfiber]]."
+      ]
+    },
+    {
+      "id": "comforter_007",
+      "gender": "unspecified",
+      "background": "Gift buyer planning a special birthday upgrade and wants something that feels premium and lasts for decades.",
+      "ground_truth_need": "Seeking a premium down comforter and cover as a long-term investment, prioritizing longevity above all. The top requirement is exceptional durability\u2014aiming for decades of use without significant loss of loft or structural failure. Second is high-end construction that prevents down migration and cold spots, ideally true baffle-box. Third is comfort: soft, quiet shell fabric and a cozy drape. Prefers real down (goose) with responsible sourcing, but will consider elite alternatives only if lifespan and feel match. Wants a matching cover that protects and improves washability. Budget target is $450 with a hard max of $650; willing to pay more for proven heirloom quality.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My main priority is [[an heirloom-level option that can last decades]].",
+        "I need [[construction that prevents down shifting and cold spots]].",
+        "I\u2019m specifically looking for [[real goose down for that classic drape]].",
+        "I also want [[a cover that protects it and makes care easier]].",
+        "I prefer [[a smooth, quiet shell fabric rather than crisp and noisy]].",
+        "My budget is [[around $450, with $650 as the hard max]].",
+        "I\u2019d like [[reputable sourcing and quality control, not generic mystery fill]]."
+      ]
+    },
+    {
+      "id": "comforter_008",
+      "gender": "male",
+      "background": "Has allergies and is cautious about bedding materials, aiming for comfort without triggering symptoms.",
+      "ground_truth_need": "Needs a comforter that is comfortable and durable while being allergy-friendly. Dealbreaker is anything that aggravates allergies\u2014prefers hypoallergenic construction, tightly woven shell, and materials that resist dust buildup. Second priority is long-term durability, since prior bedding has degraded quickly. Third is moderate warmth for year-round use, avoiding overly heavy winter weights. Open to down alternative if it reduces allergens and is easy to maintain; would consider down only with strong hypoallergenic treatment and quality casing. Wants good stitching to prevent fill leakage. Budget target is $180 with a hard max of $260; will pay more if allergy performance is clearly better.",
+      "context_trail": [
+        "I need a comforter.",
+        "My top priority is [[allergy-friendly materials and construction]].",
+        "I want [[something durable that won\u2019t degrade fast]].",
+        "I need [[a year-round warmth level, not super heavy]].",
+        "I prefer [[a tightly woven shell to prevent fill leakage]].",
+        "I\u2019m leaning toward [[a down alternative to reduce allergen risk]].",
+        "I can spend [[about $180, hard max $260]].",
+        "I\u2019d like [[easy-care cleaning without special treatments every time]]."
+      ]
+    },
+    {
+      "id": "comforter_009",
+      "gender": "female",
+      "background": "Lives in a humid region and often wakes up damp, prioritizing breathable bedding that feels fresh.",
+      "ground_truth_need": "Wants a comforter tailored to a warm sleeper in a humid environment, prioritizing breathability and moisture management to avoid waking up sweaty. Dealbreaker is heat retention or a shell that traps humidity. Second priority is a lightweight feel with enough loft to feel cozy, not a flat blanket. Third is materials: prefers natural, breathable shells (cotton, bamboo-derived viscose, or similar) and avoids cheap-feeling poly blends. Needs durability and resistance to clumping. Budget target is $160 with a hard max of $240; will stretch only if cooling and moisture control are convincingly better.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main thing is [[breathability and moisture control for humid nights]].",
+        "I want [[a lightweight feel that still feels cozy]].",
+        "I prefer [[a breathable shell fabric rather than a cheap poly blend]].",
+        "It should have [[enough loft so it doesn\u2019t feel flat]].",
+        "I need [[fill that won\u2019t clump over time]].",
+        "My budget is [[about $160, with $240 as my max]].",
+        "I\u2019d like [[something that stays comfortable across seasons]]."
+      ]
+    },
+    {
+      "id": "comforter_010",
+      "gender": "non-binary",
+      "background": "Enjoys a minimalist home and dislikes replacing items frequently, aiming for a reliable bedding staple.",
+      "ground_truth_need": "Seeking a durable down comforter with a focus on long-term performance and stable fill distribution. The top priority is durability: strong stitching, high-quality shell, and construction that stays intact across years. Second priority is preventing down migration and lumping, ideally baffle-box with good compartment sizing. Third is comfort: a soft, non-scratchy exterior and a pleasant drape. Wants medium warmth suitable for most of the year, not an ultra-warm winter-only piece. Open to reputable down alternatives if they meet durability goals. Budget target is $250 with a hard max of $400, prioritizing longevity over initial cost.",
+      "context_trail": [
+        "I need a comforter.",
+        "My main priority is [[long-term durability and strong construction]].",
+        "I need [[fill that won\u2019t migrate or clump into lumps]].",
+        "I want [[a soft shell that feels comfortable against the skin]].",
+        "I\u2019m aiming for [[a medium warmth level for most of the year]].",
+        "I\u2019m open to [[either quality down or an equally durable alternative]].",
+        "I can spend [[around $250, hard max $400]].",
+        "I\u2019d like [[reliable quality control rather than inconsistent batches]]."
+      ]
+    },
+    {
+      "id": "comforter_011",
+      "gender": "female",
+      "background": "Recently upgraded to a larger mattress and wants bedding that fits properly without constant tugging.",
+      "ground_truth_need": "Needs a comforter for a new, bigger bed, prioritizing correct sizing and coverage so it doesn\u2019t slide off or leave sides exposed. Dealbreaker is a comforter that feels too small or shifts awkwardly during sleep. Second priority is comfortable warmth appropriate for shared sleeping\u2014cozy but not stifling. Third is material feel: wants something soft rather than scratchy or crunchy. Prefers a fill that stays evenly distributed and doesn\u2019t clump. Budget target is $220 with a hard max of $320; will pay more for a true oversized king or generous cut that solves coverage issues.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[proper sizing with generous coverage for a bigger bed]].",
+        "I need [[a comfortable warmth level for two sleepers]].",
+        "I want [[a soft feel, not scratchy or crunchy]].",
+        "It should have [[fill that stays evenly distributed]].",
+        "I\u2019d like [[something that drapes nicely rather than feeling stiff]].",
+        "My budget is [[around $220, hard max $320]].",
+        "I prefer [[a product that won\u2019t feel cheaply made]]."
+      ]
+    },
+    {
+      "id": "comforter_012",
+      "gender": "male",
+      "background": "Practical shopper replacing a comforter that failed after washing and now prioritizes easy care and resilience.",
+      "ground_truth_need": "Looking for a duvet/comforter that can handle washing without falling apart, since a previous one degraded despite following care instructions. Dealbreaker is a comforter that clumps, tears, or loses loft after a few washes. Second priority is construction quality\u2014baffles or box stitching to prevent shifting. Third is comfort and warmth suitable for typical indoor temperatures, avoiding extremes. Open to down, silk, wool, or high-quality alternatives, but wants clear care guidance and proven wash resilience. Budget target is $200 with a hard max of $350; willing to pay extra if the wash-durability is well established.",
+      "context_trail": [
+        "I need a comforter.",
+        "The biggest issue is [[it must hold up well to washing]].",
+        "I want [[construction that prevents clumping and shifting]].",
+        "I\u2019m aiming for [[comfortable, moderate warmth for indoors]].",
+        "I\u2019m open on fill, but I want [[proven quality materials rather than gimmicks]].",
+        "I need [[clear care instructions that match real-world use]].",
+        "My budget is [[about $200, hard max $350]].",
+        "I\u2019d prefer [[something that stays fluffy instead of collapsing over time]]."
+      ]
+    },
+    {
+      "id": "comforter_013",
+      "gender": "female",
+      "background": "Sensitive to texture and dislikes most polyester blends, aiming for a noticeably nicer bedroom feel.",
+      "ground_truth_need": "Wants a comforter or bedspread made from higher-quality materials, prioritizing tactile comfort and avoiding cheap-feeling fabric. Dealbreaker is a poly-blend shell that feels rough, slick, or traps heat. Second priority is overall comfort: soft hand-feel and pleasant drape that feels \u201cgrown-up\u201d and cozy. Third is decent durability for several years without pilling or seam issues. Warmth should be moderate for year-round use in a climate-controlled home. Prefers natural fibers (cotton shell, maybe wool fill), but is flexible if it feels premium. Budget target is $180 with a hard max of $280; will spend more only if materials are clearly superior.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My top priority is [[avoiding cheap poly-blend materials]].",
+        "I need [[a really soft, comfortable feel against the skin]].",
+        "I want [[something that won\u2019t pill or wear out quickly]].",
+        "I\u2019m aiming for [[a moderate warmth that works most of the year]].",
+        "I prefer [[natural-feeling fabrics like cotton for the outer shell]].",
+        "My budget is [[around $180, hard max $280]].",
+        "I\u2019d like [[a comforter that looks nice on the bed without needing a separate cover]]."
+      ]
+    },
+    {
+      "id": "comforter_014",
+      "gender": "male",
+      "background": "Sleeps hot but still wants the cozy loft of a traditional down comforter without the weight.",
+      "ground_truth_need": "Looking for an affordable down comforter that works for a hot sleeper, prioritizing temperature control while keeping a classic down feel. Dealbreaker is a down comforter that runs overly warm or feels heavy and stifling. Second priority is price: needs a clear budget cap and good value. Third is durability: wants it to maintain loft and not leak feathers or clump. Prefers lighter fill weight or an all-season down option with breathable cotton shell. Needs sizing for a queen bed. Budget target is $150 with a hard max of $200; will accept slightly less fluff if it sleeps cooler and stays within budget.",
+      "context_trail": [
+        "I need a comforter.",
+        "My main priority is [[something that won\u2019t make a hot sleeper overheat]].",
+        "I need to keep it [[under $200]].",
+        "I\u2019d like [[a down comforter feel rather than a flat blanket]].",
+        "I want [[a lighter, all-season weight instead of heavy winter warmth]].",
+        "It should have [[a breathable shell fabric]].",
+        "I need [[queen size]].",
+        "I want [[decent durability so it won\u2019t clump or leak quickly]]."
+      ]
+    },
+    {
+      "id": "comforter_015",
+      "gender": "female",
+      "background": "Prefers buying domestically made goods when possible and is frustrated by bedding that shifts and looks lumpy.",
+      "ground_truth_need": "Wants a high-quality goose down comforter that stays evenly filled, prioritizing preventing down migration and maintaining an even, polished look. Dealbreaker is fill shifting to one side or creating cold spots. Second priority is domestic manufacturing preference\u2014would strongly like made-in-USA if available, but will compromise if quality is clearly better elsewhere. Third is overall build quality: baffle-box, strong stitching, and a downproof shell to minimize leakage. Warmth should be medium, suitable for most of the year. Budget target is $350 with a hard max of $500; willing to spend more for consistent fill stability and workmanship.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The biggest thing is [[no down migration or lumpy shifting]].",
+        "I would strongly prefer [[made in the USA if possible]].",
+        "I want [[goose down for a premium feel]].",
+        "It should have [[baffle-box construction for even coverage]].",
+        "I need [[a downproof shell so feathers don\u2019t poke out]].",
+        "My budget is [[around $350, hard max $500]].",
+        "I\u2019m aiming for [[a medium warmth level rather than ultra-warm]]."
+      ]
+    },
+    {
+      "id": "comforter_016",
+      "gender": "non-binary",
+      "background": "Moves frequently and wants one versatile comforter that works across seasons without needing multiple bedding sets.",
+      "ground_truth_need": "Needs a single comforter for year-round use, prioritizing versatility across climates and indoor temperatures. Dealbreaker is a comforter that\u2019s either too hot for summer or too thin for cooler months in a lightly heated room. Second priority is durability for frequent use and occasional washing during moves. Third is comfort: wants a soft, inviting feel with moderate loft. Open to wool, down, or high-quality down alternative, but wants reliable performance rather than marketing terms. Budget target is $230 with a hard max of $350; will pay more only if it clearly replaces the need for separate seasonal comforters.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My main priority is [[true year-round versatility across seasons]].",
+        "I need [[durability since it\u2019ll be used constantly]].",
+        "I want [[a soft, comfortable feel]].",
+        "I\u2019m looking for [[moderate loft, not paper-thin]].",
+        "I\u2019m open on fill, but I want [[reliable performance over marketing claims]].",
+        "My budget is [[about $230, hard max $350]].",
+        "I\u2019d like [[care that isn\u2019t overly delicate or fussy]]."
+      ]
+    },
+    {
+      "id": "comforter_017",
+      "gender": "male",
+      "background": "Detail-oriented shopper comparing materials like down versus silk and wants a clear path to a long-lasting choice.",
+      "ground_truth_need": "Seeking a BIFL-style comforter/duvet with premium construction, prioritizing longevity and structural integrity. Dealbreaker is poor build: weak stitching, thin shell, or fill that breaks down quickly. Second priority is consistent warmth without cold spots, ideally via baffles that keep fill in place. Third is material decision: interested in down but also considering silk or other alternatives if they\u2019re more stable and durable. Wants a comfortable, non-scratchy shell and a medium warmth suitable for indoor use. Budget target is $300 with a hard max of $450; willing to invest if the product has strong long-term reviews and warranty support.",
+      "context_trail": [
+        "I need a comforter.",
+        "The top priority is [[a long-lasting, BIFL-level build quality]].",
+        "I need [[even warmth without cold spots]].",
+        "I want [[baffle construction so the fill stays put]].",
+        "I\u2019m debating [[down versus silk or another premium alternative]].",
+        "I want [[a soft shell that won\u2019t feel scratchy]].",
+        "My budget is [[around $300, hard max $450]].",
+        "I\u2019d like [[a company with strong support or warranty options]]."
+      ]
+    },
+    {
+      "id": "comforter_018",
+      "gender": "female",
+      "background": "Likes quilts aesthetically but is compromising with a partner who prefers a classic comforter look and feel.",
+      "ground_truth_need": "Needs a king-size comforter that satisfies a partner\u2019s preference for comforters while still fitting a cohesive bedroom style. The top priority is comfort and coziness\u2014must feel inviting and soft, not stiff. Second is size and drape on a king bed to avoid constant adjustment. Third is material quality: wants to avoid cheap-feeling fabrics and prefers something breathable. Warmth should be moderate since they keep the bedroom temperate year-round. Open to down alternative if it\u2019s easy care. Budget target is $200 with a hard max of $320; willing to pay more for better fabric and a polished look.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My main priority is [[a soft, cozy feel that\u2019s actually comfortable]].",
+        "I need [[a good king-size drape and coverage]].",
+        "I want [[decent material quality, not cheap fabric]].",
+        "I\u2019m aiming for [[a moderate warmth level]].",
+        "I\u2019d prefer [[something breathable rather than heat-trapping]].",
+        "My budget is [[around $200, hard max $320]].",
+        "I\u2019d like [[a simple, classic look that works with the rest of the bedding]]."
+      ]
+    },
+    {
+      "id": "comforter_019",
+      "gender": "unspecified",
+      "background": "Sleeps warm and hates waking up tangled in heavy bedding, preferring lighter, more responsive materials.",
+      "ground_truth_need": "Looking for a comforter that works for a warm sleeper, prioritizing low weight and airflow to prevent overheating and tangling. Dealbreaker is heavy warmth that causes sweating or a comforter that feels stiff and traps them when turning. Second priority is a smooth, non-scratchy surface; dislikes rough or crunchy shells. Third is durability: wants it to keep shape and not shift into lumps. Open to down alternative, wool, or lightweight down depending on temperature performance. Budget target is $140 with a hard max of $220; willing to sacrifice extreme fluffiness to stay cooler and lighter.",
+      "context_trail": [
+        "I need a comforter.",
+        "My top priority is [[a lightweight comforter that won\u2019t overheat me]].",
+        "I want [[a smooth feel, not scratchy]].",
+        "I need [[good airflow so it doesn\u2019t trap heat]].",
+        "I prefer [[something that won\u2019t feel stiff or restrictive]].",
+        "It should have [[fill that doesn\u2019t clump into lumps]].",
+        "My budget is [[around $140, hard max $220]].",
+        "I\u2019m okay with [[less loft if it stays cooler]]."
+      ]
+    },
+    {
+      "id": "comforter_020",
+      "gender": "female",
+      "background": "Homebody who prioritizes a cozy bedroom but has a firm spending plan and dislikes getting upsold.",
+      "ground_truth_need": "Wants a bedroom comforter with a clear budget expectation, prioritizing staying within budget while still getting a noticeable comfort upgrade. Dealbreaker is paying a premium for minor differences or unclear specs. Second priority is comfort: wants a soft, pleasant feel and moderate loft. Third is durability for several years, including stitching that won\u2019t unravel and a fill that won\u2019t bunch. Warmth should be adaptable\u2014comfortable in a typical climate-controlled bedroom. Prefers avoiding scratchy fabrics and overly synthetic feel, but will accept blends if they\u2019re genuinely comfortable. Budget target is $250 with a hard max of $275; prefers strong return policies.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[staying around $250 with a hard max of $275]].",
+        "I want [[a comfortable, soft feel]].",
+        "I\u2019d like [[moderate loft so it feels cozy]].",
+        "I need [[decent durability for a few years]].",
+        "I want [[fill that won\u2019t bunch up or shift badly]].",
+        "I\u2019m aiming for [[a warmth level that works in a standard bedroom]].",
+        "I prefer [[not getting upsold by vague \u201cluxury\u201d claims]]."
+      ]
+    },
+    {
+      "id": "comforter_021",
+      "gender": "male",
+      "background": "Lives in a hot climate and wants bedding that feels luxurious but won\u2019t turn the bed into a furnace.",
+      "ground_truth_need": "Seeks a king comforter that solves overheating first and foremost, because both sleepers wake up too warm. A true cooling, breathable build with good moisture handling is the main dealbreaker; anything that traps heat or feels clammy is out. Next most important is keeping a plush, fluffy look without becoming heavy or stifling. Also wants a smooth shell fabric that won\u2019t feel scratchy, plus construction that keeps fill evenly distributed. Budget target is $275 with a hard max of $320; willing to pay near the cap if cooling performance is clearly better than standard \u201call-season\u201d comforters.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[it needs to sleep cool so we don\u2019t overheat]].",
+        "I also want [[good breathability and moisture handling]].",
+        "I\u2019d like [[a fluffy, lofty feel rather than something flat]].",
+        "It should have [[a smooth shell that won\u2019t feel scratchy]].",
+        "I need [[fill that stays even instead of shifting around]].",
+        "My budget is [[around $275, with $320 as a hard max]].",
+        "I\u2019d prefer [[a king size that works well for two people]]."
+      ]
+    },
+    {
+      "id": "comforter_022",
+      "gender": "female",
+      "background": "Upgrading bedding after moving in with a partner and wants something comfortable that won\u2019t feel like a cheap synthetic.",
+      "ground_truth_need": "Wants a comforter that feels genuinely comfortable and higher quality, with the top dealbreaker being avoiding cheap-feeling materials\u2014especially plasticky poly-blend shells that feel rough or trap heat. Second priority is overall comfort and softness, since prior bedding has been criticized as uncomfortable. Third is durability for several years, including stitching and fill stability so it doesn\u2019t get lumpy. Prefers a versatile warmth level for normal indoor temperatures. Budget target is $180 with a firm cap at $250; will stretch only if the fabric quality and comfort are noticeably better.",
+      "context_trail": [
+        "I need a comforter.",
+        "My main priority is [[not buying something made from cheap-feeling materials]].",
+        "I also need [[it to feel truly comfortable and soft]].",
+        "I want [[something that won\u2019t wear out quickly]].",
+        "I\u2019m looking for [[a warmth level that works most of the year]].",
+        "I\u2019d prefer [[a fabric that doesn\u2019t feel overly synthetic]].",
+        "My budget is [[around $180, with $250 as the hard max]].",
+        "I\u2019d like [[a simple option that\u2019s not overwhelming to choose]]."
+      ]
+    },
+    {
+      "id": "comforter_023",
+      "gender": "non-binary",
+      "background": "Detail-oriented shopper in the UK who dislikes hype and wants clear specs when buying higher-end bedding.",
+      "ground_truth_need": "Looking for a down duvet/comforter available in the UK, with transparency as the top priority\u2014clear fill type, construction, and credible performance details, since the market feels full of markups and vague claims. Second priority is reputable sourcing and consistent quality, ideally goose down with reliable standards rather than \u201cmystery down.\u201d Third is an all-season warmth level that works in a mild-to-cool home without overheating. Wants baffle-style construction to prevent shifting. Budget target is \u00a3250 with a hard max of \u00a3350; willing to pay more for verifiable quality and strong returns.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My top priority is [[honest, detailed specs rather than vague marketing]].",
+        "I need [[it to be readily available in the UK]].",
+        "I\u2019m leaning toward [[goose down from a reputable source]].",
+        "I want [[an all-season warmth level, not extreme winter weight]].",
+        "It should have [[construction that keeps the fill from shifting]].",
+        "My budget is [[about \u00a3250, with \u00a3350 as a hard cap]].",
+        "I\u2019d like [[a reasonable return policy in case it\u2019s not right]]."
+      ]
+    },
+    {
+      "id": "comforter_024",
+      "gender": "male",
+      "background": "Has washed and ruined comforters before and now wants something that survives real-life maintenance.",
+      "ground_truth_need": "Needs a long-lasting duvet/comforter where the top dealbreaker is wash resilience\u2014previous bedding clumped and broke down even when following care directions. Second priority is durable construction and stitch quality to avoid tearing, leaking, or early failure. Third is baffle or box construction that prevents shifting and cold spots. Open to goose down or a premium alternative, including silk, if it truly holds up better over time. Wants moderate warmth for typical indoor temps. Budget target is $280 with a hard max of $400; willing to pay more for proven longevity and care performance.",
+      "context_trail": [
+        "I need a comforter.",
+        "The biggest requirement is [[it must hold up to washing without clumping or falling apart]].",
+        "I need [[strong build quality and stitching]].",
+        "I want [[baffle or box construction to keep the fill stable]].",
+        "I\u2019m open to [[down or a premium alternative if it lasts longer]].",
+        "I\u2019m aiming for [[moderate warmth for indoor use]].",
+        "My budget is [[around $280, hard max $400]].",
+        "I\u2019d like [[reliable reviews that speak to long-term use]]."
+      ]
+    },
+    {
+      "id": "comforter_025",
+      "gender": "female",
+      "background": "Buying a birthday gift meant to become a family heirloom and wants a premium, durable setup.",
+      "ground_truth_need": "Looking for a premium comforter intended to last at least 30 years, making longevity and craftsmanship the top priority and dealbreaker. Second priority is fill stability and construction that avoids cold spots over decades, such as true baffle-box and a downproof shell. Third is pairing it with a protective cover to extend life and ease care. Prefers high-quality goose down for drape and comfort, with reputable sourcing. Warmth should be versatile rather than ultra-heavy. Budget target is $500 with a hard max of $700; willing to pay for proven durability, consistent quality control, and strong warranty/support.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[it needs to last 30 years or more]].",
+        "I want [[construction that prevents cold spots and shifting]].",
+        "I\u2019d like [[high-quality goose down for a premium feel]].",
+        "I also need [[a cover that protects it long-term]].",
+        "I prefer [[a downproof shell so fill doesn\u2019t leak]].",
+        "My budget is [[around $500, with $700 as the hard max]].",
+        "I\u2019m aiming for [[a versatile warmth level rather than super heavy]]."
+      ]
+    },
+    {
+      "id": "comforter_026",
+      "gender": "unspecified",
+      "background": "Newly upgraded to a larger bed and wants a reliable comforter that feels like a clear step up.",
+      "ground_truth_need": "Needs a quality comforter sized appropriately for a new larger bed, with fit and coverage as the top priority\u2014previous bedding felt too small and annoying. Second priority is overall comfort, wanting a soft, cozy feel without scratchiness. Third is durable quality so it lasts several years without losing loft or clumping. Open to down or a strong down alternative, prioritizing consistent performance over the exact fill. Wants a moderate, year-round warmth level. Budget target is $240 with a hard max of $320; will spend closer to the max if the size and comfort are clearly better than basic options.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My main priority is [[proper sizing and coverage for a bigger bed]].",
+        "I need [[it to feel soft and comfortable]].",
+        "I want [[quality that will last a few years]].",
+        "I\u2019m open to [[down or a good alternative]].",
+        "I\u2019m aiming for [[a year-round warmth level]].",
+        "My budget is [[around $240, hard max $320]].",
+        "I\u2019d like [[fill that doesn\u2019t end up lumpy]]."
+      ]
+    },
+    {
+      "id": "comforter_027",
+      "gender": "male",
+      "background": "Hot sleeper on a tighter budget who wants down-like comfort without paying premium prices.",
+      "ground_truth_need": "Wants an affordable down comforter that won\u2019t overheat, with cooling comfort as the top dealbreaker because he sleeps warm. Second priority is staying under a strict price cap, since this is a practical purchase. Third is a decent down feel and loft without being overly heavy. Also wants reasonable durability\u2014no obvious feather leakage or rapid flattening. Prefers a breathable cotton shell. Budget target is $150 with a hard max of $200; willing to accept slightly less loft if it stays cooler and meets the budget.",
+      "context_trail": [
+        "I need a comforter.",
+        "The most important thing is [[it can\u2019t make me overheat at night]].",
+        "I need [[to keep it under $200]].",
+        "I\u2019d like [[a down comforter feel with some loft]].",
+        "I want [[a lighter weight rather than a heavy winter one]].",
+        "I prefer [[a breathable shell fabric]].",
+        "My spending target is [[about $150]].",
+        "I need [[reasonable durability so it doesn\u2019t flatten fast]]."
+      ]
+    },
+    {
+      "id": "comforter_028",
+      "gender": "female",
+      "background": "Lives in a place with cooler nights and is exploring non-down options for a more natural bedding setup.",
+      "ground_truth_need": "Looking for a wool comforter with temperature regulation as the top priority, since the bedroom runs cool at night but can vary across the year. Dealbreaker is a comforter that feels stifling or swings too hot/too cold; wants steady warmth and breathability. Second priority is reputable quality, because she\u2019s unsure which wool brands are trustworthy. Third is a warmth level suited to nights around 50\u00b0F with seasonal variation. Prefers avoiding down entirely. Budget target is $250 with a hard max of $300; willing to pay up to the max for proven materials and construction.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My main priority is [[a wool comforter for breathable, steady warmth]].",
+        "I need [[a reputable brand with consistent quality]].",
+        "It should work for [[cool nights around 50\u00b0F]].",
+        "I want [[good temperature regulation across the year]].",
+        "I\u2019m trying to avoid [[down entirely]].",
+        "My budget is [[up to $300 max]].",
+        "I\u2019d like [[clear guidance on care and upkeep]]."
+      ]
+    },
+    {
+      "id": "comforter_029",
+      "gender": "non-binary",
+      "background": "Enjoys a fluffy bed aesthetic and is frustrated that many \u201ccool\u201d comforters feel thin or rough.",
+      "ground_truth_need": "Needs a breathable comforter that still looks and feels plush, with the top dealbreaker being a cooling option that\u2019s flat or scratchy. Second priority is a smooth, soft hand-feel that feels nice against skin. Third is breathability suited to a warm climate, avoiding heat buildup. Wants decent loft without excessive weight, and fill that stays evenly distributed. Prefers king size for an oversized look. Budget target is $260 with a hard max of $320; willing to pay more for a rare combo of cool + fluffy + soft.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main priority is [[a cool-sleeping comforter that\u2019s still fluffy]].",
+        "I also need [[a smooth, soft feel rather than scratchy fabric]].",
+        "It has to be [[breathable enough for warm weather]].",
+        "I want [[loft without it feeling overly heavy]].",
+        "I need [[fill that stays even and doesn\u2019t shift]].",
+        "My budget is [[around $260, hard max $320]].",
+        "I\u2019d prefer [[a king size for a fuller drape]]."
+      ]
+    },
+    {
+      "id": "comforter_030",
+      "gender": "male",
+      "background": "Pragmatic buyer overwhelmed by options and wants a straightforward \u201cbest value\u201d pick without endless research.",
+      "ground_truth_need": "Wants a great-value comforter with simplicity as a major factor, prioritizing price-to-quality and avoiding confusing marketing. Dealbreaker is paying for features that don\u2019t improve comfort or durability. Second priority is decent comfort\u2014soft enough and not irritating. Third is durability for everyday use, aiming for a comforter that doesn\u2019t go flat quickly. Open to various fills as long as performance is solid and care is manageable. Budget target is $130 with a hard max of $200; will stretch only if durability and comfort clearly justify it and returns are easy.",
+      "context_trail": [
+        "I need a comforter.",
+        "My main priority is [[finding the best value option]].",
+        "I want [[a simple choice that\u2019s not confusing to shop for]].",
+        "I need [[it to feel comfortable and not irritating]].",
+        "I want [[durability so it won\u2019t flatten fast]].",
+        "I\u2019d prefer [[easy care that fits normal routines]].",
+        "My budget is [[around $130, hard max $200]].",
+        "I want [[to avoid paying extra for gimmicky \u201cluxury\u201d claims]]."
+      ]
+    },
+    {
+      "id": "comforter_031",
+      "gender": "female",
+      "background": "Prefers domestically made products when possible and is picky about comforters looking even on the bed.",
+      "ground_truth_need": "Seeks a high-quality goose down comforter where the top priority is preventing down migration\u2014lopsided fill and cold spots are an immediate dealbreaker. Second priority is preference for made-in-USA manufacturing, though she\u2019ll compromise if the best-performing option is elsewhere. Third is construction quality: baffle-box design, a downproof shell, and strong stitching to keep the comforter looking smooth and uniform. Wants medium warmth for typical indoor temperatures. Budget target is $380 with a hard max of $550; willing to pay more for consistent fill stability and craftsmanship.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The biggest thing is [[no down migration to one side]].",
+        "I\u2019d strongly prefer [[made in the USA]].",
+        "I want [[goose down for a premium feel]].",
+        "It should have [[baffle construction to keep it even]].",
+        "I need [[a downproof shell so fill doesn\u2019t poke out]].",
+        "My budget is [[around $380, hard max $550]].",
+        "I\u2019m aiming for [[medium warmth rather than extra-heavy winter weight]]."
+      ]
+    },
+    {
+      "id": "comforter_032",
+      "gender": "male",
+      "background": "Has had bedding criticized as uncomfortable and wants a noticeable upgrade that still holds up over time.",
+      "ground_truth_need": "Needs a comforter that feels comfortable to a partner first, with comfort as the primary driver\u2014stiff, scratchy, or thin-feeling bedding is a dealbreaker. Second priority is durability, since he doesn\u2019t want to replace it soon. Third is guidance on what to look for, because he\u2019s not experienced with bedding specs. Open to down or down alternatives, prioritizing a cozy, well-made product with stable fill. Wants a versatile warmth for normal indoor temps. Budget target is $200 with a hard max of $280; willing to pay more for comfort and reliability rather than brand name.",
+      "context_trail": [
+        "I need a comforter.",
+        "The most important thing is [[it has to feel genuinely comfortable]].",
+        "I want [[something that will last and not fall apart]].",
+        "I\u2019d like [[a cozy feel rather than something thin]].",
+        "I\u2019m open to [[down or a solid alternative]].",
+        "I need [[fill that doesn\u2019t shift into lumps]].",
+        "My budget is [[around $200, hard max $280]].",
+        "I\u2019d appreciate [[clear advice on what specs matter]]."
+      ]
+    },
+    {
+      "id": "comforter_033",
+      "gender": "female",
+      "background": "Sleeps hot and is specifically shopping for performance fabrics that manage sweat and stay comfortable all night.",
+      "ground_truth_need": "Looking for a comforter designed for hot sleeping, with cooling performance as the top dealbreaker and priority. Second priority is moisture-wicking or moisture-friendly materials to reduce the sticky, damp feeling overnight. Third is a breathable shell that doesn\u2019t trap heat, ideally with a smooth hand-feel. Wants a moderate loft so it still feels like a proper comforter. Preferably queen size. Budget target is $180 with a hard max of $260; willing to pay more if the material technology and breathability are demonstrably better than standard microfiber comforters.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My main priority is [[a comforter that works for a hot sleeper]].",
+        "I also need [[moisture-wicking or moisture-friendly materials]].",
+        "It should be [[breathable rather than heat-trapping]].",
+        "I want [[a smooth feel, not rough fabric]].",
+        "I\u2019d like [[moderate loft so it still feels cozy]].",
+        "My budget is [[around $180, hard max $260]].",
+        "I need [[queen size]]."
+      ]
+    },
+    {
+      "id": "comforter_034",
+      "gender": "non-binary",
+      "background": "Prefers \u201cbuy it once\u201d purchases and is comparing premium fills like goose down versus silk for longevity.",
+      "ground_truth_need": "Wants a BIFL-level duvet/comforter with longevity as the top priority; weak stitching, quick loft loss, or early degradation is a dealbreaker. Second priority is construction that keeps fill stable, specifically baffle or similar methods that prevent shifting and cold spots. Third is choosing the best fill for long-term performance\u2014interested in goose down but open to silk if it offers better durability and care outcomes. Needs a product that can handle realistic maintenance routines without collapsing. Budget target is $320 with a hard max of $450; willing to pay for proven long-term reviews and consistent build quality.",
+      "context_trail": [
+        "I need a comforter.",
+        "My main priority is [[a true BIFL-level option that lasts for years]].",
+        "I need [[baffle-style construction to keep fill in place]].",
+        "I\u2019m deciding between [[goose down and silk as the fill]].",
+        "I want [[something that can handle normal maintenance without failing]].",
+        "I need [[even warmth without cold spots]].",
+        "My budget is [[around $320, hard max $450]].",
+        "I\u2019d like [[credible reviews that discuss long-term durability]]."
+      ]
+    },
+    {
+      "id": "comforter_035",
+      "gender": "female",
+      "background": "Keeps a strict spending plan and wants a comfortable bedroom upgrade without paying for marketing fluff.",
+      "ground_truth_need": "Looking for a bedroom comforter with budget as the top driver, because she has a planned spend and dislikes upsells. Dealbreaker is exceeding her cap for marginal gains or unclear specs. Second priority is comfort\u2014soft enough to feel like an upgrade. Third is a reasonable lifespan, avoiding fast flattening or seam issues. Wants a moderate warmth level for a climate-controlled bedroom and is open to down alternatives if they\u2019re comfortable. Budget target is $250 with a hard max of $275; prefers easy returns if the comfort doesn\u2019t match expectations.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The biggest constraint is [[sticking to about $250 with a hard max of $275]].",
+        "I want [[a comfortable, soft feel]].",
+        "I need [[something that won\u2019t flatten quickly]].",
+        "I\u2019m aiming for [[a moderate warmth level]].",
+        "I\u2019d prefer [[clear specs instead of vague \u201cluxury\u201d terms]].",
+        "I want [[a decent return policy]].",
+        "I\u2019m open to [[down or down-alternative if it\u2019s comfortable]]."
+      ]
+    },
+    {
+      "id": "comforter_036",
+      "gender": "male",
+      "background": "Wants a straightforward down comforter recommendation and is unsure what features actually matter when buying.",
+      "ground_truth_need": "Seeks a down comforter that will last, with longevity as the top priority since he doesn\u2019t want to keep replacing bedding. Dealbreaker is a comforter that loses loft quickly or starts failing within a short time. Second priority is guidance on key specs, wanting to focus on what matters rather than marketing. Third is quality construction that keeps down evenly distributed and avoids cold spots. Prefers a comfortable feel and medium warmth for indoor use. Budget target is $250 with a hard max of $350; will pay more if it\u2019s clearly a longer-lasting upgrade with reliable quality control.",
+      "context_trail": [
+        "I\u2019m looking for a down comforter.",
+        "My main priority is [[something that will last and not wear out fast]].",
+        "I need [[help knowing which specs actually matter]].",
+        "I want [[even down distribution without cold spots]].",
+        "I\u2019d like [[a medium warmth level for indoor use]].",
+        "I prefer [[a comfortable, soft feel]].",
+        "My budget is [[around $250, hard max $350]].",
+        "I want [[consistent quality rather than a gamble on construction]]."
+      ]
+    },
+    {
+      "id": "comforter_037",
+      "gender": "female",
+      "background": "Needs a year-round comforter that feels durable and is trying to decide between wool and down.",
+      "ground_truth_need": "Looking for a comforter that can be used year-round with durability as the top priority, since she wants to avoid frequent replacements. Dealbreaker is poor durability: clumping, seam failure, or fast loft loss. Second priority is comfort, wanting a cozy feel suitable for nightly use. Third is choosing the right material\u2014deciding between wool and down depending on which will last and perform best. Wants a moderate warmth that works across seasons and decent fill stability. Budget target is $200 with a hard max of $300; willing to spend more if it clearly improves longevity and comfort.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My main priority is [[durability for year-round daily use]].",
+        "I need [[it to be comfortable and cozy]].",
+        "I\u2019m deciding between [[wool and down as the fill]].",
+        "I want [[a warmth level that works across seasons]].",
+        "I need [[fill that doesn\u2019t shift into lumps]].",
+        "My budget is [[around $200, hard max $300]].",
+        "I\u2019d like [[brand options known for consistent quality]]."
+      ]
+    },
+    {
+      "id": "comforter_038",
+      "gender": "unspecified",
+      "background": "Lives in a very warm region and wants breathable bedding that still completes a styled bedding set.",
+      "ground_truth_need": "Needs a breathable comforter suited for a hot region, with heat management as the top dealbreaker\u2014anything that runs warm is out. Second priority is finding something that still feels plush and looks good, since many cool options feel too flat. Third is a smooth fabric that doesn\u2019t feel scratchy, because comfort against skin matters. Wants fill stability so it doesn\u2019t become uneven. Prefers a king size for a finished look. Budget target is $220 with a hard max of $300; willing to spend more for the rare combination of cool + fluffy + smooth.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main thing is [[it has to be breathable for a hot climate]].",
+        "I want [[a fluffy feel instead of something flat]].",
+        "I need [[a smooth fabric that isn\u2019t scratchy]].",
+        "I\u2019d like [[a king size to finish the bedding look]].",
+        "I want [[fill that stays even across the comforter]].",
+        "My budget is [[around $220, hard max $300]].",
+        "I prefer [[something that looks nice as part of a bedding set]]."
+      ]
+    },
+    {
+      "id": "comforter_039",
+      "gender": "male",
+      "background": "Shopping during seasonal sales and wants a recommendation that cuts through too many material choices and features.",
+      "ground_truth_need": "Looking for a comforter recommendation with \u201cgood deal\u201d value as the top priority, since he\u2019s buying during sales and doesn\u2019t want to overpay. Dealbreaker is confusing, spec-light products where he can\u2019t tell what he\u2019s getting. Second priority is comfort, wanting something that feels decent and not scratchy. Third is a reliable, versatile warmth level for general indoor use. Open to different fills if the quality is clear and consistent. Budget target is $140 with a hard max of $220; willing to pay slightly more if it clearly improves durability and reduces the risk of a bad purchase.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My main priority is [[getting a strong deal and good value]].",
+        "I need [[clear product details so I know what I\u2019m buying]].",
+        "I want [[it to feel comfortable and not scratchy]].",
+        "I\u2019m aiming for [[a versatile warmth level]].",
+        "I\u2019d like [[something that won\u2019t wear out quickly]].",
+        "My budget is [[around $140, hard max $220]].",
+        "I prefer [[a recommendation that\u2019s simple and not overwhelming]]."
+      ]
+    },
+    {
+      "id": "comforter_040",
+      "gender": "female",
+      "background": "Shares a bed and is frustrated by comforters that end up lopsided, wanting a stable, premium-feeling upgrade.",
+      "ground_truth_need": "Wants a quality goose down comforter where the top priority is preventing fill migration and lopsided distribution\u2014an uneven comforter is an immediate dealbreaker. Second priority is a durable build that stays intact with long-term use, including strong stitching and a downproof shell. Third is a comfortable, cozy feel with a medium warmth suited for everyday indoor temperatures. Prefers baffle-box construction and consistent loft without excessive weight. Budget target is $350 with a hard max of $500; willing to pay more for stable fill performance and craftsmanship that keeps it looking uniform.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[it can\u2019t let the fill migrate and get lopsided]].",
+        "I need [[a durable build that holds up over time]].",
+        "I want [[goose down for a premium, cozy feel]].",
+        "It should have [[baffle construction to keep it evenly filled]].",
+        "I prefer [[a medium warmth level for everyday use]].",
+        "My budget is [[around $350, hard max $500]].",
+        "I\u2019d like [[a downproof shell so fill doesn\u2019t leak out]]."
+      ]
+    },
+    {
+      "id": "comforter_041",
+      "gender": "male",
+      "background": "Sleeps very hot year-round and is replacing a heavy comforter that caused constant night sweating.",
+      "ground_truth_need": "Needs a comforter specifically optimized for hot sleeping, with cooling performance as the primary dealbreaker. Anything that traps heat or feels heavy is unacceptable. Second priority is lightweight construction that still feels like a real comforter rather than a thin blanket. Third is breathability of the shell fabric, preferring cotton or other natural-feeling materials over slick microfiber. Wants even fill that doesn\u2019t bunch. Open to down alternatives if they sleep cooler. Budget target is $170 with a hard max of $240; willing to trade extreme fluffiness for reliable temperature control.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The top priority is [[a comforter that won\u2019t make me overheat]].",
+        "I need [[a lightweight feel rather than heavy bedding]].",
+        "I want [[good breathability in the outer fabric]].",
+        "It should still have [[some loft so it feels like a comforter]].",
+        "I need [[fill that stays evenly distributed]].",
+        "My budget is [[around $170, hard max $240]].",
+        "I\u2019m open to [[down alternatives if they sleep cooler]]."
+      ]
+    },
+    {
+      "id": "comforter_042",
+      "gender": "female",
+      "background": "Decor-focused shopper who wants a polished bedroom look but refuses to sacrifice comfort.",
+      "ground_truth_need": "Wants a comforter that looks good on the bed while still being genuinely comfortable, with comfort as the top priority. Dealbreaker is stiff or scratchy bedding that looks nice but feels bad to sleep under. Second priority is fabric quality\u2014prefers smooth, high-quality materials that drape nicely. Third is moderate warmth suitable for a climate-controlled home. Wants fill stability so it doesn\u2019t look lumpy. Budget target is $210 with a hard max of $300; willing to spend more for better fabric and a clean, cohesive look.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[it actually feels comfortable to sleep under]].",
+        "I want [[high-quality fabric that looks polished]].",
+        "I need [[a moderate warmth level for indoor use]].",
+        "It should have [[a nice drape rather than looking stiff]].",
+        "I want [[fill that doesn\u2019t create lumps or uneven spots]].",
+        "My budget is [[around $210, hard max $300]].",
+        "I prefer [[a comforter that looks good without extra styling]]."
+      ]
+    },
+    {
+      "id": "comforter_043",
+      "gender": "non-binary",
+      "background": "Research-driven buyer frustrated by unclear bedding specs and inflated pricing.",
+      "ground_truth_need": "Looking for a comforter with transparency as the top priority, because unclear fill descriptions and vague construction claims are a dealbreaker. Second priority is durability\u2014wants something that holds loft and structure over years. Third is balanced warmth for general indoor use without overheating. Prefers construction that keeps fill evenly distributed and avoids cold spots. Open to multiple fill types if specs are honest and performance-backed. Budget target is $260 with a hard max of $380; willing to pay more for clear documentation, quality control, and reliable reviews.",
+      "context_trail": [
+        "I need a comforter.",
+        "My main priority is [[clear, honest product specifications]].",
+        "I need [[something that will last for years]].",
+        "I want [[a balanced warmth level for everyday use]].",
+        "It should have [[construction that keeps the fill even]].",
+        "I\u2019m flexible on [[fill type if performance is proven]].",
+        "My budget is [[around $260, hard max $380]].",
+        "I\u2019d like [[reviews that talk about long-term use]]."
+      ]
+    },
+    {
+      "id": "comforter_044",
+      "gender": "female",
+      "background": "Has allergies and prefers low-maintenance bedding that stays clean and fresh.",
+      "ground_truth_need": "Needs a hypoallergenic comforter with allergy safety as the top dealbreaker\u2014anything that traps dust or worsens symptoms is unacceptable. Second priority is ease of cleaning, preferring machine-washable or low-fuss care. Third is moderate warmth for year-round indoor use. Wants a smooth shell that resists dust buildup and fill leakage. Prefers down alternatives but will consider treated down if casing is effective. Budget target is $190 with a hard max of $280; willing to pay more for proven allergy performance.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My top priority is [[hypoallergenic materials that won\u2019t trigger allergies]].",
+        "I need [[easy cleaning and low-maintenance care]].",
+        "I want [[a warmth level that works year-round]].",
+        "I prefer [[a smooth shell that resists dust]].",
+        "I\u2019m leaning toward [[a down alternative fill]].",
+        "My budget is [[around $190, hard max $280]].",
+        "I\u2019d like [[construction that prevents fill leakage]]."
+      ]
+    },
+    {
+      "id": "comforter_045",
+      "gender": "male",
+      "background": "Recently moved to a colder area and wants bedding that feels warm without being overly heavy.",
+      "ground_truth_need": "Wants a comforter that provides noticeable warmth for cooler nights, with warmth as the primary driver but without excessive weight. Dealbreaker is bedding that feels thin and ineffective in a colder room. Second priority is comfort\u2014soft, cozy feel rather than crisp or noisy fabric. Third is durability, wanting something that maintains loft through seasons. Open to down or quality alternatives. Budget target is $230 with a hard max of $320; willing to pay more for warmth efficiency without bulk.",
+      "context_trail": [
+        "I need a comforter.",
+        "The main thing is [[it needs to feel warm in a cooler room]].",
+        "I don\u2019t want [[something overly heavy or bulky]].",
+        "I want [[a soft, cozy feel]].",
+        "It should have [[good loft that lasts]].",
+        "I\u2019m open to [[down or high-quality alternatives]].",
+        "My budget is [[around $230, hard max $320]].",
+        "I\u2019d like [[even warmth without cold spots]]."
+      ]
+    },
+    {
+      "id": "comforter_046",
+      "gender": "female",
+      "background": "Minimalist buyer who wants one reliable comforter instead of rotating seasonal bedding.",
+      "ground_truth_need": "Needs a single comforter that works across seasons, with versatility as the top priority and dealbreaker. Anything too hot in summer or too thin in winter is unacceptable. Second priority is durability, since it will be used constantly. Third is comfort, wanting a soft feel that\u2019s pleasant year-round. Prefers balanced-fill designs and breathable shells. Open to wool, down, or advanced alternatives if performance is consistent. Budget target is $240 with a hard max of $360; willing to pay more to avoid buying multiple comforters.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[true year-round versatility]].",
+        "I need [[durability for constant use]].",
+        "I want [[a soft, comfortable feel]].",
+        "It should have [[balanced warmth across seasons]].",
+        "I\u2019m open to [[different fills if performance is reliable]].",
+        "My budget is [[around $240, hard max $360]].",
+        "I prefer [[breathable materials rather than heat-trapping ones]]."
+      ]
+    },
+    {
+      "id": "comforter_047",
+      "gender": "unspecified",
+      "background": "Shopping for a guest bedroom and wants something comfortable that appeals to most people.",
+      "ground_truth_need": "Looking for a comforter suitable for a guest room, with broad comfort appeal as the top priority. Dealbreaker is extreme warmth or unusual textures that guests might dislike. Second priority is durability, since it may be washed between visits. Third is a neutral, classic feel that works for different preferences. Wants moderate warmth and even fill distribution. Budget target is $150 with a hard max of $220; prefers something easy to recommend and maintain without specialty care.",
+      "context_trail": [
+        "I need a comforter.",
+        "The main priority is [[something most guests will find comfortable]].",
+        "I need [[durability for occasional washing]].",
+        "I want [[a neutral, classic feel]].",
+        "It should have [[moderate, non-extreme warmth]].",
+        "I want [[fill that stays evenly distributed]].",
+        "My budget is [[around $150, hard max $220]].",
+        "I\u2019d like [[easy care without special instructions]]."
+      ]
+    },
+    {
+      "id": "comforter_048",
+      "gender": "male",
+      "background": "Sensitive sleeper who notices texture and sound in bedding and wants something quiet and smooth.",
+      "ground_truth_need": "Needs a comforter with sensory comfort as the top priority, because noisy or rough fabrics disrupt sleep. Dealbreaker is crinkly shells or scratchy textures. Second priority is overall comfort and softness. Third is stable warmth without overheating. Prefers materials that drape quietly and smoothly. Wants fill that doesn\u2019t shift or rustle. Budget target is $220 with a hard max of $300; willing to pay more for noticeably better tactile comfort.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[a quiet, non-crinkly fabric]].",
+        "I need [[a very smooth, soft feel]].",
+        "I want [[comfortable warmth without overheating]].",
+        "It should have [[a nice drape rather than stiffness]].",
+        "I need [[fill that doesn\u2019t shift or rustle]].",
+        "My budget is [[around $220, hard max $300]].",
+        "I prefer [[materials that feel calming rather than technical]]."
+      ]
+    },
+    {
+      "id": "comforter_049",
+      "gender": "female",
+      "background": "Eco-conscious shopper trying to reduce synthetic materials in her home.",
+      "ground_truth_need": "Wants a comforter made from natural or responsibly sourced materials, with avoiding synthetics as the top priority. Dealbreaker is heavy reliance on plastic-based fabrics or fills. Second priority is comfort\u2014soft, breathable, and pleasant for nightly use. Third is durability so it doesn\u2019t need frequent replacement. Open to wool or responsibly sourced down. Wants moderate warmth for a climate-controlled home. Budget target is $260 with a hard max of $380; willing to pay more for credible sustainability and material transparency.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My top priority is [[avoiding synthetic materials as much as possible]].",
+        "I need [[natural, breathable comfort]].",
+        "I want [[something that will last for years]].",
+        "I\u2019m open to [[wool or responsibly sourced down]].",
+        "I want [[moderate warmth for indoor use]].",
+        "My budget is [[around $260, hard max $380]].",
+        "I\u2019d like [[clear sourcing and sustainability info]]."
+      ]
+    },
+    {
+      "id": "comforter_050",
+      "gender": "male",
+      "background": "First-time apartment renter setting up a bedroom on a limited but flexible budget.",
+      "ground_truth_need": "Needs a comforter that offers good comfort and durability without overspending, with value as the top priority. Dealbreaker is something that feels cheap or falls apart quickly. Second priority is comfort, wanting something noticeably better than entry-level bedding. Third is easy care, since laundry access is shared. Wants a moderate warmth level suitable year-round. Open to synthetic fills if performance is solid. Budget target is $120 with a hard max of $180; willing to stretch slightly for better durability and returns.",
+      "context_trail": [
+        "I need a comforter.",
+        "The main priority is [[getting good value for the price]].",
+        "I want [[something that feels comfortable, not cheap]].",
+        "I need [[easy care for shared laundry]].",
+        "I want [[a warmth level that works year-round]].",
+        "I\u2019m open to [[synthetic fills if they perform well]].",
+        "My budget is [[around $120, hard max $180]].",
+        "I\u2019d like [[durability so I don\u2019t replace it soon]]."
+      ]
+    },
+    {
+      "id": "comforter_051",
+      "gender": "female",
+      "background": "Sleeps cold and wants a cozy bed feel without turning the room thermostat up.",
+      "ground_truth_need": "Looking for a comforter that provides reliable warmth, with warmth as the top priority and dealbreaker. Anything that feels thin or drafty is unacceptable. Second priority is comfort\u2014soft and cozy rather than crisp or stiff. Third is maintaining loft over time so warmth doesn\u2019t fade. Prefers down or high-quality alternatives. Wants even warmth without cold spots. Budget target is $240 with a hard max of $340; willing to pay more for warmth efficiency that doesn\u2019t rely on bulk.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[staying warm without turning up the heat]].",
+        "I want [[a soft, cozy feel]].",
+        "I need [[good loft that lasts]].",
+        "I prefer [[down or a high-quality alternative]].",
+        "It should have [[even warmth without cold spots]].",
+        "My budget is [[around $240, hard max $340]].",
+        "I don\u2019t want [[something overly heavy or stiff]]."
+      ]
+    },
+    {
+      "id": "comforter_052",
+      "gender": "non-binary",
+      "background": "Values precise control over bedding temperature and dislikes one-size-fits-all solutions.",
+      "ground_truth_need": "Needs a comforter that offers balanced temperature regulation, with avoiding overheating or chilling as the top priority. Dealbreaker is bedding that swings too hot or too cool. Second priority is breathability and airflow. Third is comfort of the shell fabric, preferring smooth, skin-friendly materials. Wants consistent fill distribution. Open to innovative materials if performance is real. Budget target is $280 with a hard max of $400; willing to invest for reliable temperature stability.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main priority is [[stable temperature regulation all night]].",
+        "I need [[good airflow and breathability]].",
+        "I want [[a smooth, skin-friendly shell]].",
+        "It should have [[consistent fill distribution]].",
+        "I\u2019m open to [[innovative materials if they actually work]].",
+        "My budget is [[around $280, hard max $400]].",
+        "I want [[performance that\u2019s noticeable, not subtle]]."
+      ]
+    },
+    {
+      "id": "comforter_053",
+      "gender": "male",
+      "background": "Dislikes shopping for bedding and wants a reliable, no-nonsense recommendation.",
+      "ground_truth_need": "Wants a comforter that is easy to choose and dependable, with reliability as the top priority. Dealbreaker is a confusing purchase that requires too much comparison. Second priority is decent comfort\u2014soft enough and not irritating. Third is durability for normal use. Wants a moderate warmth level. Open to different fills if the product is proven. Budget target is $160 with a hard max of $240; prefers brands known for consistency and simple product lines.",
+      "context_trail": [
+        "I need a comforter.",
+        "The most important thing is [[a simple, reliable choice]].",
+        "I want [[something comfortable and not irritating]].",
+        "I need [[normal durability for everyday use]].",
+        "I\u2019m aiming for [[moderate warmth]].",
+        "I\u2019m open to [[different fills if quality is proven]].",
+        "My budget is [[around $160, hard max $240]].",
+        "I want [[to avoid overthinking the purchase]]."
+      ]
+    },
+    {
+      "id": "comforter_054",
+      "gender": "female",
+      "background": "Sensitive to chemicals and odors and prefers bedding that feels clean and neutral.",
+      "ground_truth_need": "Needs a comforter with minimal odors and chemical treatments, with this as the top dealbreaker. Anything with strong smells or heavy finishes is unacceptable. Second priority is comfort\u2014soft and breathable. Third is washability to keep it feeling fresh over time. Prefers natural or lightly treated materials. Wants moderate warmth. Budget target is $230 with a hard max of $320; willing to pay more for certifications or evidence of low chemical processing.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The top priority is [[no strong odors or chemical smells]].",
+        "I need [[soft, breathable comfort]].",
+        "I want [[easy washing to keep it fresh]].",
+        "I prefer [[materials with minimal chemical treatment]].",
+        "I want [[moderate warmth for indoor sleeping]].",
+        "My budget is [[around $230, hard max $320]].",
+        "I\u2019d like [[certifications or proof of low chemical use]]."
+      ]
+    },
+    {
+      "id": "comforter_055",
+      "gender": "unspecified",
+      "background": "Buys bedding infrequently and wants to make sure the next purchase is a clear improvement.",
+      "ground_truth_need": "Looking for a comforter that feels like a clear upgrade, with noticeable improvement as the top priority. Dealbreaker is spending money only to get something similar to the old comforter. Second priority is comfort\u2014soft, inviting, and pleasant nightly. Third is durability so it stays better for longer. Wants moderate warmth and even fill. Open to different materials if the benefits are clear. Budget target is $260 with a hard max of $380; willing to pay more if the upgrade is obvious in feel and build.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[it needs to feel like a real upgrade]].",
+        "I want [[a noticeably more comfortable feel]].",
+        "I need [[better durability than my old one]].",
+        "I\u2019m aiming for [[moderate warmth]].",
+        "I want [[even fill without lumps]].",
+        "My budget is [[around $260, hard max $380]].",
+        "I\u2019m open to [[different materials if benefits are clear]]."
+      ]
+    },
+    {
+      "id": "comforter_056",
+      "gender": "male",
+      "background": "Keeps bedroom cool and wants bedding that feels cozy without excessive insulation.",
+      "ground_truth_need": "Needs a comforter that feels cozy but not overly insulating, with balance as the top priority. Dealbreaker is something that traps too much heat in a cool room. Second priority is comfort\u2014soft, pleasant feel. Third is breathable construction to prevent overheating during temperature swings. Prefers lighter fills with good loft. Budget target is $190 with a hard max of $270; willing to pay more for comfort balance and quality materials.",
+      "context_trail": [
+        "I need a comforter.",
+        "The main priority is [[coziness without overheating]].",
+        "I want [[a soft, pleasant feel]].",
+        "I need [[breathable construction]].",
+        "I prefer [[lighter fill with some loft]].",
+        "I want [[even warmth across the bed]].",
+        "My budget is [[around $190, hard max $270]].",
+        "I\u2019d like [[materials that feel comfortable year-round]]."
+      ]
+    },
+    {
+      "id": "comforter_057",
+      "gender": "female",
+      "background": "Shops carefully and reads reviews, wanting consistency between marketing and real-world performance.",
+      "ground_truth_need": "Looking for a comforter where real-world performance matches claims, with honesty as the top priority. Dealbreaker is misleading marketing that overpromises. Second priority is comfort\u2014softness and pleasant feel. Third is durability so it holds up as described. Wants moderate warmth and stable fill. Open to multiple fill types if reviews confirm performance. Budget target is $220 with a hard max of $330; willing to pay more for brands with strong, consistent user feedback.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My top priority is [[performance that matches the claims]].",
+        "I need [[a comfortable, soft feel]].",
+        "I want [[durability that matches expectations]].",
+        "I\u2019m aiming for [[moderate warmth]].",
+        "I want [[fill that stays evenly distributed]].",
+        "My budget is [[around $220, hard max $330]].",
+        "I rely on [[consistent, trustworthy reviews]]."
+      ]
+    },
+    {
+      "id": "comforter_058",
+      "gender": "non-binary",
+      "background": "Prefers tactile luxury and is willing to pay more for a noticeably better sensory experience.",
+      "ground_truth_need": "Wants a comforter that feels luxurious to the touch, with tactile quality as the top priority. Dealbreaker is rough, plasticky, or noisy fabric. Second priority is comfort and coziness. Third is stable warmth that doesn\u2019t fluctuate too much overnight. Prefers premium shell fabrics and well-distributed fill. Open to down or alternatives if the feel is superior. Budget target is $320 with a hard max of $450; willing to invest for a clearly elevated sensory experience.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[a truly luxurious feel to the fabric]].",
+        "I want [[a cozy, comfortable experience]].",
+        "I need [[stable warmth throughout the night]].",
+        "I prefer [[premium shell materials]].",
+        "I want [[evenly distributed fill]].",
+        "My budget is [[around $320, hard max $450]].",
+        "I\u2019m open to [[different fills if the feel is superior]]."
+      ]
+    },
+    {
+      "id": "comforter_059",
+      "gender": "male",
+      "background": "Replacing a worn-out comforter and wants a straightforward, durable everyday option.",
+      "ground_truth_need": "Needs a durable everyday comforter, with longevity as the top priority. Dealbreaker is something that wears out quickly or loses loft fast. Second priority is comfort\u2014soft enough for nightly use. Third is versatility across seasons. Wants fill stability and easy care. Open to synthetic or natural fills if durability is proven. Budget target is $170 with a hard max of $260; prefers brands with a reputation for reliability.",
+      "context_trail": [
+        "I need a comforter.",
+        "The main priority is [[durability for everyday use]].",
+        "I want [[a comfortable, soft feel]].",
+        "I need [[a warmth level that works across seasons]].",
+        "It should have [[fill that doesn\u2019t clump]].",
+        "I want [[easy care and washing]].",
+        "My budget is [[around $170, hard max $260]].",
+        "I prefer [[reliable, proven brands]]."
+      ]
+    },
+    {
+      "id": "comforter_060",
+      "gender": "female",
+      "background": "Bedroom upgrade focused on comfort first, aesthetics second, and dislikes heavy bedding.",
+      "ground_truth_need": "Looking for a comforter that prioritizes comfort without excessive weight, with light, cozy feel as the top dealbreaker. Heavy, stiff bedding is unacceptable. Second priority is softness of the shell fabric. Third is moderate warmth suitable for a normal bedroom. Wants even fill and a pleasant drape. Open to down or alternatives that meet weight and comfort goals. Budget target is $210 with a hard max of $300; willing to pay more for comfort over looks.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[a light, cozy feel without heaviness]].",
+        "I want [[a soft shell fabric]].",
+        "I need [[moderate warmth for everyday use]].",
+        "It should have [[even fill distribution]].",
+        "I prefer [[a nice drape rather than stiffness]].",
+        "My budget is [[around $210, hard max $300]].",
+        "I\u2019m open to [[down or alternatives if weight stays low]]."
+      ]
+    },
+    {
+      "id": "comforter_061",
+      "gender": "female",
+      "background": "Lives in a colder apartment and dislikes turning up the heat at night to save on energy costs.",
+      "ground_truth_need": "Needs a comforter that provides dependable warmth in a cool indoor environment, with warmth efficiency as the top priority and dealbreaker. Anything that feels thin or drafty is unacceptable. Second priority is comfort: wants a soft, cozy feel that encourages sleep. Third is maintaining loft over time so warmth doesn\u2019t degrade after a season. Prefers down or a high-quality alternative that traps warmth without extreme weight. Wants even fill distribution. Budget target is $260 with a hard max of $360; willing to pay more for warmth that reduces reliance on heating.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[staying warm in a cooler apartment]].",
+        "I want [[a soft, cozy feel]].",
+        "I need [[loft that holds up over time]].",
+        "I prefer [[down or a high-quality alternative]].",
+        "It should have [[even fill without cold spots]].",
+        "My budget is [[around $260, hard max $360]].",
+        "I don\u2019t want [[something excessively heavy]]."
+      ]
+    },
+    {
+      "id": "comforter_062",
+      "gender": "male",
+      "background": "Recently downsized and wants fewer household items, prioritizing versatile bedding.",
+      "ground_truth_need": "Looking for one comforter that works across seasons, with versatility as the top priority and dealbreaker. Anything too warm for summer or too thin for winter is unacceptable. Second priority is durability for frequent use. Third is comfort: wants a soft, pleasant feel without scratchiness. Prefers breathable materials and balanced fill. Open to down, wool, or quality alternatives. Budget target is $220 with a hard max of $330; willing to pay more to avoid owning multiple comforters.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main priority is [[one comforter that works year-round]].",
+        "I need [[durability for frequent use]].",
+        "I want [[a soft, comfortable feel]].",
+        "It should have [[balanced warmth across seasons]].",
+        "I prefer [[breathable materials]].",
+        "My budget is [[around $220, hard max $330]].",
+        "I\u2019m open to [[different fills if performance is proven]]."
+      ]
+    },
+    {
+      "id": "comforter_063",
+      "gender": "non-binary",
+      "background": "Highly sensitive to texture and sound, and struggles to sleep with noisy bedding.",
+      "ground_truth_need": "Needs a comforter optimized for sensory comfort, with silent, smooth materials as the top dealbreaker. Any crinkly or rough fabric is unacceptable. Second priority is overall comfort and softness. Third is stable, moderate warmth that doesn\u2019t fluctuate overnight. Wants fill that stays evenly distributed and doesn\u2019t rustle. Open to premium materials if they solve sensory issues. Budget target is $300 with a hard max of $420; willing to invest for noticeably better sleep quality.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[a quiet, non-noisy fabric]].",
+        "I need [[a very smooth, soft texture]].",
+        "I want [[stable warmth throughout the night]].",
+        "It should have [[fill that doesn\u2019t shift or rustle]].",
+        "I prefer [[materials that drape softly]].",
+        "My budget is [[around $300, hard max $420]].",
+        "I\u2019m open to [[premium options if they solve the problem]]."
+      ]
+    },
+    {
+      "id": "comforter_064",
+      "gender": "female",
+      "background": "Setting up a guest bedroom and wants bedding that feels inviting to a wide range of sleepers.",
+      "ground_truth_need": "Needs a comforter suitable for guests, with broad comfort appeal as the top priority. Dealbreaker is extreme warmth, unusual textures, or anything polarizing. Second priority is durability since it may be washed between visits. Third is a clean, neutral look that fits most d\u00e9cor. Wants moderate warmth and even fill. Budget target is $160 with a hard max of $240; prefers easy care and widely liked materials.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main priority is [[something most guests will find comfortable]].",
+        "I need [[durability for occasional washing]].",
+        "I want [[a neutral, inoffensive look]].",
+        "It should have [[moderate, non-extreme warmth]].",
+        "I want [[fill that stays evenly distributed]].",
+        "My budget is [[around $160, hard max $240]].",
+        "I\u2019d like [[easy-care instructions]]."
+      ]
+    },
+    {
+      "id": "comforter_065",
+      "gender": "male",
+      "background": "Hot sleeper who hates waking up tangled in heavy bedding during the night.",
+      "ground_truth_need": "Wants a lightweight comforter that sleeps cool, with overheating as the main dealbreaker. Anything heavy or heat-trapping is unacceptable. Second priority is breathability and airflow. Third is a smooth feel that doesn\u2019t cling or trap sweat. Wants enough loft to feel like a comforter without bulk. Open to down alternatives. Budget target is $150 with a hard max of $220; willing to trade fluffiness for cooler sleep.",
+      "context_trail": [
+        "I need a comforter.",
+        "The top priority is [[not overheating while I sleep]].",
+        "I want [[a lightweight, non-bulky feel]].",
+        "I need [[good airflow and breathability]].",
+        "I prefer [[a smooth fabric that doesn\u2019t cling]].",
+        "It should still have [[some loft for comfort]].",
+        "My budget is [[around $150, hard max $220]].",
+        "I\u2019m open to [[down alternatives if they sleep cooler]]."
+      ]
+    },
+    {
+      "id": "comforter_066",
+      "gender": "female",
+      "background": "Eco-minded shopper trying to reduce plastic-based materials in everyday household items.",
+      "ground_truth_need": "Looking for a comforter made primarily from natural materials, with avoiding synthetics as the top priority and dealbreaker. Second priority is comfort: wants breathable, soft bedding for nightly use. Third is durability so it doesn\u2019t need frequent replacement. Prefers wool or responsibly sourced down with a cotton shell. Wants moderate warmth. Budget target is $280 with a hard max of $400; willing to pay more for credible sustainability and transparency.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My main priority is [[minimizing synthetic materials]].",
+        "I want [[breathable, natural comfort]].",
+        "I need [[durability for long-term use]].",
+        "I\u2019m open to [[wool or responsibly sourced down]].",
+        "I want [[moderate warmth for indoor sleeping]].",
+        "My budget is [[around $280, hard max $400]].",
+        "I\u2019d like [[clear sustainability information]]."
+      ]
+    },
+    {
+      "id": "comforter_067",
+      "gender": "non-binary",
+      "background": "Moves frequently and wants bedding that is resilient and adaptable across different homes.",
+      "ground_truth_need": "Needs a comforter that can handle frequent moves and varied climates, with durability as the top priority. Dealbreaker is fragile construction that breaks down during transport or washing. Second priority is versatility across seasons. Third is comfort: wants a soft feel that works anywhere. Prefers balanced fill and solid stitching. Budget target is $230 with a hard max of $340; willing to pay more for resilience and adaptability.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[durability for frequent moves]].",
+        "I need [[versatility across seasons]].",
+        "I want [[a soft, comfortable feel]].",
+        "It should have [[strong stitching and construction]].",
+        "I prefer [[balanced fill that won\u2019t clump]].",
+        "My budget is [[around $230, hard max $340]].",
+        "I\u2019d like [[easy care during moves]]."
+      ]
+    },
+    {
+      "id": "comforter_068",
+      "gender": "female",
+      "background": "Detail-oriented shopper comparing many brands and wants confidence in her final choice.",
+      "ground_truth_need": "Wants a comforter with consistent, proven quality, with reliability as the top dealbreaker. Second priority is comfort\u2014soft, inviting, and suitable for nightly use. Third is balanced warmth for a climate-controlled bedroom. Wants fill stability and trustworthy construction details. Open to various fills if quality is consistent. Budget target is $240 with a hard max of $360; willing to pay more for strong reviews and predictable performance.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main priority is [[reliable quality with consistent performance]].",
+        "I want [[a comfortable, soft feel]].",
+        "I need [[balanced warmth for indoor use]].",
+        "It should have [[fill that stays evenly distributed]].",
+        "I\u2019m open to [[different fills if quality is proven]].",
+        "My budget is [[around $240, hard max $360]].",
+        "I rely on [[strong, consistent reviews]]."
+      ]
+    },
+    {
+      "id": "comforter_069",
+      "gender": "male",
+      "background": "Setting up a minimalist bedroom and wants fewer, better-quality items.",
+      "ground_truth_need": "Needs a single high-quality comforter that feels like a long-term staple, with longevity as the top priority. Dealbreaker is a product that wears out or looks tired quickly. Second priority is comfort\u2014soft and cozy without fuss. Third is versatility across seasons. Prefers clean design and durable materials. Budget target is $300 with a hard max of $420; willing to invest to avoid repeat purchases.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[long-term durability]].",
+        "I want [[a comfortable, cozy feel]].",
+        "I need [[versatility across seasons]].",
+        "It should have [[quality materials and construction]].",
+        "I prefer [[a clean, simple design]].",
+        "My budget is [[around $300, hard max $420]].",
+        "I want [[to avoid replacing it soon]]."
+      ]
+    },
+    {
+      "id": "comforter_070",
+      "gender": "female",
+      "background": "Sleeps warm but still likes the visual fullness of a plush comforter on the bed.",
+      "ground_truth_need": "Looking for a comforter that balances cool sleeping with a fluffy appearance, with overheating as the main dealbreaker. Second priority is achieving visible loft and a plush look. Third is breathability of the shell fabric. Wants even fill and a soft feel. Prefers king size for extra drape. Budget target is $260 with a hard max of $330; willing to pay more for the rare combo of cool and fluffy.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The top priority is [[not overheating at night]].",
+        "I want [[a fluffy, plush appearance]].",
+        "I need [[good breathability]].",
+        "It should have [[even fill distribution]].",
+        "I prefer [[a soft, smooth feel]].",
+        "My budget is [[around $260, hard max $330]].",
+        "I\u2019d like [[king size for extra drape]]."
+      ]
+    },
+    {
+      "id": "comforter_071",
+      "gender": "non-binary",
+      "background": "Dislikes marketing hype and wants a straightforward, spec-driven bedding purchase.",
+      "ground_truth_need": "Needs a comforter with clear, verifiable specifications, with transparency as the top priority and dealbreaker. Second priority is durability\u2014wants something that holds up as described. Third is comfort suitable for everyday use. Wants moderate warmth and even fill. Open to multiple materials if specs are clear. Budget target is $250 with a hard max of $380; willing to pay more for honesty and consistency.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My main priority is [[clear, honest specifications]].",
+        "I need [[durability that matches the specs]].",
+        "I want [[comfortable everyday use]].",
+        "I\u2019m aiming for [[moderate warmth]].",
+        "I want [[even fill without shifting]].",
+        "My budget is [[around $250, hard max $380]].",
+        "I prefer [[no exaggerated marketing claims]]."
+      ]
+    },
+    {
+      "id": "comforter_072",
+      "gender": "female",
+      "background": "Sensitive to temperature swings at night and wants stable, predictable bedding performance.",
+      "ground_truth_need": "Looking for a comforter with consistent temperature regulation, with avoiding temperature swings as the top dealbreaker. Second priority is breathability and airflow. Third is comfort\u2014soft, skin-friendly feel. Wants fill stability and balanced warmth. Open to advanced or natural materials if performance is reliable. Budget target is $280 with a hard max of $400; willing to invest for stable sleep comfort.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[stable temperature all night]].",
+        "I need [[good airflow and breathability]].",
+        "I want [[a soft, skin-friendly feel]].",
+        "It should have [[balanced warmth]].",
+        "I prefer [[fill that stays evenly distributed]].",
+        "My budget is [[around $280, hard max $400]].",
+        "I want [[predictable performance every night]]."
+      ]
+    },
+    {
+      "id": "comforter_073",
+      "gender": "male",
+      "background": "Looking for a durable comforter for a vacation home that sees intermittent use.",
+      "ground_truth_need": "Needs a comforter that can sit unused and still perform well, with durability as the top priority. Dealbreaker is fill that clumps or degrades when not used regularly. Second priority is broad comfort appeal for different guests. Third is moderate warmth. Wants easy care and even fill. Budget target is $180 with a hard max of $260; prefers low-maintenance options.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main priority is [[durability even with infrequent use]].",
+        "I want [[comfort that works for different guests]].",
+        "I need [[moderate warmth]].",
+        "It should have [[fill that doesn\u2019t clump while stored]].",
+        "I want [[easy care and cleaning]].",
+        "My budget is [[around $180, hard max $260]].",
+        "I\u2019d like [[a low-maintenance option]]."
+      ]
+    },
+    {
+      "id": "comforter_074",
+      "gender": "female",
+      "background": "Prioritizes tactile comfort and notices small differences in fabric quality.",
+      "ground_truth_need": "Wants a comforter with exceptional fabric feel, with tactile comfort as the top dealbreaker. Rough, plasticky, or noisy shells are unacceptable. Second priority is overall coziness and softness. Third is stable warmth for indoor sleeping. Prefers premium shell fabrics and evenly distributed fill. Budget target is $320 with a hard max of $460; willing to pay for a noticeably better tactile experience.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[exceptionally soft, high-quality fabric]].",
+        "I want [[a cozy, inviting feel]].",
+        "I need [[stable warmth]].",
+        "I prefer [[premium shell materials]].",
+        "It should have [[even fill distribution]].",
+        "My budget is [[around $320, hard max $460]].",
+        "I want [[a noticeable upgrade in feel]]."
+      ]
+    },
+    {
+      "id": "comforter_075",
+      "gender": "non-binary",
+      "background": "Budget-conscious buyer trying to maximize comfort without overspending.",
+      "ground_truth_need": "Needs a comforter that balances comfort and price, with budget as the top priority and dealbreaker. Second priority is softness and general comfort. Third is durability for everyday use. Wants moderate warmth and easy care. Open to synthetic fills if performance is solid. Budget target is $130 with a hard max of $190; unwilling to exceed the cap for marginal gains.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main constraint is [[staying under a tight budget]].",
+        "I want [[a comfortable, soft feel]].",
+        "I need [[durability for daily use]].",
+        "I\u2019m aiming for [[moderate warmth]].",
+        "I\u2019m open to [[synthetic fills if they work well]].",
+        "My budget is [[around $130, hard max $190]].",
+        "I don\u2019t want [[to pay extra for branding]]."
+      ]
+    },
+    {
+      "id": "comforter_076",
+      "gender": "male",
+      "background": "Replacing a decade-old comforter and wants something clearly better in build and feel.",
+      "ground_truth_need": "Looking for a noticeable upgrade in quality, with improvement over the old comforter as the top priority. Dealbreaker is spending money without seeing clear benefits. Second priority is durability so it lasts many years. Third is comfort and softness. Wants moderate warmth and even fill. Budget target is $280 with a hard max of $400; willing to pay for a tangible upgrade.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[a clear upgrade over my old comforter]].",
+        "I need [[long-term durability]].",
+        "I want [[a softer, more comfortable feel]].",
+        "I\u2019m aiming for [[moderate warmth]].",
+        "I need [[fill that stays evenly distributed]].",
+        "My budget is [[around $280, hard max $400]].",
+        "I want [[quality that\u2019s easy to notice]]."
+      ]
+    },
+    {
+      "id": "comforter_077",
+      "gender": "female",
+      "background": "Sleeps cold but dislikes extremely heavy blankets pressing down at night.",
+      "ground_truth_need": "Needs a comforter that provides warmth without excessive weight, with warmth efficiency as the top dealbreaker. Second priority is lightness and comfort. Third is maintaining loft and warmth over time. Prefers down or advanced alternatives that trap heat efficiently. Wants even warmth without pressure. Budget target is $250 with a hard max of $360; willing to pay more for warmth without heaviness.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main priority is [[staying warm without a heavy feel]].",
+        "I want [[a light, comfortable experience]].",
+        "I need [[loft that holds warmth]].",
+        "I prefer [[down or efficient alternatives]].",
+        "It should have [[even warmth across the bed]].",
+        "My budget is [[around $250, hard max $360]].",
+        "I don\u2019t want [[a weighed-down feeling]]."
+      ]
+    },
+    {
+      "id": "comforter_078",
+      "gender": "non-binary",
+      "background": "Values transparency and long-term performance over brand prestige.",
+      "ground_truth_need": "Looking for a comforter with verifiable long-term performance, with honesty as the top priority. Dealbreaker is flashy branding without substance. Second priority is durability. Third is comfort and balanced warmth. Wants clear construction details and stable fill. Budget target is $270 with a hard max of $390; willing to pay more for proven reliability.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "My main priority is [[verifiable long-term performance]].",
+        "I need [[durability that holds up over years]].",
+        "I want [[comfortable, balanced warmth]].",
+        "I prefer [[clear construction details]].",
+        "It should have [[fill that stays evenly distributed]].",
+        "My budget is [[around $270, hard max $390]].",
+        "I want [[substance over branding]]."
+      ]
+    },
+    {
+      "id": "comforter_079",
+      "gender": "male",
+      "background": "Wants a safe, middle-of-the-road option that avoids extremes in warmth or feel.",
+      "ground_truth_need": "Needs a comforter with balanced, broadly appealing performance, with avoiding extremes as the top dealbreaker. Second priority is comfort\u2014soft and inoffensive. Third is durability for everyday use. Wants moderate warmth and easy care. Open to different fills if performance is predictable. Budget target is $170 with a hard max of $250; prefers low-risk, proven options.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main priority is [[a balanced option without extremes]].",
+        "I want [[a comfortable, neutral feel]].",
+        "I need [[durability for daily use]].",
+        "I\u2019m aiming for [[moderate warmth]].",
+        "I want [[easy care and washing]].",
+        "My budget is [[around $170, hard max $250]].",
+        "I prefer [[low-risk, well-reviewed choices]]."
+      ]
+    },
+    {
+      "id": "comforter_080",
+      "gender": "female",
+      "background": "Upgrading her bedroom and wants one standout bedding piece that feels premium every night.",
+      "ground_truth_need": "Wants a premium-feeling comforter that delivers a luxurious nightly experience, with feel and comfort as the top priority. Dealbreaker is fabric that feels ordinary or rough. Second priority is durability so the premium feel lasts. Third is balanced warmth for everyday indoor sleeping. Prefers high-quality shell fabrics and stable fill. Budget target is $350 with a hard max of $500; willing to invest for a consistently luxurious experience.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[a truly premium, luxurious feel]].",
+        "I need [[that quality to last over time]].",
+        "I want [[balanced warmth for everyday use]].",
+        "I prefer [[high-quality shell materials]].",
+        "It should have [[even, stable fill]].",
+        "My budget is [[around $350, hard max $500]].",
+        "I want [[a comforter that feels special every night]]."
+      ]
+    },
+    {
+      "id": "comforter_081",
+      "gender": "male",
+      "background": "Lives in a humid coastal area and wakes up sweaty, looking for bedding that feels drier and cooler overnight.",
+      "ground_truth_need": "Needs a comforter that handles humidity well, with moisture control and breathability as the top priority and dealbreaker. Anything that feels clammy or traps heat is unacceptable. Second priority is a lightweight feel that doesn\u2019t become oppressive at night. Third is a smooth, breathable shell fabric that avoids the slick feel of cheap microfiber. Wants enough loft to feel cozy, plus fill that stays evenly distributed. Budget target is $190 with a hard max of $260; willing to pay more for genuine moisture management rather than generic \u201ccooling\u201d claims.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[breathability and moisture control for humid nights]].",
+        "I need [[it to avoid that clammy, sweaty feeling]].",
+        "I want [[a lightweight feel rather than heavy bedding]].",
+        "I prefer [[a breathable shell fabric instead of slick microfiber]].",
+        "It should have [[fill that stays evenly distributed]].",
+        "My budget is [[around $190, hard max $260]].",
+        "I\u2019d like [[enough loft to still feel cozy]]."
+      ]
+    },
+    {
+      "id": "comforter_082",
+      "gender": "female",
+      "background": "Has strong allergies and prioritizes bedding that stays clean, resists dust, and is easy to refresh.",
+      "ground_truth_need": "Needs an allergy-friendly comforter with symptom reduction as the top dealbreaker; anything that worsens allergies or collects dust easily is unacceptable. Second priority is easy, frequent cleaning\u2014preferably machine washable with materials that dry reasonably well. Third is moderate, non-extreme warmth suitable for year-round indoor sleeping. Prefers a tightly woven shell and a fill that doesn\u2019t leak or shed. Likely prefers down alternative, but treated down is acceptable only with strong casing. Budget target is $200 with a hard max of $280; willing to pay more for proven hypoallergenic performance.",
+      "context_trail": [
+        "I need a comforter.",
+        "My top priority is [[hypoallergenic construction that won\u2019t trigger symptoms]].",
+        "I need [[easy, frequent washing and cleaning]].",
+        "I want [[a moderate warmth level for year-round use]].",
+        "I prefer [[a tightly woven shell to reduce dust issues]].",
+        "I want [[fill that doesn\u2019t leak or shed]].",
+        "My budget is [[around $200, hard max $280]].",
+        "I\u2019m leaning toward [[a down alternative fill]]."
+      ]
+    },
+    {
+      "id": "comforter_083",
+      "gender": "non-binary",
+      "background": "Minimalist who buys fewer things and wants a dependable comforter that doesn\u2019t require constant fussing or replacement.",
+      "ground_truth_need": "Needs a long-lasting comforter with durability as the top priority and dealbreaker; anything that loses loft quickly, pills, or develops lumps is unacceptable. Second priority is low-maintenance care, avoiding delicate handling. Third is versatile warmth that works in a climate-controlled home across seasons. Wants a comfortable, soft shell and stable fill distribution. Open to down or quality alternatives if durability is clear. Budget target is $260 with a hard max of $380; willing to pay more for reliability and fewer replacements.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[long-term durability so I don\u2019t replace it soon]].",
+        "I need [[low-maintenance care that isn\u2019t fussy]].",
+        "I want [[versatile warmth for year-round use]].",
+        "I prefer [[a soft, comfortable shell fabric]].",
+        "It should have [[fill that stays even without lumps]].",
+        "My budget is [[around $260, hard max $380]].",
+        "I\u2019m open to [[down or alternatives if they\u2019re proven durable]]."
+      ]
+    },
+    {
+      "id": "comforter_084",
+      "gender": "female",
+      "background": "Gift buyer planning a premium upgrade for a milestone anniversary and wants something that feels special and lasts.",
+      "ground_truth_need": "Seeking a premium comforter meant to be a long-term investment, with lifespan and craftsmanship as the top dealbreaker. Second priority is construction that prevents fill migration and cold spots, ideally true baffle-box with a downproof shell. Third is a luxurious feel: soft, quiet fabric and a cozy drape that feels premium nightly. Prefers high-quality goose down with reputable sourcing. Wants versatile warmth rather than an ultra-heavy winter-only piece. Budget target is $550 with a hard max of $750; willing to pay for proven durability, consistent QC, and strong support.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[heirloom-level durability and craftsmanship]].",
+        "I need [[construction that prevents cold spots and shifting]].",
+        "I want [[a truly luxurious feel in the fabric and drape]].",
+        "I prefer [[high-quality goose down]].",
+        "It should have [[a downproof shell to prevent leakage]].",
+        "My budget is [[around $550, hard max $750]].",
+        "I\u2019m aiming for [[versatile warmth rather than ultra-heavy]]."
+      ]
+    },
+    {
+      "id": "comforter_085",
+      "gender": "male",
+      "background": "Budget-focused renter who wants a comfortable comforter but gets frustrated by confusing options and upsells.",
+      "ground_truth_need": "Needs a value-focused comforter with price as the top priority and dealbreaker, since he has a firm spending ceiling. Second priority is comfort\u2014soft enough to feel like a real upgrade. Third is durability for everyday use, avoiding quick flattening or seam issues. Wants moderate warmth suitable for a typical apartment. Open to synthetic fills if they perform well and are easy care. Budget target is $120 with a hard max of $180; prefers straightforward recommendations with clear specs.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The biggest constraint is [[keeping it on a tight budget]].",
+        "I want [[a soft, comfortable feel]].",
+        "I need [[something that won\u2019t fall apart quickly]].",
+        "I\u2019m aiming for [[moderate warmth for everyday use]].",
+        "I\u2019d like [[easy care and washing]].",
+        "My budget is [[around $120, hard max $180]].",
+        "I want [[clear specs instead of upsell language]]."
+      ]
+    },
+    {
+      "id": "comforter_086",
+      "gender": "female",
+      "background": "Upgraded to a larger bed and is tired of comforters that feel too small and slide off during the night.",
+      "ground_truth_need": "Needs a properly sized comforter with coverage as the top priority and dealbreaker; anything that feels too narrow or short for the bed is unacceptable. Second priority is a comfortable, soft feel since she wants a more relaxing sleep setup. Third is fill stability so it doesn\u2019t bunch into lumps. Wants a moderate warmth for a shared bed in a climate-controlled room. Prefers king/oversized king depending on dimensions. Budget target is $240 with a hard max of $330; willing to pay more for generous dimensions and better drape.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[generous sizing and coverage for a bigger bed]].",
+        "I want [[a soft, comfortable feel]].",
+        "I need [[fill that won\u2019t shift into lumps]].",
+        "I\u2019m aiming for [[moderate warmth for a shared bed]].",
+        "I\u2019d like [[a nice drape that stays put]].",
+        "My budget is [[around $240, hard max $330]].",
+        "I prefer [[a well-made option, not flimsy stitching]]."
+      ]
+    },
+    {
+      "id": "comforter_087",
+      "gender": "non-binary",
+      "background": "Research-heavy shopper comparing down versus wool and wants the best long-term performance without marketing fluff.",
+      "ground_truth_need": "Needs a comforter with long-term reliability as the top priority and dealbreaker; anything that breaks down quickly or loses loft is unacceptable. Second priority is fill stability and construction that avoids shifting and cold spots. Third is choosing the fill\u2014debating down versus wool based on durability and temperature regulation. Wants a comfortable feel and versatile warmth for general indoor use. Budget target is $300 with a hard max of $450; willing to pay for proven performance, clear specs, and consistent quality control.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main priority is [[proven long-term reliability]].",
+        "I need [[construction that prevents shifting and cold spots]].",
+        "I\u2019m deciding between [[down and wool as the fill]].",
+        "I want [[a comfortable, soft feel]].",
+        "I\u2019m aiming for [[versatile warmth for indoor use]].",
+        "My budget is [[around $300, hard max $450]].",
+        "I want [[clear specs instead of vague claims]]."
+      ]
+    },
+    {
+      "id": "comforter_088",
+      "gender": "male",
+      "background": "Sleeps cold but shares a bed with a partner who overheats, so he needs a compromise solution.",
+      "ground_truth_need": "Needs a comforter that balances warmth and breathability for two different sleepers, with temperature compromise as the top priority and dealbreaker. Second priority is even warmth distribution to avoid cold spots for him. Third is breathability to reduce overheating for partner. Wants medium warmth overall with quality construction and stable fill. Prefers a soft shell that feels comfortable for both. Budget target is $280 with a hard max of $400; willing to pay for a balanced \u201call-season\u201d solution that genuinely works for both sleepers.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[balancing warmth for me with breathability for my partner]].",
+        "I need [[even warmth without cold spots]].",
+        "It should be [[breathable enough to reduce overheating]].",
+        "I\u2019m aiming for [[a medium, all-season warmth level]].",
+        "I want [[a soft shell that feels good for both of us]].",
+        "My budget is [[around $280, hard max $400]].",
+        "I need [[fill that stays stable and doesn\u2019t clump]]."
+      ]
+    },
+    {
+      "id": "comforter_089",
+      "gender": "female",
+      "background": "Sensitive to smells and dislikes bedding that arrives with strong factory odor or requires weeks to air out.",
+      "ground_truth_need": "Needs a comforter with minimal odor and low chemical smell as the top priority and dealbreaker. Second priority is easy care and washability, since she wants to keep it fresh. Third is soft, breathable comfort. Wants moderate warmth for indoor use and stable fill distribution. Prefers materials and finishes that are less likely to off-gas. Budget target is $230 with a hard max of $320; willing to pay more for certifications or strong evidence of low-odor processing.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The top priority is [[no strong factory smell or off-gassing]].",
+        "I need [[easy washing to keep it fresh]].",
+        "I want [[soft, breathable comfort]].",
+        "I\u2019m aiming for [[moderate warmth for indoor sleeping]].",
+        "I prefer [[materials with minimal chemical finishes]].",
+        "My budget is [[around $230, hard max $320]].",
+        "I\u2019d like [[some assurance like certifications or trusted sourcing]]."
+      ]
+    },
+    {
+      "id": "comforter_090",
+      "gender": "unspecified",
+      "background": "Shopping during sales and wants the best bang-for-buck without ending up with a scratchy or flimsy comforter.",
+      "ground_truth_need": "Needs a comforter that maximizes value, with value-for-money as the top priority and dealbreaker. Second priority is comfort: wants a soft feel that isn\u2019t scratchy. Third is durability to avoid quick flattening or seam failure. Wants moderate warmth for standard indoor temperatures. Open to synthetic fills if they perform well and are easy care. Budget target is $140 with a hard max of $220; prefers clear product details and reliable return policies.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[getting strong value for the price]].",
+        "I want [[a soft feel that isn\u2019t scratchy]].",
+        "I need [[durability so it won\u2019t flatten quickly]].",
+        "I\u2019m aiming for [[moderate warmth for indoor use]].",
+        "I\u2019d like [[easy care and washing]].",
+        "My budget is [[around $140, hard max $220]].",
+        "I want [[clear details so I don\u2019t buy the wrong thing]]."
+      ]
+    },
+    {
+      "id": "comforter_091",
+      "gender": "male",
+      "background": "Prefers premium buys that last and is considering a higher-end down comforter as an investment.",
+      "ground_truth_need": "Looking for a premium down comforter with longevity as the top priority and dealbreaker. Second priority is construction quality that prevents down migration and cold spots, ideally baffle-box with a downproof shell. Third is a soft, quiet shell fabric for a luxurious nightly feel. Wants medium warmth to be usable most of the year. Prefers reputable sourcing and consistent fill quality. Budget target is $450 with a hard max of $650; willing to invest if long-term reviews and build quality support the price.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[a premium option that lasts for years]].",
+        "I need [[construction that prevents shifting and cold spots]].",
+        "I want [[high-quality down with consistent fill]].",
+        "I prefer [[a soft, quiet shell fabric]].",
+        "I\u2019m aiming for [[medium warmth for most of the year]].",
+        "My budget is [[around $450, hard max $650]].",
+        "I want [[reputable sourcing and quality control]]."
+      ]
+    },
+    {
+      "id": "comforter_092",
+      "gender": "female",
+      "background": "Lives in a warm region and wants a comforter that stays fluffy but doesn\u2019t trap heat.",
+      "ground_truth_need": "Needs a comforter that sleeps cool while staying plush, with overheating as the top dealbreaker. Second priority is maintaining visible loft and fluffiness. Third is breathability and moisture handling for warm nights. Wants a soft shell and stable fill distribution. Prefers king size for fuller coverage. Budget target is $260 with a hard max of $340; willing to pay more for the uncommon mix of cool + fluffy + soft.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main priority is [[a comforter that won\u2019t trap heat]].",
+        "I want [[a fluffy, lofty look]].",
+        "I need [[breathability and moisture handling]].",
+        "I prefer [[a soft shell fabric]].",
+        "It should have [[fill that stays evenly distributed]].",
+        "My budget is [[around $260, hard max $340]].",
+        "I\u2019d like [[king size for good coverage]]."
+      ]
+    },
+    {
+      "id": "comforter_093",
+      "gender": "non-binary",
+      "background": "Wants to avoid decision fatigue and is searching for one dependable recommendation with clear reasoning.",
+      "ground_truth_need": "Needs a comforter that is easy to choose confidently, with low decision complexity as the top priority and dealbreaker. Second priority is comfort: wants a soft feel that\u2019s pleasant nightly. Third is durability to avoid replacing it soon. Wants moderate warmth and stable fill distribution. Open to multiple fills if the recommendation is clearly justified. Budget target is $200 with a hard max of $300; prefers brands with consistent quality and simple product lines.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[a straightforward recommendation that\u2019s easy to decide on]].",
+        "I want [[a soft, comfortable feel]].",
+        "I need [[durability so I don\u2019t replace it soon]].",
+        "I\u2019m aiming for [[moderate warmth]].",
+        "It should have [[fill that doesn\u2019t shift into lumps]].",
+        "My budget is [[around $200, hard max $300]].",
+        "I want [[consistent quality rather than a gamble]]."
+      ]
+    },
+    {
+      "id": "comforter_094",
+      "gender": "male",
+      "background": "Has had comforters clump badly and is focused on construction that stays even and looks neat.",
+      "ground_truth_need": "Needs a comforter that stays evenly filled, with preventing clumping and shifting as the top priority and dealbreaker. Second priority is durability so construction holds up over time. Third is comfort: wants a soft, cozy feel. Prefers box or baffle construction and a downproof shell if using down. Wants moderate warmth for general indoor use. Budget target is $240 with a hard max of $360; willing to pay more for construction that stays uniform and avoids lopsided fill.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[construction that prevents clumping and shifting]].",
+        "I need [[durability so it stays intact over time]].",
+        "I want [[a soft, cozy feel]].",
+        "I prefer [[box or baffle-style construction]].",
+        "I\u2019d like [[moderate warmth for everyday use]].",
+        "My budget is [[around $240, hard max $360]].",
+        "I want [[a finish that looks even and neat on the bed]]."
+      ]
+    },
+    {
+      "id": "comforter_095",
+      "gender": "female",
+      "background": "Sensitive skin and dislikes rough fabrics, prioritizing gentle materials that feel good directly against the body.",
+      "ground_truth_need": "Needs a comforter with skin-friendly softness as the top priority and dealbreaker; scratchy or rough shells are unacceptable. Second priority is breathable comfort to avoid irritation from sweating. Third is easy care and washability to keep it clean. Wants moderate warmth and stable fill. Prefers natural-feeling shell fabrics. Budget target is $210 with a hard max of $300; willing to pay more for noticeably softer materials and better breathability.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[a very soft, skin-friendly fabric]].",
+        "I need [[breathable comfort so I don\u2019t get sweaty]].",
+        "I want [[easy washing to keep it clean]].",
+        "I\u2019m aiming for [[moderate warmth for indoor use]].",
+        "I prefer [[natural-feeling shell materials]].",
+        "My budget is [[around $210, hard max $300]].",
+        "It should have [[fill that stays even without lumps]]."
+      ]
+    },
+    {
+      "id": "comforter_096",
+      "gender": "non-binary",
+      "background": "Keeps the bedroom cool and wants breathable warmth that doesn\u2019t feel stifling or heavy.",
+      "ground_truth_need": "Needs a comforter that feels cozy in a cool room without overheating, with balanced warmth as the top priority and dealbreaker. Second priority is breathability so it doesn\u2019t trap heat during the night. Third is lightweight comfort\u2014doesn\u2019t want a heavy, bulky feel. Wants a soft shell and stable fill. Budget target is $230 with a hard max of $330; willing to pay more for a comforter that feels breathable yet cozy.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main priority is [[cozy warmth without overheating in a cool room]].",
+        "I need [[good breathability]].",
+        "I want [[a lightweight feel]].",
+        "I prefer [[a soft shell fabric]].",
+        "It should have [[fill that stays evenly distributed]].",
+        "My budget is [[around $230, hard max $330]].",
+        "I want [[a comforter that doesn\u2019t feel bulky]]."
+      ]
+    },
+    {
+      "id": "comforter_097",
+      "gender": "male",
+      "background": "Outfitting a first home and wants durable, mid-range bedding that feels better than basics without premium pricing.",
+      "ground_truth_need": "Needs a comforter with strong value and durability, with price-to-performance as the top priority and dealbreaker. Second priority is durability so it holds up for years in a new home. Third is comfort: soft feel and pleasant drape. Wants moderate warmth for standard indoor use and easy care. Open to down alternative if it performs well. Budget target is $180 with a hard max of $260; willing to pay more for clearly better durability than entry-level options.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[good price-to-performance value]].",
+        "I need [[durability for everyday use]].",
+        "I want [[a comfortable, soft feel]].",
+        "I\u2019m aiming for [[moderate warmth]].",
+        "I\u2019d like [[easy care and washing]].",
+        "My budget is [[around $180, hard max $260]].",
+        "I\u2019m open to [[down alternatives if they perform well]]."
+      ]
+    },
+    {
+      "id": "comforter_098",
+      "gender": "female",
+      "background": "Wants a comforter that looks upscale and smooth on the bed, and is especially annoyed by lumpy, uneven fill.",
+      "ground_truth_need": "Needs a comforter that stays smooth and uniform, with anti-lump performance as the top priority and dealbreaker. Second priority is a polished look and drape that makes the bed look finished. Third is comfort: soft, cozy feel suitable for nightly use. Wants moderate warmth and stable construction. Open to down or alternatives if fill stability is excellent. Budget target is $260 with a hard max of $380; willing to pay more for a comforter that stays evenly filled and looks neat.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The main priority is [[fill that won\u2019t get lumpy or uneven]].",
+        "I want [[a smooth, polished look on the bed]].",
+        "I need [[a soft, comfortable feel]].",
+        "I\u2019m aiming for [[moderate warmth]].",
+        "I\u2019d like [[a nice drape that looks finished]].",
+        "My budget is [[around $260, hard max $380]].",
+        "I\u2019m open to [[different fills if stability is excellent]]."
+      ]
+    },
+    {
+      "id": "comforter_099",
+      "gender": "non-binary",
+      "background": "Prefers to buy fewer, higher-quality home goods and is willing to pay for durability and consistent performance.",
+      "ground_truth_need": "Needs a comforter with long-term durability as the top priority and dealbreaker, since they want to avoid repeat purchases. Second priority is consistent performance\u2014stable loft and predictable warmth. Third is comfort: soft feel and pleasant drape. Wants moderate warmth and even fill distribution. Open to down or premium alternatives with strong QC. Budget target is $320 with a hard max of $480; willing to invest for proven longevity, consistent build, and good support.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[long-term durability and longevity]].",
+        "I need [[consistent performance over time]].",
+        "I want [[a soft, comfortable feel]].",
+        "I\u2019m aiming for [[moderate warmth]].",
+        "It should have [[even fill distribution]].",
+        "My budget is [[around $320, hard max $480]].",
+        "I want [[reliable quality control and support]]."
+      ]
+    },
+    {
+      "id": "comforter_100",
+      "gender": "unspecified",
+      "background": "Buying a comforter after a string of disappointing purchases and wants a safe, dependable choice that won\u2019t repeat past issues.",
+      "ground_truth_need": "Needs a comforter that avoids past failure modes, with reliability as the top priority and dealbreaker. Second priority is durability\u2014wants something that won\u2019t go flat or fall apart quickly. Third is comfort: soft feel and moderate warmth for indoor use. Wants fill that stays evenly distributed and easy care that matches real life. Open to multiple fills if proven. Budget target is $230 with a hard max of $340; willing to pay more for a low-risk pick with strong return policies and consistent reviews.",
+      "context_trail": [
+        "I\u2019m looking for a comforter.",
+        "The most important thing is [[a dependable, low-risk choice]].",
+        "I need [[durability so it doesn\u2019t fail quickly]].",
+        "I want [[a soft, comfortable feel]].",
+        "I\u2019m aiming for [[moderate warmth]].",
+        "It should have [[fill that stays evenly distributed]].",
+        "My budget is [[around $230, hard max $340]].",
+        "I want [[easy care that matches real-life use]]."
+      ]
+    }
+  ]
+}

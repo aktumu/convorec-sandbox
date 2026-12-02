@@ -1,0 +1,102 @@
+# Humidifier question bank.
+# Controlled ATR follows YAML order; adaptive conversations choose remaining questions.
+# First seven: use case, budget, four specific features, then the catch-all.
+# Each feature question targets one attribute; optional features follow the catch-all.
+
+openers:
+  - id: use_case
+    topic: use_case
+    text: "What would you most like the humidifier to help with?"
+
+  - id: budget
+    topic: budget
+    text: "Do you have a budget range?"
+
+  - id: room_size
+    topic: room_size
+    text: "Roughly how large is the space?"
+
+followups:
+  - id: technology
+    topic: technology
+    text: "Do you have a preferred humidification method, such as ultrasonic or evaporative?"
+
+  - id: noise
+    topic: noise
+    text: "Is quiet operation an important consideration for you?"
+
+  - id: cleaning
+    topic: cleaning
+    text: "How much effort are you willing to put into cleaning the humidifier?"
+
+  - id: other_requirements
+    topic: other
+    text: "What's the most important thing we haven't covered yet?"
+
+  - id: mist_temperature
+    topic: mist_temperature
+    text: "Do you prefer cool or warm mist?"
+
+  - id: water
+    topic: water
+    text: "What kind of water will you use?"
+
+  - id: refilling
+    topic: refilling
+    text: "Do you have a preferred way to refill the tank?"
+
+  - id: filter_cost
+    topic: filter_cost
+    text: "How much do ongoing filter costs matter to you?"
+
+  - id: runtime
+    topic: runtime
+    text: "How long should it run between refills?"
+
+  - id: quantity
+    topic: quantity
+    text: "How many units do you need?"
+
+  - id: humidity_control
+    topic: humidity_control
+    text: "Would automatic humidity control with a humidistat be useful?"
+
+  - id: stability
+    topic: stability
+    text: "Is resistance to tipping an important consideration?"
+
+  - id: footprint
+    topic: footprint
+    text: "How much space is available for the humidifier itself?"
+
+  - id: portability
+    topic: portability
+    text: "Will you need to move it around frequently?"
+
+  - id: lights
+    topic: lights
+    text: "Do you need all lights and displays to turn off at night?"
+
+  - id: power
+    topic: power
+    text: "Do you need it to run without being plugged in?"
+
+  - id: durability
+    topic: durability
+    text: "How much does long-term durability matter to you?"
+
+  - id: replacement_parts
+    topic: replacement_parts
+    text: "Is being able to get replacement parts important to you?"
+
+  - id: app_control
+    topic: app_control
+    text: "Would app control be useful?"
+
+  - id: remote_control
+    topic: remote_control
+    text: "Would you want a handheld remote control?"
+
+  - id: mist_direction
+    topic: mist_direction
+    text: "Do you need to aim the mist in a particular direction?"

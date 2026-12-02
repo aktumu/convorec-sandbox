@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "shoe_001",
+      "gender": "male",
+      "background": "Office worker with a relaxed dress code who walks several miles daily for commuting and errands.",
+      "ground_truth_need": "He needs a durable everyday sneaker suitable for frequent walking on pavement and indoor office wear, prioritizing longevity above all else because past shoes failed within months. Comfort for long walks is essential, but he does not need performance running features. He wants something understated that works with casual outfits and avoids overly sporty looks. His target budget is around $90, with a hard maximum of $130 if durability is clearly better. He dislikes flimsy soles, glued constructions that peel, and narrow toe boxes, while breathable materials and decent cushioning are welcome but secondary.",
+      "context_trail": [
+        "I\u2019m looking for a pair of shoes.",
+        "My main concern is [[durability that holds up to daily walking without the sole falling apart]].",
+        "I need them to be [[comfortable enough for several miles of walking each day]].",
+        "I\u2019d like something [[casual-looking rather than overly athletic]].",
+        "My budget is [[ideally around $90 but I can stretch to $130 for real quality]].",
+        "I can\u2019t deal with [[shoes that feel too narrow in the toe box]].",
+        "I prefer [[breathable materials so my feet don\u2019t overheat]].",
+        "I\u2019m okay sacrificing style details as long as they [[last longer than cheap sneakers]]."
+      ]
+    },
+    {
+      "id": "shoe_002",
+      "gender": "female",
+      "background": "University student who walks extensively across campus and around the city year-round.",
+      "ground_truth_need": "She wants a versatile walking shoe for school and daily life that can handle heavy use without wearing down quickly. Comfort during long days on her feet is critical, especially cushioning and support, while appearance still matters because she wears them with casual outfits. Budget is important due to student finances, targeting $70 with a hard cap of $90. She dislikes shoes that look bulky or orthopedic and wants something reasonably stylish. Waterproofing is a nice bonus but not essential, and brand prestige is unimportant compared to value.",
+      "context_trail": [
+        "I need some new shoes.",
+        "The biggest thing for me is [[comfort for long days of walking around campus]].",
+        "I really need [[a price under $90 since I\u2019m on a student budget]].",
+        "They also have to be [[durable enough to last more than a year]].",
+        "I\u2019d prefer something [[not bulky or orthopedic-looking]].",
+        "I walk in all weather, so [[decent traction on wet sidewalks matters]].",
+        "I don\u2019t care much about brands, but [[good value for the money is important]].",
+        "I\u2019m flexible on materials as long as they [[don\u2019t fall apart quickly]]."
+      ]
+    },
+    {
+      "id": "shoe_003",
+      "gender": "male",
+      "background": "Retail manager who splits time between a stockroom and customer-facing sales floor.",
+      "ground_truth_need": "He needs a shoe that balances professional appearance with serious durability for long shifts on concrete floors. The shoe must withstand scuffs, impacts, and constant walking while still looking presentable with work attire. Comfort over 10\u201312 hour shifts is crucial, especially underfoot support. He is willing to invest more than usual, targeting $140 with a hard maximum of $200 if the shoes last multiple years. He dislikes heavy footwear and overly casual sneakers, preferring sturdy construction, darker colors, and replaceable insoles.",
+      "context_trail": [
+        "I\u2019m looking for work shoes.",
+        "My top priority is [[durability that survives long shifts and rough backroom use]].",
+        "They also need to [[look professional enough for customer-facing work]].",
+        "I need [[all-day comfort on concrete floors]].",
+        "I\u2019m aiming for [[around $140 but can go up to $200 if they last years]].",
+        "I really want to avoid [[heavy shoes that wear me down]].",
+        "Dark colors matter since [[they hide scuffs and wear better]].",
+        "I\u2019d like [[removable insoles for customization if possible]]."
+      ]
+    },
+    {
+      "id": "shoe_004",
+      "gender": "unspecified",
+      "background": "Frequent traveler planning extended trips involving urban walking and light hiking.",
+      "ground_truth_need": "They want a single versatile shoe that can handle travel, sightseeing, and light hikes while remaining comfortable for long days on foot. Quick-drying materials and light water resistance are important due to varied climates. Durability matters since replacement during travel is difficult. They want a balance between function and style so the shoe works in cities as well as outdoors. Budget is mid-range, targeting $110 with a hard limit of $160. They dislike stiff boots and overly technical trail shoes.",
+      "context_trail": [
+        "I\u2019m looking for a good pair of shoes.",
+        "The most important thing is [[versatility for travel, walking, and light hiking]].",
+        "I really need [[comfort for full days of sightseeing on foot]].",
+        "Some [[water resistance or quick-drying material is important]].",
+        "I\u2019m budgeting [[around $110 but no more than $160]].",
+        "I don\u2019t want [[stiff or heavy boot-like shoes]].",
+        "They should be [[durable enough for months of continuous use]].",
+        "Style matters a bit since I\u2019ll [[wear them in cities and restaurants]]."
+      ]
+    },
+    {
+      "id": "shoe_005",
+      "gender": "female",
+      "background": "Healthcare worker who stands and walks for most of long hospital shifts.",
+      "ground_truth_need": "She needs highly supportive shoes designed for standing and walking all day, prioritizing foot comfort and pain reduction. Cushioning, arch support, and shock absorption are critical due to past foot fatigue. Durability is important but secondary to comfort. She prefers simple, all-black designs that meet workplace expectations. Budget is flexible but value-conscious, targeting $120 with a maximum of $180 if comfort is clearly superior. She dislikes slippery soles and shoes that trap heat.",
+      "context_trail": [
+        "I\u2019m looking for new shoes.",
+        "My biggest need is [[support and comfort for standing all day]].",
+        "They have to [[reduce foot fatigue during long shifts]].",
+        "I need [[non-slip soles for safety at work]].",
+        "My budget is [[around $120 but I can go up to $180 for comfort]].",
+        "I prefer [[simple black styles that fit work rules]].",
+        "Breathability matters since [[my feet overheat easily]].",
+        "I care less about looks as long as they [[protect my feet long-term]]."
+      ]
+    },
+    {
+      "id": "shoe_006",
+      "gender": "male",
+      "background": "Gym-goer who lifts weights and wears the same shoes casually outside workouts.",
+      "ground_truth_need": "He wants a casual athletic shoe that works for lifting sessions and everyday wear, focusing on stability and durability. A firm sole is important for weightlifting, while comfort for daily errands is still needed. He does not want highly cushioned running shoes. Budget is modest, targeting $80 with a hard cap of $120. He prefers minimalist styling and dislikes flashy branding. Longevity matters because previous gym shoes wore out in under a year.",
+      "context_trail": [
+        "I\u2019m looking for shoes.",
+        "The main thing I need is [[a stable sole for lifting weights]].",
+        "They should also be [[durable enough for everyday wear]].",
+        "I don\u2019t want [[overly cushioned running-style shoes]].",
+        "I\u2019m trying to stay [[around $80 with a max of $120]].",
+        "I prefer [[minimal, low-profile designs]].",
+        "Flashy branding bugs me, so [[subtle looks are better]].",
+        "I mainly want something that [[lasts longer than my last pair]]."
+      ]
+    },
+    {
+      "id": "shoe_007",
+      "gender": "female",
+      "background": "City resident with wide feet who walks daily for work and errands.",
+      "ground_truth_need": "She needs comfortable walking shoes that accommodate wide feet without causing pressure or pain. Fit is the top priority, followed closely by durability since she walks several miles a day. She wants something presentable enough for casual work settings. Budget is moderate, targeting $100 with a firm maximum of $150. She dislikes narrow toe boxes and shoes that require a long break-in period. Style matters, but she prioritizes comfort and fit over trends.",
+      "context_trail": [
+        "I\u2019m looking for walking shoes.",
+        "My top priority is [[a wide, comfortable fit that doesn\u2019t pinch]].",
+        "I also need [[durability for daily city walking]].",
+        "They should be [[comfortable right away without long break-in]].",
+        "My budget is [[about $100, max $150]].",
+        "I want something [[nice enough for casual work outfits]].",
+        "I\u2019ve had bad luck with [[narrow toe boxes in the past]].",
+        "Style is secondary as long as they [[don\u2019t hurt my feet]]."
+      ]
+    },
+    {
+      "id": "shoe_008",
+      "gender": "male",
+      "background": "Long-distance walker who logs many miles weekly for fitness and commuting.",
+      "ground_truth_need": "He is searching for extremely durable walking shoes that can withstand heavy mileage without rapid sole wear. Longevity is the primary driver, followed by cushioning that protects joints over long distances. He does not need running-specific performance but wants reliable construction. Budget is flexible for durability, targeting $130 with a hard maximum of $200. He dislikes cheap-feeling materials and glued soles that separate. Appearance is largely irrelevant compared to function.",
+      "context_trail": [
+        "I need a new pair of shoes.",
+        "The most important thing is [[maximum durability for high weekly mileage]].",
+        "I also need [[good cushioning to protect my joints]].",
+        "I don\u2019t care about [[running-specific performance features]].",
+        "I\u2019m willing to spend [[around $130, up to $200 for real durability]].",
+        "I can\u2019t stand [[cheap materials that wear out fast]].",
+        "Construction matters, especially [[soles that don\u2019t peel off]].",
+        "Looks don\u2019t matter much as long as they [[hold up over time]]."
+      ]
+    },
+    {
+      "id": "shoe_009",
+      "gender": "female",
+      "background": "Office professional who values stylish shoes that can handle regular walking.",
+      "ground_truth_need": "She wants a stylish yet practical shoe for commuting and daily wear that won\u2019t wear out quickly. A clean, polished look is important because she pairs them with dresses or skirts. Comfort for moderate walking is necessary, though she is not on her feet all day. Budget is mid-to-high, targeting $150 with a hard cap of $200 for the right balance of style and durability. She dislikes clunky designs and overly sporty aesthetics.",
+      "context_trail": [
+        "I\u2019m looking for everyday shoes.",
+        "My main priority is [[a polished, stylish look that works with office outfits]].",
+        "They also need to be [[durable enough for regular commuting walks]].",
+        "Comfort matters, but mainly for [[moderate daily walking]].",
+        "I\u2019m budgeting [[around $150, max $200]].",
+        "I really don\u2019t want [[bulky or clunky designs]].",
+        "I prefer [[neutral colors that match most clothes]].",
+        "I\u2019m okay paying more if they [[don\u2019t fall apart quickly]]."
+      ]
+    },
+    {
+      "id": "shoe_010",
+      "gender": "unspecified",
+      "background": "Remote worker who spends most of the day at home on hard floors.",
+      "ground_truth_need": "They are looking for indoor shoes or slippers that provide light support and comfort for standing and walking around the house. Breathability is critical since they wear them all day, and they want easy slip-on convenience. Durability is less critical than comfort and temperature control. Budget is modest, targeting $50 with a hard limit of $80. They dislike overly warm, plush slippers and flimsy soles that offer no protection on hard flooring.",
+      "context_trail": [
+        "I\u2019m looking for indoor shoes.",
+        "The most important thing is [[breathability for all-day wear indoors]].",
+        "I also need [[easy slip-on and off convenience]].",
+        "Some [[light support for standing on hard floors]] would help.",
+        "I\u2019m trying to stay [[around $50, no more than $80]].",
+        "I don\u2019t want [[thick, overly warm slippers]].",
+        "A bit of durability matters so they [[don\u2019t collapse quickly]].",
+        "Looks aren\u2019t important as long as they [[feel comfortable all day]]."
+      ]
+    },
+    {
+      "id": "shoe_011",
+      "gender": "male",
+      "background": "Warehouse employee who walks and stands on concrete for extended shifts.",
+      "ground_truth_need": "He needs tough, supportive work shoes that can handle constant walking on concrete floors. Comfort and foot protection are critical due to long shifts, while durability is necessary to avoid frequent replacements. He prefers lighter safety-style shoes rather than heavy boots. Budget is practical, targeting $120 with a hard cap of $180. He dislikes overly heavy footwear and poor cushioning. Appearance is secondary, but he prefers neutral, work-appropriate colors.",
+      "context_trail": [
+        "I\u2019m looking for work shoes.",
+        "My top priority is [[comfort for long hours on concrete]].",
+        "They also need [[strong durability for daily warehouse use]].",
+        "I want to avoid [[heavy, boot-like shoes]].",
+        "My budget is [[around $120, up to $180]].",
+        "Good cushioning matters so [[my feet don\u2019t ache]].",
+        "I prefer [[simple, neutral work colors]].",
+        "Style doesn\u2019t matter as long as they [[hold up at work]]."
+      ]
+    },
+    {
+      "id": "shoe_012",
+      "gender": "female",
+      "background": "Casual sneaker wearer who values long-lasting everyday footwear.",
+      "ground_truth_need": "She wants durable casual sneakers for everyday errands and social outings, focusing on longevity because previous pairs failed within months. Comfort for walking is important but secondary to durability. She likes classic, simple designs and avoids fast-fashion shoes. Budget is moderate, targeting $90 with a maximum of $140. She dislikes soles that detach and thin uppers that rip easily. Brand loyalty is low; she just wants something reliable.",
+      "context_trail": [
+        "I\u2019m looking for casual sneakers.",
+        "The most important thing is [[durability so they last longer than a few months]].",
+        "I also need [[comfort for everyday walking]].",
+        "I prefer [[classic, simple designs]].",
+        "My budget is [[around $90, max $140]].",
+        "I\u2019ve had issues with [[soles peeling off too quickly]].",
+        "Thin uppers are a problem, so [[strong materials matter]].",
+        "I don\u2019t care much about brands as long as they [[hold up well]]."
+      ]
+    },
+    {
+      "id": "shoe_013",
+      "gender": "male",
+      "background": "Basketball enthusiast who plays recreationally several times a week.",
+      "ground_truth_need": "He wants basketball shoes that prioritize durability and ankle support for regular play. Longevity is key since he\u2019s tired of shoes wearing out quickly, while traction and stability are important for performance. Comfort matters but mainly during games, not casual wear. Budget is flexible for quality, targeting $140 with a hard maximum of $220. He dislikes flimsy uppers and poor outsole grip, and he\u2019s less concerned about off-court style.",
+      "context_trail": [
+        "I\u2019m looking for basketball shoes.",
+        "My main priority is [[durability for regular court play]].",
+        "I also need [[good ankle support]].",
+        "Traction matters so [[I don\u2019t slip on the court]].",
+        "I\u2019m aiming for [[around $140, up to $220 for quality]].",
+        "I don\u2019t want [[flimsy uppers that tear quickly]].",
+        "Comfort is important during games, but [[not for casual wear]].",
+        "I care more about performance than [[how they look off-court]]."
+      ]
+    },
+    {
+      "id": "shoe_014",
+      "gender": "female",
+      "background": "Social services worker who walks and travels frequently during workdays.",
+      "ground_truth_need": "She needs walking shoes that can accommodate orthotics while remaining comfortable and durable for city travel. Comfort and fit with orthotics are the top priorities, followed by durability for heavy use. She wants something that doesn\u2019t look overtly medical so it works with professional outfits. Budget is mid-range, targeting $130 with a maximum of $200. She dislikes narrow toe boxes and overly athletic styling.",
+      "context_trail": [
+        "I\u2019m looking for walking shoes.",
+        "The most important thing is [[compatibility with my orthotics]].",
+        "They also need [[comfort for lots of city walking]].",
+        "I want [[durability for heavy daily use]].",
+        "My budget is [[around $130, max $200]].",
+        "I prefer [[professional-looking styles, not medical-looking]].",
+        "I need [[enough room in the toe box]].",
+        "Style matters, but comfort will [[always come first]]."
+      ]
+    },
+    {
+      "id": "shoe_015",
+      "gender": "male",
+      "background": "Minimalist dresser who prefers simple footwear for daily urban life.",
+      "ground_truth_need": "He is looking for clean, minimalist shoes that can handle daily walking without rapid wear. Durability is the primary driver, followed by comfort for casual use. He wants understated aesthetics with minimal logos. Budget is controlled, targeting $100 with a hard cap of $150. He dislikes trendy designs and shoes that fall apart at stress points. Breathability is a plus but not critical.",
+      "context_trail": [
+        "I\u2019m looking for everyday shoes.",
+        "The biggest thing for me is [[durability for daily city wear]].",
+        "I also want [[a clean, minimalist design]].",
+        "Comfort matters for [[regular walking around town]].",
+        "I\u2019m budgeting [[around $100, max $150]].",
+        "I don\u2019t like [[large logos or trendy looks]].",
+        "I\u2019ve had issues with [[stress points wearing out fast]].",
+        "Breathability is nice, but [[not a dealbreaker]]."
+      ]
+    },
+    {
+      "id": "shoe_016",
+      "gender": "female",
+      "background": "Commuter in a rainy climate who walks to work most days.",
+      "ground_truth_need": "She needs everyday shoes that can handle frequent rain while staying comfortable for walking. Water resistance is the top priority, followed by comfort and durability. She wants something lighter than boots and suitable for casual outfits. Budget is moderate, targeting $110 with a maximum of $160. She dislikes soggy shoes and heavy waterproof boots. Style is secondary but she prefers neutral colors.",
+      "context_trail": [
+        "I\u2019m looking for everyday shoes.",
+        "My main concern is [[keeping my feet dry in frequent rain]].",
+        "They also need [[comfort for daily walking]].",
+        "I want [[something lighter than full boots]].",
+        "My budget is [[around $110, max $160]].",
+        "Durability matters since [[I wear them almost daily]].",
+        "I prefer [[neutral colors that go with everything]].",
+        "I\u2019m willing to compromise on style as long as they [[handle wet weather]]."
+      ]
+    },
+    {
+      "id": "shoe_017",
+      "gender": "male",
+      "background": "Tall, heavy-set individual who prefers slip-on casual shoes.",
+      "ground_truth_need": "He wants sturdy casual shoes that can support his weight without excessive sole wear. Durability and support are top priorities, while ease of use is also important since he prefers slip-on styles. He does not wear them constantly but wants reliability. Budget is moderate, targeting $100 with a hard cap of $150. He dislikes flimsy construction and tight fits. Style is not a major concern.",
+      "context_trail": [
+        "I\u2019m looking for casual shoes.",
+        "The most important thing is [[strong support and durability for my weight]].",
+        "I really want [[easy slip-on and off use]].",
+        "Fit matters since [[tight shoes are uncomfortable]].",
+        "My budget is [[around $100, max $150]].",
+        "I don\u2019t wear them constantly, but [[reliability still matters]].",
+        "I\u2019ve had issues with [[soles wearing down too fast]].",
+        "Looks aren\u2019t important as long as they [[feel solid]]."
+      ]
+    },
+    {
+      "id": "shoe_018",
+      "gender": "female",
+      "background": "Casual walker who values comfort above all else.",
+      "ground_truth_need": "She wants extremely comfortable shoes for daily life, prioritizing cushioning and softness to avoid foot pain. Durability is important but secondary to comfort. She prefers lightweight designs and simple styling. Budget is flexible for comfort, targeting $120 with a hard maximum of $180. She dislikes stiff materials and shoes that require breaking in. Appearance is less important than how they feel.",
+      "context_trail": [
+        "I\u2019m looking for comfortable shoes.",
+        "My top priority is [[maximum comfort with soft cushioning]].",
+        "I also want [[lightweight shoes that don\u2019t feel stiff]].",
+        "Durability matters, but [[comfort comes first]].",
+        "I\u2019m budgeting [[around $120, up to $180]].",
+        "I hate [[long break-in periods]].",
+        "Simple designs are fine as long as [[they feel good]].",
+        "I\u2019m willing to compromise on style for [[pain-free walking]]."
+      ]
+    },
+    {
+      "id": "shoe_019",
+      "gender": "male",
+      "background": "Casual sneaker fan frustrated with short shoe lifespans.",
+      "ground_truth_need": "He is looking for sneakers that look casual but are built to last significantly longer than typical fashion sneakers. Durability is the main driver, followed by comfort for everyday activities. He wants something suitable for social outings and light walking. Budget is moderate, targeting $110 with a maximum of $170. He dislikes glued soles and thin canvas materials. Style should be classic rather than trendy.",
+      "context_trail": [
+        "I\u2019m looking for sneakers.",
+        "The biggest issue for me is [[finding sneakers that actually last]].",
+        "I also need [[comfort for everyday wear]].",
+        "I want [[casual styles for social outings]].",
+        "My budget is [[around $110, max $170]].",
+        "I\u2019ve had problems with [[glued soles coming apart]].",
+        "Thin materials are an issue, so [[strong uppers matter]].",
+        "I prefer classic looks over [[fast fashion trends]]."
+      ]
+    },
+    {
+      "id": "shoe_020",
+      "gender": "unspecified",
+      "background": "Practical buyer who wants one reliable pair for everyday use.",
+      "ground_truth_need": "They want a single dependable pair of shoes for general daily activities, prioritizing longevity above all else. Comfort for walking is important, but they are flexible on style and brand. Budget is value-driven, targeting $80 with a hard cap of $120. They dislike replacing shoes frequently and want something well-constructed. Appearance is not critical as long as the shoes are neutral and unobtrusive.",
+      "context_trail": [
+        "I\u2019m looking for shoes.",
+        "My main priority is [[long-lasting durability]].",
+        "I also need [[basic comfort for everyday walking]].",
+        "I don\u2019t care much about [[brand names]].",
+        "My budget is [[around $80, max $120]].",
+        "I\u2019m tired of [[replacing shoes every few months]].",
+        "Neutral looks are fine as long as [[they go with most outfits]].",
+        "I just want something that [[doesn\u2019t fail quickly]]."
+      ]
+    },
+    {
+      "id": "shoe_021",
+      "gender": "male",
+      "background": "Night-shift worker who walks and stands for hours on hard floors and replaces worn footwear often.",
+      "ground_truth_need": "He needs premium replacement insoles for work shoes because long walking shifts cause foot fatigue and previous inserts compressed and tore quickly. The top requirement is durability under high mileage, followed by noticeable comfort improvement (cushioning plus arch support). He prefers insoles that don\u2019t slide, don\u2019t smell quickly, and can be trimmed to fit. He is willing to pay for performance but hates wasting money on hype; target budget is $60, hard max $120 only if they\u2019re proven to last multiple months. He dislikes overly rigid orthotics and anything that changes shoe fit too dramatically.",
+      "context_trail": [
+        "I\u2019m looking for shoe insoles.",
+        "The main thing I need is [[insoles that won\u2019t wear out or flatten fast]].",
+        "I want [[a noticeable comfort difference during long shifts]].",
+        "I need [[arch support that doesn\u2019t feel overly rigid]].",
+        "My budget is [[around $60, with a hard max of $120]].",
+        "I\u2019d like [[them to stay in place instead of sliding]].",
+        "I prefer [[materials that don\u2019t trap odor quickly]].",
+        "It would help if [[they can be trimmed to fit my shoes]]."
+      ]
+    },
+    {
+      "id": "shoe_022",
+      "gender": "female",
+      "background": "Factory employee who wears safety footwear all day and walks on concrete during long shifts.",
+      "ground_truth_need": "She needs lightweight industrial safety shoes for 10\u201312 hour shifts on concrete, prioritizing reduced weight and fatigue while still meeting toe protection requirements. Comfort and shock absorption are crucial because soreness builds by the end of the night. Durability matters since she expects at least 18\u201324 months of use, and she wants a secure fit without pressure points. Her target budget is $140 with a hard maximum of $220 if the shoes are clearly lighter and longer-lasting. She prefers breathable uppers and dislikes stiff, heavy work shoes that feel like boots.",
+      "context_trail": [
+        "I\u2019m looking for safety shoes.",
+        "My top priority is [[lightweight protection so my feet don\u2019t feel exhausted]].",
+        "I need [[toe protection suitable for industrial work]].",
+        "I want [[comfort on concrete for long shifts]].",
+        "My budget is [[about $140, max $220 for a great pair]].",
+        "I\u2019m looking for [[durability that lasts at least a couple of years]].",
+        "I prefer [[breathable materials to reduce heat buildup]].",
+        "I\u2019d like [[a secure fit without pressure points]]."
+      ]
+    },
+    {
+      "id": "shoe_023",
+      "gender": "male",
+      "background": "Rainy-climate commuter who wears dress shoes to work and wants to protect them outdoors.",
+      "ground_truth_need": "He wants overshoes/galoshes that slip over dress shoes to keep feet and leather uppers dry during rain and slushy sidewalks. Waterproofing is the dealbreaker, followed by easy on/off for quick transitions at the office. He also cares about a streamlined look that doesn\u2019t appear bulky. He needs good traction on wet surfaces and sizing that fits over standard oxfords without crushing them. Target budget is $55 with a hard maximum of $110 if they\u2019re truly durable. He dislikes flimsy rubber that cracks and models that squeak loudly on indoor floors.",
+      "context_trail": [
+        "I\u2019m looking for shoe covers.",
+        "The key requirement is [[reliable waterproofing over my dress shoes]].",
+        "I need [[easy slip-on and slip-off use at the office]].",
+        "I\u2019d like [[a less bulky look when worn]].",
+        "My budget is [[around $55, with a hard max of $110]].",
+        "I want [[good traction on wet sidewalks]].",
+        "I need [[sizing that fits over oxfords without crushing them]].",
+        "I\u2019d prefer [[materials that don\u2019t crack quickly]]."
+      ]
+    },
+    {
+      "id": "shoe_024",
+      "gender": "female",
+      "background": "Badminton player who practices multiple times a week on indoor courts.",
+      "ground_truth_need": "She needs dedicated badminton shoes for indoor play, prioritizing grip and lateral stability to prevent slipping during quick cuts. Comfort and cushioning are important but secondary to court traction and support. She wants non-marking soles appropriate for gym floors and a breathable upper to manage sweat. Durability matters because she practices frequently and has worn through past pairs quickly. Target budget is $95 with a hard max of $160 for a shoe that lasts at least a year of regular sessions. She dislikes overly heavy shoes and stiff uppers that restrict movement.",
+      "context_trail": [
+        "I\u2019m looking for badminton shoes.",
+        "The main priority is [[strong grip for fast indoor court movement]].",
+        "I need [[lateral stability for quick side-to-side cuts]].",
+        "I want [[non-marking soles for gym floors]].",
+        "My budget is [[around $95, max $160]].",
+        "I\u2019d like [[breathable uppers for sweaty sessions]].",
+        "Durability matters, so [[they should last at least a year of practice]].",
+        "I prefer [[a lighter feel rather than bulky shoes]]."
+      ]
+    },
+    {
+      "id": "shoe_025",
+      "gender": "male",
+      "background": "Casual sneaker wearer who likes classic canvas silhouettes but is tired of shoes coming unglued.",
+      "ground_truth_need": "He wants a Converse-style low-top that keeps the same simple look but is built better, with a sole that won\u2019t separate after a few months. Durability is the top requirement, specifically stronger bonding or vulcanized construction, followed by comfort for everyday walking. He prefers neutral colors and minimal branding. Target budget is $80 with a hard maximum of $130 if the build quality is meaningfully better. He dislikes thin canvas that tears and shoes that feel narrow in the forefoot, and he\u2019s okay with slightly heavier materials if they extend lifespan.",
+      "context_trail": [
+        "I\u2019m looking for Converse-style shoes.",
+        "The biggest need is [[a sole that won\u2019t start separating from the upper]].",
+        "I want [[better overall durability than typical canvas sneakers]].",
+        "I need [[everyday walking comfort]].",
+        "My budget is [[about $80, with a hard max of $130]].",
+        "I prefer [[neutral colors for easy styling]].",
+        "I\u2019d like [[materials that don\u2019t tear easily]].",
+        "I want [[a fit that doesn\u2019t feel narrow up front]]."
+      ]
+    },
+    {
+      "id": "shoe_026",
+      "gender": "female",
+      "background": "Gym member who mainly uses shoes for treadmill walking and light machines.",
+      "ground_truth_need": "She needs gym shoes that can handle frequent use without the outsole wearing through quickly. Durability is the primary goal, followed by comfortable cushioning for treadmill walking. She prefers a simple design that can also be worn casually after the gym. Target budget is $75, hard max $120 if the shoes reliably last at least a year. She dislikes overly soft foam that breaks down fast and shoes that feel unstable. Breathability is a nice-to-have, and she is not concerned about having the newest model.",
+      "context_trail": [
+        "I\u2019m looking for gym shoes.",
+        "My top priority is [[durability so the sole doesn\u2019t wear out fast]].",
+        "I need [[comfortable cushioning for treadmill walking]].",
+        "I want [[a stable feel underfoot]].",
+        "My budget is [[around $75, max $120]].",
+        "I\u2019d like [[a simple look I can wear casually]].",
+        "I prefer [[foam that doesn\u2019t break down quickly]].",
+        "Breathability would be nice, so [[a ventilated upper is a bonus]]."
+      ]
+    },
+    {
+      "id": "shoe_027",
+      "gender": "unspecified",
+      "background": "City walker who wants attractive shoes that can handle long distances without looking like hiking gear.",
+      "ground_truth_need": "They need stylish walking shoes for frequent urban walking, prioritizing comfort over long distances while still looking good with everyday outfits. They want a design that doesn\u2019t appear overly athletic or orthopedic. Durability is important because they walk a lot and wear down heels quickly. Target budget is $160 with a hard max of $200. They prefer supportive cushioning, good heel wear resistance, and a neutral color palette. They dislike clunky silhouettes and slippery soles, and they\u2019re open to leather or canvas as long as the shoe stays comfortable.",
+      "context_trail": [
+        "I\u2019m looking for walking shoes.",
+        "The main priority is [[a look that doesn\u2019t feel ugly or overly sporty]].",
+        "I need [[comfort for lots of city walking]].",
+        "I want [[durability so I don\u2019t burn through soles quickly]].",
+        "My budget is [[up to $200, ideally closer to $160]].",
+        "I\u2019d like [[good heel wear resistance]].",
+        "I prefer [[a neutral color that matches most outfits]].",
+        "I want [[traction that feels secure on sidewalks]]."
+      ]
+    },
+    {
+      "id": "shoe_028",
+      "gender": "male",
+      "background": "Office worker who prefers high-top streetwear styles but keeps having soles detach prematurely.",
+      "ground_truth_need": "He wants high-top sneakers with a classic athletic-inspired look, but his main problem is soles detaching and bubbling after months of wear. Construction quality and bonding are the top priorities, followed by durability of the outsole and upper stitching. Comfort for daily casual use matters but is secondary. Target budget is $110 with a hard maximum of $170 if the build is clearly more robust. He dislikes shoes that crease and crack quickly and wants a fit that feels supportive around the ankle without being restrictive.",
+      "context_trail": [
+        "I\u2019m looking for high-top sneakers.",
+        "The most important thing is [[construction that prevents the sole from detaching]].",
+        "I need [[better durability than what I\u2019ve been getting]].",
+        "I want [[a supportive feel around the ankle]].",
+        "My budget is [[around $110, max $170]].",
+        "I\u2019d like [[stitching that holds up over time]].",
+        "I want [[materials that don\u2019t crack quickly]].",
+        "Comfort matters, so [[they shouldn\u2019t feel stiff day-to-day]]."
+      ]
+    },
+    {
+      "id": "shoe_029",
+      "gender": "female",
+      "background": "Outdoor-leaning traveler who does day hikes and long walks while moving between cities.",
+      "ground_truth_need": "She needs a travel shoe that handles long walks and moderate hikes while drying quickly after rain or splashes. Comfort over many hours is the top priority, followed by water-friendly materials and traction. She wants something that looks acceptable in casual restaurants without screaming \u201ctrail shoe.\u201d Target budget is $125 with a hard max of $180 if the shoe can serve as her single travel pair. She dislikes heavy boots, slow-drying fabrics, and shoes that rub blisters. She prefers removable insoles and a secure lace system.",
+      "context_trail": [
+        "I\u2019m looking for travel shoes.",
+        "My top priority is [[all-day comfort for lots of walking]].",
+        "I need [[quick-drying or water-friendly materials]].",
+        "I want [[traction that works for light hikes]].",
+        "My budget is [[around $125, max $180]].",
+        "I prefer [[a style that looks fine in cities too]].",
+        "I want [[a fit that avoids rubbing and hot spots]].",
+        "It would help if [[the insoles are removable]]."
+      ]
+    },
+    {
+      "id": "shoe_030",
+      "gender": "male",
+      "background": "Homeowner who frequently uses shoe polish and wants an everyday shoe that maintains well.",
+      "ground_truth_need": "He wants durable leather casual shoes that can be maintained over years, prioritizing robust uppers and soles that take conditioning and polishing well. Longevity is the top priority, followed by ease of care (leather that responds to polish without cracking). He prefers a matte-to-satin finish rather than high shine. Target budget is $160 with a hard maximum of $260 for a pair that can be resoled. He dislikes fragile leather finishes, glued-only soles, and shoes that show scuffs immediately. Comfort for walking is important, but he accepts some structure if it improves lifespan.",
+      "context_trail": [
+        "I\u2019m looking for leather shoes.",
+        "The main priority is [[a durable build that can last for years]].",
+        "I want [[leather that holds up well with conditioning and polish]].",
+        "I prefer [[a casual look rather than dressy shine]].",
+        "My budget is [[around $160, max $260]].",
+        "I\u2019d like [[the option to resole them later]].",
+        "I want [[a finish that doesn\u2019t scuff instantly]].",
+        "Comfort matters, so [[they should be reasonable for walking]]."
+      ]
+    },
+    {
+      "id": "shoe_031",
+      "gender": "female",
+      "background": "Teacher who stands most of the day and wants comfortable shoes that still look presentable.",
+      "ground_truth_need": "She needs shoes for standing and walking throughout the school day, prioritizing comfort and support to prevent foot and lower-back fatigue. She wants cushioning and arch support, plus a stable outsole. Durability is important because she wears the same pair frequently. Target budget is $110 with a hard maximum of $180 if the comfort is significantly better. She prefers simple, professional looks and darker colors. She dislikes slippery soles and narrow fits, and she prefers lightweight shoes that don\u2019t feel clunky.",
+      "context_trail": [
+        "I\u2019m looking for work shoes.",
+        "My top priority is [[supportive comfort for standing most of the day]].",
+        "I need [[cushioning that reduces fatigue]].",
+        "I want [[a stable sole that feels secure]].",
+        "My budget is [[around $110, max $180]].",
+        "I prefer [[a professional-looking style]].",
+        "I\u2019d like [[a darker color to hide wear]].",
+        "I want [[a fit that doesn\u2019t feel narrow]]."
+      ]
+    },
+    {
+      "id": "shoe_032",
+      "gender": "male",
+      "background": "Style-conscious guy who dances socially and wants shoes that survive frequent use.",
+      "ground_truth_need": "He needs casual shoes that work for everyday wear and occasional dancing, prioritizing sturdy construction so the uppers and sole don\u2019t fall apart quickly. Flexibility for movement is important, followed by comfort for walking. He wants a low-profile, stylish look suitable for casual outfits. Target budget is $120 with a hard maximum of $180 if durability improves. He dislikes shoes that separate at the toe bend and overly grippy soles that feel sticky on dance floors. He prefers breathable materials and a secure lace-up fit.",
+      "context_trail": [
+        "I\u2019m looking for casual shoes.",
+        "The main priority is [[solid construction that won\u2019t fall apart quickly]].",
+        "I need [[enough flexibility for dancing]].",
+        "I want [[comfortable walking for everyday use]].",
+        "My budget is [[around $120, max $180]].",
+        "I prefer [[a low-profile, stylish look]].",
+        "I want [[a sole that isn\u2019t overly sticky]].",
+        "Breathability is a plus, so [[a less stuffy upper is better]]."
+      ]
+    },
+    {
+      "id": "shoe_033",
+      "gender": "unspecified",
+      "background": "Person with sensitive feet who avoids stiff waterproof shoes and wants protection from rain.",
+      "ground_truth_need": "They need waterproof shoe covers to keep feet dry on commutes without changing their usual comfortable shoes. Waterproofing is the dealbreaker, followed by comfort-friendly design that doesn\u2019t rub or squeeze. They want something easy to pack and quickly put on when weather changes. Target budget is $35 with a hard max of $80 for durable covers. They dislike bulky covers that alter walking feel and materials that tear easily. Traction on wet surfaces is important, and they prefer a minimal look that doesn\u2019t draw attention.",
+      "context_trail": [
+        "I\u2019m looking for shoe covers.",
+        "The most important thing is [[keeping my feet dry in heavy rain]].",
+        "I need [[a design that won\u2019t irritate my sensitive feet]].",
+        "I want [[easy packability for commuting]].",
+        "My budget is [[around $35, max $80]].",
+        "I\u2019d like [[traction that feels safe on wet pavement]].",
+        "I want [[materials that don\u2019t tear quickly]].",
+        "I prefer [[a low-profile look]]."
+      ]
+    },
+    {
+      "id": "shoe_034",
+      "gender": "male",
+      "background": "Runner who is rough on shoes and wants a pair that holds up through heavy training blocks.",
+      "ground_truth_need": "He needs running shoes that last longer than typical models, prioritizing outsole durability and midsole resilience so cushioning doesn\u2019t die early. Comfort for runs is important, but longevity under frequent use is the top concern. He prefers a neutral ride and a fit that doesn\u2019t cause hotspots. Target budget is $130 with a hard max of $200 for exceptional durability. He dislikes soft rubber that wears quickly and uppers that blow out near the toe. Weight is a secondary factor; he\u2019ll accept slightly heavier shoes if they last.",
+      "context_trail": [
+        "I\u2019m looking for running shoes.",
+        "The main priority is [[outsole durability that doesn\u2019t wear down fast]].",
+        "I need [[cushioning that stays responsive over time]].",
+        "I want [[a fit that avoids hot spots]].",
+        "My budget is [[around $130, max $200]].",
+        "I prefer [[a neutral, straightforward feel]].",
+        "I want [[uppers that don\u2019t blow out near the toe]].",
+        "I can accept extra weight if [[they last longer]]."
+      ]
+    },
+    {
+      "id": "shoe_035",
+      "gender": "female",
+      "background": "Person with bunions who needs roomy shoes for daily walking and errands.",
+      "ground_truth_need": "She needs shoes that accommodate bunions and wider feet without pain, prioritizing a roomy toe box and soft upper materials that don\u2019t rub. Comfort is the primary driver, followed by support for everyday walking. Durability matters because she doesn\u2019t want frequent replacements. Target budget is $95 with a hard maximum of $160 for a pair that truly fits well. She dislikes narrow silhouettes, stiff leather that presses on bunions, and shoes that look overly medical. She prefers neutral colors and removable insoles.",
+      "context_trail": [
+        "I\u2019m looking for shoes.",
+        "My top priority is [[a roomy toe box that won\u2019t aggravate bunions]].",
+        "I need [[soft uppers that don\u2019t rub]].",
+        "I want [[supportive comfort for everyday walking]].",
+        "My budget is [[around $95, max $160]].",
+        "I\u2019d like [[durability so they don\u2019t wear out quickly]].",
+        "I prefer [[a style that doesn\u2019t look medical]].",
+        "It would help if [[the insoles are removable]]."
+      ]
+    },
+    {
+      "id": "shoe_036",
+      "gender": "male",
+      "background": "Apartment dweller with limited space who wants a tidy way to store many pairs of shoes.",
+      "ground_truth_need": "He needs a high-capacity shoe rack solution that stores 30+ pairs neatly, prioritizing sturdiness so it doesn\u2019t wobble or collapse under weight. Space efficiency matters because he\u2019s fitting it into a closet or entryway. He wants materials that won\u2019t rust or bend easily and a layout that makes it easy to access frequently used pairs. Target budget is $70 with a hard maximum of $140 for a more durable, nicer-looking unit. He dislikes flimsy plastic joints and racks that tip when loaded unevenly.",
+      "context_trail": [
+        "I\u2019m looking for a shoe rack.",
+        "The main priority is [[capacity for 30 or more pairs]].",
+        "I need [[sturdy construction that won\u2019t wobble]].",
+        "I want [[space-efficient dimensions for a small area]].",
+        "My budget is [[around $70, max $140]].",
+        "I prefer [[materials that won\u2019t rust or bend easily]].",
+        "I want [[easy access to the shoes I use most]].",
+        "I want [[something that won\u2019t tip when fully loaded]]."
+      ]
+    },
+    {
+      "id": "shoe_037",
+      "gender": "unspecified",
+      "background": "Practical person who wants a small tool for daily footwear routines and keeps items in a work bag.",
+      "ground_truth_need": "They want a compact, durable shoe horn that won\u2019t crack or snap with daily use. The key requirement is sturdiness in a small size, followed by a shape that\u2019s comfortable to hold and easy to use with different shoes. Portability matters since it will live in a bag or desk drawer. Target budget is $12 with a hard maximum of $20. They dislike cheap plastic that splits and edges that feel sharp. They prefer metal or reinforced materials and a finish that won\u2019t corrode easily.",
+      "context_trail": [
+        "I\u2019m looking for a shoe horn.",
+        "The main priority is [[durability so it won\u2019t snap in half]].",
+        "I need [[a compact size for portability]].",
+        "I want [[a comfortable shape that\u2019s easy to grip]].",
+        "My budget is [[about $12, max $20]].",
+        "I\u2019d like [[smooth edges that won\u2019t scratch]].",
+        "I prefer [[metal or reinforced materials]].",
+        "I want [[a finish that won\u2019t corrode quickly]]."
+      ]
+    },
+    {
+      "id": "shoe_038",
+      "gender": "female",
+      "background": "Person who walks a lot and is frustrated by shoelaces fraying and snapping during daily use.",
+      "ground_truth_need": "She needs highly durable shoelaces that resist fraying and breaking, prioritizing toughness over aesthetics because she replaces laces frequently. She wants a secure tie that stays knotted and lace tips that don\u2019t fall apart. The laces should fit standard casual shoes, and she prefers simple colors. Target budget is $10 with a hard maximum of $25 if the laces genuinely last much longer. She dislikes wax coatings that feel sticky and laces that stretch out. She\u2019s open to different materials like nylon or kevlar blends if they\u2019re comfortable.",
+      "context_trail": [
+        "I\u2019m looking for shoelaces.",
+        "My top priority is [[laces that won\u2019t fray or snap quickly]].",
+        "I need [[a knot that stays tied during the day]].",
+        "I want [[lace tips that don\u2019t fall apart]].",
+        "My budget is [[around $10, max $25]].",
+        "I prefer [[simple colors that match most shoes]].",
+        "I don\u2019t want [[laces that stretch out]].",
+        "I\u2019m open to new materials if [[they still feel comfortable]]."
+      ]
+    },
+    {
+      "id": "shoe_039",
+      "gender": "male",
+      "background": "Casual dresser who wants everyday leather sneakers that look clean and last longer than typical pairs.",
+      "ground_truth_need": "He wants leather sneakers for daily wear that maintain a neat appearance while offering better durability than his past shoes. Longevity of the sole and upper stitching is the main requirement, followed by comfort for commuting and errands. He prefers a minimal, classic silhouette suitable for casual workplaces. Target budget is $150 with a hard maximum of $240 if the materials and construction are clearly premium. He dislikes thin leather that creases badly and soles that grind down fast. He prefers easy-to-clean finishes and neutral colors.",
+      "context_trail": [
+        "I\u2019m looking for leather sneakers.",
+        "The main priority is [[durability in the sole and stitching]].",
+        "I need [[comfort for daily walking]].",
+        "I want [[a clean look that stays presentable]].",
+        "My budget is [[around $150, max $240]].",
+        "I prefer [[a minimal, classic silhouette]].",
+        "I want [[leather that doesn\u2019t crease badly]].",
+        "I\u2019d like [[a finish that\u2019s easy to wipe clean]]."
+      ]
+    },
+    {
+      "id": "shoe_040",
+      "gender": "female",
+      "background": "Climate-conscious shopper who tries to buy natural-fiber products and wants everyday shoes aligned with that preference.",
+      "ground_truth_need": "She wants casual everyday shoes made with hemp or hemp-blend materials, prioritizing sustainability and material choice as the primary driver. Comfort for daily walking is important, followed by durability since she expects the shoes to last at least a year of regular wear. She prefers simple, versatile styling and avoids flashy logos. Target budget is $85 with a hard max of $140 for responsibly made options. She dislikes scratchy fabrics and thin soles that flatten quickly. Breathability is a plus, and she prefers brands with transparent sourcing.",
+      "context_trail": [
+        "I\u2019m looking for casual shoes.",
+        "My top priority is [[hemp or hemp-blend materials for a more sustainable option]].",
+        "I need [[comfort for everyday walking]].",
+        "I want [[durability that lasts at least a year]].",
+        "My budget is [[around $85, max $140]].",
+        "I prefer [[simple styling without loud logos]].",
+        "I don\u2019t want [[scratchy fabrics against my feet]].",
+        "Breathability is a bonus, so [[a more airy upper is better]]."
+      ]
+    },
+    {
+      "id": "shoe_041",
+      "gender": "male",
+      "background": "Office employee with a casual dress code who walks to lunch and meetings daily.",
+      "ground_truth_need": "He wants everyday sneakers that can handle frequent walking without wearing through the sole too quickly. Durability is the primary concern because his past shoes failed in under six months. Comfort for pavement walking is important but secondary. He prefers understated designs that don\u2019t look like gym shoes. His target budget is $90, with a hard maximum of $140 if durability is clearly better. He dislikes thin outsoles, cheap foam that compresses fast, and loud branding, while breathability and neutral colors are nice extras.",
+      "context_trail": [
+        "I\u2019m looking for sneakers.",
+        "The most important thing is [[durability so they last longer than a few months]].",
+        "I need [[comfort for daily walking on pavement]].",
+        "I prefer [[a casual look instead of athletic styling]].",
+        "My budget is [[around $90, max $140]].",
+        "I don\u2019t want [[thin soles that wear down fast]].",
+        "Loud logos bother me, so [[subtle branding is better]].",
+        "Breathability would help since [[I wear them most days]]."
+      ]
+    },
+    {
+      "id": "shoe_042",
+      "gender": "female",
+      "background": "Hospital employee who alternates between standing, walking, and short seated breaks.",
+      "ground_truth_need": "She needs shoes that provide all-day comfort during long hospital shifts, prioritizing cushioning and support to reduce foot pain. Slip resistance is critical due to slick floors, while durability is important but secondary. She prefers lightweight shoes that don\u2019t feel bulky. Her target budget is $120, with a hard cap of $180 if comfort is significantly better. She dislikes stiff shoes, poor arch support, and slippery outsoles, and she prefers darker colors that hide wear.",
+      "context_trail": [
+        "I\u2019m looking for work shoes.",
+        "My top priority is [[all-day comfort for long hospital shifts]].",
+        "I need [[good cushioning and support]].",
+        "Slip resistance matters, so [[non-slip soles are important]].",
+        "My budget is [[around $120, max $180]].",
+        "I prefer [[lighter shoes that don\u2019t feel bulky]].",
+        "I want [[dark colors that hide scuffs]].",
+        "I can\u2019t deal with [[stiff shoes that hurt my feet]]."
+      ]
+    },
+    {
+      "id": "shoe_043",
+      "gender": "unspecified",
+      "background": "College student who walks across campus and stands during part-time work shifts.",
+      "ground_truth_need": "They want affordable shoes for heavy daily walking and standing, prioritizing comfort and value for money. Budget is the main constraint, followed by durability that lasts at least a school year. They want something simple and versatile for class and work. Target budget is $70, with a hard maximum of $95. They dislike shoes that feel flat and unsupportive, and they want something reasonably lightweight. Style is secondary to comfort and price.",
+      "context_trail": [
+        "I\u2019m looking for shoes.",
+        "The biggest factor for me is [[keeping the price under $95]].",
+        "I need [[comfort for lots of walking and standing]].",
+        "They should be [[durable enough to last the school year]].",
+        "Ideally I\u2019d spend [[around $70]].",
+        "I don\u2019t want [[flat, unsupportive soles]].",
+        "I prefer [[lightweight shoes for all-day wear]].",
+        "Style isn\u2019t a big deal as long as they [[feel good on my feet]]."
+      ]
+    },
+    {
+      "id": "shoe_044",
+      "gender": "male",
+      "background": "Warehouse supervisor who walks and stands on concrete throughout long shifts.",
+      "ground_truth_need": "He needs durable work shoes that can withstand constant walking on concrete while keeping his feet comfortable. Comfort and support are the top priorities, followed by durability that avoids frequent replacement. He prefers lighter work shoes rather than heavy boots. His target budget is $130, with a hard cap of $200 for proven longevity. He dislikes poor cushioning, excessive weight, and narrow fits, while slip resistance is a bonus.",
+      "context_trail": [
+        "I\u2019m looking for work shoes.",
+        "The main priority is [[comfort for long hours on concrete]].",
+        "I also need [[strong durability for daily use]].",
+        "I want [[lighter shoes instead of heavy boots]].",
+        "My budget is [[around $130, max $200]].",
+        "I can\u2019t deal with [[poor cushioning]].",
+        "A wider fit helps since [[narrow shoes get painful]].",
+        "Slip resistance would be nice, but [[comfort comes first]]."
+      ]
+    },
+    {
+      "id": "shoe_045",
+      "gender": "female",
+      "background": "Urban commuter who walks several miles daily and values appearance.",
+      "ground_truth_need": "She wants walking shoes that balance comfort and style for city commuting. Comfort over long distances is the main priority, followed by a polished look that works with casual-professional outfits. Durability matters because she walks daily. Her target budget is $150, with a hard maximum of $200 if the shoes look good and last. She dislikes clunky silhouettes, overly athletic styles, and slippery soles, and she prefers neutral tones.",
+      "context_trail": [
+        "I\u2019m looking for walking shoes.",
+        "The most important thing is [[comfort for long city walks]].",
+        "I also want [[a stylish look that works with my outfits]].",
+        "They need [[durability for daily commuting]].",
+        "My budget is [[around $150, max $200]].",
+        "I don\u2019t like [[bulky or clunky designs]].",
+        "Neutral colors matter so [[they match easily]].",
+        "I want [[traction that feels safe on sidewalks]]."
+      ]
+    },
+    {
+      "id": "shoe_046",
+      "gender": "male",
+      "background": "Recreational runner who trains a few times a week on roads and tracks.",
+      "ground_truth_need": "He wants running shoes that offer a balance between durability and cushioning, prioritizing outsole life since he wears through shoes quickly. Comfort during mid-distance runs is important, followed by a stable, neutral ride. His target budget is $120, with a hard maximum of $180 for shoes that last noticeably longer. He dislikes overly soft foam that breaks down fast and uppers that tear near the toe box.",
+      "context_trail": [
+        "I\u2019m looking for running shoes.",
+        "The main priority is [[outsole durability for frequent training]].",
+        "I need [[comfortable cushioning for road runs]].",
+        "I want [[a stable, neutral ride]].",
+        "My budget is [[around $120, max $180]].",
+        "I don\u2019t want [[foam that dies quickly]].",
+        "I\u2019ve had issues with [[uppers tearing near the toe]].",
+        "Weight isn\u2019t critical as long as they [[last longer]]."
+      ]
+    },
+    {
+      "id": "shoe_047",
+      "gender": "female",
+      "background": "Remote worker who spends most of the day indoors on hardwood floors.",
+      "ground_truth_need": "She needs indoor shoes that provide light support and comfort without overheating, prioritizing breathability for all-day wear. Easy slip-on design is important, followed by a sole that offers protection on hard floors. Durability is less critical than comfort. Her target budget is $60, with a hard cap of $100. She dislikes thick, fuzzy slippers and flimsy soles, and she prefers simple designs.",
+      "context_trail": [
+        "I\u2019m looking for indoor shoes.",
+        "The top priority is [[breathability for wearing them all day]].",
+        "I need [[easy slip-on convenience]].",
+        "I want [[light support for hardwood floors]].",
+        "My budget is [[around $60, max $100]].",
+        "I don\u2019t want [[thick, overly warm slippers]].",
+        "A sturdier sole helps since [[hard floors get uncomfortable]].",
+        "Style isn\u2019t important as long as they [[stay comfortable]]."
+      ]
+    },
+    {
+      "id": "shoe_048",
+      "gender": "male",
+      "background": "Construction site visitor who needs protective footwear occasionally rather than daily.",
+      "ground_truth_need": "He needs safety shoes with toe protection for occasional site visits, prioritizing comfort and lighter weight since he doesn\u2019t wear them all day. Compliance with safety requirements is mandatory, followed by reasonable durability. His target budget is $110, with a hard maximum of $170. He dislikes heavy boots and stiff designs, and he prefers something that can double as a casual work shoe when not on-site.",
+      "context_trail": [
+        "I\u2019m looking for safety shoes.",
+        "The main requirement is [[proper toe protection for site visits]].",
+        "I want [[lighter weight since I don\u2019t wear them all day]].",
+        "Comfort matters so [[they don\u2019t feel like boots]].",
+        "My budget is [[around $110, max $170]].",
+        "I\u2019d like [[a design that works off-site too]].",
+        "Durability matters, but [[not as much as comfort]].",
+        "I don\u2019t want [[overly stiff construction]]."
+      ]
+    },
+    {
+      "id": "shoe_049",
+      "gender": "female",
+      "background": "Style-conscious student who prefers classic sneaker silhouettes.",
+      "ground_truth_need": "She wants casual sneakers with a timeless look that don\u2019t fall apart quickly. Durability is the top concern because she\u2019s tired of soles separating, followed by everyday comfort. She prefers neutral colors and minimal branding. Her target budget is $85, with a hard maximum of $140 if quality is noticeably better. She dislikes thin canvas and shoes that crease badly, and she wants something that works with most outfits.",
+      "context_trail": [
+        "I\u2019m looking for casual sneakers.",
+        "The most important thing is [[durability so they don\u2019t fall apart]].",
+        "I also need [[comfort for everyday wear]].",
+        "I prefer [[a classic, timeless look]].",
+        "My budget is [[around $85, max $140]].",
+        "I don\u2019t like [[thin canvas that tears easily]].",
+        "Neutral colors help since [[they go with everything]].",
+        "I want [[materials that don\u2019t crease badly]]."
+      ]
+    },
+    {
+      "id": "shoe_050",
+      "gender": "male",
+      "background": "Long-distance walker who logs miles daily for fitness rather than sport.",
+      "ground_truth_need": "He needs walking shoes that prioritize durability and cushioning for high-mileage use. Longevity is the primary driver since he walks several miles every day. Comfort to protect joints is second, while style is largely irrelevant. His target budget is $140, with a hard maximum of $210 for shoes that clearly last longer. He dislikes cheap rubber outsoles, poor shock absorption, and narrow fits.",
+      "context_trail": [
+        "I\u2019m looking for walking shoes.",
+        "The top priority is [[durability for high daily mileage]].",
+        "I need [[cushioning that protects my joints]].",
+        "Fit matters so [[they don\u2019t feel narrow]].",
+        "My budget is [[around $140, max $210]].",
+        "I can\u2019t stand [[cheap rubber that wears fast]].",
+        "Breathability helps since [[I walk every day]].",
+        "Looks don\u2019t matter as long as they [[hold up]]."
+      ]
+    },
+    {
+      "id": "shoe_051",
+      "gender": "female",
+      "background": "Office worker who stands frequently during meetings and presentations.",
+      "ground_truth_need": "She wants professional-looking shoes that remain comfortable when standing for extended periods. Comfort and support are the primary requirements, followed by a polished appearance suitable for office attire. Durability is important but secondary. Her target budget is $130, with a hard cap of $190 if the shoes combine comfort and style well. She dislikes slippery soles, stiff leather, and overly casual designs.",
+      "context_trail": [
+        "I\u2019m looking for office shoes.",
+        "The main priority is [[comfort for standing during long meetings]].",
+        "I also need [[a professional, polished look]].",
+        "Support matters so [[my feet don\u2019t ache]].",
+        "My budget is [[around $130, max $190]].",
+        "I don\u2019t want [[slippery soles]].",
+        "I prefer [[leather that isn\u2019t stiff]].",
+        "I\u2019m okay sacrificing trendiness as long as they [[feel good]]."
+      ]
+    },
+    {
+      "id": "shoe_052",
+      "gender": "male",
+      "background": "Frequent traveler who wants one versatile pair for airports and city walking.",
+      "ground_truth_need": "He needs versatile shoes that handle airport travel, long walks, and casual outings, prioritizing comfort over long hours. Easy on/off is important for security checks, followed by durability for travel wear. His target budget is $120, with a hard maximum of $180. He dislikes heavy shoes, poor breathability, and designs that look overly sporty. Neutral styling is preferred.",
+      "context_trail": [
+        "I\u2019m looking for travel shoes.",
+        "The most important thing is [[comfort for long travel days]].",
+        "I need [[easy on and off for airports]].",
+        "Durability matters since [[I walk a lot when traveling]].",
+        "My budget is [[around $120, max $180]].",
+        "I don\u2019t want [[heavy or bulky shoes]].",
+        "Breathability helps so [[my feet don\u2019t overheat]].",
+        "I prefer [[neutral styles over sporty looks]]."
+      ]
+    },
+    {
+      "id": "shoe_053",
+      "gender": "female",
+      "background": "Person with flat feet who struggles to find supportive everyday footwear.",
+      "ground_truth_need": "She needs everyday shoes that provide arch support for flat feet, prioritizing comfort and support to prevent pain. Durability matters because she wears the same pair often. She prefers a simple style that works casually. Her target budget is $110, with a hard maximum of $170 for proper support. She dislikes flimsy insoles, narrow designs, and shoes that require aftermarket orthotics.",
+      "context_trail": [
+        "I\u2019m looking for everyday shoes.",
+        "The main priority is [[built-in arch support for flat feet]].",
+        "I need [[comfort for daily wear]].",
+        "Durability matters since [[I wear them a lot]].",
+        "My budget is [[around $110, max $170]].",
+        "I don\u2019t want [[flimsy insoles]].",
+        "A wider fit helps so [[they don\u2019t feel cramped]].",
+        "I prefer not needing [[extra orthotics]]."
+      ]
+    },
+    {
+      "id": "shoe_054",
+      "gender": "male",
+      "background": "Casual dresser who wants shoes that work for errands and light exercise.",
+      "ground_truth_need": "He wants versatile shoes that can handle casual wear and light workouts, prioritizing durability over specialized performance. Comfort for walking and occasional gym use is important, followed by a simple design. His target budget is $100, with a hard maximum of $150. He dislikes overly cushioned running shoes and flimsy construction, and he prefers neutral colors that don\u2019t look like gym-only footwear.",
+      "context_trail": [
+        "I\u2019m looking for casual shoes.",
+        "The top priority is [[durability for everyday use]].",
+        "I need [[comfort for walking and light workouts]].",
+        "I want [[a simple design that isn\u2019t gym-only]].",
+        "My budget is [[around $100, max $150]].",
+        "I don\u2019t want [[overly cushioned running shoes]].",
+        "Neutral colors help since [[I wear them everywhere]].",
+        "I\u2019m fine sacrificing performance features as long as they [[last]]."
+      ]
+    },
+    {
+      "id": "shoe_055",
+      "gender": "female",
+      "background": "Commuter in a wet climate who walks to public transport daily.",
+      "ground_truth_need": "She needs everyday shoes that can handle rain and puddles while remaining comfortable for walking. Water resistance is the primary requirement, followed by traction and comfort. Durability matters because she wears them often. Her target budget is $120, with a hard maximum of $180 for reliable weather protection. She dislikes heavy waterproof boots and shoes that stay wet all day.",
+      "context_trail": [
+        "I\u2019m looking for everyday shoes.",
+        "The most important thing is [[water resistance for rainy commutes]].",
+        "I need [[comfort for daily walking]].",
+        "Traction matters so [[I don\u2019t slip on wet ground]].",
+        "My budget is [[around $120, max $180]].",
+        "I don\u2019t want [[heavy, boot-like shoes]].",
+        "Quick drying helps since [[I wear them all day]].",
+        "Style is secondary as long as they [[handle bad weather]]."
+      ]
+    },
+    {
+      "id": "shoe_056",
+      "gender": "male",
+      "background": "Gym regular who focuses on weightlifting and short cardio sessions.",
+      "ground_truth_need": "He wants training shoes that provide a stable base for lifting, prioritizing firmness and durability over cushioning. Comfort for short cardio sessions is secondary. He prefers low-profile designs with minimal drop. His target budget is $90, with a hard maximum of $140 for solid construction. He dislikes squishy foam, flashy colors, and shoes that feel unstable under heavy lifts.",
+      "context_trail": [
+        "I\u2019m looking for training shoes.",
+        "The main priority is [[a stable base for lifting weights]].",
+        "I need [[durability under heavy use]].",
+        "I prefer [[low-profile designs with minimal drop]].",
+        "My budget is [[around $90, max $140]].",
+        "I don\u2019t want [[soft, squishy foam]].",
+        "Flashy colors aren\u2019t my thing, so [[simple looks are better]].",
+        "Some comfort for cardio is nice, but [[stability comes first]]."
+      ]
+    },
+    {
+      "id": "shoe_057",
+      "gender": "female",
+      "background": "Retail employee who stands most of the day on hard flooring.",
+      "ground_truth_need": "She needs shoes for retail work that prioritize comfort and shock absorption for long standing hours. Durability is important since she wears them almost every shift. She prefers simple styles that fit workplace dress codes. Her target budget is $100, with a hard maximum of $160 for better comfort. She dislikes slippery soles, stiff materials, and narrow fits.",
+      "context_trail": [
+        "I\u2019m looking for work shoes.",
+        "The most important thing is [[comfort for standing all day]].",
+        "I need [[shock absorption for hard floors]].",
+        "Durability matters since [[I wear them every shift]].",
+        "My budget is [[around $100, max $160]].",
+        "I don\u2019t want [[slippery soles]].",
+        "A wider fit helps so [[my feet don\u2019t feel cramped]].",
+        "Style just needs to be [[simple and work-appropriate]]."
+      ]
+    },
+    {
+      "id": "shoe_058",
+      "gender": "male",
+      "background": "Minimalist buyer who wants one reliable pair for everyday life.",
+      "ground_truth_need": "He wants a single versatile pair of shoes that can handle daily errands, walking, and casual outings. Durability is the primary requirement to avoid frequent replacements. Comfort is important but secondary. His target budget is $95, with a hard maximum of $150. He dislikes trendy designs, cheap materials, and shoes that break down quickly. Neutral styling and easy maintenance are preferred.",
+      "context_trail": [
+        "I\u2019m looking for everyday shoes.",
+        "The main priority is [[long-term durability]].",
+        "I need [[basic comfort for daily walking]].",
+        "I prefer [[neutral, minimalist styling]].",
+        "My budget is [[around $95, max $150]].",
+        "I don\u2019t like [[trendy designs]].",
+        "Easy care matters so [[maintenance stays simple]].",
+        "I just want something that [[doesn\u2019t need frequent replacement]]."
+      ]
+    },
+    {
+      "id": "shoe_059",
+      "gender": "female",
+      "background": "Fashion-conscious commuter who walks and stands throughout the workday.",
+      "ground_truth_need": "She needs stylish shoes that remain comfortable for walking and standing at work. Comfort is the top priority, followed by aesthetics that pair well with dresses and skirts. Durability matters because she wears them often. Her target budget is $160, with a hard maximum of $220 for a good balance of style and comfort. She dislikes chunky soles, athletic looks, and shoes that scuff easily.",
+      "context_trail": [
+        "I\u2019m looking for work shoes.",
+        "The most important thing is [[comfort for walking and standing]].",
+        "I also need [[a stylish look for dresses and skirts]].",
+        "Durability matters since [[I wear them a lot]].",
+        "My budget is [[around $160, max $220]].",
+        "I don\u2019t like [[chunky or athletic designs]].",
+        "I prefer [[materials that don\u2019t scuff easily]].",
+        "I\u2019m willing to compromise on trends if [[they stay comfortable]]."
+      ]
+    },
+    {
+      "id": "shoe_060",
+      "gender": "unspecified",
+      "background": "Value-focused shopper who replaces shoes often due to premature wear.",
+      "ground_truth_need": "They want affordable everyday shoes that last longer than cheap pairs, prioritizing durability while keeping costs low. Budget is the main driver, followed by basic comfort for walking. Style is secondary as long as the shoes are neutral. Their target budget is $60, with a hard maximum of $90. They dislike thin soles, glued construction that fails early, and poor-quality materials.",
+      "context_trail": [
+        "I\u2019m looking for shoes.",
+        "The biggest priority is [[keeping the price under $90]].",
+        "I still need [[better durability than cheap shoes]].",
+        "Basic comfort matters for [[everyday walking]].",
+        "Ideally I\u2019d spend [[around $60]].",
+        "I don\u2019t want [[thin soles that wear out fast]].",
+        "Neutral looks are fine as long as [[they\u2019re versatile]].",
+        "I just want something that [[lasts longer than my old pairs]]."
+      ]
+    },
+    {
+      "id": "shoe_061",
+      "gender": "male",
+      "background": "Suburban commuter who walks his dog daily and runs short errands on foot.",
+      "ground_truth_need": "He wants everyday walking shoes that can handle frequent pavement use without wearing out quickly. Durability is the top priority because he has burned through multiple pairs in under a year. Comfort for moderate daily walks is important but secondary. He prefers simple, low-key styling that works with casual clothes. His target budget is $100, with a hard maximum of $150 if the shoes clearly last longer. He dislikes thin soles, weak heel wear, and flashy athletic looks, while breathability is a minor bonus.",
+      "context_trail": [
+        "I\u2019m looking for everyday shoes.",
+        "The main priority is [[durability for regular pavement walking]].",
+        "I need [[comfort for daily walks and errands]].",
+        "I prefer [[simple, casual styling]].",
+        "My budget is [[around $100, max $150]].",
+        "I don\u2019t want [[heels that wear down quickly]].",
+        "Athletic looks aren\u2019t my thing, so [[subtle designs are better]].",
+        "Breathability would help since [[I wear them often]]."
+      ]
+    },
+    {
+      "id": "shoe_062",
+      "gender": "female",
+      "background": "Graduate student who spends long days on campus moving between buildings.",
+      "ground_truth_need": "She needs comfortable shoes for long days of walking and standing, prioritizing comfort above all else to avoid foot pain. Durability matters because she relies on one main pair. Budget is important due to limited income, making affordability a key constraint. Her target budget is $80, with a hard maximum of $120. She dislikes flat, unsupportive soles and bulky designs, and she prefers something lightweight and neutral enough to wear daily.",
+      "context_trail": [
+        "I\u2019m looking for comfortable shoes.",
+        "The most important thing is [[comfort for long days on campus]].",
+        "I need [[support that prevents foot pain]].",
+        "Durability matters since [[I rely on one main pair]].",
+        "My budget is [[around $80, max $120]].",
+        "I don\u2019t want [[flat, unsupportive soles]].",
+        "I prefer [[lightweight shoes for all-day wear]].",
+        "Neutral styles are best so [[they work every day]]."
+      ]
+    },
+    {
+      "id": "shoe_063",
+      "gender": "unspecified",
+      "background": "Urban resident who walks to public transport and stands during a service job.",
+      "ground_truth_need": "They need work-appropriate shoes that support long hours of standing and walking. Comfort and cushioning are the primary requirements, followed by durability that avoids frequent replacements. Slip resistance is important but secondary. Their target budget is $110, with a hard maximum of $170 if comfort is significantly better. They dislike stiff materials, narrow fits, and shoes that feel unstable on hard floors.",
+      "context_trail": [
+        "I\u2019m looking for work shoes.",
+        "The top priority is [[comfort for long periods of standing]].",
+        "I need [[cushioning that reduces fatigue]].",
+        "Durability matters since [[I wear them most days]].",
+        "My budget is [[around $110, max $170]].",
+        "I can\u2019t deal with [[stiff or rigid materials]].",
+        "A better fit helps because [[narrow shoes get painful]].",
+        "Slip resistance is useful, but [[comfort comes first]]."
+      ]
+    },
+    {
+      "id": "shoe_064",
+      "gender": "male",
+      "background": "Office worker who prefers slip-on shoes for convenience during daily routines.",
+      "ground_truth_need": "He wants slip-on casual shoes that are easy to put on while still holding up to daily walking. Ease of use is important, but durability is the main driver since his past slip-ons broke down quickly. Comfort for walking around town is secondary. His target budget is $95, with a hard maximum of $140 for better construction. He dislikes loose fits, thin soles, and overly dressy designs, preferring simple casual styles.",
+      "context_trail": [
+        "I\u2019m looking for slip-on shoes.",
+        "The main priority is [[durability since my last slip-ons wore out fast]].",
+        "I need [[easy on-and-off convenience]].",
+        "Comfort matters for [[everyday walking]].",
+        "My budget is [[around $95, max $140]].",
+        "I don\u2019t want [[thin soles that feel flimsy]].",
+        "A secure fit helps since [[loose shoes are annoying]].",
+        "I prefer [[casual styles over dressy ones]]."
+      ]
+    },
+    {
+      "id": "shoe_065",
+      "gender": "female",
+      "background": "City resident with plantar fasciitis who walks frequently for errands.",
+      "ground_truth_need": "She needs walking shoes that reduce heel and arch pain, prioritizing support and cushioning for plantar fasciitis. Comfort and pain relief are dealbreakers, followed by durability for frequent use. Style is secondary but she wants something wearable with casual outfits. Her target budget is $130, with a hard maximum of $200 for proven pain relief. She dislikes flat soles, stiff uppers, and shoes that require aftermarket inserts.",
+      "context_trail": [
+        "I\u2019m looking for walking shoes.",
+        "The most important thing is [[support that helps with plantar fasciitis]].",
+        "I need [[cushioning that reduces heel pain]].",
+        "Durability matters since [[I walk a lot]].",
+        "My budget is [[around $130, max $200]].",
+        "I don\u2019t want [[flat or unsupportive soles]].",
+        "I prefer [[uppers that aren\u2019t stiff]].",
+        "I\u2019d rather not need [[extra orthotics]]."
+      ]
+    },
+    {
+      "id": "shoe_066",
+      "gender": "male",
+      "background": "Frequent flyer who wants comfortable shoes for long airport days.",
+      "ground_truth_need": "He wants travel shoes that stay comfortable through long airport walks and extended wear. Comfort is the primary driver, followed by easy removal for security checks. Durability matters but is secondary to comfort. His target budget is $120, with a hard maximum of $180. He dislikes heavy shoes, overheating, and overly athletic designs, preferring clean, neutral looks.",
+      "context_trail": [
+        "I\u2019m looking for travel shoes.",
+        "The top priority is [[comfort for long airport days]].",
+        "I need [[easy removal for security checkpoints]].",
+        "Durability matters since [[I travel often]].",
+        "My budget is [[around $120, max $180]].",
+        "I don\u2019t want [[heavy or bulky shoes]].",
+        "Breathability helps so [[my feet don\u2019t overheat]].",
+        "I prefer [[clean, non-athletic styling]]."
+      ]
+    },
+    {
+      "id": "shoe_067",
+      "gender": "female",
+      "background": "Retail supervisor who alternates between stockroom tasks and customer interaction.",
+      "ground_truth_need": "She needs durable work shoes that handle physical tasks while still looking presentable on the sales floor. Durability is the main concern, followed by comfort for long shifts. She prefers lighter shoes rather than heavy boots. Her target budget is $140, with a hard maximum of $210 for proven longevity. She dislikes poor cushioning, visible wear, and overly casual designs.",
+      "context_trail": [
+        "I\u2019m looking for work shoes.",
+        "The most important thing is [[durability for demanding workdays]].",
+        "I need [[comfort for long shifts]].",
+        "They should [[look presentable for customers]].",
+        "My budget is [[around $140, max $210]].",
+        "I don\u2019t want [[heavy, boot-like shoes]].",
+        "Good cushioning matters since [[I\u2019m on my feet a lot]].",
+        "I want [[materials that don\u2019t show wear quickly]]."
+      ]
+    },
+    {
+      "id": "shoe_068",
+      "gender": "male",
+      "background": "Recreational walker who prefers barefoot-style footwear for casual use.",
+      "ground_truth_need": "He wants barefoot-style shoes that allow natural movement while still holding up over time. Flexibility and ground feel are the primary requirements, followed by durability since many minimalist shoes wear out quickly. Comfort for casual walking is important. His target budget is $110, with a hard maximum of $170 for better build quality. He dislikes thick cushioning, narrow toe boxes, and stiff soles.",
+      "context_trail": [
+        "I\u2019m looking for minimalist shoes.",
+        "The top priority is [[a flexible, barefoot-style feel]].",
+        "I need [[a wide toe box for natural movement]].",
+        "Durability matters since [[many minimalist shoes wear fast]].",
+        "My budget is [[around $110, max $170]].",
+        "I don\u2019t want [[thick cushioning]].",
+        "I prefer [[soles that stay flexible over time]].",
+        "Comfort for walking matters as long as they [[feel natural]]."
+      ]
+    },
+    {
+      "id": "shoe_069",
+      "gender": "female",
+      "background": "Commuter who walks several miles daily and wants shoes that look polished.",
+      "ground_truth_need": "She wants polished-looking walking shoes that can handle heavy daily use. Comfort for long distances is the main priority, followed by durability and appearance suitable for casual-professional outfits. Her target budget is $150, with a hard maximum of $210 for the right blend of comfort and style. She dislikes clunky soles, overly sporty designs, and shoes that scuff easily.",
+      "context_trail": [
+        "I\u2019m looking for walking shoes.",
+        "The most important thing is [[comfort for long daily walks]].",
+        "I also need [[a polished look for work outfits]].",
+        "Durability matters since [[I wear them constantly]].",
+        "My budget is [[around $150, max $210]].",
+        "I don\u2019t like [[clunky or athletic styles]].",
+        "I want [[materials that resist scuffing]].",
+        "Neutral colors help since [[they match everything]]."
+      ]
+    },
+    {
+      "id": "shoe_070",
+      "gender": "male",
+      "background": "Active retiree who enjoys long daily walks for health.",
+      "ground_truth_need": "He needs walking shoes that provide comfort and joint protection for long, daily walks. Cushioning and support are the primary requirements, followed by durability for frequent use. Style is not important. His target budget is $120, with a hard maximum of $180 for reliable comfort. He dislikes hard soles, poor shock absorption, and narrow fits.",
+      "context_trail": [
+        "I\u2019m looking for walking shoes.",
+        "The main priority is [[comfort and support for long walks]].",
+        "I need [[cushioning that protects my joints]].",
+        "Durability matters since [[I walk every day]].",
+        "My budget is [[around $120, max $180]].",
+        "I don\u2019t want [[hard or unforgiving soles]].",
+        "A wider fit helps so [[my feet stay comfortable]].",
+        "Style isn\u2019t important as long as they [[feel good]]."
+      ]
+    },
+    {
+      "id": "shoe_071",
+      "gender": "female",
+      "background": "Office employee who commutes by foot and public transport.",
+      "ground_truth_need": "She needs everyday shoes that are comfortable for walking and standing while remaining office-appropriate. Comfort is the top priority, followed by durability. Her target budget is $100, with a hard maximum of $160 for better comfort. She dislikes stiff leather, slippery soles, and overly casual designs.",
+      "context_trail": [
+        "I\u2019m looking for everyday shoes.",
+        "The most important thing is [[comfort for walking and standing]].",
+        "I need [[durability so they last]].",
+        "They should [[look appropriate for the office]].",
+        "My budget is [[around $100, max $160]].",
+        "I don\u2019t want [[stiff leather]].",
+        "Slip resistance helps since [[I walk a lot]].",
+        "I prefer [[simple, clean designs]]."
+      ]
+    },
+    {
+      "id": "shoe_072",
+      "gender": "male",
+      "background": "Student who lifts weights and walks to class daily.",
+      "ground_truth_need": "He wants shoes that work for both lifting and everyday campus walking. Stability for lifting is the primary requirement, followed by durability and comfort. His target budget is $90, with a hard maximum of $140. He dislikes soft running shoes, flashy designs, and shoes that feel unstable under load.",
+      "context_trail": [
+        "I\u2019m looking for shoes.",
+        "The main priority is [[stability for lifting weights]].",
+        "I need [[durability for daily campus use]].",
+        "Comfort matters for [[walking between classes]].",
+        "My budget is [[around $90, max $140]].",
+        "I don\u2019t want [[soft running-style foam]].",
+        "Simple looks are better since [[I wear them everywhere]].",
+        "I\u2019m okay sacrificing cushioning as long as they [[stay stable]]."
+      ]
+    },
+    {
+      "id": "shoe_073",
+      "gender": "female",
+      "background": "Parent who spends much of the day on her feet running errands.",
+      "ground_truth_need": "She needs comfortable everyday shoes for walking, standing, and errands, prioritizing comfort and support. Durability is important but secondary. Her target budget is $95, with a hard maximum of $150. She dislikes narrow fits, heavy shoes, and designs that look overly sporty.",
+      "context_trail": [
+        "I\u2019m looking for everyday shoes.",
+        "The most important thing is [[comfort for long days on my feet]].",
+        "I need [[support that reduces fatigue]].",
+        "Durability matters since [[I wear them often]].",
+        "My budget is [[around $95, max $150]].",
+        "I don\u2019t want [[heavy shoes]].",
+        "A wider fit helps since [[comfort comes first]].",
+        "Style just needs to be [[casual and practical]]."
+      ]
+    },
+    {
+      "id": "shoe_074",
+      "gender": "male",
+      "background": "Delivery driver who walks short distances repeatedly throughout the day.",
+      "ground_truth_need": "He needs durable, comfortable shoes for repeated short walks and standing between deliveries. Durability is the main driver, followed by cushioning for hard surfaces. His target budget is $110, with a hard maximum of $170. He dislikes thin soles, poor traction, and shoes that feel unstable.",
+      "context_trail": [
+        "I\u2019m looking for work shoes.",
+        "The main priority is [[durability for constant daily use]].",
+        "I need [[cushioning for hard pavement]].",
+        "Traction matters so [[I don\u2019t slip]].",
+        "My budget is [[around $110, max $170]].",
+        "I don\u2019t want [[thin soles that wear out fast]].",
+        "Stability matters since [[I\u2019m in and out all day]].",
+        "Style doesn\u2019t matter as long as they [[hold up]]."
+      ]
+    },
+    {
+      "id": "shoe_075",
+      "gender": "female",
+      "background": "Professional who prefers understated, long-lasting footwear.",
+      "ground_truth_need": "She wants high-quality everyday shoes that last multiple years, prioritizing durability and build quality. Comfort for walking is important but secondary. She prefers timeless styling that doesn\u2019t go out of fashion. Her target budget is $160, with a hard maximum of $240 for premium materials. She dislikes trendy designs, cheap finishes, and shoes that can\u2019t be repaired.",
+      "context_trail": [
+        "I\u2019m looking for everyday shoes.",
+        "The most important thing is [[long-term durability]].",
+        "I need [[solid build quality]].",
+        "Comfort matters for [[regular walking]].",
+        "My budget is [[around $160, max $240]].",
+        "I prefer [[timeless, understated styles]].",
+        "I don\u2019t want [[cheap-looking finishes]].",
+        "I like shoes that [[can be maintained or repaired]]."
+      ]
+    },
+    {
+      "id": "shoe_076",
+      "gender": "male",
+      "background": "Casual walker who wants good value without sacrificing comfort.",
+      "ground_truth_need": "He wants affordable walking shoes that provide solid comfort and better durability than budget options. Budget is the main constraint, followed by comfort. His target budget is $70, with a hard maximum of $100. He dislikes flimsy construction, poor cushioning, and overly flashy designs.",
+      "context_trail": [
+        "I\u2019m looking for walking shoes.",
+        "The main priority is [[keeping the price under $100]].",
+        "I still need [[good comfort for walking]].",
+        "Durability matters so [[they last longer than cheap pairs]].",
+        "Ideally I\u2019d spend [[around $70]].",
+        "I don\u2019t want [[flimsy construction]].",
+        "Simple looks are fine as long as [[they\u2019re practical]].",
+        "I just want decent value without [[constant replacement]]."
+      ]
+    },
+    {
+      "id": "shoe_077",
+      "gender": "female",
+      "background": "Urban professional who stands, walks, and attends meetings all day.",
+      "ground_truth_need": "She needs shoes that balance professional appearance with comfort for walking and standing. Comfort is the top priority, followed by a refined look suitable for work. Durability matters due to frequent wear. Her target budget is $170, with a hard maximum of $230. She dislikes chunky soles, casual sneakers, and materials that crease easily.",
+      "context_trail": [
+        "I\u2019m looking for work shoes.",
+        "The most important thing is [[comfort for walking and standing]].",
+        "I also need [[a polished, professional look]].",
+        "Durability matters since [[I wear them often]].",
+        "My budget is [[around $170, max $230]].",
+        "I don\u2019t like [[chunky soles]].",
+        "I prefer [[materials that hold their shape]].",
+        "I\u2019m willing to pay more if they [[stay comfortable all day]]."
+      ]
+    },
+    {
+      "id": "shoe_078",
+      "gender": "male",
+      "background": "Outdoor hobbyist who alternates between city use and light trail walks.",
+      "ground_truth_need": "He wants versatile shoes that handle both urban walking and light outdoor trails. Traction and durability are the primary drivers, followed by comfort. His target budget is $130, with a hard maximum of $190. He dislikes heavy hiking boots, overly smooth soles, and stiff designs.",
+      "context_trail": [
+        "I\u2019m looking for versatile shoes.",
+        "The main priority is [[traction for mixed city and trail use]].",
+        "I need [[durability for varied terrain]].",
+        "Comfort matters for [[long walks]].",
+        "My budget is [[around $130, max $190]].",
+        "I don\u2019t want [[heavy hiking boots]].",
+        "I prefer [[flexible designs over stiff ones]].",
+        "Style is secondary as long as they [[perform well]]."
+      ]
+    },
+    {
+      "id": "shoe_079",
+      "gender": "female",
+      "background": "Office worker who prefers flats but struggles with foot fatigue.",
+      "ground_truth_need": "She needs comfortable flat-style shoes that reduce foot fatigue during long workdays. Comfort and support are the top priorities, followed by professional appearance. Her target budget is $120, with a hard maximum of $180. She dislikes thin soles, poor arch support, and overly casual designs.",
+      "context_trail": [
+        "I\u2019m looking for flat shoes.",
+        "The most important thing is [[comfort for all-day office wear]].",
+        "I need [[support to reduce foot fatigue]].",
+        "They should [[look professional]].",
+        "My budget is [[around $120, max $180]].",
+        "I don\u2019t want [[thin, unsupportive soles]].",
+        "I prefer [[materials that don\u2019t feel stiff]].",
+        "Style just needs to be [[simple and work-appropriate]]."
+      ]
+    },
+    {
+      "id": "shoe_080",
+      "gender": "unspecified",
+      "background": "Practical buyer who wants one dependable pair for daily life.",
+      "ground_truth_need": "They want a single pair of everyday shoes that balances comfort, durability, and price. Durability is the primary requirement, followed by comfort for walking. Budget is a major constraint. Their target budget is $85, with a hard maximum of $130. They dislike trendy designs, weak construction, and shoes that need frequent replacement.",
+      "context_trail": [
+        "I\u2019m looking for everyday shoes.",
+        "The main priority is [[durability so they last]].",
+        "I need [[comfort for daily walking]].",
+        "Price matters since [[I\u2019m budget-conscious]].",
+        "My budget is [[around $85, max $130]].",
+        "I don\u2019t want [[trendy styles]].",
+        "Neutral looks are best so [[they\u2019re versatile]].",
+        "I just want something that [[doesn\u2019t wear out fast]]."
+      ]
+    },
+    {
+      "id": "shoe_081",
+      "gender": "female",
+      "background": "Restaurant worker who stands and walks nonstop during busy shifts on hard kitchen flooring.",
+      "ground_truth_need": "She needs work shoes that keep her comfortable through long standing hours, prioritizing support and cushioning to prevent foot and back pain. Slip resistance is a dealbreaker for safety. Durability is important because she wears them frequently, but it comes after comfort and grip. She prefers a simple all-black look that fits workplace expectations. Her target budget is $110, with a hard maximum of $170 if the shoes are clearly safer and more comfortable. She dislikes stiff uppers and shoes that trap heat.",
+      "context_trail": [
+        "I\u2019m looking for work shoes.",
+        "The most important thing is [[non-slip soles for safety at work]].",
+        "I need [[all-day comfort for standing through long shifts]].",
+        "I want [[support and cushioning to reduce pain]].",
+        "My budget is [[around $110, max $170]].",
+        "I prefer [[an all-black, simple look]].",
+        "Breathability helps since [[my feet get hot]].",
+        "Durability matters, but [[grip and comfort come first]]."
+      ]
+    },
+    {
+      "id": "shoe_082",
+      "gender": "male",
+      "background": "City commuter who walks several miles daily and wants shoes that won\u2019t look sloppy at the office.",
+      "ground_truth_need": "He needs a durable everyday shoe for city walking that still looks clean enough for a casual office. Durability is the primary driver because he wears down soles quickly. Comfort for long walks is second. He prefers understated styling in neutral colors and wants decent traction for wet sidewalks. His target budget is $120, with a hard maximum of $180 if longevity is clearly better. He dislikes loud branding, thin outsoles, and narrow toe boxes.",
+      "context_trail": [
+        "I\u2019m looking for everyday shoes.",
+        "The main priority is [[durability for heavy daily walking]].",
+        "I need [[comfort for longer city walks]].",
+        "I want [[a clean look that works in the office]].",
+        "My budget is [[around $120, max $180]].",
+        "I prefer [[neutral colors and subtle branding]].",
+        "Traction matters since [[sidewalks get wet]].",
+        "I don\u2019t want [[a narrow toe box]]."
+      ]
+    },
+    {
+      "id": "shoe_083",
+      "gender": "unspecified",
+      "background": "Budget-conscious shopper who goes through cheap sneakers quickly due to daily use.",
+      "ground_truth_need": "They want inexpensive everyday sneakers that last longer than bargain options, prioritizing cost first and durability second. Comfort matters for casual walking but is less important than staying within budget. They prefer a simple, versatile style and don\u2019t care about brand names. Target budget is $50 with a hard maximum of $80. They dislike flimsy soles and weak glue that causes delamination, and they\u2019re okay with basic materials if the shoes don\u2019t fail immediately.",
+      "context_trail": [
+        "I\u2019m looking for sneakers.",
+        "The biggest priority is [[keeping the price under $80]].",
+        "I still need [[better durability than cheap pairs]].",
+        "Comfort matters for [[everyday walking]].",
+        "Ideally I\u2019d spend [[around $50]].",
+        "I don\u2019t want [[soles that peel away]].",
+        "Simple designs are fine as long as [[they\u2019re versatile]].",
+        "I\u2019m okay with basic materials if [[they last longer]]."
+      ]
+    },
+    {
+      "id": "shoe_084",
+      "gender": "male",
+      "background": "Gym-goer who lifts heavy and wants shoes that don\u2019t compress or wobble under load.",
+      "ground_truth_need": "He needs training shoes for lifting, prioritizing stability and a firm platform. Durability is next because he uses them multiple times a week. Comfort for short cardio is secondary. He prefers low-profile designs with minimal cushioning and avoids flashy styling. His target budget is $100 with a hard maximum of $160 for a well-built pair. He dislikes squishy foam, high stack heights, and slick outsoles.",
+      "context_trail": [
+        "I\u2019m looking for training shoes.",
+        "The main priority is [[a stable, firm base for lifting]].",
+        "I need [[durability for frequent gym use]].",
+        "I prefer [[minimal cushioning and a low profile]].",
+        "My budget is [[around $100, max $160]].",
+        "I don\u2019t want [[soft foam that compresses]].",
+        "Traction matters so [[my feet don\u2019t slip]].",
+        "Style is secondary as long as they [[stay stable]]."
+      ]
+    },
+    {
+      "id": "shoe_085",
+      "gender": "female",
+      "background": "Traveler planning a multi-country trip with lots of walking, occasional rain, and light hikes.",
+      "ground_truth_need": "She wants one travel shoe that can handle long walking days and light hikes, prioritizing comfort first. Quick-drying or water-resistant materials are next due to unpredictable weather. Traction matters for uneven paths, and durability is important since she won\u2019t easily replace them mid-trip. She wants a look that\u2019s acceptable in cities. Target budget is $130 with a hard maximum of $190 for a true do-it-all pair. She dislikes heavy boots and shoes that rub blisters.",
+      "context_trail": [
+        "I\u2019m looking for travel shoes.",
+        "The most important thing is [[all-day comfort for lots of walking]].",
+        "I need [[quick-drying or water-resistant materials]].",
+        "I want [[traction for light hiking]].",
+        "My budget is [[around $130, max $190]].",
+        "I prefer [[a style that works in cities too]].",
+        "I need [[durability for continuous travel use]].",
+        "I don\u2019t want [[hot spots or blister-causing fit]]."
+      ]
+    },
+    {
+      "id": "shoe_086",
+      "gender": "male",
+      "background": "Recreational basketball player who plays weekly and wants shoes that hold up for multiple seasons.",
+      "ground_truth_need": "He needs basketball shoes that prioritize durability for repeated court use, because his past pairs wore down quickly. Traction and lateral support are important for quick cuts, followed by cushioning for impact. He\u2019s fine with sport-specific styling. Target budget is $150 with a hard maximum of $230 for a pair that lasts multiple seasons. He dislikes flimsy uppers and outsoles that lose grip fast.",
+      "context_trail": [
+        "I\u2019m looking for basketball shoes.",
+        "The main priority is [[durability for repeated court sessions]].",
+        "I need [[traction that stays grippy]].",
+        "I want [[lateral support for quick cuts]].",
+        "My budget is [[around $150, max $230]].",
+        "Cushioning matters for [[impact protection]].",
+        "I don\u2019t want [[uppers that tear easily]].",
+        "I\u2019m okay with heavier shoes if [[they last longer]]."
+      ]
+    },
+    {
+      "id": "shoe_087",
+      "gender": "female",
+      "background": "Remote worker in a warm climate who wants breathable indoor footwear on hard floors.",
+      "ground_truth_need": "She wants indoor shoes that stay cool and comfortable for all-day wear, prioritizing breathability first. A supportive sole is next to reduce discomfort on hardwood floors. Slip-on convenience is important, while durability is secondary. Target budget is $55 with a hard maximum of $95. She dislikes thick fleece slippers and flimsy soles. She prefers lightweight designs that are easy to clean.",
+      "context_trail": [
+        "I\u2019m looking for indoor shoes.",
+        "The most important thing is [[breathability so they aren\u2019t too hot]].",
+        "I need [[a supportive sole for hardwood floors]].",
+        "I want [[easy slip-on convenience]].",
+        "My budget is [[around $55, max $95]].",
+        "I don\u2019t want [[thick, fleecey slippers]].",
+        "Lightweight designs are best so [[they feel easy to wear]].",
+        "Easy cleaning is a bonus since [[I wear them daily]]."
+      ]
+    },
+    {
+      "id": "shoe_088",
+      "gender": "male",
+      "background": "Style-focused sneaker wearer who loves high tops but is tired of sole separation and bubbling.",
+      "ground_truth_need": "He wants durable high-top sneakers with a classic streetwear look, prioritizing construction that prevents sole separation. Durability of the outsole and stitching is next, followed by comfort for daily wear. He prefers supportive ankle fit without stiffness. Target budget is $120 with a hard maximum of $190 if build quality is clearly superior. He dislikes cheap glue, thin canvas, and loud patterns, preferring neutral colors and minimal logos.",
+      "context_trail": [
+        "I\u2019m looking for high-top sneakers.",
+        "The biggest need is [[construction that prevents the sole from separating]].",
+        "I want [[strong stitching and outsole durability]].",
+        "I need [[comfortable daily wear]].",
+        "My budget is [[around $120, max $190]].",
+        "I want [[support around the ankle without stiffness]].",
+        "I prefer [[neutral colors and minimal logos]].",
+        "I don\u2019t want [[thin canvas that tears easily]]."
+      ]
+    },
+    {
+      "id": "shoe_089",
+      "gender": "unspecified",
+      "background": "Person with sensitive feet who refuses stiff waterproof footwear but hates walking in wet socks.",
+      "ground_truth_need": "They need waterproof shoe covers that keep feet dry without forcing them into uncomfortable waterproof shoes. Waterproofing is the top requirement, followed by comfort-friendly fit that doesn\u2019t squeeze or rub. Packability for commuting is important, and traction on wet pavement matters. Target budget is $40 with a hard maximum of $90. They dislike bulky covers that change gait and materials that tear quickly, preferring a low-profile design.",
+      "context_trail": [
+        "I\u2019m looking for waterproof shoe covers.",
+        "The most important thing is [[staying completely dry in the rain]].",
+        "I need [[a fit that won\u2019t irritate sensitive feet]].",
+        "I want [[packable covers for commuting]].",
+        "My budget is [[around $40, max $90]].",
+        "I\u2019d like [[traction that feels safe on wet sidewalks]].",
+        "I don\u2019t want [[bulky covers that change how I walk]].",
+        "I need [[materials that won\u2019t tear easily]]."
+      ]
+    },
+    {
+      "id": "shoe_090",
+      "gender": "female",
+      "background": "UK-based young professional who walks instead of driving and is frustrated by fast-wearing soles.",
+      "ground_truth_need": "She needs well-made everyday shoes that won\u2019t wear down quickly from frequent walking. Durability is the primary requirement, followed by comfort for daily use. She prefers black or brown tones and wants something that looks presentable for university or work settings. Target budget is $140 with a hard maximum of $220 if the quality and longevity are clear. She dislikes shoes that look overly orthopedic and soles that wear thin in months, and she prefers a roomy toe box.",
+      "context_trail": [
+        "I\u2019m looking for everyday shoes.",
+        "The main priority is [[durability so the soles don\u2019t wear out fast]].",
+        "I need [[comfort for lots of walking]].",
+        "I want [[a presentable look for work or school]].",
+        "My budget is [[around $140, max $220]].",
+        "I prefer [[black or brown colors]].",
+        "I don\u2019t want [[shoes that look overly orthopedic]].",
+        "A roomier fit helps since [[tight toe boxes bother me]]."
+      ]
+    },
+    {
+      "id": "shoe_091",
+      "gender": "male",
+      "background": "Casual sneaker wearer who wants something sturdier than typical skate shoes for calm daily routines.",
+      "ground_truth_need": "He wants durable daily sneakers for office and casual outings, prioritizing longevity because past pairs failed through peeling soles and ripped lining. Comfort for normal walking is second. He prefers simple, classic silhouettes and doesn\u2019t need rugged outdoor features. Target budget is $100 with a hard maximum of $160 if durability is proven. He dislikes thin canvas, weak internal lining, and loud branding, preferring neutral colors and a solid outsole.",
+      "context_trail": [
+        "I\u2019m looking for daily sneakers.",
+        "The most important thing is [[durability so the soles and lining don\u2019t fail quickly]].",
+        "I need [[comfort for normal everyday walking]].",
+        "I prefer [[simple, classic silhouettes]].",
+        "My budget is [[around $100, max $160]].",
+        "I don\u2019t want [[thin canvas materials]].",
+        "I\u2019d like [[a sturdier internal lining]].",
+        "I prefer [[neutral colors over flashy branding]]."
+      ]
+    },
+    {
+      "id": "shoe_092",
+      "gender": "female",
+      "background": "City walker who wants attractive shoes but needs room for orthotics and a wider forefoot.",
+      "ground_truth_need": "She needs walking shoes that comfortably fit custom orthotics, prioritizing orthotic compatibility as a dealbreaker. Comfort for long city walks is next, followed by a style that doesn\u2019t scream medical. She also needs a roomy toe box and decent durability because she walks often. Target budget is $150 with a hard maximum of $220. She dislikes bulky orthopedic looks and narrow forefeet, and she prefers neutral colors suitable for professional outfits.",
+      "context_trail": [
+        "I\u2019m looking for walking shoes.",
+        "The main priority is [[shoes that comfortably fit my orthotics]].",
+        "I need [[comfort for lots of city walking]].",
+        "I want [[a style that doesn\u2019t look medical]].",
+        "My budget is [[around $150, max $220]].",
+        "I need [[extra room in the toe box]].",
+        "Durability matters since [[I wear them frequently]].",
+        "Neutral colors are best so [[they work with work outfits]]."
+      ]
+    },
+    {
+      "id": "shoe_093",
+      "gender": "male",
+      "background": "Runner who wants shoes that survive higher mileage without the outsole disappearing.",
+      "ground_truth_need": "He wants durable running shoes, prioritizing outsole wear resistance because he burns through tread quickly. Midsole longevity is next so cushioning doesn\u2019t die early. Comfort and fit matter to avoid hotspots. Target budget is $140 with a hard maximum of $210 for exceptional durability. He dislikes overly soft rubber, uppers that blow out, and shoes that feel unstable, and he\u2019s okay with slightly heavier models if it extends life.",
+      "context_trail": [
+        "I\u2019m looking for running shoes.",
+        "The main priority is [[outsole wear resistance for higher mileage]].",
+        "I need [[cushioning that doesn\u2019t die quickly]].",
+        "I want [[a fit that avoids hot spots]].",
+        "My budget is [[around $140, max $210]].",
+        "I don\u2019t want [[soft rubber that wears down fast]].",
+        "I need [[uppers that don\u2019t blow out]].",
+        "I can accept extra weight if [[they last longer]]."
+      ]
+    },
+    {
+      "id": "shoe_094",
+      "gender": "female",
+      "background": "Badminton player who practices in a community gym and needs reliable court shoes.",
+      "ground_truth_need": "She needs badminton shoes that prioritize grip on indoor courts to prevent slipping. Lateral support is next for quick direction changes, followed by comfort and breathability for sweaty practices. Durability matters because she plays multiple times a week. Target budget is $100 with a hard maximum of $170 for shoes that last at least a year. She dislikes heavy shoes and soles that mark floors.",
+      "context_trail": [
+        "I\u2019m looking for badminton shoes.",
+        "The most important thing is [[strong indoor-court grip]].",
+        "I need [[lateral support for fast cuts]].",
+        "I want [[non-marking soles]].",
+        "My budget is [[around $100, max $170]].",
+        "Breathability matters since [[practice gets sweaty]].",
+        "I need [[durability for frequent sessions]].",
+        "I prefer [[lighter shoes over bulky ones]]."
+      ]
+    },
+    {
+      "id": "shoe_095",
+      "gender": "male",
+      "background": "Home organizer who stores extra shoes in his car and wants a tidy storage solution.",
+      "ground_truth_need": "He wants a small bag or organizer to keep shoes contained in the trunk, prioritizing durability and easy cleaning since it will get dirty. Capacity for at least one to two pairs is important, followed by odor control and a compact shape that doesn\u2019t slide around. Target budget is $40 with a hard maximum of $100. He dislikes flimsy zippers and fabrics that absorb moisture, preferring wipeable materials and some ventilation.",
+      "context_trail": [
+        "I\u2019m looking for a bag to store shoes.",
+        "The main priority is [[a durable bag that won\u2019t tear or split]].",
+        "I need [[easy-to-clean, wipeable materials]].",
+        "It should have [[enough space for one or two pairs]].",
+        "My budget is [[around $40, max $100]].",
+        "I\u2019d like [[some odor control or ventilation]].",
+        "I don\u2019t want [[flimsy zippers]].",
+        "A compact shape helps so [[it doesn\u2019t slide around in the car]]."
+      ]
+    },
+    {
+      "id": "shoe_096",
+      "gender": "female",
+      "background": "Eco-minded shopper who prefers natural fibers and wants casual warm-weather shoes.",
+      "ground_truth_need": "She wants casual shoes made with natural or plant-based materials, prioritizing material sustainability first. Breathability for warm weather is next, followed by durability for daily walking. She prefers light, simple designs that match casual outfits. Target budget is $90 with a hard maximum of $150 for responsibly made options. She dislikes scratchy fabrics, heavy soles, and loud branding, and she prefers brands with transparent sourcing.",
+      "context_trail": [
+        "I\u2019m looking for casual shoes.",
+        "The main priority is [[natural or plant-based materials]].",
+        "I need [[breathability for warm weather]].",
+        "I want [[durability for everyday walking]].",
+        "My budget is [[around $90, max $150]].",
+        "I prefer [[lightweight designs]].",
+        "I don\u2019t want [[scratchy fabrics]].",
+        "I like [[minimal branding and simple styling]]."
+      ]
+    },
+    {
+      "id": "shoe_097",
+      "gender": "male",
+      "background": "Retail worker who wants a professional-looking shoe that survives scuffs and constant movement.",
+      "ground_truth_need": "He needs durable, professional-looking shoes for retail management, prioritizing a presentable appearance that can take scuffs and still look acceptable. Durability is next since he walks and moves constantly, followed by comfort on hard floors. Target budget is $140 with a hard maximum of $220 for shoes that hold up for years. He dislikes cheap faux leather that peels, thin soles, and shoes that crease badly, and he prefers dark colors.",
+      "context_trail": [
+        "I\u2019m looking for professional shoes.",
+        "The most important thing is [[a professional look that stays presentable]].",
+        "I need [[durability for constant walking at work]].",
+        "Comfort matters for [[hard floors]].",
+        "My budget is [[around $140, max $220]].",
+        "I prefer [[dark colors that hide scuffs]].",
+        "I don\u2019t want [[materials that peel or crack]].",
+        "I\u2019d like [[soles that don\u2019t wear down fast]]."
+      ]
+    },
+    {
+      "id": "shoe_098",
+      "gender": "female",
+      "background": "Person with wide feet who struggles to find shoes that don\u2019t pinch during long walks.",
+      "ground_truth_need": "She needs everyday walking shoes for wide feet, prioritizing a comfortable wide fit as a dealbreaker. Comfort for long walks is next, followed by durability to avoid frequent replacements. Style matters somewhat; she wants something that looks normal and not medical. Target budget is $110 with a hard maximum of $180 for a truly comfortable fit. She dislikes narrow toe boxes, stiff uppers, and thin insoles, and she prefers breathable materials.",
+      "context_trail": [
+        "I\u2019m looking for walking shoes.",
+        "The main priority is [[a true wide fit that doesn\u2019t pinch]].",
+        "I need [[comfort for longer walks]].",
+        "I want [[durability so they last]].",
+        "My budget is [[around $110, max $180]].",
+        "I don\u2019t want [[narrow toe boxes]].",
+        "I prefer [[uppers that aren\u2019t stiff]].",
+        "Breathability helps since [[my feet run warm]]."
+      ]
+    },
+    {
+      "id": "shoe_099",
+      "gender": "male",
+      "background": "Casual sneaker wearer who likes classic low-tops but wants something sturdier than typical canvas pairs.",
+      "ground_truth_need": "He wants classic low-top sneakers with better durability, prioritizing construction that prevents delamination and tearing. Comfort for daily walking is second. He prefers simple, timeless styling and neutral colors. Target budget is $90 with a hard maximum of $140 for noticeably better build quality. He dislikes thin canvas, weak glue, and flimsy heel counters, and he\u2019s fine with slightly heavier materials if they last longer.",
+      "context_trail": [
+        "I\u2019m looking for low-top sneakers.",
+        "The most important thing is [[construction that won\u2019t come unglued]].",
+        "I need [[durable materials that don\u2019t tear easily]].",
+        "I want [[comfort for everyday walking]].",
+        "My budget is [[around $90, max $140]].",
+        "I prefer [[simple, timeless styling]].",
+        "Neutral colors matter so [[they match most outfits]].",
+        "I\u2019m okay with heavier shoes if [[they last longer]]."
+      ]
+    },
+    {
+      "id": "shoe_100",
+      "gender": "unspecified",
+      "background": "All-day walker who wants a no-fuss shoe that lasts and doesn\u2019t look overly athletic.",
+      "ground_truth_need": "They need durable everyday shoes for frequent walking, prioritizing longevity above all else since they are tired of replacing pairs every few months. Comfort is the next priority, especially for pavement. They want a casual look that works with daily outfits and prefer neutral colors. Target budget is $120 with a hard maximum of $190 for proven durability. They dislike thin soles, loud branding, and shoes that trap heat, and they prefer a roomy forefoot.",
+      "context_trail": [
+        "I\u2019m looking for everyday shoes.",
+        "The main priority is [[durability so I stop replacing shoes constantly]].",
+        "I need [[comfort for lots of walking]].",
+        "I want [[a casual look rather than athletic styling]].",
+        "My budget is [[around $120, max $190]].",
+        "I don\u2019t want [[thin soles that wear fast]].",
+        "I prefer [[neutral colors and minimal branding]].",
+        "Breathability helps, so [[materials that don\u2019t trap heat are better]]."
+      ]
+    }
+  ]
+}

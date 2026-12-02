@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "alarm clock_001",
+      "gender": "male",
+      "background": "Graduate student in a small apartment, often sleeps through phone alarms and needs a reliable bedside routine.",
+      "ground_truth_need": "He needs a bedside alarm clock that can reliably wake a heavy sleeper without relying on a phone. The primary requirement is extreme loudness with a non-auto-shutoff alarm (or an option to disable auto-off) so it keeps ringing until he gets up. He also wants at least two independent alarms for weekdays vs weekends. Durability matters because cheaper clocks have failed within months. He targets $35\u2013$60 with a hard max of $80, prioritizing wake-up effectiveness over extra features; a dimmable display is preferred but not critical.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[something extremely loud that won\u2019t stop on its own]].",
+        "I also need [[at least two separate alarms for different wake times]].",
+        "I can\u2019t deal with flimsy devices, so [[it needs to be durable and well-built]].",
+        "I want [[a budget around $35\u2013$60, with $80 as a hard ceiling]].",
+        "At night I prefer [[a display that can dim very low]].",
+        "I\u2019d rather avoid [[gimmicky \u201csmart\u201d features that complicate setup]].",
+        "If possible, I\u2019d like [[simple physical buttons instead of tiny touch controls]]."
+      ]
+    },
+    {
+      "id": "alarm clock_002",
+      "gender": "female",
+      "background": "Remote worker with seasonal allergies who wakes up groggy and wants a calmer morning routine.",
+      "ground_truth_need": "She wants a sunrise-style alarm clock that wakes her gradually with light, optionally paired with gentle sound. The dealbreaker is a smooth brightness ramp that actually feels like dawn, not a sudden jump. She is sensitive to bright LEDs at night, so the display must dim or turn off. She prefers a snooze that doesn\u2019t kill the light progress. She\u2019s price-aware: target $60\u2013$90, hard max $120 if reliability and light quality are clearly better. Extra features like nature sounds are nice but secondary.",
+      "context_trail": [
+        "I want to buy an alarm clock.",
+        "The main thing I need is [[a sunrise-style light that brightens gradually]].",
+        "I\u2019m sensitive at night, so [[the display must dim very low or turn off]].",
+        "Snooze matters, and I specifically want [[snooze to silence sound without stopping the light]].",
+        "I\u2019m aiming for [[around $60\u2013$90, with $120 as my hard max]].",
+        "I\u2019d prefer [[a warm, natural-looking light rather than harsh blue-white]].",
+        "I\u2019d like [[simple setup without needing an app]].",
+        "As a bonus, [[multiple weekday/weekend schedules would help]]."
+      ]
+    },
+    {
+      "id": "alarm clock_003",
+      "gender": "unspecified",
+      "background": "Outdoor seasonal worker who camps most nights and needs gear that survives dust, cold, and rough handling.",
+      "ground_truth_need": "They need a travel alarm clock that works reliably while camping, including in cold mornings and damp conditions. The top priority is ruggedness and water/dust resistance, plus a build that won\u2019t break in a backpack. Power flexibility is crucial: long battery life with easy-to-find batteries or USB rechargeable, ideally both. The alarm must be loud enough outdoors. They target $25\u2013$50 with a hard max of $70, accepting fewer features if it\u2019s durable and dependable. A backlight or glow display is helpful but secondary.",
+      "context_trail": [
+        "Need an alarm clock.",
+        "My dealbreaker is [[rugged durability for camping and travel]].",
+        "I also need [[power that lasts a long time on batteries or rechargeable]].",
+        "It has to be usable outdoors, so [[the alarm should be loud enough outside]].",
+        "I\u2019m trying to keep it to [[$25\u2013$50, with $70 as the absolute max]].",
+        "I\u2019d like [[a screen I can read in low light]].",
+        "I\u2019d rather have [[simple controls that work with gloves]].",
+        "If possible, [[a compact size for packing would be great]]."
+      ]
+    },
+    {
+      "id": "alarm clock_004",
+      "gender": "female",
+      "background": "Hearing-impaired light sleeper sharing a bed and trying to wake without disturbing a partner.",
+      "ground_truth_need": "She needs an alarm clock that can wake her without blasting sound, ideally via a bed-shaker/vibration module strong enough to be felt under pillows. Reliability is critical: she cannot risk missed alarms. She also wants a backup audible alarm option at a moderate volume. A clear, readable display with adjustable brightness is important for nighttime. She targets $60\u2013$110 with a hard max of $150 if it includes a dependable vibrating accessory. USB charging ports are a plus but not required.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "The most important feature is [[a strong vibration/bed-shaker alarm option]].",
+        "I also need [[high reliability so it doesn\u2019t miss alarms]].",
+        "I still want [[an optional audible alarm as a backup]].",
+        "My budget is [[about $60\u2013$110, with $150 as a hard max]].",
+        "At night I need [[a display that\u2019s clear but dimmable]].",
+        "I\u2019d prefer [[physical buttons that are easy to find in the dark]].",
+        "If it has it, [[USB charging ports would be convenient]]."
+      ]
+    },
+    {
+      "id": "alarm clock_005",
+      "gender": "male",
+      "background": "Minimalist homeowner who wants to keep the phone out of the bedroom and prefers long-lasting, repairable items.",
+      "ground_truth_need": "He wants a classic, well-built bedside alarm clock that feels sturdy and lasts for years. The top requirement is durability and trustworthy timekeeping; he\u2019s replacing cheap clocks that failed quickly. He prefers a straightforward design (not overly modern) with a clear time display and easy alarm setting. A second alarm is useful but not essential. He targets $40\u2013$90 with a hard max of $120 for a proven, long-lived model. He dislikes overly bright displays and wants easy dimming or a subdued face.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My main priority is [[a durable, long-lasting build]].",
+        "I prefer [[a classic, not-too-modern design]].",
+        "I need [[a clear time display that\u2019s easy to read]].",
+        "I\u2019m looking to spend [[$40\u2013$90, with $120 as a hard limit]].",
+        "At night I want [[a display that isn\u2019t glaring bright]].",
+        "I\u2019d like [[simple alarm-setting controls without menus]].",
+        "If available, [[a second alarm time would be helpful]]."
+      ]
+    },
+    {
+      "id": "alarm clock_006",
+      "gender": "female",
+      "background": "Parent juggling school drop-offs and workouts, needing different wake times across the week with minimal fuss.",
+      "ground_truth_need": "She needs an alarm clock that supports different alarm times for each day of the week, because her schedule varies daily. This per-day scheduling is the dealbreaker; she doesn\u2019t want to reprogram alarms constantly. She also values reliable build quality after experiencing buttons that wore out. A projection feature onto the wall or ceiling would be convenient for checking time without sitting up, and a temperature readout is a nice-to-have. Budget target is $30\u2013$70 with a hard max of $90, prioritizing scheduling and durability over extras.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "I absolutely need [[different alarm times for different days of the week]].",
+        "I\u2019ve had cheap ones fail, so [[it should be solidly built]].",
+        "I\u2019d like [[an easy way to confirm the alarm is actually set]].",
+        "I want to stay around [[$30\u2013$70, with $90 as my max]].",
+        "If possible, [[time projection onto the wall or ceiling would help]].",
+        "A nice bonus would be [[a temperature display]].",
+        "I prefer [[controls that don\u2019t require an app or phone]]."
+      ]
+    },
+    {
+      "id": "alarm clock_007",
+      "gender": "male",
+      "background": "Night-shift worker who naps at odd hours and needs multiple alarms throughout a 24-hour period.",
+      "ground_truth_need": "He needs an alarm clock capable of setting at least three alarms per day, ideally four or more, because his sleep is split around shift changes. Multi-alarm capacity is the primary driver; he doesn\u2019t want to reset one alarm repeatedly. He also wants alarms that don\u2019t auto-disable after a short time. Build quality matters because he\u2019s gone through several cheap units. He targets $45\u2013$80 with a hard max of $110 if it truly supports multiple independent alarms. A dimmable display is preferred for daytime sleep.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "The key requirement is [[at least three independent alarms per 24 hours]].",
+        "I can\u2019t use ones that quit early, so [[no forced auto-shutoff for the alarm]].",
+        "I want [[sturdy build quality, not a flimsy feel]].",
+        "I\u2019m aiming for [[$45\u2013$80, with $110 as the maximum]].",
+        "Since I sleep in daylight, [[a very dim display is important]].",
+        "I\u2019d like [[easy alarm labeling or distinct alarm indicators]].",
+        "I prefer [[a compact footprint for a small nightstand]]."
+      ]
+    },
+    {
+      "id": "alarm clock_008",
+      "gender": "female",
+      "background": "Audiobook listener who keeps the phone across the room at night but wants comfortable playback controls by the bed.",
+      "ground_truth_need": "She wants a Bluetooth alarm clock that works like a bedside speaker with dependable two-way controls, so she can pause/play/skip from the device while her phone stays out of reach. Control usability is the dealbreaker. Sound quality should be decent for speech at low volume. She also wants a reliable alarm function with at least one weekday/weekend schedule option. Budget is flexible but not unlimited: target $70\u2013$130, hard max $180 if the controls are genuinely convenient and the device feels well made. Radio features are optional.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[Bluetooth with real on-device controls for playback]].",
+        "I want [[clear, low-volume audio that\u2019s good for spoken word]].",
+        "It still needs [[a reliable alarm function for waking up]].",
+        "I\u2019m thinking [[$70\u2013$130, with $180 as a hard max]].",
+        "I\u2019d like [[buttons that are easy to use in the dark]].",
+        "If it has it, [[FM or internet radio would be a plus]].",
+        "I prefer [[a design that doesn\u2019t look overly flashy]]."
+      ]
+    },
+    {
+      "id": "alarm clock_009",
+      "gender": "non-binary",
+      "background": "Light sleeper sharing a room, sensitive to ticking and bright LEDs, and easily annoyed by noisy gadgets.",
+      "ground_truth_need": "They need a quiet alarm clock with no audible ticking or humming, because background noises keep them awake. Nighttime comfort is the dealbreaker: the display must dim very low or turn off entirely without disabling the alarm. They want a straightforward single alarm, but with a dependable snooze button that\u2019s easy to find. Build quality should be decent, avoiding ultra-cheap plastics that creak. Budget target is $25\u2013$45, hard max $65; they\u2019ll pay more only if the low-light display behavior is excellent.",
+      "context_trail": [
+        "I want to buy an alarm clock.",
+        "I can\u2019t sleep with noise, so I need [[a clock with no ticking or constant sounds]].",
+        "The next most important thing is [[a display that can dim extremely low or go dark]].",
+        "I want [[an alarm that still works even when the display is off]].",
+        "I\u2019m trying to spend [[$25\u2013$45, with $65 as the hard max]].",
+        "I\u2019d like [[a snooze button that\u2019s easy to hit half-asleep]].",
+        "I prefer [[a stable clock that won\u2019t slide around the nightstand]].",
+        "I\u2019d rather avoid [[overly reflective or glossy screens]]."
+      ]
+    },
+    {
+      "id": "alarm clock_010",
+      "gender": "male",
+      "background": "Frequent business traveler who wants a compact bedside clock that won\u2019t fail after being tossed into luggage.",
+      "ground_truth_need": "He needs a compact travel alarm clock that is tough enough for repeated packing and occasional drops. Durability and portability are the top priorities. It should run on battery with long life and have a quick-to-read display in dark hotel rooms. The alarm must be loud enough to wake him in unfamiliar environments. He targets $20\u2013$40 with a hard max of $60, preferring a simple, no-frills model. He dislikes complicated setup and wants a predictable, easy alarm-setting method.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "The most important thing is [[a durable travel-friendly design]].",
+        "I need [[a compact size that packs easily]].",
+        "Power-wise, I want [[long battery life without frequent charging]].",
+        "I\u2019d like to keep it around [[$20\u2013$40, with $60 as my max]].",
+        "In dark rooms, [[a readable display or backlight matters]].",
+        "The alarm should be [[loud enough for hotel rooms]].",
+        "I want [[simple alarm setting without fiddly menus]]."
+      ]
+    },
+    {
+      "id": "alarm clock_011",
+      "gender": "female",
+      "background": "Style-conscious renter who wants a bedside clock that looks elegant and doesn\u2019t feel like disposable plastic.",
+      "ground_truth_need": "She wants an elegant alarm clock that feels premium and is built to last; her current one is partly broken and looks cheap. The main requirement is durable construction with reliable buttons and stable timekeeping. She prefers a tasteful, slightly retro look, and is interested in flip-clock styling as a low-priority aesthetic preference. A temperature display would be appreciated but not essential. She targets $50\u2013$90 and won\u2019t exceed $130 unless the craftsmanship is clearly better. She refuses to use a phone alarm because it\u2019s too easy to dismiss.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My biggest requirement is [[a durable, premium-feeling build]].",
+        "I want [[a design that looks elegant rather than cheap]].",
+        "I\u2019m not using my phone, so [[it must be a dependable standalone alarm]].",
+        "I\u2019d like to spend [[$50\u2013$90, with $130 as the hard max]].",
+        "If it has it, [[a temperature display would be nice]].",
+        "A small preference is [[a retro or flip-clock inspired style]].",
+        "I\u2019d prefer [[easy-to-read numbers from across the room]]."
+      ]
+    },
+    {
+      "id": "alarm clock_012",
+      "gender": "unspecified",
+      "background": "College student in a dorm who needs to wake up without relying on a phone and can\u2019t spend much.",
+      "ground_truth_need": "They need a basic, reliable alarm clock for a dorm room, mainly to stop using their phone at night. Price is the primary constraint: target $15\u2013$25 with a hard max of $35. Within that, they need an alarm that\u2019s loud enough to wake them and a snooze feature that\u2019s easy to use. They prefer a simple display that can dim because bright LEDs bother roommates. Durability matters but they accept a simpler build if the alarm is dependable. Extra features like Bluetooth or projection are unnecessary.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "I really need [[to keep it under $25, with $35 as my max]].",
+        "It still has to work for me, so [[the alarm needs to be loud enough]].",
+        "In a dorm, [[a dimmable display is important]].",
+        "I want [[a snooze button that\u2019s easy to use]].",
+        "I\u2019d like [[simple setup with no app or pairing]].",
+        "I\u2019d prefer [[a compact size for a small desk/nightstand]].",
+        "If possible, [[better-than-cheap button quality would help]]."
+      ]
+    },
+    {
+      "id": "alarm clock_013",
+      "gender": "male",
+      "background": "Early-morning gym-goer who hates being jolted awake and wants a consistent weekday routine.",
+      "ground_truth_need": "He wants a sunrise alarm clock to wake more gently, but it must also provide an audible backup alarm. The top priority is a gradual light ramp that starts dim and becomes bright enough to actually wake him. He wants weekday/weekend scheduling so he can sleep in on rest days. He targets $70\u2013$110 with a hard max of $160 if the light quality and reliability are strong. He prefers warm light tones and dislikes complicated app-only devices. A snooze function is desired but secondary.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[a sunrise light that ramps up smoothly to wake me]].",
+        "I also need [[an audible alarm backup in case the light isn\u2019t enough]].",
+        "Scheduling matters, so [[it should support different weekday and weekend times]].",
+        "I\u2019m aiming for [[$70\u2013$110, with $160 as my hard max]].",
+        "I prefer [[warm light rather than a bluish tone]].",
+        "I\u2019d rather avoid [[devices that require an app to function]].",
+        "A helpful feature would be [[a snooze option that\u2019s easy to hit]]."
+      ]
+    },
+    {
+      "id": "alarm clock_014",
+      "gender": "female",
+      "background": "Caregiver who wakes intermittently at night and wants to check time without sitting up or turning on lights.",
+      "ground_truth_need": "She needs an alarm clock that projects the time onto the wall or ceiling so she can glance at it during nighttime wake-ups. Projection clarity and stability (stays readable, doesn\u2019t drift or blur) is the dealbreaker. She also wants a dimmable main display to avoid lighting up the room. A reliable alarm with at least two settings (weekday vs weekend) is preferred. Budget target is $35\u2013$70 with a hard max of $95. Temperature display is a minor plus, but she\u2019ll skip it for better projection quality.",
+      "context_trail": [
+        "I want to buy an alarm clock.",
+        "The key thing I need is [[a clear time projection onto the wall or ceiling]].",
+        "At night I also want [[a main display that can dim a lot]].",
+        "I\u2019d prefer [[at least two alarm settings for different days]].",
+        "I\u2019m looking around [[$35\u2013$70, with $95 as my max]].",
+        "I\u2019d like [[projection that can be adjusted for angle/focus]].",
+        "If possible, [[a temperature readout would be a nice bonus]].",
+        "I\u2019d rather have [[simple buttons instead of touch controls]]."
+      ]
+    },
+    {
+      "id": "alarm clock_015",
+      "gender": "male",
+      "background": "Workshop hobbyist who values mechanical simplicity and wants a classic bedside clock that\u2019s hard to ignore.",
+      "ground_truth_need": "He wants a traditional twin-bell alarm clock with a strong, unmistakable ring. The primary requirement is a loud mechanical-style alarm that reliably wakes him. He also wants solid build quality\u2014metal parts preferred\u2014and stable timekeeping. He dislikes overly modern digital designs and wants something classic-looking on the nightstand. Budget target is $25\u2013$60, hard max $90 for a well-made model. A gentle night light is optional, but he doesn\u2019t want overly bright LEDs or distracting noise beyond the alarm itself.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[a loud twin-bell style alarm that\u2019s hard to ignore]].",
+        "I want [[a solid, well-made build rather than flimsy parts]].",
+        "Style-wise, I prefer [[a classic look over modern designs]].",
+        "I\u2019m aiming for [[$25\u2013$60, with $90 as the hard limit]].",
+        "I\u2019d like [[timekeeping that doesn\u2019t drift noticeably]].",
+        "I\u2019d prefer [[no bright glowing digits at night]].",
+        "If it includes it, [[a small optional night light could be useful]]."
+      ]
+    },
+    {
+      "id": "alarm clock_016",
+      "gender": "female",
+      "background": "Tech-light household that still wants convenience features but is tired of devices dying after a year.",
+      "ground_truth_need": "She wants a bedside alarm clock that includes USB charging ports so she can charge devices without extra adapters. The dealbreaker is that the clock must be reliable as an alarm first\u2014no flaky power behavior or confusing modes. She\u2019s replacing a cheap unit that stopped working, so build quality matters. She wants a readable display with adjustable brightness and at least one extra alarm for different schedules. Budget target is $40\u2013$80 with a hard max of $110, prioritizing reliability and charging convenience over premium audio or smart assistants.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "The biggest thing I want is [[built-in USB charging ports]].",
+        "But first it has to be dependable, so [[the alarm must be reliable above all]].",
+        "I\u2019m tired of breakage, so [[it should feel well-built and durable]].",
+        "My budget is [[$40\u2013$80, with $110 as a hard max]].",
+        "I\u2019d like [[a display that\u2019s easy to read]].",
+        "At night, [[adjustable brightness is important]].",
+        "If possible, [[a second alarm setting would help my schedule]]."
+      ]
+    },
+    {
+      "id": "alarm clock_017",
+      "gender": "non-binary",
+      "background": "Person with migraines who is sensitive to sudden sound but still needs a fail-safe wake-up method.",
+      "ground_truth_need": "They need an alarm clock that can wake them with minimal jolt: a gradual sound increase or gentle tones are preferred, but it must still be effective. The dealbreaker is avoiding harsh, piercing alarms that trigger headaches. They also need a very dim or fully off display at night to reduce light sensitivity. Reliability matters because missed alarms create stress. They target $35\u2013$75 with a hard max of $100. They prefer a straightforward interface without loud button clicks and would like a snooze that\u2019s not too easy to abuse.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main requirement is [[an alarm sound that isn\u2019t harsh or piercing]].",
+        "I\u2019m light-sensitive, so [[the display must dim extremely low at night]].",
+        "I need [[reliable alarms that I can trust every morning]].",
+        "I\u2019m aiming for [[$35\u2013$75, with $100 as my max]].",
+        "I\u2019d like [[a gradual volume increase option if available]].",
+        "I prefer [[quiet buttons that don\u2019t click loudly]].",
+        "Ideally, [[snooze should be convenient but not too easy to spam]]."
+      ]
+    },
+    {
+      "id": "alarm clock_018",
+      "gender": "male",
+      "background": "Apartment dweller who loses power occasionally and needs a clock that won\u2019t reset or miss alarms overnight.",
+      "ground_truth_need": "He needs a bedside alarm clock that handles power outages gracefully. The dealbreaker is a real battery backup that keeps time and preserves alarm settings so he doesn\u2019t wake up late after a brief outage. He also wants a loud enough alarm and a clear display. Durability matters\u2014he doesn\u2019t want to replace it yearly. Budget target is $25\u2013$55 with a hard max of $80, prioritizing backup reliability over extra features. He dislikes overly bright displays and wants a dimmer, and he\u2019d like simple controls without a confusing setup process.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My top priority is [[battery backup that keeps time and alarm settings in outages]].",
+        "I also need [[an alarm that\u2019s loud enough to wake me]].",
+        "I want [[a clear display that\u2019s easy to read]].",
+        "I\u2019m trying to stay within [[$25\u2013$55, with $80 as the max]].",
+        "At night I\u2019d like [[a dimmable display]].",
+        "I\u2019d prefer [[a sturdy build that won\u2019t fail quickly]].",
+        "I want [[simple setup without digging through menus]]."
+      ]
+    },
+    {
+      "id": "alarm clock_019",
+      "gender": "female",
+      "background": "Music listener who wants a bedside clock that doubles as a small speaker for a compact bedroom setup.",
+      "ground_truth_need": "She wants an alarm clock with Bluetooth speaker functionality for casual listening, but it must still be a dependable alarm. The primary requirement is decent Bluetooth stability and easy reconnect behavior, since she doesn\u2019t want fiddly pairing each night. She also wants acceptable sound quality at low volume and an alarm that can be set quickly. Budget target is $50\u2013$90 with a hard max of $130. She prefers a not-too-bright display and would like a clean aesthetic that doesn\u2019t look like cheap novelty electronics.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "The main thing I want is [[a Bluetooth speaker built into the clock]].",
+        "I need [[stable, hassle-free Bluetooth reconnecting]].",
+        "It still has to be [[a reliable alarm first]].",
+        "I\u2019m aiming for [[$50\u2013$90, with $130 as my max]].",
+        "I\u2019d like [[sound that\u2019s clear at low volume]].",
+        "At night, [[a dim display is important]].",
+        "I prefer [[a simple, clean design]]."
+      ]
+    },
+    {
+      "id": "alarm clock_020",
+      "gender": "unspecified",
+      "background": "Home organizer who dislikes resetting devices and wants a straightforward clock that fits into a tidy, low-tech bedroom.",
+      "ground_truth_need": "They need a simple, dependable bedside alarm clock to replace a cheap unit that felt unreliable. The top priority is ease of use: quick alarm setting and clear confirmation that the alarm is armed. They want at least two alarm times for different schedules. They are moderately budget-conscious, targeting $30\u2013$60 with a hard max of $85, willing to pay more for better usability and sturdier buttons. They also want a dimmable display that won\u2019t light up the room. Extras like temperature display are welcome but not essential. :contentReference[oaicite:0]{index=0}",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My main priority is [[very simple, foolproof alarm setting]].",
+        "I also want [[a clear indicator that shows the alarm is on]].",
+        "I need [[at least two alarm times for different schedules]].",
+        "I\u2019m looking to spend [[$30\u2013$60, with $85 as the max]].",
+        "For nighttime, [[a dimmable display is important]].",
+        "I\u2019d like [[buttons that feel sturdy and responsive]].",
+        "If included, [[a temperature display would be a small bonus]]."
+      ]
+    },
+    {
+      "id": "alarm clock_021",
+      "gender": "female",
+      "background": "New parent in a small home, waking at odd hours and needing a dependable clock that\u2019s easy to operate half-asleep.",
+      "ground_truth_need": "She needs a bedside alarm clock that is extremely simple to use in the dark, with clear confirmation that the alarm is set and a snooze she can find instantly. Reliability is the top priority because missed alarms disrupt childcare and work. She wants two alarms (weekday and weekend) and a dimmable display that won\u2019t light up the room during night feedings. She dislikes confusing menus and overly sensitive touch controls. Budget target is $30\u2013$55 with a hard max of $75, and she\u2019d rather sacrifice fancy extras than risk complicated operation.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[a reliable alarm that won\u2019t fail or miss wake-ups]].",
+        "I need [[controls I can use easily in the dark]].",
+        "I want [[a clear indicator that the alarm is actually armed]].",
+        "I\u2019m aiming for [[$30\u2013$55, with $75 as the absolute max]].",
+        "I\u2019d like [[two alarms for different schedules]].",
+        "At night I need [[a display that can dim very low]].",
+        "I prefer [[physical buttons instead of finicky touch controls]]."
+      ]
+    },
+    {
+      "id": "alarm clock_022",
+      "gender": "male",
+      "background": "Construction worker who sleeps deeply and needs a wake-up device that can cut through heavy sleep every morning.",
+      "ground_truth_need": "He needs an alarm clock that will reliably wake a heavy sleeper, with very high volume and an option to keep ringing until he turns it off. The top dealbreaker is wake-up effectiveness; gentle features don\u2019t help him. He also wants a bed-shaker option if possible, but loudness is more important. He prefers a simple interface that doesn\u2019t require a phone, and he wants decent build quality because he has broken cheap clocks before. Budget target is $35\u2013$70 with a hard max of $110 if it includes a strong vibration accessory.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "The most important thing is [[an extremely loud alarm that\u2019s hard to sleep through]].",
+        "I want [[the alarm to keep ringing until I shut it off]].",
+        "If possible, I\u2019d like [[a bed-shaker/vibration option as backup]].",
+        "I\u2019m looking around [[$35\u2013$70, with $110 as my hard max]].",
+        "I prefer [[a simple setup that doesn\u2019t use an app]].",
+        "I want [[sturdy build quality so it doesn\u2019t break quickly]].",
+        "I\u2019d rather have [[big, easy-to-read numbers]]."
+      ]
+    },
+    {
+      "id": "alarm clock_023",
+      "gender": "non-binary",
+      "background": "Light sleeper in a studio apartment who gets annoyed by bright LEDs and wants a calm, dark bedroom at night.",
+      "ground_truth_need": "They need an alarm clock with a display that can go extremely dim or fully blacked out, because any light makes it harder to sleep. This low-light behavior is the primary dealbreaker. They also want a silent, non-ticking device and a gentle alarm tone option to avoid waking up stressed. They prefer straightforward operation with a dependable snooze button. Budget target is $25\u2013$45 with a hard max of $70, and they\u2019ll pay toward the top end only if the night display is truly dark and the unit stays quiet.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[a display that can dim extremely low or go fully dark]].",
+        "I also need [[a clock that\u2019s silent with no ticking or humming]].",
+        "I\u2019d like [[a gentle alarm tone instead of something harsh]].",
+        "I\u2019m trying to keep it to [[$25\u2013$45, with $70 as my max]].",
+        "I want [[a snooze button that\u2019s easy to hit]].",
+        "I prefer [[simple controls without confusing menus]].",
+        "It would help if [[the numbers are readable without being bright]]."
+      ]
+    },
+    {
+      "id": "alarm clock_024",
+      "gender": "female",
+      "background": "Runner with early workouts who wants a gentler wake-up and a consistent morning routine without phone distractions.",
+      "ground_truth_need": "She wants a sunrise alarm clock that wakes her gradually with warm light, because sudden sound feels unpleasant and makes mornings harder. The main dealbreaker is a smooth, adjustable light ramp that starts dim and becomes bright enough to wake her. She also needs weekday/weekend scheduling and a dimmable display for nighttime. She prefers not to depend on an app for basic functions. Budget target is $70\u2013$120 with a hard max of $170 if the light quality and reliability are clearly better than cheaper options.",
+      "context_trail": [
+        "I want to buy an alarm clock.",
+        "My main priority is [[a sunrise light that brightens gradually to wake me]].",
+        "I want [[a warm light tone rather than harsh bluish light]].",
+        "I need [[weekday vs weekend alarm scheduling]].",
+        "My budget is [[$70\u2013$120, with $170 as a hard max]].",
+        "At night I need [[a display that can dim very low]].",
+        "I\u2019d rather avoid [[an app-required setup for basic alarms]].",
+        "I\u2019d like [[an audible backup alarm option]]."
+      ]
+    },
+    {
+      "id": "alarm clock_025",
+      "gender": "male",
+      "background": "Frequent traveler who wants a small clock that survives packing and works reliably in unfamiliar hotels.",
+      "ground_truth_need": "He needs a compact travel alarm clock that can take a beating in luggage without breaking. Durability is the top requirement, followed by dependable battery operation so he isn\u2019t hunting for outlets. He wants a display that\u2019s readable at night and an alarm loud enough for hotel rooms. He dislikes complicated settings and wants an intuitive method for setting time and alarm quickly. Budget target is $20\u2013$45 with a hard max of $65, prioritizing ruggedness and reliability over extra features like Bluetooth or projection.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "The biggest requirement is [[a durable travel-friendly build]].",
+        "I need [[battery power that lasts a long time]].",
+        "I want [[an alarm loud enough for hotel rooms]].",
+        "I\u2019m aiming for [[$20\u2013$45, with $65 as my max]].",
+        "I\u2019d like [[a display or backlight I can read at night]].",
+        "I prefer [[simple controls for quick setup]].",
+        "It would help if [[it\u2019s compact enough for a carry-on]]."
+      ]
+    },
+    {
+      "id": "alarm clock_026",
+      "gender": "female",
+      "background": "Caregiver who checks time overnight and wants to see it without sitting up or turning on a lamp.",
+      "ground_truth_need": "She needs an alarm clock with a clear projection onto the wall or ceiling so she can see the time while staying in bed. Projection quality is the dealbreaker: it must be legible and stable, not blurry. She also wants the main display to dim very low, and she wants a reliable alarm with at least two alarm times for different days. She prefers physical buttons and a straightforward interface. Budget target is $35\u2013$70 with a hard max of $95, and she will skip extras like weather if projection is strong.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "The main thing I need is [[a clear time projection on the wall or ceiling]].",
+        "I want [[projection that stays legible and doesn\u2019t blur]].",
+        "At night I need [[a display that can dim very low]].",
+        "I\u2019m looking around [[$35\u2013$70, with $95 as my max]].",
+        "I\u2019d like [[two alarm times for different schedules]].",
+        "I prefer [[physical buttons over touch controls]].",
+        "I want [[easy alarm setting without digging through menus]]."
+      ]
+    },
+    {
+      "id": "alarm clock_027",
+      "gender": "male",
+      "background": "Apartment resident with occasional power flickers who keeps waking up to the wrong time after outages.",
+      "ground_truth_need": "He needs an alarm clock that won\u2019t reset when the power blips. The top dealbreaker is a true battery backup that preserves time and alarm settings, not just a brief memory. He also wants a loud enough alarm and a clear display. He prefers a dimmer for nighttime and straightforward controls. He\u2019s replacing a cheap clock that lost its settings repeatedly. Budget target is $25\u2013$55 with a hard max of $85, prioritizing backup reliability over extras like speakers, projection, or smart connectivity.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[battery backup that keeps time and alarms through outages]].",
+        "I need [[alarm settings that don\u2019t get wiped out]].",
+        "I want [[an alarm loud enough to wake me]].",
+        "I\u2019m aiming for [[$25\u2013$55, with $85 as my hard max]].",
+        "I\u2019d like [[a clear, easy-to-read display]].",
+        "At night I want [[a dimmable display]].",
+        "I prefer [[simple buttons and minimal setup]]."
+      ]
+    },
+    {
+      "id": "alarm clock_028",
+      "gender": "female",
+      "background": "Style-conscious renter updating a bedroom and looking for something elegant that doesn\u2019t feel disposable.",
+      "ground_truth_need": "She wants an elegant, durable alarm clock that looks good on a nightstand and lasts for years. The top priority is build quality and longevity, since she\u2019s replacing a half-broken clock. A temperature display is strongly preferred but not a dealbreaker if the clock is otherwise excellent. She likes flip-clock aesthetics as a minor preference. She refuses to use a phone alarm because it\u2019s too easy to dismiss. Budget target is $50\u2013$95 with a hard max of $140, and she\u2019s willing to pay toward the top for a premium-feeling unit.",
+      "context_trail": [
+        "I want to buy an alarm clock.",
+        "My main priority is [[a durable, long-lasting clock with solid build quality]].",
+        "I want [[an elegant design that looks nice on a nightstand]].",
+        "I\u2019d really like [[a temperature display option if possible]].",
+        "I\u2019m aiming for [[$50\u2013$95, with $140 as my hard max]].",
+        "I\u2019m not using my phone, so [[it must be a standalone alarm]].",
+        "A small preference is [[a flip-clock or retro-inspired style]].",
+        "I\u2019d like [[easy-to-read time from across the room]]."
+      ]
+    },
+    {
+      "id": "alarm clock_029",
+      "gender": "male",
+      "background": "Night-shift worker who needs multiple wake-ups and naps scheduled throughout the day without constant resetting.",
+      "ground_truth_need": "He needs an alarm clock that supports multiple independent alarms in a 24-hour period, ideally at least four, because his sleep schedule changes daily. Multi-alarm capability is the dealbreaker. He also wants alarms that don\u2019t auto-disable too quickly and a display that can dim for daytime sleep. He prefers a device that\u2019s straightforward to program and shows which alarms are active. Budget target is $45\u2013$85 with a hard max of $120 if it truly handles multiple alarms cleanly and reliably, and he\u2019s willing to skip extras for better scheduling.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "The key requirement is [[multiple independent alarms I can set at once]].",
+        "I need [[at least four alarms available in a day]].",
+        "I can\u2019t use ones that quit early, so [[the alarm shouldn\u2019t auto-stop too fast]].",
+        "I\u2019m aiming for [[$45\u2013$85, with $120 as my max]].",
+        "Since I sleep in daylight, [[a very dim display matters]].",
+        "I\u2019d like [[clear indicators showing which alarms are active]].",
+        "I prefer [[simple programming without an app]]."
+      ]
+    },
+    {
+      "id": "alarm clock_030",
+      "gender": "female",
+      "background": "High school teacher with a strict morning schedule who wants different alarm times each weekday without reprogramming.",
+      "ground_truth_need": "She needs an alarm clock that lets her set different alarm times for each day of the week, because her start times vary. Per-day scheduling is the dealbreaker. She also cares about build quality after reading reviews about similar clocks failing. A projection feature would be nice but is low priority, and temperature display is a minor bonus. She prefers simple controls and a readable display with brightness adjustment. Budget target is $30\u2013$70 with a hard max of $100, prioritizing dependable per-day scheduling and durability over extra display gimmicks.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "I absolutely need [[a different alarm time for each day of the week]].",
+        "I\u2019m replacing a flimsy one, so [[it needs good build quality]].",
+        "I want [[simple controls that don\u2019t take forever to set]].",
+        "I\u2019m aiming for [[$30\u2013$70, with $100 as my max]].",
+        "I\u2019d like [[a display that can adjust brightness]].",
+        "If it\u2019s available, [[time projection would be a nice bonus]].",
+        "Another small bonus would be [[a temperature readout]]."
+      ]
+    },
+    {
+      "id": "alarm clock_031",
+      "gender": "non-binary",
+      "background": "Person with ADHD who struggles with oversleeping and needs stronger friction to get out of bed on time.",
+      "ground_truth_need": "They need an alarm clock that forces them to physically get up to turn it off, because they automatically snooze anything within reach. The primary dealbreaker is an out-of-bed shutoff method, such as placing the clock across the room or requiring a simple action away from the bed. They also want loudness as a backup and a clear display that can dim at night. They prefer an interface that isn\u2019t complicated and avoids phone-based alarms entirely. Budget target is $35\u2013$70 with a hard max of $110 if the out-of-bed feature is genuinely effective and reliable.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My main requirement is [[a clock that makes me get out of bed to shut it off]].",
+        "I want [[something that\u2019s hard to snooze mindlessly]].",
+        "As backup, I need [[an alarm loud enough to get my attention]].",
+        "I\u2019m aiming for [[$35\u2013$70, with $110 as my max]].",
+        "I\u2019d like [[a display that can dim at night]].",
+        "I prefer [[a straightforward setup without using my phone]].",
+        "I want [[a design that feels sturdy, not like a toy]]."
+      ]
+    },
+    {
+      "id": "alarm clock_032",
+      "gender": "male",
+      "background": "Radio listener who likes waking up to music and wants a clock that feels dependable rather than \u201csmart.\u201d",
+      "ground_truth_need": "He wants a bedside alarm clock that can wake him with FM radio, with stable reception and an alarm that reliably triggers at the set time. Radio-as-alarm is the dealbreaker, because he dislikes buzzer alarms. He wants easy tuning and preset stations, plus a dimmable display. He prefers physical controls and doesn\u2019t want Wi-Fi or app dependence. Budget target is $35\u2013$70 with a hard max of $100, prioritizing reliable radio alarm and usability over premium speaker quality.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "The main thing I want is [[an FM radio alarm to wake up to music]].",
+        "I need [[stable radio reception without constant static]].",
+        "I\u2019d like [[preset stations for quick access]].",
+        "I\u2019m aiming for [[$35\u2013$70, with $100 as my max]].",
+        "At night I want [[a dimmable display]].",
+        "I prefer [[physical knobs or buttons for tuning]].",
+        "I\u2019d rather avoid [[Wi-Fi or app-based \u201csmart\u201d features]]."
+      ]
+    },
+    {
+      "id": "alarm clock_033",
+      "gender": "female",
+      "background": "Older adult with glasses who needs an easy-to-read bedside clock and dislikes complicated devices.",
+      "ground_truth_need": "She needs an alarm clock with very large, high-contrast digits that are readable from bed without straining. The primary dealbreaker is legibility. She also wants simple controls with clearly labeled buttons and a dependable alarm with a straightforward snooze. She is sensitive to bright light at night, so the display must dim. She prefers a stable clock that won\u2019t slide around. Budget target is $25\u2013$50 with a hard max of $75, prioritizing readability and simplicity over features like Bluetooth, projection, or multiple alarms.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My top priority is [[very large, easy-to-read numbers]].",
+        "I need [[high contrast so the time is clear]].",
+        "I want [[simple, clearly labeled buttons]].",
+        "I\u2019m aiming for [[$25\u2013$50, with $75 as my max]].",
+        "At night I want [[a display that can dim]].",
+        "I\u2019d like [[a straightforward snooze button]].",
+        "I prefer [[a clock that stays put and doesn\u2019t slide]]."
+      ]
+    },
+    {
+      "id": "alarm clock_034",
+      "gender": "male",
+      "background": "Homebody who wants to keep the phone out of the bedroom and values buy-it-for-life simplicity.",
+      "ground_truth_need": "He wants a simple, durable bedside alarm clock that lasts for years and doesn\u2019t depend on a phone or internet. Durability is the top dealbreaker; he\u2019s replacing cheap units that fail quickly. He wants easy alarm setting with physical buttons, a display that can dim, and reliable timekeeping. He prefers a minimal aesthetic without flashy lights. Budget target is $40\u2013$90 with a hard max of $130 for a proven, sturdy model. Secondary preference: a second alarm is nice but not essential.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[a durable clock that will last for years]].",
+        "I want [[a simple design with no phone or internet dependency]].",
+        "I prefer [[physical buttons for setting the alarm]].",
+        "I\u2019m aiming for [[$40\u2013$90, with $130 as my max]].",
+        "At night I need [[a dimmable display]].",
+        "I want [[reliable timekeeping that doesn\u2019t drift much]].",
+        "If available, [[a second alarm would be convenient]]."
+      ]
+    },
+    {
+      "id": "alarm clock_035",
+      "gender": "female",
+      "background": "Person sharing a bedroom who wants to wake quietly without disturbing a partner, especially on early mornings.",
+      "ground_truth_need": "She needs an alarm clock with a vibration/bed-shaker feature that\u2019s strong enough to wake her without sound. Silent waking is the dealbreaker because her partner sleeps lightly. She also wants high reliability and an optional audible backup at a gentle volume. The display should be readable but dimmable at night. She prefers an easy-to-use interface with physical controls. Budget target is $60\u2013$110 with a hard max of $160 if the vibration accessory is clearly strong and dependable, and she\u2019s willing to give up fancy features for reliability.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "The most important feature is [[a strong bed-shaker/vibration alarm]].",
+        "I need [[quiet waking without loud sound]].",
+        "I want [[high reliability so it doesn\u2019t miss alarms]].",
+        "I\u2019m aiming for [[$60\u2013$110, with $160 as my max]].",
+        "I\u2019d like [[an optional audible backup alarm]].",
+        "At night I want [[a dimmable display]].",
+        "I prefer [[physical buttons that are easy to find]]."
+      ]
+    },
+    {
+      "id": "alarm clock_036",
+      "gender": "non-binary",
+      "background": "Camper who spends weekends outdoors and wants an alarm that works in damp conditions without delicate electronics.",
+      "ground_truth_need": "They need a rugged alarm clock for camping that can handle moisture, dust, and occasional drops. Ruggedness is the top dealbreaker. They also need power flexibility: long-lasting batteries or reliable rechargeable operation, plus an alarm loud enough to wake them in a tent. A low-light readable display helps for early starts. They prefer simple controls and compact size for packing. Budget target is $25\u2013$55 with a hard max of $80, prioritizing durability and outdoor usability over features like Bluetooth or projection.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[a rugged clock that can handle camping conditions]].",
+        "I need [[power that lasts a long time off-grid]].",
+        "The alarm should be [[loud enough to wake me in a tent]].",
+        "I\u2019m aiming for [[$25\u2013$55, with $80 as my max]].",
+        "I\u2019d like [[a display that\u2019s readable in low light]].",
+        "I prefer [[simple controls that aren\u2019t finicky]].",
+        "It should be [[compact enough to pack easily]]."
+      ]
+    },
+    {
+      "id": "alarm clock_037",
+      "gender": "female",
+      "background": "Music and podcast listener who wants bedside audio but hates fighting with pairing and complicated interfaces.",
+      "ground_truth_need": "She wants a bedside alarm clock with Bluetooth audio that reconnects reliably without fuss, so she can play podcasts while keeping her phone away. Bluetooth stability is the dealbreaker. The alarm function must remain reliable even if Bluetooth is used. She wants decent sound for speech at low volume, a dimmable display, and easy controls that work in the dark. Budget target is $70\u2013$120 with a hard max of $170 if the device feels well built and Bluetooth behavior is truly consistent, and she doesn\u2019t care about smart assistants.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My main priority is [[Bluetooth that reconnects reliably without hassle]].",
+        "It still needs [[a dependable alarm that works every day]].",
+        "I\u2019d like [[clear audio that\u2019s good for podcasts]].",
+        "I\u2019m aiming for [[$70\u2013$120, with $170 as my max]].",
+        "At night I want [[a dimmable display]].",
+        "I prefer [[easy buttons I can use in the dark]].",
+        "I\u2019d rather avoid [[built-in voice assistants or \u201csmart\u201d extras]]."
+      ]
+    },
+    {
+      "id": "alarm clock_038",
+      "gender": "male",
+      "background": "Engineering-minded renter who wants accurate time and gets annoyed when clocks drift or need frequent correction.",
+      "ground_truth_need": "He needs an alarm clock that keeps accurate time with minimal drift, because he hates constantly correcting clocks. Time accuracy is the top dealbreaker, ideally with automatic time sync. He also wants a reliable alarm, a clear display, and brightness control for nighttime. He prefers straightforward operation with physical buttons. Budget target is $30\u2013$65 with a hard max of $95, prioritizing accurate timekeeping over extra features like Bluetooth speakers or projection. Secondary preference: battery backup is nice but not required.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[time accuracy with minimal drift]].",
+        "Ideally I want [[automatic time syncing so I don\u2019t adjust it manually]].",
+        "I need [[a reliable alarm that triggers consistently]].",
+        "I\u2019m aiming for [[$30\u2013$65, with $95 as my max]].",
+        "I\u2019d like [[a clear display that\u2019s easy to read]].",
+        "At night I want [[brightness control for the display]].",
+        "I prefer [[physical buttons over touch controls]]."
+      ]
+    },
+    {
+      "id": "alarm clock_039",
+      "gender": "female",
+      "background": "Student with a tiny room who wants a basic alarm that doesn\u2019t cost much and won\u2019t keep a roommate awake at night.",
+      "ground_truth_need": "She needs an inexpensive alarm clock that is reliable and easy to set, primarily to stop using her phone as an alarm. Budget is the main constraint: target $15\u2013$25 with a hard max of $35. She still needs an alarm loud enough to wake her, plus a dimmable display so it doesn\u2019t brighten the room. She prefers compact size and simple controls with a usable snooze. She doesn\u2019t want Bluetooth, projection, or complicated features, and she is fine with a basic build as long as it functions consistently.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My top priority is [[keeping it under $25, with $35 as the max]].",
+        "It still needs [[an alarm loud enough to wake me]].",
+        "I want [[a display that can dim for nighttime]].",
+        "I prefer [[simple controls that are easy to set]].",
+        "I\u2019d like [[a snooze button that\u2019s easy to use]].",
+        "It should be [[compact for a small space]].",
+        "I don\u2019t want [[extra features like Bluetooth or apps]]."
+      ]
+    },
+    {
+      "id": "alarm clock_040",
+      "gender": "unspecified",
+      "background": "Person with migraines who wants to wake gently and avoid harsh stimuli, especially bright light and piercing sound.",
+      "ground_truth_need": "They need an alarm clock that avoids triggering migraines, prioritizing a non-harsh alarm tone and the option for gradual volume increase. The dealbreaker is avoiding piercing sounds that cause immediate discomfort. They also need a display that can dim extremely low or fully turn off to reduce light sensitivity. Reliability is important because stress worsens symptoms. They prefer simple, quiet buttons and a snooze that\u2019s available but not too easy to abuse. Budget target is $40\u2013$80 with a hard max of $120, and they\u2019ll pay more only if the alarm sound profile is demonstrably gentler.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main requirement is [[an alarm sound that isn\u2019t harsh or piercing]].",
+        "I\u2019d like [[a gradual volume increase option to wake more gently]].",
+        "I\u2019m light-sensitive, so [[the display must dim extremely low or go dark]].",
+        "I\u2019m aiming for [[$40\u2013$80, with $120 as my hard max]].",
+        "I need [[reliable alarms I can trust]].",
+        "I prefer [[quiet buttons that don\u2019t click loudly]].",
+        "I want [[a snooze that\u2019s usable but not too easy to spam]]."
+      ]
+    },
+    {
+      "id": "alarm clock_041",
+      "gender": "male",
+      "background": "City apartment resident who keeps oversleeping and needs an alarm that forces a real wake-up routine.",
+      "ground_truth_need": "He needs an alarm clock that is difficult to ignore and discourages endless snoozing. The primary requirement is an alarm that keeps sounding until he turns it off and is loud enough for a heavy sleeper. He also wants the snooze to be limited or slightly inconvenient so he can\u2019t mindlessly extend sleep. A bright, readable display is fine, but it must be dimmable at night. He targets $35\u2013$70 with a hard max of $100, prioritizing wake-up effectiveness over aesthetics or smart features, and he prefers simple physical buttons.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[an alarm that\u2019s loud and hard to ignore]].",
+        "I need [[the alarm to keep ringing until I shut it off]].",
+        "I want [[a snooze setup that doesn\u2019t let me snooze forever]].",
+        "I\u2019m aiming for [[$35\u2013$70, with $100 as my max]].",
+        "At night I need [[a dimmable display]].",
+        "I prefer [[simple physical buttons]].",
+        "I\u2019d like [[a display that\u2019s easy to read from bed]]."
+      ]
+    },
+    {
+      "id": "alarm clock_042",
+      "gender": "female",
+      "background": "Yoga instructor who wants calmer mornings and prefers waking with light over a jarring buzzer.",
+      "ground_truth_need": "She wants a sunrise alarm clock that wakes her gradually with warm light and optional gentle sounds. The dealbreaker is a smooth, customizable light ramp that starts very dim and brightens predictably. She also needs the clock to stay dark at night, with a display that can dim very low or switch off. She prefers intuitive controls without an app requirement. Budget target is $80\u2013$130 with a hard max of $190 if the light quality and reliability are clearly superior. Secondary preferences include a relaxing nightlight mode and weekday/weekend scheduling.",
+      "context_trail": [
+        "I want to buy an alarm clock.",
+        "My main priority is [[a sunrise light that brightens gradually and smoothly]].",
+        "I want [[warm, natural-looking light tones]].",
+        "At night I need [[a display that can dim very low or turn off]].",
+        "I\u2019m aiming for [[$80\u2013$130, with $190 as my hard max]].",
+        "I\u2019d rather avoid [[an app-required setup for basic use]].",
+        "A nice extra would be [[a relaxing nightlight mode]].",
+        "I\u2019d like [[weekday/weekend scheduling]]."
+      ]
+    },
+    {
+      "id": "alarm clock_043",
+      "gender": "unspecified",
+      "background": "Person living in a noisy house who wants a clear alarm but doesn\u2019t want constant background sounds or hiss.",
+      "ground_truth_need": "They need a bedside alarm clock with a strong, clear alarm that cuts through household noise. The primary dealbreaker is alarm audibility without distortion; they\u2019ve had clocks that sounded tinny or too quiet. They also want stable timekeeping and a straightforward interface that makes it obvious when the alarm is set. A dimmable display matters for nighttime, and they\u2019d like a battery backup for brief outages. Budget target is $30\u2013$65 with a hard max of $95, prioritizing alarm clarity and reliability over extras like Bluetooth speakers or projection.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[a loud, clear alarm that isn\u2019t tinny]].",
+        "I need [[simple controls that make the alarm status obvious]].",
+        "I want [[reliable timekeeping that doesn\u2019t drift much]].",
+        "I\u2019m aiming for [[$30\u2013$65, with $95 as my max]].",
+        "At night I want [[a display that can dim]].",
+        "If possible, [[battery backup for brief outages would help]].",
+        "I\u2019d rather avoid [[extra features that complicate things]]."
+      ]
+    },
+    {
+      "id": "alarm clock_044",
+      "gender": "male",
+      "background": "Truck driver who naps in the cab and needs a compact, rugged clock that works off limited power.",
+      "ground_truth_need": "He needs a compact alarm clock for a truck cab that can handle vibration and rough use. The primary dealbreaker is ruggedness and stability so it won\u2019t rattle apart. Power flexibility is important: it should run off USB power and also have battery operation as backup. The alarm must be loud enough in a noisy environment. He prefers simple controls and a display that\u2019s readable in low light without being glaring. Budget target is $25\u2013$55 with a hard max of $85, prioritizing durability and power options over features like radio or Bluetooth.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My main priority is [[a rugged clock that can handle rough use]].",
+        "I need [[USB power compatibility for my setup]].",
+        "I also want [[battery backup in case power is limited]].",
+        "I\u2019m aiming for [[$25\u2013$55, with $85 as my max]].",
+        "The alarm should be [[loud enough in a noisy cab]].",
+        "I\u2019d like [[a readable display in low light]].",
+        "I prefer [[simple physical buttons]]."
+      ]
+    },
+    {
+      "id": "alarm clock_045",
+      "gender": "female",
+      "background": "Couple sharing a bedroom where one person wakes earlier and wants to avoid disturbing the other.",
+      "ground_truth_need": "She needs an alarm clock with silent or near-silent wake-up options, ideally vibration/bed-shaker, to avoid waking her partner. The dealbreaker is waking effectiveness without loud sound. Reliability is critical because she cannot risk missing early commitments. She also wants a dimmable display and easy-to-use controls that can be found in the dark. She targets $70\u2013$120 with a hard max of $170 if the vibration accessory is strong and dependable. Secondary preferences include an audible backup alarm and a clear alarm-on indicator.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[a strong vibration or bed-shaker wake-up]].",
+        "I need [[quiet waking so I don\u2019t disturb someone else]].",
+        "I want [[high reliability so it never misses alarms]].",
+        "My budget is [[$70\u2013$120, with $170 as the max]].",
+        "At night I want [[a dimmable display]].",
+        "I\u2019d like [[an audible backup alarm option]].",
+        "I want [[a clear indicator that the alarm is set]]."
+      ]
+    },
+    {
+      "id": "alarm clock_046",
+      "gender": "non-binary",
+      "background": "Person who values aesthetics and minimalism, aiming for a clean bedside setup with as few gadgets as possible.",
+      "ground_truth_need": "They want a minimalist alarm clock that looks clean and doesn\u2019t add visual clutter, while still being reliable. The primary dealbreaker is a non-glaring display that can dim very low or disappear at night. They also want simple, intuitive controls and dislike devices that require apps or have lots of modes. A compact footprint matters for a small nightstand. Budget target is $35\u2013$70 with a hard max of $110, prioritizing a calm nighttime experience and a tasteful design over extras like Bluetooth audio or projection.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My main priority is [[a display that isn\u2019t glaring and can dim very low]].",
+        "I also want [[a minimalist design that looks clean]].",
+        "I prefer [[simple controls with no confusing modes]].",
+        "I\u2019m aiming for [[$35\u2013$70, with $110 as my max]].",
+        "I\u2019d like [[a compact size for a small nightstand]].",
+        "I\u2019d rather avoid [[anything that requires an app]].",
+        "I want [[quiet operation with no ticking]]."
+      ]
+    },
+    {
+      "id": "alarm clock_047",
+      "gender": "male",
+      "background": "Radio fan who falls asleep listening to stations and wants a reliable radio-based wake-up without smart assistants.",
+      "ground_truth_need": "He needs an alarm clock with FM radio that can be used as the wake-up source. The dealbreaker is reliable radio-as-alarm behavior with stable reception and an alarm that triggers at the set time. He wants preset stations and simple tuning controls, plus a dimmable display. He dislikes Wi-Fi, voice assistants, and app-based configuration. Budget target is $35\u2013$75 with a hard max of $110, prioritizing radio reliability and ease of use over speaker bass or extra features.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[waking up to FM radio instead of a buzzer]].",
+        "I need [[stable reception without constant static]].",
+        "I\u2019d like [[preset buttons for favorite stations]].",
+        "I\u2019m aiming for [[$35\u2013$75, with $110 as my max]].",
+        "At night I want [[a dimmable display]].",
+        "I prefer [[simple tuning controls, not menus]].",
+        "I want [[no voice assistant or Wi-Fi \u201csmart\u201d stuff]]."
+      ]
+    },
+    {
+      "id": "alarm clock_048",
+      "gender": "female",
+      "background": "Office worker trying to charge devices neatly and reduce bedside clutter from multiple adapters and cords.",
+      "ground_truth_need": "She wants an alarm clock that includes multiple USB charging ports to reduce bedside clutter, but the clock must remain a reliable alarm first. The dealbreaker is charging convenience without sacrificing alarm reliability or causing weird power behavior. She also wants a clear, dimmable display and easy alarm setting. A second alarm is useful for different schedules. Budget target is $45\u2013$85 with a hard max of $120, prioritizing dependable charging and alarm function over speaker quality or smart features, and she prefers simple physical controls.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My main priority is [[built-in USB charging ports to cut down on adapters]].",
+        "It still must be dependable, so [[the alarm function has to be reliable]].",
+        "I\u2019d like [[easy alarm setting that doesn\u2019t take multiple steps]].",
+        "I\u2019m aiming for [[$45\u2013$85, with $120 as my max]].",
+        "At night I want [[a dimmable display]].",
+        "I\u2019d like [[a second alarm option for different days]].",
+        "I prefer [[physical buttons over touch controls]]."
+      ]
+    },
+    {
+      "id": "alarm clock_049",
+      "gender": "male",
+      "background": "Budget-focused student who wants a basic backup alarm in case the phone dies overnight.",
+      "ground_truth_need": "He needs a cheap but dependable alarm clock as a backup to his phone, because phone battery and notifications can fail. Budget is the top constraint: target $12\u2013$20 with a hard max of $30. He still needs an alarm loud enough to wake him and a simple snooze. The display should be readable but not overly bright at night, ideally with a dimmer. He prefers compact size and a straightforward setup with physical buttons. Extra features like Bluetooth, projection, or radio are unnecessary.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[keeping it under $20, with $30 as my max]].",
+        "I still need [[an alarm loud enough to wake me]].",
+        "I want [[simple setup with physical buttons]].",
+        "I\u2019d like [[a snooze button that\u2019s easy to use]].",
+        "At night I prefer [[a display that isn\u2019t too bright]].",
+        "It should be [[compact for a small desk]].",
+        "I don\u2019t want [[extra features like Bluetooth or apps]]."
+      ]
+    },
+    {
+      "id": "alarm clock_050",
+      "gender": "female",
+      "background": "Early-commute professional who needs consistent wake-ups and has had multiple clocks fail after a few months.",
+      "ground_truth_need": "She needs a reliable alarm clock with strong build quality because she\u2019s replacing units that stopped working unexpectedly. The top dealbreaker is reliability and durability over time. She wants an alarm that\u2019s loud enough, a clear display with brightness control, and an obvious alarm-on indicator to prevent mistakes. She prefers straightforward controls and would like a battery backup for power flickers. Budget target is $35\u2013$70 with a hard max of $110, willing to pay more for proven durability and dependable alarm behavior rather than extra features.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My top priority is [[a reliable clock that won\u2019t randomly die]].",
+        "I also need [[good build quality and durability]].",
+        "I want [[a clear alarm-on indicator so I don\u2019t mess it up]].",
+        "I\u2019m aiming for [[$35\u2013$70, with $110 as my max]].",
+        "At night I want [[brightness control for the display]].",
+        "It should have [[an alarm loud enough to wake me]].",
+        "If possible, [[battery backup for outages would help]]."
+      ]
+    },
+    {
+      "id": "alarm clock_051",
+      "gender": "non-binary",
+      "background": "Person who naps frequently and wants to set quick timers and alarms without navigating complicated settings.",
+      "ground_truth_need": "They need an alarm clock that makes it very fast to set and adjust alarms for naps, with a simple interface and easy-to-reach controls. Ease of use is the primary dealbreaker. They also want a clear display and a dimmer for nighttime. Reliability matters, but they don\u2019t need multiple advanced schedules; one or two alarms is enough. Budget target is $25\u2013$55 with a hard max of $80, prioritizing quick, intuitive operation over aesthetics or smart features. They dislike touch controls that misfire.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[very fast, simple alarm setting for naps]].",
+        "I want [[controls that are intuitive and not menu-heavy]].",
+        "I prefer [[physical buttons instead of finicky touch controls]].",
+        "I\u2019m aiming for [[$25\u2013$55, with $80 as my max]].",
+        "I\u2019d like [[a clear time display]].",
+        "At night I want [[a dimmable display]].",
+        "I need [[reliable alarms that trigger consistently]]."
+      ]
+    },
+    {
+      "id": "alarm clock_052",
+      "gender": "female",
+      "background": "Home renovator trying to create a cozy bedroom aesthetic with warm lighting and minimal electronics glow.",
+      "ground_truth_need": "She wants a sunrise alarm clock that also doubles as a warm bedside light, but it must not blast bright LEDs at night. The primary dealbreaker is warm, adjustable light with a gradual wake-up ramp. She also needs the display to dim very low or turn off, and she wants simple controls that don\u2019t require a phone app. She prefers a tasteful design that matches a cozy bedroom. Budget target is $75\u2013$125 with a hard max of $180, willing to pay more for better light quality and a calmer nighttime experience.",
+      "context_trail": [
+        "I want to buy an alarm clock.",
+        "My main priority is [[a sunrise alarm with warm, adjustable light]].",
+        "I need [[a smooth gradual brightness ramp for waking up]].",
+        "At night I want [[a display that can dim very low or go dark]].",
+        "I\u2019m aiming for [[$75\u2013$125, with $180 as my max]].",
+        "I\u2019d rather avoid [[an app-only setup]].",
+        "I want [[a design that looks nice in a bedroom]].",
+        "A bonus would be [[gentle nature sounds as an option]]."
+      ]
+    },
+    {
+      "id": "alarm clock_053",
+      "gender": "male",
+      "background": "Person who frequently changes wake times and gets frustrated by clocks that don\u2019t show clearly whether alarms are enabled.",
+      "ground_truth_need": "He needs an alarm clock with unmistakable alarm status indicators so he never wonders if it\u2019s set correctly. The primary dealbreaker is clear, unambiguous alarm-on feedback, ideally per alarm. He also wants at least two alarms to accommodate changing schedules and an interface that makes adjustments quick. Display brightness should be adjustable for nighttime. Budget target is $30\u2013$60 with a hard max of $90, prioritizing usability and clarity over extras like Bluetooth or radio. He prefers sturdy buttons and hates confusing multi-function controls.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[a very clear indicator showing the alarm is on]].",
+        "I also need [[alarm status that\u2019s unambiguous, not easy to misread]].",
+        "I want [[at least two alarms for different wake times]].",
+        "I\u2019m aiming for [[$30\u2013$60, with $90 as my max]].",
+        "I\u2019d like [[quick adjustments without complicated steps]].",
+        "At night I want [[adjustable display brightness]].",
+        "I prefer [[sturdy physical buttons]]."
+      ]
+    },
+    {
+      "id": "alarm clock_054",
+      "gender": "female",
+      "background": "Person in a shared living space who wants to wake up to sound without blasting the whole room.",
+      "ground_truth_need": "She needs an alarm clock with adjustable alarm volume and a tone that\u2019s effective but not shrill, because she shares space and doesn\u2019t want to wake others. The dealbreaker is good volume control that still wakes her reliably. She also wants a dimmable display and a snooze that\u2019s easy to hit but not overly sensitive. She prefers simple setup without apps. Budget target is $25\u2013$55 with a hard max of $80, prioritizing controllable alarm behavior and nighttime comfort over features like Bluetooth speakers or projection.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My main priority is [[alarm volume control that still wakes me reliably]].",
+        "I want [[a tone that isn\u2019t shrill or piercing]].",
+        "At night I need [[a dimmable display]].",
+        "I\u2019m aiming for [[$25\u2013$55, with $80 as my max]].",
+        "I\u2019d like [[a snooze button that\u2019s easy to press]].",
+        "I prefer [[simple setup with no app]].",
+        "I\u2019d like [[a compact clock for a small nightstand]]."
+      ]
+    },
+    {
+      "id": "alarm clock_055",
+      "gender": "non-binary",
+      "background": "Person who wants a device that\u2019s easy to travel with and doesn\u2019t rely on internet time syncing while abroad.",
+      "ground_truth_need": "They need a travel alarm clock that is compact and reliable without requiring Wi-Fi or network-based time syncing, since they travel internationally. The primary dealbreaker is offline usability with straightforward manual time setting that stays stable. They want long battery life, a readable display in low light, and an alarm loud enough for unfamiliar hotel rooms. They prefer simple controls and a durable build. Budget target is $25\u2013$50 with a hard max of $75, prioritizing reliability and portability over extras like Bluetooth audio or projection.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[a travel clock that works offline without internet syncing]].",
+        "I need [[easy manual time setting that stays stable]].",
+        "I want [[long battery life for trips]].",
+        "I\u2019m aiming for [[$25\u2013$50, with $75 as my max]].",
+        "The alarm should be [[loud enough for hotel rooms]].",
+        "I\u2019d like [[a display that\u2019s readable in low light]].",
+        "I prefer [[a durable, packable design]]."
+      ]
+    },
+    {
+      "id": "alarm clock_056",
+      "gender": "male",
+      "background": "Person who likes analog aesthetics and wants a classic clock that feels substantial rather than plasticky.",
+      "ground_truth_need": "He wants a classic-looking alarm clock with a sturdy, premium feel, leaning toward analog styling. The dealbreaker is solid build quality, ideally with metal components and a stable base. He wants a loud, reliable alarm and accurate timekeeping. He prefers minimal glowing displays and dislikes bright LEDs at night. Budget target is $30\u2013$70 with a hard max of $110, willing to pay more for craftsmanship and durability rather than extra features like Bluetooth or radio. Secondary preference: quiet movement when not alarming.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My main priority is [[a sturdy, premium-feeling build]].",
+        "I prefer [[a classic/analog-style look]].",
+        "I need [[a loud, reliable alarm]].",
+        "I\u2019m aiming for [[$30\u2013$70, with $110 as my max]].",
+        "I want [[accurate timekeeping]].",
+        "I\u2019d rather avoid [[bright glowing displays at night]].",
+        "I prefer [[quiet movement when it\u2019s not alarming]]."
+      ]
+    },
+    {
+      "id": "alarm clock_057",
+      "gender": "female",
+      "background": "Person who wakes before dawn and wants a bedside setup that can replace a small lamp while staying easy to use.",
+      "ground_truth_need": "She wants a sunrise alarm clock that can also serve as a bedside lamp, with adjustable brightness and warm tones. The primary dealbreaker is light quality and control, including a gradual wake-up ramp that feels natural. She also wants simple operation without requiring an app, and the display must dim low at night. Budget target is $70\u2013$130 with a hard max of $200 for a high-quality light. Secondary preferences include a gentle sound option and a compact footprint.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[a high-quality sunrise light with adjustable brightness]].",
+        "I want [[a gradual wake-up ramp that feels natural]].",
+        "I prefer [[warm light tones]].",
+        "I\u2019m aiming for [[$70\u2013$130, with $200 as my max]].",
+        "I\u2019d rather avoid [[an app-required experience]].",
+        "At night I need [[a display that can dim very low]].",
+        "A bonus would be [[gentle sounds as an option]]."
+      ]
+    },
+    {
+      "id": "alarm clock_058",
+      "gender": "unspecified",
+      "background": "Person living in a very small bedroom who wants a compact clock that doesn\u2019t take up space or create cable clutter.",
+      "ground_truth_need": "They need a compact alarm clock that fits on a tiny nightstand and keeps the bedside area tidy. The primary dealbreaker is small footprint without sacrificing readability. They also want a dimmable display and easy alarm setting. They prefer a device that runs on battery or has a clean cable setup, and they dislike bulky adapters. Budget target is $20\u2013$45 with a hard max of $65, prioritizing compactness and usability over premium features. Secondary preference: a stable base that doesn\u2019t slide.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My top priority is [[a compact clock with a small footprint]].",
+        "I still need [[a display that\u2019s easy to read]].",
+        "At night I want [[a dimmable display]].",
+        "I\u2019m aiming for [[$20\u2013$45, with $65 as my max]].",
+        "I\u2019d like [[simple alarm setting]].",
+        "I prefer [[a clean cable setup or battery power]].",
+        "It should have [[a base that doesn\u2019t slide around]]."
+      ]
+    },
+    {
+      "id": "alarm clock_059",
+      "gender": "female",
+      "background": "Person who wants a reliable, no-frills clock and has been burned by complicated devices with too many modes.",
+      "ground_truth_need": "She needs a straightforward alarm clock that is easy to set and consistently reliable. The primary dealbreaker is simplicity\u2014no confusing multi-mode behavior, no app, and no hidden settings. She wants a clear alarm-on indicator, a dimmable display, and a loud enough alarm. She prefers physical buttons that feel responsive. Budget target is $25\u2013$55 with a hard max of $85, prioritizing ease of use and reliability over extra features. Secondary preference: battery backup is a plus but not required.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[a simple, no-fuss clock that\u2019s easy to use]].",
+        "I want [[no app and no confusing modes]].",
+        "I need [[a clear indicator showing the alarm is set]].",
+        "I\u2019m aiming for [[$25\u2013$55, with $85 as my max]].",
+        "At night I want [[a dimmable display]].",
+        "The alarm should be [[loud enough to wake me]].",
+        "I prefer [[responsive physical buttons]]."
+      ]
+    },
+    {
+      "id": "alarm clock_060",
+      "gender": "male",
+      "background": "Person who sleeps through phone alarms and wants a dedicated wake-up device that feels more \u201cserious.\u201d",
+      "ground_truth_need": "He needs a dedicated alarm clock that outperforms a phone alarm, primarily through loudness and a persistent alarm that won\u2019t stop too quickly. The dealbreaker is wake-up effectiveness for a heavy sleeper. He also wants a second alarm for backup and a dimmable display so it doesn\u2019t disturb sleep. He prefers a sturdy unit with physical controls and dislikes devices that feel like cheap plastic. Budget target is $35\u2013$75 with a hard max of $110, prioritizing alarm performance and reliability over features like Bluetooth speakers or radio.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My top priority is [[a very loud alarm for a heavy sleeper]].",
+        "I need [[an alarm that doesn\u2019t stop on its own too quickly]].",
+        "I\u2019d like [[a second alarm as backup]].",
+        "I\u2019m aiming for [[$35\u2013$75, with $110 as my max]].",
+        "At night I want [[a dimmable display]].",
+        "I prefer [[a sturdy build that doesn\u2019t feel cheap]].",
+        "I want [[simple physical controls]]."
+      ]
+    },
+    {
+      "id": "alarm clock_061",
+      "gender": "female",
+      "background": "Small-business owner who wakes before sunrise and needs dependable alarms even during occasional power flickers at home.",
+      "ground_truth_need": "She needs a dependable bedside alarm clock that will not lose time or alarm settings during brief power outages. The primary dealbreaker is a true battery backup that preserves both the clock time and stored alarms. She also wants a clear, readable display with strong dimming for dark mornings and an alarm volume that can wake her without being shrill. She prefers physical buttons and simple setup. Budget target is $30\u2013$65 with a hard max of $95, prioritizing backup reliability over extras like Bluetooth, projection, or smart features.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[battery backup that preserves time and alarm settings]].",
+        "I also need [[alarm settings that won\u2019t reset after a power flicker]].",
+        "I want [[a display that\u2019s easy to read]].",
+        "My budget is [[$30\u2013$65, with $95 as my hard max]].",
+        "At night I need [[a display that can dim very low]].",
+        "I prefer [[simple physical buttons]].",
+        "I\u2019d like [[an alarm tone that isn\u2019t piercing]]."
+      ]
+    },
+    {
+      "id": "alarm clock_062",
+      "gender": "male",
+      "background": "Newly relocated professional in a noisy building who wants an alarm that cuts through street noise without complicated features.",
+      "ground_truth_need": "He needs a bedside alarm clock whose alarm is loud and clear enough to wake him despite street noise and neighbors. The dealbreaker is alarm audibility without distortion, since previous clocks sounded weak. He also wants simple, foolproof alarm setting with an obvious alarm-on indicator. A dimmable display is important for sleep, and he prefers a sturdy build that won\u2019t feel flimsy. Budget target is $25\u2013$55 with a hard max of $85, prioritizing a strong alarm and usability over Bluetooth, radio, or projection.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My main priority is [[a loud, clear alarm that can beat background noise]].",
+        "I want [[simple alarm setting that\u2019s hard to mess up]].",
+        "I need [[a clear indicator showing the alarm is on]].",
+        "I\u2019m aiming for [[$25\u2013$55, with $85 as my max]].",
+        "At night I want [[a dimmable display]].",
+        "I prefer [[a sturdy, well-built feel]].",
+        "I\u2019d rather avoid [[extra features that complicate things]]."
+      ]
+    },
+    {
+      "id": "alarm clock_063",
+      "gender": "non-binary",
+      "background": "Person sharing a room who wants a silent wake-up method and a calm bedroom environment without bright lights.",
+      "ground_truth_need": "They need an alarm clock that can wake them without disturbing someone else, ideally via a strong bed-shaker/vibration module. The dealbreaker is effective silent waking; sound-only alarms are not acceptable. They also want high reliability, plus a display that can dim extremely low or turn off to keep the room dark. They prefer an interface with tactile buttons and easy alarm confirmation. Budget target is $65\u2013$110 with a hard max of $160 if vibration performance is clearly strong and dependable.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "The most important feature is [[a strong bed-shaker or vibration alarm]].",
+        "I need [[quiet waking that won\u2019t disturb someone else]].",
+        "I want [[high reliability so it never misses alarms]].",
+        "My budget is [[$65\u2013$110, with $160 as my hard max]].",
+        "At night I prefer [[a display that can go very dim or dark]].",
+        "I\u2019d like [[physical buttons that are easy to find]].",
+        "I want [[a clear signal that the alarm is set]]."
+      ]
+    },
+    {
+      "id": "alarm clock_064",
+      "gender": "female",
+      "background": "Early-morning commuter trying to stop using her phone in bed and wants a reliable, durable bedside routine.",
+      "ground_truth_need": "She needs a dedicated alarm clock that is reliable every day and durable over time, because she\u2019s had cheap clocks fail unexpectedly. The top priority is reliability as an alarm first, with a loud enough alarm to wake her consistently. She wants an easy-to-read display with brightness control and simple alarm setting with an obvious alarm-on indicator. She prefers physical buttons and dislikes overly sensitive touch controls. Budget target is $35\u2013$70 with a hard max of $110, prioritizing reliability and durability over extras like Bluetooth speakers or projection.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My top priority is [[a reliable alarm clock that won\u2019t fail randomly]].",
+        "I also need [[a durable build that holds up over time]].",
+        "I want [[an alarm loud enough to wake me consistently]].",
+        "I\u2019m aiming for [[$35\u2013$70, with $110 as my max]].",
+        "At night I want [[adjustable display brightness]].",
+        "I\u2019d like [[simple alarm setting]].",
+        "I need [[a clear alarm-on indicator]]."
+      ]
+    },
+    {
+      "id": "alarm clock_065",
+      "gender": "male",
+      "background": "Frequent napper working from home who needs quick alarms throughout the day without fiddling with settings.",
+      "ground_truth_need": "He needs an alarm clock that makes it very fast to set, adjust, and cancel alarms for naps, without digging through menus. The dealbreaker is quick, intuitive operation with easy-to-find controls. He also wants a clear display, dimming at night, and dependable alarm triggering. He doesn\u2019t need smart connectivity and prefers physical buttons. Budget target is $25\u2013$55 with a hard max of $80, prioritizing usability for frequent adjustments over audio features or fancy displays.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[very quick, easy alarm setting for frequent naps]].",
+        "I prefer [[controls that aren\u2019t menu-heavy]].",
+        "I want [[reliable alarms that trigger consistently]].",
+        "I\u2019m aiming for [[$25\u2013$55, with $80 as my max]].",
+        "I\u2019d like [[a clear time display]].",
+        "At night I need [[a dimmable display]].",
+        "I prefer [[physical buttons over touch controls]]."
+      ]
+    },
+    {
+      "id": "alarm clock_066",
+      "gender": "female",
+      "background": "Wellness-focused person who wants a calmer wake-up and prefers gradual light over sudden sound in the morning.",
+      "ground_truth_need": "She wants a sunrise alarm clock that wakes her gradually with warm light and optionally gentle sounds. The dealbreaker is a smooth, customizable light ramp that starts very dim and becomes bright enough to wake her naturally. She also wants the display to dim very low at night and prefers a device that works without needing an app for daily use. Budget target is $75\u2013$125 with a hard max of $180, prioritizing light quality and reliability over extra features like Bluetooth speakers.",
+      "context_trail": [
+        "I want to buy an alarm clock.",
+        "My top priority is [[a sunrise light that ramps up smoothly]].",
+        "I want [[warm, natural-looking light tones]].",
+        "At night I need [[a display that can dim very low or go dark]].",
+        "My budget is [[$75\u2013$125, with $180 as my max]].",
+        "I\u2019d rather avoid [[an app-required setup for basic use]].",
+        "A bonus would be [[gentle sound options]].",
+        "I\u2019d like [[weekday/weekend scheduling]]."
+      ]
+    },
+    {
+      "id": "alarm clock_067",
+      "gender": "non-binary",
+      "background": "Traveler who wants a clock that fits in a backpack and survives frequent packing without relying on internet connectivity.",
+      "ground_truth_need": "They need a compact travel alarm clock that is durable and works completely offline, since they travel in places without reliable Wi-Fi. The dealbreaker is portability plus ruggedness so it won\u2019t break in luggage. They want long battery life, a readable low-light display, and an alarm loud enough for hotels or hostels. They prefer simple controls and minimal features. Budget target is $20\u2013$45 with a hard max of $70, prioritizing reliability and battery life over extras like Bluetooth audio.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[a compact, durable travel clock]].",
+        "I need [[offline operation with simple manual time setting]].",
+        "I want [[long battery life for trips]].",
+        "I\u2019m aiming for [[$20\u2013$45, with $70 as my max]].",
+        "The alarm should be [[loud enough for hotels or hostels]].",
+        "I\u2019d like [[a display readable in low light]].",
+        "I prefer [[simple controls without extra features]]."
+      ]
+    },
+    {
+      "id": "alarm clock_068",
+      "gender": "male",
+      "background": "Radio listener who wants to wake up to a station and dislikes smart speakers or voice assistants in the bedroom.",
+      "ground_truth_need": "He needs an alarm clock that can wake him up using FM radio, with stable reception and reliable radio-as-alarm behavior. The dealbreaker is dependable radio alarm triggering with minimal static. He wants presets for quick station access and physical controls for tuning. A dimmable display is important at night. He does not want Wi-Fi, voice assistants, or app dependence. Budget target is $35\u2013$75 with a hard max of $110, prioritizing radio reliability and ease of use over speaker quality.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My top priority is [[an FM radio alarm to wake up to a station]].",
+        "I need [[stable reception without constant static]].",
+        "I want [[preset stations for quick selection]].",
+        "I\u2019m aiming for [[$35\u2013$75, with $110 as my max]].",
+        "At night I need [[a dimmable display]].",
+        "I prefer [[physical tuning controls]].",
+        "I\u2019d rather avoid [[voice assistants or Wi-Fi features]]."
+      ]
+    },
+    {
+      "id": "alarm clock_069",
+      "gender": "female",
+      "background": "Style-conscious apartment dweller who wants a bedside clock that looks tasteful and doesn\u2019t feel like cheap plastic.",
+      "ground_truth_need": "She wants an alarm clock that looks elegant on the nightstand and feels well made, because she\u2019s tired of disposable-looking gadgets. The dealbreaker is premium build quality with buttons that don\u2019t feel flimsy. She prefers a clean, slightly retro aesthetic and wants an easy-to-read display that can dim at night. She wants a reliable alarm and simple setup. Budget target is $55\u2013$100 with a hard max of $150, willing to pay more for craftsmanship and durability rather than extra features like Bluetooth or smart assistants.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[a premium, sturdy build that doesn\u2019t feel cheap]].",
+        "I want [[a tasteful design that looks good on a nightstand]].",
+        "I need [[a reliable alarm function]].",
+        "I\u2019m aiming for [[$55\u2013$100, with $150 as my max]].",
+        "At night I want [[a dimmable display]].",
+        "I prefer [[simple setup with physical controls]].",
+        "I\u2019d like [[easy-to-read numbers]]."
+      ]
+    },
+    {
+      "id": "alarm clock_070",
+      "gender": "male",
+      "background": "Heavy sleeper who keeps sleeping through phone alarms and wants a dedicated device that\u2019s hard to ignore.",
+      "ground_truth_need": "He needs a very loud alarm clock that can reliably wake a heavy sleeper and won\u2019t auto-stop before he\u2019s awake. The top dealbreaker is wake-up effectiveness via high volume and persistent ringing. He also wants an optional second alarm as backup and a dimmable display for sleep comfort. He prefers sturdy construction and simple physical buttons. Budget target is $35\u2013$75 with a hard max of $120, prioritizing alarm performance over aesthetics, radio, or Bluetooth features.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My top priority is [[an extremely loud alarm for a heavy sleeper]].",
+        "I need [[the alarm to keep ringing until I turn it off]].",
+        "I\u2019d like [[a second alarm as backup]].",
+        "My budget is [[$35\u2013$75, with $120 as my max]].",
+        "At night I want [[a dimmable display]].",
+        "I prefer [[sturdy build quality]].",
+        "I want [[simple physical buttons]]."
+      ]
+    },
+    {
+      "id": "alarm clock_071",
+      "gender": "non-binary",
+      "background": "Person who is extremely light-sensitive and wants a bedroom that\u2019s nearly pitch-black at night while still having an alarm.",
+      "ground_truth_need": "They need an alarm clock whose display can go essentially dark at night while keeping alarms active. The dealbreaker is true near-black display behavior with no lingering glow. They also want silent operation with no ticking and prefer a gentle alarm tone option. Usability matters: they want straightforward controls and a snooze button that\u2019s easy to locate. Budget target is $25\u2013$50 with a hard max of $80, prioritizing nighttime darkness and quietness over features like Bluetooth speakers or projection.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[a display that can go nearly completely dark at night]].",
+        "I need [[the alarm to still work when the display is off]].",
+        "I want [[a clock with no ticking or constant noise]].",
+        "I\u2019m aiming for [[$25\u2013$50, with $80 as my max]].",
+        "I\u2019d like [[a gentle alarm tone option]].",
+        "I prefer [[simple controls]].",
+        "I want [[a snooze button that\u2019s easy to find]]."
+      ]
+    },
+    {
+      "id": "alarm clock_072",
+      "gender": "female",
+      "background": "Teacher with varied start times who wants different alarms by day without constantly reprogramming the clock.",
+      "ground_truth_need": "She needs an alarm clock that supports different alarm times for different days of the week, because her schedule changes daily. The dealbreaker is per-day scheduling that is easy to set and doesn\u2019t require daily edits. She also wants reliable build quality and a display with brightness control. She prefers simple physical controls and wants the alarm to be loud enough without being harsh. Budget target is $30\u2013$70 with a hard max of $100, prioritizing scheduling and usability over extras like projection, Bluetooth, or radio.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My top priority is [[different alarm times for different days of the week]].",
+        "I need [[that schedule to be easy to set without daily reprogramming]].",
+        "I want [[a sturdy build that won\u2019t wear out quickly]].",
+        "I\u2019m aiming for [[$30\u2013$70, with $100 as my max]].",
+        "At night I want [[brightness control for the display]].",
+        "I prefer [[simple physical controls]].",
+        "I\u2019d like [[an alarm that\u2019s loud enough without being shrill]]."
+      ]
+    },
+    {
+      "id": "alarm clock_073",
+      "gender": "male",
+      "background": "Tech-savvy renter who wants fewer cords on the nightstand and prefers charging devices from one central spot.",
+      "ground_truth_need": "He wants an alarm clock that includes built-in USB charging ports to reduce bedside cable clutter, but it must remain reliable as an alarm. The dealbreaker is charging convenience that doesn\u2019t introduce flaky behavior or confusing modes. He also wants a dimmable display, easy alarm setting, and a sturdy build. He prefers physical buttons and doesn\u2019t care about smart assistants. Budget target is $45\u2013$90 with a hard max of $130, prioritizing reliable alarm performance and charging utility over audio quality or radio.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[built-in USB charging ports for my devices]].",
+        "It must still be dependable, so [[the alarm needs to be reliable every day]].",
+        "I want [[a clean, uncluttered bedside setup]].",
+        "My budget is [[$45\u2013$90, with $130 as my max]].",
+        "At night I need [[a dimmable display]].",
+        "I prefer [[simple alarm setting with physical buttons]].",
+        "I\u2019d like [[a sturdy build that won\u2019t feel flimsy]]."
+      ]
+    },
+    {
+      "id": "alarm clock_074",
+      "gender": "female",
+      "background": "Caregiver who checks the time overnight and wants to see it without lifting her head or turning on a bright screen.",
+      "ground_truth_need": "She needs an alarm clock with a ceiling or wall projection so she can glance at the time while staying in bed. The dealbreaker is a clear, stable projection that remains readable and adjustable for angle. She also wants a dimmable main display, a reliable alarm, and simple physical controls. She prefers minimal bright light in the room and does not want an app requirement. Budget target is $35\u2013$70 with a hard max of $95, prioritizing projection quality and nighttime comfort over extras like Bluetooth audio.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My top priority is [[a clear time projection onto the ceiling or wall]].",
+        "I need [[projection that can be adjusted for angle or focus]].",
+        "At night I want [[a main display that can dim very low]].",
+        "I\u2019m aiming for [[$35\u2013$70, with $95 as my max]].",
+        "I need [[a reliable alarm]].",
+        "I prefer [[simple physical buttons]].",
+        "I\u2019d rather avoid [[anything that requires an app]]."
+      ]
+    },
+    {
+      "id": "alarm clock_075",
+      "gender": "non-binary",
+      "background": "Person with limited vision who wants time that\u2019s easy to read from bed and controls that aren\u2019t confusing.",
+      "ground_truth_need": "They need an alarm clock with very large, high-contrast digits that are readable without straining. The dealbreaker is legibility from across the bed. They also want simple, clearly labeled buttons and a reliable alarm with an easy snooze. The display must dim at night to avoid glare, but still remain readable. Budget target is $25\u2013$55 with a hard max of $85, prioritizing readability and simplicity over features like Bluetooth, projection, or radio.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[very large, readable digits]].",
+        "I need [[high contrast so the time is clear]].",
+        "I want [[simple, clearly labeled buttons]].",
+        "I\u2019m aiming for [[$25\u2013$55, with $85 as my max]].",
+        "At night I need [[a display that can dim to reduce glare]].",
+        "I\u2019d like [[a straightforward snooze button]].",
+        "I want [[a reliable alarm that triggers consistently]]."
+      ]
+    },
+    {
+      "id": "alarm clock_076",
+      "gender": "female",
+      "background": "Dorm resident who wants a low-cost clock that won\u2019t bother a roommate and is easy to operate when half-asleep.",
+      "ground_truth_need": "She needs a budget-friendly alarm clock for a dorm room, mainly as a phone-free wake-up option. Budget is the dealbreaker: target $15\u2013$25 with a hard max of $35. She still needs an alarm loud enough to wake her, a dimmable display to avoid lighting up the room, and a simple snooze. She prefers compact size and physical buttons, and she does not want extra features like Bluetooth or projection. Durability is secondary as long as it works reliably during the school year.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My top priority is [[keeping it under $25, with $35 as the max]].",
+        "It still needs [[an alarm loud enough to wake me]].",
+        "At night I want [[a display that can dim]].",
+        "I\u2019d like [[a snooze button that\u2019s easy to use]].",
+        "I prefer [[simple physical buttons]].",
+        "It should be [[compact for a small space]].",
+        "I don\u2019t want [[extra features like Bluetooth or apps]]."
+      ]
+    },
+    {
+      "id": "alarm clock_077",
+      "gender": "male",
+      "background": "Weekend camper who wants gear that survives dust and damp conditions and works when there\u2019s no outlet nearby.",
+      "ground_truth_need": "He needs a rugged alarm clock for camping that can tolerate moisture, dust, and occasional drops. The dealbreaker is durable outdoor-friendly construction. He also needs long-lasting battery power or reliable rechargeable operation, plus an alarm loud enough to wake him in a tent. A low-light readable display helps for early mornings. He prefers simple controls and a compact design. Budget target is $25\u2013$55 with a hard max of $85, prioritizing durability and off-grid usability over features like Bluetooth, radio, or projection.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[a rugged clock that can handle camping conditions]].",
+        "I need [[power that lasts a long time without an outlet]].",
+        "The alarm should be [[loud enough to wake me in a tent]].",
+        "I\u2019m aiming for [[$25\u2013$55, with $85 as my max]].",
+        "I\u2019d like [[a display that\u2019s readable in low light]].",
+        "I prefer [[simple controls that aren\u2019t finicky]].",
+        "It should be [[compact enough to pack easily]]."
+      ]
+    },
+    {
+      "id": "alarm clock_078",
+      "gender": "female",
+      "background": "Podcast listener who keeps her phone across the room and wants bedside audio controls without complex setup.",
+      "ground_truth_need": "She wants a Bluetooth alarm clock that can act as a small bedside speaker while still functioning as a reliable alarm. The dealbreaker is dependable on-device playback controls and stable Bluetooth reconnecting so she isn\u2019t constantly re-pairing. She prefers clear spoken-word audio at low volume and wants a dimmable display for nighttime. She dislikes voice assistants and complicated apps. Budget target is $70\u2013$120 with a hard max of $170, prioritizing Bluetooth stability and usability over extra features like radio.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My top priority is [[Bluetooth that reconnects reliably without fuss]].",
+        "I also need [[on-device playback controls that actually work]].",
+        "It still must have [[a reliable alarm function]].",
+        "My budget is [[$70\u2013$120, with $170 as my max]].",
+        "I\u2019d like [[clear audio for podcasts at low volume]].",
+        "At night I need [[a dimmable display]].",
+        "I\u2019d rather avoid [[voice assistants or \u201csmart\u201d extras]]."
+      ]
+    },
+    {
+      "id": "alarm clock_079",
+      "gender": "non-binary",
+      "background": "Person who cares about punctuality and gets irritated when clocks drift even a little over time.",
+      "ground_truth_need": "They need an alarm clock that keeps accurate time with minimal drift, ideally via automatic time synchronization, because they hate correcting clocks. Time accuracy is the dealbreaker. They also want a reliable alarm, a readable display with brightness control, and simple physical controls. They do not want app dependence or excessive features. Budget target is $30\u2013$65 with a hard max of $100, prioritizing accurate timekeeping and dependable alarms over Bluetooth speakers, projection, or radio.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[time accuracy with minimal drift]].",
+        "Ideally I want [[automatic time syncing so I don\u2019t adjust it manually]].",
+        "I need [[a reliable alarm that triggers consistently]].",
+        "I\u2019m aiming for [[$30\u2013$65, with $100 as my max]].",
+        "At night I want [[display brightness control]].",
+        "I prefer [[simple physical buttons]].",
+        "I\u2019d rather avoid [[extra features that complicate setup]]."
+      ]
+    },
+    {
+      "id": "alarm clock_080",
+      "gender": "male",
+      "background": "Minimalist homeowner who wants to remove the phone from the bedroom and buy one dependable clock that lasts.",
+      "ground_truth_need": "He needs a simple, durable bedside alarm clock that works reliably for years and doesn\u2019t require a phone, app, or internet. The dealbreaker is long-term durability and dependable alarm performance, since he\u2019s replacing disposable-feeling devices. He wants easy alarm setting with physical buttons, a dimmable display for nighttime, and stable timekeeping. A second alarm is a minor plus but not required. Budget target is $45\u2013$95 with a hard max of $140, prioritizing reliability and build quality over features like Bluetooth audio or radio.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My top priority is [[a durable clock that will last for years]].",
+        "I want [[a dependable alarm that works every morning]].",
+        "I prefer [[no phone, app, or internet dependency]].",
+        "My budget is [[$45\u2013$95, with $140 as my max]].",
+        "At night I need [[a dimmable display]].",
+        "I want [[simple physical buttons for setting alarms]].",
+        "If available, [[a second alarm would be convenient]]."
+      ]
+    },
+    {
+      "id": "alarm clock_081",
+      "gender": "female",
+      "background": "Nurse with rotating shifts who needs several alarms and a sleep-friendly clock for daytime rest.",
+      "ground_truth_need": "She needs an alarm clock that can handle multiple independent alarms because her shift times rotate and she sets different wake-ups across the week. The dealbreaker is multi-alarm capability that\u2019s easy to manage without constantly overwriting a single alarm. She also needs a display that can dim very low for daytime sleeping and an alarm that won\u2019t auto-stop too quickly. She prefers straightforward programming and durable buttons. Budget target is $50\u2013$90 with a hard max of $130, prioritizing scheduling flexibility and reliability over extra features like Bluetooth or radio.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[multiple independent alarms I can set at once]].",
+        "I need [[those alarms to be easy to manage without constant reprogramming]].",
+        "Since I sleep in daylight, [[a display that can dim very low is important]].",
+        "My budget is [[$50\u2013$90, with $130 as my max]].",
+        "I can\u2019t use ones that quit early, so [[the alarm shouldn\u2019t auto-stop too fast]].",
+        "I prefer [[simple programming with clear indicators]].",
+        "I want [[durable buttons that won\u2019t wear out quickly]]."
+      ]
+    },
+    {
+      "id": "alarm clock_082",
+      "gender": "male",
+      "background": "Person living in an older building where power flickers are common and time resets have caused missed appointments.",
+      "ground_truth_need": "He needs an alarm clock that won\u2019t reset or lose alarms when the power flickers. The primary dealbreaker is a true battery backup that preserves the time and stored alarms through outages. He also wants a loud enough alarm, a clear display with dimming, and straightforward controls. He\u2019s replacing a clock that lost settings repeatedly. Budget target is $25\u2013$60 with a hard max of $90, prioritizing backup reliability and alarm dependability over features like Bluetooth speakers, projection, or radio.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My main priority is [[battery backup that keeps time and alarms during outages]].",
+        "I need [[alarm settings that don\u2019t reset after power flickers]].",
+        "I want [[a reliable alarm that triggers consistently]].",
+        "I\u2019m aiming for [[$25\u2013$60, with $90 as my max]].",
+        "At night I want [[a dimmable display]].",
+        "I\u2019d like [[a clear, easy-to-read display]].",
+        "I prefer [[simple physical buttons]]."
+      ]
+    },
+    {
+      "id": "alarm clock_083",
+      "gender": "non-binary",
+      "background": "Person in a shared bedroom who wants to wake without sound and keep the room very dark at night.",
+      "ground_truth_need": "They need an alarm clock that can wake them silently via vibration/bed-shaker and keep the room dark. The dealbreaker is a strong vibration alarm that reliably wakes them without any loud noise. They also want a display that can dim extremely low or turn off entirely while keeping alarms active. They prefer a clear alarm-on indicator and tactile buttons. Budget target is $70\u2013$120 with a hard max of $180 if the vibration accessory is proven strong and dependable, prioritizing silent effectiveness over extra features.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[a strong vibration or bed-shaker alarm]].",
+        "I need [[silent waking without disturbing someone else]].",
+        "At night I want [[a display that can dim extremely low or go dark]].",
+        "My budget is [[$70\u2013$120, with $180 as my max]].",
+        "I want [[high reliability so it never misses alarms]].",
+        "I\u2019d like [[a clear indicator that the alarm is set]].",
+        "I prefer [[physical buttons that are easy to find]]."
+      ]
+    },
+    {
+      "id": "alarm clock_084",
+      "gender": "female",
+      "background": "Interior-design hobbyist who wants a cozy bedside setup with warm lighting and minimal screen glow at night.",
+      "ground_truth_need": "She wants a sunrise alarm clock with warm, adjustable light that feels cozy and natural. The primary dealbreaker is high-quality warm light with a smooth gradual wake-up ramp. She also wants the display to dim very low or turn off so the bedroom stays dark at night. She prefers simple, app-free operation and a tasteful design. Budget target is $80\u2013$140 with a hard max of $210 if the light quality is clearly superior and the device feels well made. Secondary preferences include gentle sounds and weekday/weekend scheduling.",
+      "context_trail": [
+        "I want to buy an alarm clock.",
+        "My top priority is [[a warm sunrise light with adjustable brightness]].",
+        "I need [[a smooth gradual wake-up ramp]].",
+        "At night I want [[a display that can dim very low or go dark]].",
+        "I\u2019m aiming for [[$80\u2013$140, with $210 as my max]].",
+        "I\u2019d rather avoid [[an app-required setup]].",
+        "I want [[a design that looks nice on a nightstand]].",
+        "A bonus would be [[gentle nature sounds as an option]]."
+      ]
+    },
+    {
+      "id": "alarm clock_085",
+      "gender": "male",
+      "background": "Frequent flyer who wants a reliable travel clock that packs small and doesn\u2019t require special chargers or internet.",
+      "ground_truth_need": "He needs a compact travel alarm clock that is durable and runs reliably on battery, since he\u2019s often in hotels or flights where outlets are limited. The dealbreaker is portability plus long battery life. He also wants an alarm loud enough for unfamiliar rooms and a readable display in low light. He prefers simple setup and manual controls, and he does not want internet-dependent features. Budget target is $20\u2013$45 with a hard max of $70, prioritizing reliability and packability over extras like Bluetooth audio.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[a compact travel clock that packs easily]].",
+        "I need [[long battery life without frequent charging]].",
+        "The alarm should be [[loud enough for hotel rooms]].",
+        "I\u2019m aiming for [[$20\u2013$45, with $70 as my max]].",
+        "I\u2019d like [[a display readable in low light]].",
+        "I prefer [[simple manual controls]].",
+        "I\u2019d rather avoid [[features that require internet or apps]]."
+      ]
+    },
+    {
+      "id": "alarm clock_086",
+      "gender": "female",
+      "background": "Person who listens to podcasts at night and wants bedside audio controls while keeping the phone across the room.",
+      "ground_truth_need": "She wants a Bluetooth alarm clock that doubles as a small bedside speaker, but the key is Bluetooth stability and usable on-device controls. The dealbreaker is reliable reconnecting and real playback controls on the clock, so she can pause or skip without grabbing her phone. She also needs a dependable alarm, dimmable display, and simple, non-smart interface. Budget target is $70\u2013$120 with a hard max of $170, prioritizing Bluetooth behavior and usability over features like radio or voice assistants.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My top priority is [[Bluetooth that reconnects reliably every night]].",
+        "I also need [[on-device playback controls that actually work]].",
+        "It still must have [[a reliable alarm function]].",
+        "My budget is [[$70\u2013$120, with $170 as my max]].",
+        "I\u2019d like [[clear audio for spoken word at low volume]].",
+        "At night I want [[a dimmable display]].",
+        "I\u2019d rather avoid [[voice assistants or \u201csmart\u201d features]]."
+      ]
+    },
+    {
+      "id": "alarm clock_087",
+      "gender": "non-binary",
+      "background": "Person who hates clutter and wants one bedside device that charges a phone neatly and still functions as a reliable alarm.",
+      "ground_truth_need": "They want an alarm clock that includes built-in charging, ideally USB ports, to reduce nightstand clutter while keeping the alarm dependable. The dealbreaker is charging convenience that doesn\u2019t compromise alarm reliability or create confusing modes. They also want a dimmable display and straightforward controls. A second alarm is mildly useful but not necessary. Budget target is $45\u2013$85 with a hard max of $125, prioritizing dependable charging and reliable alarms over extra features like speakers or radio, and they prefer physical buttons.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[built-in charging like USB ports to reduce clutter]].",
+        "It must still be dependable, so [[the alarm has to be reliable above all]].",
+        "I want [[simple controls without confusing modes]].",
+        "I\u2019m aiming for [[$45\u2013$85, with $125 as my max]].",
+        "At night I need [[a dimmable display]].",
+        "I prefer [[physical buttons]].",
+        "If available, [[a second alarm would be convenient]]."
+      ]
+    },
+    {
+      "id": "alarm clock_088",
+      "gender": "male",
+      "background": "Radio enthusiast who wants a simple bedside radio alarm and dislikes touchscreens and app-driven gadgets.",
+      "ground_truth_need": "He needs a bedside alarm clock that can use FM radio as the alarm source, with stable reception and reliable triggering. The dealbreaker is dependable radio-as-alarm performance without static or dropouts. He wants presets and physical tuning controls, plus a dimmable display for nighttime. He avoids Wi-Fi, smart assistants, and apps. Budget target is $35\u2013$80 with a hard max of $120, prioritizing radio reliability and ease of use over speaker bass or extra features.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My top priority is [[an FM radio alarm that reliably turns on]].",
+        "I need [[stable reception without annoying static]].",
+        "I want [[preset stations for quick selection]].",
+        "I\u2019m aiming for [[$35\u2013$80, with $120 as my max]].",
+        "At night I need [[a dimmable display]].",
+        "I prefer [[physical tuning controls]].",
+        "I\u2019d rather avoid [[smart assistants or Wi-Fi features]]."
+      ]
+    },
+    {
+      "id": "alarm clock_089",
+      "gender": "female",
+      "background": "Person with sensitive sleep who wants a quiet bedroom and gets irritated by ticking and bright LEDs at night.",
+      "ground_truth_need": "She needs an alarm clock that is quiet (no ticking or humming) and has a display that can dim very low or turn off completely. The dealbreaker is nighttime comfort: no unwanted noise and no harsh light. She also wants a gentle alarm tone option and simple controls with an easy snooze. Budget target is $25\u2013$50 with a hard max of $80, prioritizing quietness and a truly dim display over features like Bluetooth, projection, or multiple alarms.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[a clock with no ticking or constant noise]].",
+        "I also need [[a display that can dim extremely low or go dark]].",
+        "I want [[the alarm to still work when the display is off]].",
+        "I\u2019m aiming for [[$25\u2013$50, with $80 as my max]].",
+        "I\u2019d like [[a gentle alarm tone option]].",
+        "I prefer [[simple controls]].",
+        "I want [[a snooze button that\u2019s easy to hit]]."
+      ]
+    },
+    {
+      "id": "alarm clock_090",
+      "gender": "male",
+      "background": "Person who wants a classic-looking clock that feels substantial and has grown tired of cheap digital clocks dying quickly.",
+      "ground_truth_need": "He wants a classic-style alarm clock with a sturdy, premium feel and reliable performance, favoring traditional aesthetics. The dealbreaker is durable build quality that won\u2019t fail within a year. He also wants a loud, dependable alarm and accurate timekeeping. He dislikes glaring LED displays and prefers a low-glow or non-digital look. Budget target is $30\u2013$75 with a hard max of $120, prioritizing craftsmanship and reliability over extra features like Bluetooth or radio.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My main priority is [[a durable, premium-feeling build]].",
+        "I prefer [[a classic, traditional look]].",
+        "I need [[a loud, reliable alarm]].",
+        "I\u2019m aiming for [[$30\u2013$75, with $120 as my max]].",
+        "I want [[accurate timekeeping]].",
+        "I\u2019d rather avoid [[bright LED glare at night]].",
+        "I prefer [[simple controls with physical buttons]]."
+      ]
+    },
+    {
+      "id": "alarm clock_091",
+      "gender": "non-binary",
+      "background": "Person who struggles with oversleeping and wants an alarm that forces them to get up and move to shut it off.",
+      "ground_truth_need": "They need an alarm clock that forces out-of-bed action to turn it off, because they automatically snooze anything nearby. The dealbreaker is an effective out-of-bed shutoff method that can\u2019t be bypassed easily. They also want a loud alarm as backup and a display that can dim at night. They prefer straightforward setup and durable construction. Budget target is $40\u2013$80 with a hard max of $130 if the out-of-bed feature is genuinely effective and reliable, prioritizing behavior change over aesthetics or smart features.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[a clock that makes me get out of bed to turn it off]].",
+        "I need [[something that\u2019s hard to snooze repeatedly]].",
+        "As backup, I want [[a loud alarm that grabs my attention]].",
+        "My budget is [[$40\u2013$80, with $130 as my max]].",
+        "At night I want [[a dimmable display]].",
+        "I prefer [[simple setup without my phone]].",
+        "I want [[a sturdy design that won\u2019t feel flimsy]]."
+      ]
+    },
+    {
+      "id": "alarm clock_092",
+      "gender": "female",
+      "background": "Person with varied daily responsibilities who wants different alarms by day and gets annoyed by clocks that are hard to program.",
+      "ground_truth_need": "She needs an alarm clock that supports different alarm times for each day of the week, with a setup that\u2019s straightforward and not confusing. The dealbreaker is per-day scheduling that\u2019s easy to program and reliable. She also wants a clear, dimmable display and a loud enough alarm without harsh tones. She prefers physical buttons. Budget target is $30\u2013$70 with a hard max of $105, prioritizing scheduling usability and reliability over extras like projection or Bluetooth speakers.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My main priority is [[different alarm times for each day of the week]].",
+        "I need [[that weekly schedule to be easy to program]].",
+        "I want [[reliable alarms that trigger consistently]].",
+        "I\u2019m aiming for [[$30\u2013$70, with $105 as my max]].",
+        "At night I want [[a dimmable display]].",
+        "I prefer [[physical buttons over touch controls]].",
+        "I\u2019d like [[an alarm sound that isn\u2019t harsh]]."
+      ]
+    },
+    {
+      "id": "alarm clock_093",
+      "gender": "male",
+      "background": "Person with a tight budget who wants a simple backup alarm and doesn\u2019t care about extras beyond basic reliability.",
+      "ground_truth_need": "He needs a basic alarm clock that\u2019s inexpensive but dependable, mainly as a backup to his phone. Budget is the dealbreaker: target $12\u2013$22 with a hard max of $30. He still needs an alarm loud enough to wake him, a simple snooze, and straightforward setup. The display should be readable but not blinding at night. He prefers compact size and physical buttons. He doesn\u2019t want Bluetooth, radio, projection, or smart features, and he\u2019s fine with a plain design if it works consistently.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[keeping it under $22, with $30 as my max]].",
+        "It still needs [[an alarm loud enough to wake me]].",
+        "I want [[simple setup with physical buttons]].",
+        "I\u2019d like [[a snooze button that\u2019s easy to use]].",
+        "At night I prefer [[a display that isn\u2019t too bright]].",
+        "It should be [[compact for a small space]].",
+        "I don\u2019t want [[extra features like Bluetooth or apps]]."
+      ]
+    },
+    {
+      "id": "alarm clock_094",
+      "gender": "female",
+      "background": "Caregiver who wakes intermittently at night and wants to check time hands-free without turning on lights.",
+      "ground_truth_need": "She needs an alarm clock with a reliable ceiling or wall projection so she can see the time without sitting up. The dealbreaker is clear, stable projection that remains readable and adjustable. She also wants a dimmable main display, a dependable alarm, and physical controls that are easy in the dark. She prefers minimal brightness in the room and no app requirement. Budget target is $35\u2013$75 with a hard max of $105, prioritizing projection quality and nighttime comfort over extras like Bluetooth audio.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My main priority is [[clear time projection onto a wall or ceiling]].",
+        "I need [[projection that stays stable and readable]].",
+        "At night I want [[a main display that can dim very low]].",
+        "I\u2019m aiming for [[$35\u2013$75, with $105 as my max]].",
+        "I need [[a reliable alarm]].",
+        "I prefer [[physical buttons that are easy to find]].",
+        "I\u2019d rather avoid [[anything that requires an app]]."
+      ]
+    },
+    {
+      "id": "alarm clock_095",
+      "gender": "non-binary",
+      "background": "Person who prioritizes neat spaces and wants a compact clock for a tiny nightstand with minimal glow at night.",
+      "ground_truth_need": "They need a compact alarm clock that fits on a very small nightstand and keeps the bedside area uncluttered. The dealbreaker is a small footprint without sacrificing readability. They also want a dimmable display that can get very low at night, simple alarm setting, and reliable performance. They prefer a clean, minimalist design and physical buttons rather than touch controls. Budget target is $20\u2013$45 with a hard max of $70, prioritizing compactness and nighttime comfort over extra features like Bluetooth speakers or projection.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[a compact clock that fits on a tiny nightstand]].",
+        "I still need [[a display that\u2019s easy to read]].",
+        "At night I want [[a display that can dim very low]].",
+        "I\u2019m aiming for [[$20\u2013$45, with $70 as my max]].",
+        "I prefer [[simple alarm setting]].",
+        "I\u2019d like [[a clean, minimalist design]].",
+        "I want [[physical buttons instead of touch controls]]."
+      ]
+    },
+    {
+      "id": "alarm clock_096",
+      "gender": "male",
+      "background": "Person who relies on precise timing for early meetings and gets frustrated when clocks drift over a few weeks.",
+      "ground_truth_need": "He needs an alarm clock that keeps accurate time with minimal drift, ideally with automatic time synchronization to avoid manual adjustments. The dealbreaker is time accuracy and stability. He also wants a dependable alarm, a readable display with brightness control, and simple controls with physical buttons. He does not want app dependence or unnecessary smart features. Budget target is $30\u2013$70 with a hard max of $110, prioritizing accurate timekeeping and alarm reliability over extras like Bluetooth audio or projection.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My main priority is [[time accuracy with minimal drift]].",
+        "Ideally I want [[automatic time syncing]].",
+        "I need [[a reliable alarm that triggers consistently]].",
+        "I\u2019m aiming for [[$30\u2013$70, with $110 as my max]].",
+        "At night I want [[display brightness control]].",
+        "I prefer [[simple physical buttons]].",
+        "I\u2019d rather avoid [[unnecessary smart features]]."
+      ]
+    },
+    {
+      "id": "alarm clock_097",
+      "gender": "female",
+      "background": "Person who wants a calm, dark bedroom and has had trouble with LED clocks that stay too bright even on \u201cdim.\u201d",
+      "ground_truth_need": "She needs an alarm clock with a display that can dim extremely low or fully turn off while leaving alarms active, because bright LEDs disrupt her sleep. The dealbreaker is true low-light performance with no lingering glow. She also wants quiet operation (no ticking) and a gentle alarm tone option. Usability matters: she wants simple controls and an easy snooze. Budget target is $25\u2013$55 with a hard max of $90, prioritizing nighttime darkness and quietness over features like Bluetooth, projection, or radio.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My top priority is [[a display that can dim extremely low or go dark]].",
+        "I need [[the alarm to still work when the display is off]].",
+        "I want [[quiet operation with no ticking]].",
+        "I\u2019m aiming for [[$25\u2013$55, with $90 as my max]].",
+        "I\u2019d like [[a gentle alarm tone option]].",
+        "I prefer [[simple controls without menus]].",
+        "I want [[a snooze button that\u2019s easy to hit]]."
+      ]
+    },
+    {
+      "id": "alarm clock_098",
+      "gender": "male",
+      "background": "Person who loves waking up to music and wants a bedside radio clock that\u2019s straightforward and dependable.",
+      "ground_truth_need": "He needs an alarm clock with FM radio as a wake-up source, with stable reception and reliable alarm triggering. The dealbreaker is radio-as-alarm that actually works every morning without static or dropouts. He wants presets, physical controls, and a dimmable display. He does not want Wi-Fi, voice assistants, or app configuration. Budget target is $35\u2013$80 with a hard max of $120, prioritizing radio reliability and ease of use over speaker bass or extra gimmicks.",
+      "context_trail": [
+        "I want an alarm clock.",
+        "My main priority is [[waking up to FM radio reliably]].",
+        "I need [[stable reception without annoying static]].",
+        "I want [[preset stations for quick access]].",
+        "I\u2019m aiming for [[$35\u2013$80, with $120 as my max]].",
+        "At night I want [[a dimmable display]].",
+        "I prefer [[physical controls for tuning and presets]].",
+        "I\u2019d rather avoid [[smart assistants or Wi-Fi features]]."
+      ]
+    },
+    {
+      "id": "alarm clock_099",
+      "gender": "female",
+      "background": "Busy parent who wants a reliable alarm and built-in charging to reduce cables, but hates complicated gadgets.",
+      "ground_truth_need": "She wants an alarm clock with built-in USB charging ports to reduce the number of bedside adapters, but it must be a reliable alarm first. The dealbreaker is dependable alarm performance alongside charging that doesn\u2019t cause quirks. She also wants simple controls, a dimmable display, and clear alarm status so she doesn\u2019t accidentally leave it off. She prefers physical buttons and no app requirement. Budget target is $45\u2013$90 with a hard max of $140, prioritizing reliability and convenience over speaker quality or smart features.",
+      "context_trail": [
+        "I\u2019m looking for an alarm clock.",
+        "My main priority is [[built-in USB charging ports to cut down on adapters]].",
+        "It must still be dependable, so [[the alarm has to be reliable every day]].",
+        "I want [[simple controls without confusing modes]].",
+        "My budget is [[$45\u2013$90, with $140 as my max]].",
+        "At night I want [[a dimmable display]].",
+        "I need [[a clear alarm-on indicator]].",
+        "I prefer [[physical buttons instead of touch controls]]."
+      ]
+    },
+    {
+      "id": "alarm clock_100",
+      "gender": "non-binary",
+      "background": "Person who wants a dependable, straightforward clock and is willing to pay more to avoid replacing it again soon.",
+      "ground_truth_need": "They need a reliable, durable bedside alarm clock that feels well made and doesn\u2019t require an app or smart features. The dealbreaker is long-term reliability as an alarm and solid construction, because they\u2019re tired of replacing cheap clocks. They want easy alarm setting with a clear alarm-on indicator, a dimmable display for nighttime, and an alarm loud enough without being harsh. Budget target is $50\u2013$95 with a hard max of $150, prioritizing durability and dependable operation over extras like Bluetooth, projection, or radio.",
+      "context_trail": [
+        "I need an alarm clock.",
+        "My top priority is [[long-term reliability as an alarm clock]].",
+        "I also need [[a durable, well-built design]].",
+        "I want [[simple alarm setting that\u2019s hard to mess up]].",
+        "My budget is [[$50\u2013$95, with $150 as my max]].",
+        "I need [[a clear indicator that the alarm is set]].",
+        "At night I want [[a dimmable display]].",
+        "I\u2019d like [[an alarm that\u2019s loud enough without being harsh]]."
+      ]
+    }
+  ]
+}

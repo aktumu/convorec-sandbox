@@ -1,0 +1,45 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Scraped HTML (large, regenerable from products.jsonl + re-scrape)
+data/categories/*/_raw/
+
+# Built indices (regenerable from products.jsonl)
+data/categories/*/index/
+
+# Local documentation and cluster scripts
+/docs/
+/runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+
+# Tooling
+.idea/
+.vscode/
+
+# Result artifacts (keep summary JSONs, ignore raw transcripts to keep repo light)
+results/*/raw/
+
+# Generated figure outputs
+/figures/images/
+
+# Keep final replication data and its manifest
+/results/*
+!/results/final/
+!/results/manifest.json
+scripts/local/
+
+# Local runtime artifacts
+.uv-cache/
+/logs/

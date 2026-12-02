@@ -1,0 +1,90 @@
+# Knife question bank.
+# Controlled ATR follows YAML order; adaptive conversations choose remaining questions.
+# First seven: use case, budget, four specific features, then the catch-all.
+# Each feature question targets one attribute; optional features follow the catch-all.
+
+openers:
+  - id: use_case
+    topic: use_case
+    text: "What do you expect to use the knife for most?"
+
+  - id: budget
+    topic: budget
+    text: "Roughly what were you hoping to spend?"
+
+followups:
+  - id: blade_length
+    topic: blade_length
+    text: "Do you have a preferred blade length?"
+
+  - id: blade_material
+    topic: blade_material
+    text: "Any preferences for blade material, such as stainless or carbon steel?"
+
+  - id: grip
+    topic: grip
+    text: "How important is a comfortable grip to you?"
+
+  - id: sharpening
+    topic: sharpening
+    text: "How much effort are you willing to put into keeping the blade sharp?"
+
+  - id: other_requirements
+    topic: other
+    text: "What's the most important thing we haven't covered yet?"
+
+  - id: single_or_set
+    topic: quantity
+    text: "Are you looking for a single knife or a set?"
+
+  - id: weight
+    topic: weight
+    text: "How much does the weight of the knife matter to you?"
+
+  - id: carry
+    topic: carry
+    text: "How do you plan to carry it?"
+
+  - id: cutting_edge
+    topic: cutting_edge
+    text: "Do you prefer a straight or serrated edge?"
+
+  - id: blade_shape
+    topic: blade_shape
+    text: "Is there a particular blade shape you need?"
+
+  - id: opening
+    topic: opening
+    text: "Does it need to open with one hand?"
+
+  - id: lock
+    topic: lock
+    text: "Do you have any requirements for the locking mechanism?"
+
+  - id: corrosion
+    topic: corrosion
+    text: "How important is resistance to rust?"
+
+  - id: dishwasher
+    topic: dishwasher
+    text: "Does it need to be dishwasher-safe?"
+
+  - id: storage
+    topic: storage
+    text: "How do you plan to store it?"
+
+  - id: power
+    topic: power
+    text: "For an electric knife, would you prefer corded or cordless operation?"
+
+  - id: compatibility
+    topic: compatibility
+    text: "If this is an accessory, which knives does it need to work with?"
+
+  - id: appearance
+    topic: appearance
+    text: "Does the appearance of the knife matter to you?"
+
+  - id: brand
+    topic: brand
+    text: "Do you have any brand preferences?"

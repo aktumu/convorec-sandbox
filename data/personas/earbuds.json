@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "earbuds_001",
+      "gender": "male",
+      "background": "Commutes daily by train, listens to music and podcasts during workouts, and often stuffs earbuds into pockets between uses.",
+      "ground_truth_need": "He needs wired or wireless earbuds primarily optimized for durability because frequent pocket storage and workouts have destroyed many past pairs. The top priority is rugged build quality, especially reinforced cables or housings that resist sweat and bending. Budget is important but secondary; he targets around $50 and will not exceed $80 if durability is convincingly better. Sound quality should be decent but not audiophile-grade, and comfort should allow hour-long listening sessions. He dislikes bulky inline controls and prefers simple designs that survive daily abuse over premium features.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main concern is [[that they don\u2019t break easily with daily use]].",
+        "I need them to [[handle sweat and workouts without failing]].",
+        "I\u2019m aiming to spend [[around $50, with $80 as a hard cap]].",
+        "I\u2019d like [[decent but not fancy sound quality]].",
+        "Comfort matters since I [[listen for long stretches]].",
+        "I prefer [[simple designs without bulky inline controls]].",
+        "I\u2019m fine with either wired or wireless, but [[reliability matters more than features]]."
+      ]
+    },
+    {
+      "id": "earbuds_002",
+      "gender": "female",
+      "background": "Works in an office environment, listens to music quietly at her desk, and occasionally takes work calls on her phone.",
+      "ground_truth_need": "She wants wired earbuds that prioritize microphone clarity and comfort for work calls and background music. The most important factor is call quality, ensuring her voice sounds clear to others. Budget is moderate, targeting $40 with a firm maximum of $70. Durability matters because cheaper earbuds have failed at the cable connection, but extreme ruggedness is less critical than reliability at the mic. She prefers a lightweight, non-intrusive fit and is neutral about bass-heavy sound, favoring balanced audio instead.",
+      "context_trail": [
+        "I want to buy earbuds.",
+        "The most important thing is [[a clear microphone for calls]].",
+        "I can\u2019t deal with [[cords failing near the plug again]].",
+        "My budget is [[around $40, definitely under $70]].",
+        "I prefer [[a lightweight, comfortable fit]].",
+        "Sound should be [[balanced rather than bass-heavy]].",
+        "I don\u2019t really need [[wireless features]].",
+        "They should look [[simple and professional for work]]."
+      ]
+    },
+    {
+      "id": "earbuds_003",
+      "gender": "male",
+      "background": "Runs and lifts weights several times a week and listens to energetic music during workouts.",
+      "ground_truth_need": "He is looking for wireless earbuds mainly for workouts, where sweat resistance and a secure fit are non-negotiable. The top priority is that they stay in place while running and lifting. Budget comes next, targeting $70 with a strict ceiling of $100. He wants them to survive heavy sweating and rough handling. Sound quality only needs to be motivating, not detailed, and battery life should comfortably cover long gym sessions. He dislikes heavy control modules that bounce during movement.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[that they stay secure during workouts]].",
+        "They must [[handle heavy sweat without dying]].",
+        "I\u2019m trying to keep the price [[around $70, max $100]].",
+        "Wireless is important so I [[don\u2019t deal with cords]].",
+        "Battery life should [[last through long gym sessions]].",
+        "Sound quality just needs to [[keep me motivated]].",
+        "I really don\u2019t want [[bulky controls bouncing around]]."
+      ]
+    },
+    {
+      "id": "earbuds_004",
+      "gender": "female",
+      "background": "College student who studies for long hours and listens to music while walking around campus.",
+      "ground_truth_need": "She needs affordable earbuds that last longer than the cheap pairs she constantly replaces. Budget is the primary driver, ideally under $30 with an absolute maximum of $40. Durability is next, especially resistance to cable wear from being wrapped around her phone. Sound quality should be acceptable for casual listening but does not need to be premium. Comfort matters for extended study sessions, and she prefers wired earbuds to avoid charging hassles. Extra features are unnecessary if they increase cost.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[keeping the price under $30]].",
+        "I need them to [[last longer than cheap throwaway pairs]].",
+        "I\u2019m okay spending up to [[$40 if they\u2019re worth it]].",
+        "I prefer [[wired earbuds so I don\u2019t have to charge]].",
+        "Comfort matters because I [[wear them while studying]].",
+        "Sound quality just needs to [[be good enough]].",
+        "I don\u2019t care about [[extra features or branding]]."
+      ]
+    },
+    {
+      "id": "earbuds_005",
+      "gender": "unspecified",
+      "background": "Works remotely from home and listens to audio for most of the workday.",
+      "ground_truth_need": "They need wireless earbuds with long battery life because they listen for up to eight hours a day while working. Battery longevity is the most critical requirement, followed closely by stable Bluetooth connectivity. Budget is flexible but centered around $120, with a hard maximum of $150. Durability matters since past earbuds developed buzzing issues over time. Comfort is important for all-day wear, while sound quality should be clear and fatigue-free rather than bass-heavy. Charging cases should be compact and reliable.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "The biggest thing for me is [[very long battery life]].",
+        "I also need [[a stable Bluetooth connection]].",
+        "My budget is [[around $120, no more than $150]].",
+        "I want them to [[last without buzzing or failing]].",
+        "Comfort matters since I [[wear them all day]].",
+        "Sound should be [[clear and easy on the ears]].",
+        "I prefer [[a compact, reliable charging case]]."
+      ]
+    },
+    {
+      "id": "earbuds_006",
+      "gender": "male",
+      "background": "Frequently travels and uses earbuds on planes, buses, and in noisy public spaces.",
+      "ground_truth_need": "He wants earbuds that reduce surrounding noise to make travel more comfortable. Passive or active noise reduction is the top priority. Budget is secondary, targeting $100 with flexibility up to $150 if noise isolation is effective. Sound quality should be good enough for music and podcasts, but isolation matters more. He prefers wireless earbuds to avoid tangled cables during travel. Comfort is important for long trips, and durability should handle frequent packing and unpacking.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top need is [[blocking out background noise]].",
+        "Wireless is important so I [[don\u2019t deal with cables while traveling]].",
+        "I\u2019m aiming for [[about $100, up to $150 if needed]].",
+        "Comfort matters for [[long trips and flights]].",
+        "Sound quality should be [[solid for music and podcasts]].",
+        "They need to [[hold up to frequent packing]].",
+        "I don\u2019t need [[flashy features or customization]]."
+      ]
+    },
+    {
+      "id": "earbuds_007",
+      "gender": "female",
+      "background": "Uses public transit daily and listens to videos and music on her phone.",
+      "ground_truth_need": "She needs wired earbuds that can survive being tossed into a backpack multiple times a week. Durability at the cable and plug is the most important requirement. Budget is constrained, targeting $25 with a maximum of $40. Sound quality should be better than the cheapest options but does not need to be premium. She prefers a compact form factor and would like clear left-right labeling, though it is not a dealbreaker.",
+      "context_trail": [
+        "I want earbuds.",
+        "My main issue is [[cables breaking from being stuffed in a bag]].",
+        "I need something that [[won\u2019t lose sound in one ear]].",
+        "I\u2019m trying to stay around [[$25, max $40]].",
+        "Sound quality should be [[better than bargain earbuds]].",
+        "I prefer [[a small, easy-to-carry design]].",
+        "Left and right markings are [[nice but not required]].",
+        "I don\u2019t need [[wireless or advanced features]]."
+      ]
+    },
+    {
+      "id": "earbuds_008",
+      "gender": "male",
+      "background": "Audiophile hobbyist who listens closely to music at home and while commuting.",
+      "ground_truth_need": "He is seeking earbuds with excellent sound quality as the top priority, focusing on clarity across bass, mids, and highs. Budget is flexible, with a target around $200 and a hard maximum of $300 if the audio performance justifies it. Durability matters but is secondary to sound. He is open to wired or wireless designs, though wired is acceptable for better audio fidelity. Comfort should support long listening sessions without fatigue.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[excellent sound quality and detail]].",
+        "I\u2019m willing to pay more for [[clearly better audio performance]].",
+        "My budget is [[around $200, max $300]].",
+        "Comfort matters since I [[listen for long sessions]].",
+        "Durability is important but [[secondary to sound]].",
+        "I\u2019m fine with [[wired if it sounds better]].",
+        "I don\u2019t care much about [[extra smart features]]."
+      ]
+    },
+    {
+      "id": "earbuds_009",
+      "gender": "female",
+      "background": "Casual listener who mainly watches videos on a tablet at home in the evenings.",
+      "ground_truth_need": "She wants simple, comfortable earbuds for watching videos without fuss. Comfort is the primary concern, especially avoiding deep in-ear designs. Budget is modest, targeting $30 with a hard stop at $50. Sound quality should be clear for dialogue, while bass performance is less important. Durability matters since previous earbuds failed on one side, but she does not need rugged, sports-focused models. Wired earbuds are preferred for simplicity.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "Comfort is my main concern, especially [[not having them jam deep in my ears]].",
+        "I mostly use them for [[watching videos and shows]].",
+        "I want to keep the price [[around $30, max $50]].",
+        "Sound should be [[clear for voices]].",
+        "I need them to [[not lose sound in one ear]].",
+        "I prefer [[simple wired earbuds]].",
+        "Bass-heavy tuning is [[not important to me]]."
+      ]
+    },
+    {
+      "id": "earbuds_010",
+      "gender": "male",
+      "background": "Outdoor enthusiast who hikes, bikes, and camps regularly.",
+      "ground_truth_need": "He needs earbuds that can survive outdoor use, including sweat, light rain, and dust. Durability and water resistance are the most important factors. Budget is flexible, aiming for $120 with a maximum of $180 if the earbuds are truly rugged. Wireless is preferred for mobility, and battery life should last through long hikes. Sound quality should be enjoyable but is secondary to reliability and toughness.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My biggest requirement is [[durability for outdoor use]].",
+        "They need to [[handle sweat and light rain]].",
+        "My budget is [[around $120, up to $180]].",
+        "Wireless matters for [[hiking and biking]].",
+        "Battery life should [[last through long outings]].",
+        "Sound quality just needs to [[be enjoyable]].",
+        "I care more about [[toughness than style]]."
+      ]
+    },
+    {
+      "id": "earbuds_011",
+      "gender": "female",
+      "background": "Works in customer support and switches between laptop and phone calls throughout the day.",
+      "ground_truth_need": "She wants earbuds with reliable microphone performance and easy device switching. The top priority is call clarity on both laptop and phone. Budget is moderate, around $80 with a hard limit of $120. Wireless connectivity is preferred for convenience, but stability matters more than range. Comfort is important for all-day wear, and sound quality for music is secondary to voice performance.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[clear voice quality on calls]].",
+        "I need them to [[switch easily between devices]].",
+        "I\u2019m budgeting [[around $80, max $120]].",
+        "Comfort matters since I [[wear them all workday]].",
+        "Wireless is helpful but [[connection stability matters more]].",
+        "Music quality is [[less important than calls]].",
+        "I don\u2019t need [[premium noise cancellation]]."
+      ]
+    },
+    {
+      "id": "earbuds_012",
+      "gender": "male",
+      "background": "Uses earbuds while falling asleep and for light listening at night.",
+      "ground_truth_need": "He is looking for wired earbuds that are comfortable enough to sleep in, with a low-profile design. Comfort is the most important factor, especially for side sleeping. Budget is modest, targeting $40 with a maximum of $70. Durability matters because earbuds often get tugged or twisted overnight. Sound quality should be soft and balanced, not aggressive, and inline controls are unnecessary.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "The most important thing is [[comfort for sleeping]].",
+        "They need to [[not stick out or hurt when side-lying]].",
+        "I want to spend [[around $40, max $70]].",
+        "Durability matters since I [[move around at night]].",
+        "Sound should be [[soft and balanced]].",
+        "I don\u2019t need [[inline controls]].",
+        "Wired is fine because [[I only use them in bed]]."
+      ]
+    },
+    {
+      "id": "earbuds_013",
+      "gender": "unspecified",
+      "background": "Tech-savvy user who dislikes frequent charging and prefers simple setups.",
+      "ground_truth_need": "They want non-wireless earbuds specifically to avoid battery degradation over time. The primary requirement is reliability without internal batteries. Budget is around $60 with a hard cap of $100. Durability at the cable is important, as previous earbuds failed near connectors. Sound quality should be comparable to standard smartphone earbuds. Comfort and passive noise isolation are minor but appreciated features.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[avoiding batteries and charging]].",
+        "I want them to [[last for years without electronics failing]].",
+        "My budget is [[around $60, max $100]].",
+        "Cable durability matters since [[connectors often fail]].",
+        "Sound should be [[on par with standard phone earbuds]].",
+        "Comfort is [[nice but not critical]].",
+        "Some passive isolation would be [[a bonus]]."
+      ]
+    },
+    {
+      "id": "earbuds_014",
+      "gender": "female",
+      "background": "Fitness enthusiast who attends high-intensity gym classes.",
+      "ground_truth_need": "She needs wireless earbuds designed for intense workouts, where secure fit is non-negotiable. Staying in place is the top priority, followed by sweat resistance. Budget is $90 with a firm maximum of $130. Battery life should cover multiple workouts without recharging. Sound quality should be energetic, but she is willing to compromise on audio detail if fit and durability are excellent.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[that they never fall out during workouts]].",
+        "They must [[handle heavy sweat]].",
+        "I\u2019m budgeting [[around $90, max $130]].",
+        "Battery life should [[cover several workouts]].",
+        "Sound should be [[energetic and punchy]].",
+        "I\u2019m okay sacrificing [[fine audio detail]].",
+        "Durability matters more than [[a sleek look]]."
+      ]
+    },
+    {
+      "id": "earbuds_015",
+      "gender": "male",
+      "background": "Office worker who listens to music quietly and wants something discreet.",
+      "ground_truth_need": "He wants small, unobtrusive earbuds suitable for wearing at work, sometimes even in one ear. Discreet size and comfort are the top priorities. Budget is modest, around $50 with a maximum of $80. Sound quality should be clear at low volumes. Durability matters because he uses them daily, but he does not need sports-level ruggedness. Wired earbuds are acceptable, and microphone quality is a minor plus.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main concern is [[a small, discreet design]].",
+        "Comfort matters since I [[wear them for hours at work]].",
+        "I want to spend [[around $50, max $80]].",
+        "Sound should be [[clear at low volumes]].",
+        "I need them to [[hold up to daily use]].",
+        "Being able to use [[just one ear sometimes]] is helpful.",
+        "A microphone is [[nice but not essential]]."
+      ]
+    },
+    {
+      "id": "earbuds_016",
+      "gender": "female",
+      "background": "Casual commuter who listens to podcasts and audiobooks.",
+      "ground_truth_need": "She needs earbuds optimized for speech clarity rather than music. Clear mids and vocals are the most important factor. Budget is around $40, with a hard cap at $60. Durability is important since she frequently wraps the cable around her phone. Comfort matters for longer listening sessions, and she prefers wired earbuds for simplicity. Bass performance is not a concern.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[clear vocals for podcasts]].",
+        "I mostly use them for [[audiobooks and speech]].",
+        "My budget is [[around $40, max $60]].",
+        "Durability matters since I [[wrap the cable often]].",
+        "Comfort is important for [[long listening sessions]].",
+        "I prefer [[wired for simplicity]].",
+        "Strong bass is [[not important to me]]."
+      ]
+    },
+    {
+      "id": "earbuds_017",
+      "gender": "male",
+      "background": "Tech enthusiast who upgrades devices often and values compatibility.",
+      "ground_truth_need": "He wants earbuds that work seamlessly across Android devices, with reliable controls and compatibility. Compatibility is the top priority. Budget is flexible, targeting $70 with a maximum of $120. Sound quality should be solid but not necessarily premium. Durability matters since he uses them daily, and comfort should be good for moderate sessions. He prefers wired USB-C earbuds to avoid dongles.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[full compatibility with Android devices]].",
+        "I prefer [[USB-C instead of a dongle]].",
+        "I\u2019m budgeting [[around $70, max $120]].",
+        "Sound quality should be [[solid but not overkill]].",
+        "Durability matters for [[daily use]].",
+        "Comfort should be [[good for moderate sessions]].",
+        "I don\u2019t need [[audiophile-level tuning]]."
+      ]
+    },
+    {
+      "id": "earbuds_018",
+      "gender": "female",
+      "background": "Uses earbuds casually for music while doing chores at home.",
+      "ground_truth_need": "She wants affordable earbuds that are simple and reliable for light use. Price is the most important factor, aiming under $25 with a hard maximum of $35. Durability is important because cheap earbuds have failed quickly in the past. Sound quality should be pleasant but not detailed. Comfort matters for occasional extended listening, and she is fine with wired designs.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[keeping them very affordable]].",
+        "I\u2019m trying to stay [[under $25]].",
+        "They need to [[last longer than cheap pairs]].",
+        "Sound should be [[pleasant for casual listening]].",
+        "Comfort matters for [[longer chores]].",
+        "Wired is fine since [[I use them at home]].",
+        "I don\u2019t need [[any advanced features]]."
+      ]
+    },
+    {
+      "id": "earbuds_019",
+      "gender": "male",
+      "background": "Runner who listens to music outdoors in all weather conditions.",
+      "ground_truth_need": "He needs earbuds that can handle sweat and occasional rain during outdoor runs. Water resistance is the top priority, followed by a secure fit. Budget is around $100, with a maximum of $150. Wireless is preferred to avoid snagging cords. Sound quality should be consistent even when wet, and battery life should last multiple runs.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "The most important thing is [[strong water and sweat resistance]].",
+        "They also need to [[stay secure while running]].",
+        "My budget is [[around $100, max $150]].",
+        "Wireless is important so I [[don\u2019t snag cords]].",
+        "Sound should [[stay consistent when wet]].",
+        "Battery life should [[cover several runs]].",
+        "I care less about [[premium audio tuning]]."
+      ]
+    },
+    {
+      "id": "earbuds_020",
+      "gender": "unspecified",
+      "background": "Works long shifts and listens to music continuously to stay focused.",
+      "ground_truth_need": "They want earbuds that can handle very long daily listening sessions without failing. Durability over time is the primary requirement. Battery life or cable reliability comes next depending on design. Budget is around $150 with flexibility up to $200 if longevity is proven. Comfort is important for extended wear, and sound quality should be clear and non-fatiguing. They value reliability over cutting-edge features.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[long-term durability]].",
+        "I use them for [[many hours every day]].",
+        "I\u2019m budgeting [[around $150, up to $200]].",
+        "Comfort matters for [[extended wear]].",
+        "Sound should be [[clear and non-fatiguing]].",
+        "I value [[reliability over fancy features]].",
+        "I\u2019m open to wired or wireless as long as [[they last]]."
+      ]
+    },
+    {
+      "id": "earbuds_021",
+      "gender": "female",
+      "background": "Uses an iPhone at work, keeps earbuds in a pocket all shift, and is tired of replacing pairs that fail near connectors.",
+      "ground_truth_need": "She needs iPhone-compatible wired earbuds with a lightning connector, with durability as the primary driver because failures keep happening right at the connector strain point. Her target budget is $30\u2013$40, and her hard maximum is $60 if the cable and connector reinforcement are clearly better. Comfort for long shifts matters, and microphone quality should be acceptable for quick calls, but rugged wiring and a sturdy connector are more important than sound upgrades. She prefers a thicker, less flimsy cable and dislikes fragile, ultralight builds.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[a lightning-connector pair that won\u2019t fail near the plug]].",
+        "I need them to [[survive being carried in my pocket all day]].",
+        "I\u2019m trying to keep it [[around $40, with $60 as the absolute max]].",
+        "Comfort matters because I [[wear them for long shifts]].",
+        "I\u2019d like [[a thicker, reinforced cable]].",
+        "A mic is [[helpful for quick calls]].",
+        "Sound quality just needs to [[be solid for everyday listening]]."
+      ]
+    },
+    {
+      "id": "earbuds_022",
+      "gender": "male",
+      "background": "Recently switched to an Android phone without a headphone jack and wants simple audio for commuting and errands.",
+      "ground_truth_need": "He wants inexpensive USB-C wired earbuds that feel straightforward and reliable, prioritizing price first because he doesn\u2019t want to risk costly gear. His target is $20\u2013$25 with a strict cap at $30. Sound should be comparable to basic phone earbuds, and durability should be better than ultra-cheap pairs that die quickly. He prefers not having to charge anything and wants a comfortable fit for daily commuting. Extra features are unnecessary if they add cost or bulk.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[USB-C wired earbuds that don\u2019t require charging]].",
+        "I really need to keep the cost [[under $25]].",
+        "My hard cap is [[$30, no exceptions]].",
+        "I want them to [[last longer than bargain pairs]].",
+        "Sound should be [[similar to basic phone earbuds]].",
+        "Comfort matters for [[daily commuting]].",
+        "I don\u2019t care about [[extra features or flashy design]]."
+      ]
+    },
+    {
+      "id": "earbuds_023",
+      "gender": "unspecified",
+      "background": "Takes frequent calls in noisy places and wants to sound clear without carrying a bulky headset.",
+      "ground_truth_need": "They need true wireless earbuds primarily for call performance in loud environments, with the top requirement being strong voice pickup and noise reduction for the microphone so callers hear less background. Budget is mid-range: target $90\u2013$120 with a hard maximum of $150. Comfort for extended calls matters, and stable Bluetooth is important, but music sound quality is secondary. They prefer a compact case and dislike complicated touch controls that trigger accidentally.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "The main thing I need is [[a microphone that keeps my voice clear in noisy places]].",
+        "I prefer [[true wireless so I\u2019m not dealing with cables]].",
+        "My budget is [[around $120, with $150 as the max]].",
+        "Comfort matters because I [[take long calls]].",
+        "Bluetooth needs to [[stay stable without dropouts]].",
+        "I\u2019d like [[a compact charging case]].",
+        "I want [[simple controls that don\u2019t misfire]]."
+      ]
+    },
+    {
+      "id": "earbuds_024",
+      "gender": "female",
+      "background": "Works out regularly and has significant hearing loss, using music mainly for motivation and rhythm.",
+      "ground_truth_need": "She needs workout earbuds where loudness is the primary requirement, since she relies on higher volume more than fidelity. The next priority is a secure fit that stays put during gym movement. Her budget target is $80 with a hard max of $120 if volume and fit are truly better. Sweat resistance is important for reliability, and comfort matters because pressure points become painful over time. Sound quality can be average as long as output is strong and consistent.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[getting earbuds that can play very loud]].",
+        "They must [[stay securely in my ears during workouts]].",
+        "My budget is [[around $80, with $120 as the hard limit]].",
+        "They need to [[handle heavy sweating]].",
+        "Comfort matters so they [[don\u2019t hurt after a while]].",
+        "I\u2019m fine if the sound is [[not audiophile-level]].",
+        "I just need volume to [[stay consistent in both ears]]."
+      ]
+    },
+    {
+      "id": "earbuds_025",
+      "gender": "male",
+      "background": "Walks a lot with his phone in his pocket and keeps killing earbuds through jack wear and cable strain.",
+      "ground_truth_need": "He wants wired earbuds with an especially robust 3.5mm plug and strain relief, because static and one-sided audio failures from pocket stress are his main recurring issue. Durability at the connector is the top priority, followed by a stout cable that resists twisting. Budget is target $35\u2013$50 with a hard max of $75 if the build is clearly stronger. Sound quality should be decent for gym and walks, and he\u2019s fine without inline controls or a mic.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[a really strong 3.5mm plug that won\u2019t develop static]].",
+        "I need [[solid strain relief so pocket use doesn\u2019t kill them]].",
+        "I\u2019m aiming for [[$50 or less, max $75]].",
+        "The cable should be [[stout and resistant to twisting]].",
+        "Sound quality should be [[decent for workouts]].",
+        "I\u2019d rather avoid [[bulky inline controls]].",
+        "A microphone is [[not important to me]]."
+      ]
+    },
+    {
+      "id": "earbuds_026",
+      "gender": "female",
+      "background": "Runs several times a week and hates when a heavy inline control pulls one earbud out mid-run.",
+      "ground_truth_need": "She needs wired earbuds for running where the top requirement is a lightweight cable with no heavy inline control module that tugs the fit loose. Sweat resistance is next because her earbuds often sound uneven once she starts sweating. Budget is $70\u2013$90 with a firm cap at $100 if the design solves her stability problem. She wants acceptable sound but doesn\u2019t need premium tuning. Cable durability matters, especially avoiding short cords that snag while moving.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top requirement is [[no heavy inline control that yanks an earbud out]].",
+        "They must [[handle sweat without muffling one side]].",
+        "I\u2019m willing to spend [[$70\u2013$90, with $100 as the max]].",
+        "The cord should be [[durable and not too short]].",
+        "Sound only needs to [[be mid-level, not perfect]].",
+        "I want them to [[stay put while running]].",
+        "I don\u2019t need [[extra features beyond basics]]."
+      ]
+    },
+    {
+      "id": "earbuds_027",
+      "gender": "unspecified",
+      "background": "Prefers minimalist gadgets and wants true wireless earbuds that fit in a pocket without a bulky case.",
+      "ground_truth_need": "They want true wireless earbuds with a compact, slim charging case as the primary requirement, because portability matters most. Comfort is next, aiming for lightweight earbuds that don\u2019t feel intrusive. Budget is flexible but not unlimited: target $120 with a hard maximum of $200 for the right size and comfort. They also want low latency for videos and casual gaming. Sound quality should be good, and passive isolation is a bonus, but they don\u2019t want an oversized case or overly gimmicky features.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[a slim, pocketable charging case]].",
+        "I want [[lightweight earbuds that feel comfortable]].",
+        "My budget is [[around $120, max $200]].",
+        "Low latency matters because I [[watch lots of videos]].",
+        "Sound should be [[good for everyday music]].",
+        "Some isolation is [[nice but not required]].",
+        "I don\u2019t want [[a bulky or flashy design]]."
+      ]
+    },
+    {
+      "id": "earbuds_028",
+      "gender": "male",
+      "background": "Sound-focused listener who wants the best wireless audio he can get and is willing to pay for it.",
+      "ground_truth_need": "He wants premium Bluetooth earbuds where sound quality is the primary driver, seeking top-tier clarity and strong bass control. Battery life is important but secondary, aiming for all-day use with a reliable case. His budget target is $350 with a hard maximum of $500 if the audio performance is clearly best-in-class. Comfort should support long sessions, and he expects stable connectivity. He is less interested in brand hype and more in consistent performance and build quality.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[the best possible sound quality in Bluetooth earbuds]].",
+        "I also need [[strong battery life for long days]].",
+        "Budget-wise, I\u2019m okay with [[up to $500, but I\u2019d prefer closer to $350]].",
+        "Comfort matters because I [[listen for hours]].",
+        "Connectivity must be [[stable with minimal dropouts]].",
+        "Build quality should [[feel premium and durable]].",
+        "I\u2019m not looking for [[gimmicky features]]."
+      ]
+    },
+    {
+      "id": "earbuds_029",
+      "gender": "female",
+      "background": "Works in an office with desk phones and a mobile phone, taking calls throughout the day while also listening to music.",
+      "ground_truth_need": "She needs earbuds with a microphone for work where seamless switching between devices is the top priority, ideally handling a desk phone and a cell phone without hassle. Call clarity is next because coworkers report her voice sounds inconsistent. Budget target is $100 with a strict cap at $160. Comfort for long wear is important, and a neckband style is acceptable if it improves reliability. Music sound quality should be good enough, but business calling performance is the focus.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[easy switching between my phone and my desk device]].",
+        "I need [[a microphone that sounds clear to other people]].",
+        "My budget is [[around $100, max $160]].",
+        "Comfort matters since I [[wear them for long workdays]].",
+        "I\u2019m open to [[a neckband style if it\u2019s more reliable]].",
+        "Music quality just needs to [[be fine for background listening]].",
+        "I prefer something that [[doesn\u2019t require constant fiddling]]."
+      ]
+    },
+    {
+      "id": "earbuds_030",
+      "gender": "male",
+      "background": "Sweats heavily while running and has had multiple earbuds fail from moisture over a few months.",
+      "ground_truth_need": "He wants Bluetooth earbuds for running where water and sweat resistance is the primary dealbreaker, because moisture has killed every pair he\u2019s owned. Durability is next, aiming for something that lasts at least a couple of years. Budget target is $150 with a hard maximum of $200 if the waterproofing is genuinely strong. Fit should be secure, battery should cover long runs, and sound quality can be \u2018good enough\u2019 as long as it doesn\u2019t degrade when wet.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top requirement is [[serious sweat and water resistance]].",
+        "I need them to [[last more than a few months]].",
+        "I can spend [[around $150, up to $200]].",
+        "They should [[stay secure while I run]].",
+        "Battery needs to [[cover longer workouts]].",
+        "Sound just has to [[be good enough]].",
+        "I don\u2019t want performance to [[get muffled when I sweat]]."
+      ]
+    },
+    {
+      "id": "earbuds_031",
+      "gender": "unspecified",
+      "background": "Plays mobile games and watches streams, and gets annoyed by audio delay when using wireless earbuds.",
+      "ground_truth_need": "They want true wireless earbuds primarily optimized for low latency, since audio delay is their biggest frustration for gaming and video. Comfort is important for long sessions, and stable Bluetooth is required to avoid dropouts. Budget target is $80\u2013$100 with a hard maximum of $140 if latency is demonstrably better. Sound quality should be decent, and a compact case is preferred. Noise cancellation is not a priority compared to latency and stability.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[very low latency for gaming and video]].",
+        "I need [[a stable connection without dropouts]].",
+        "My budget is [[around $100, max $140]].",
+        "Comfort matters for [[long sessions]].",
+        "Sound quality should be [[decent for everyday use]].",
+        "I\u2019d like [[a compact charging case]].",
+        "Noise cancellation is [[not a big deal to me]]."
+      ]
+    },
+    {
+      "id": "earbuds_032",
+      "gender": "male",
+      "background": "Buys budget earbuds often and wants something wired that finally stops failing on one side after a few weeks.",
+      "ground_truth_need": "He needs classic wired earbuds where durability is the top priority, specifically avoiding the common one-ear failure he keeps encountering. He targets $60 and will not exceed $100. He wants a cord that resists twisting and cracking, and a plug that doesn\u2019t loosen over time. Sound quality should be solid but not the primary focus, and comfort should allow daily at-home use. He is fine skipping inline controls and prefers straightforward, sturdy construction.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[wired earbuds that don\u2019t die in one ear]].",
+        "I need [[a cord that won\u2019t crack from twisting]].",
+        "Budget-wise I\u2019m aiming [[around $60, max $100]].",
+        "The plug should [[stay firm without loosening]].",
+        "Sound should be [[solid but not the main thing]].",
+        "Comfort matters for [[daily home use]].",
+        "I\u2019d rather avoid [[extra inline controls]]."
+      ]
+    },
+    {
+      "id": "earbuds_033",
+      "gender": "female",
+      "background": "Commutes and listens to music while moving around, but hates being tied to charging routines for small devices.",
+      "ground_truth_need": "She wants wired earbuds with a USB-C connector, primarily to avoid wireless charging habits and battery wear over time. Reliability is the top priority, including durable cabling. Budget is important: target $25\u2013$35 with a hard max of $50. Sound quality should be comparable to mainstream earbuds. Comfort matters for commuting, and she would appreciate mild passive noise reduction. She dislikes fragile cables and wants something she can toss into a bag without worry.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[USB-C wired earbuds so I don\u2019t have to charge anything]].",
+        "I need them to [[hold up to being tossed in a bag]].",
+        "I\u2019m trying to spend [[$35 or less, max $50]].",
+        "The cable should [[feel durable and not flimsy]].",
+        "Sound quality should be [[similar to mainstream earbuds]].",
+        "Comfort matters for [[commuting]].",
+        "Some passive isolation would be [[a nice bonus]]."
+      ]
+    },
+    {
+      "id": "earbuds_034",
+      "gender": "non-binary",
+      "background": "Works in a busy caf\u00e9 and wants earbuds mainly for calls without carrying a full headset.",
+      "ground_truth_need": "They want earbuds where call quality is the primary requirement, especially reducing background noise transmitted to the other person. Budget is constrained: target $70 with a hard maximum of $100. They prefer true wireless for mobility and want an easy fit that can be worn for a few hours without soreness. Music performance is secondary, and they dislike overly sensitive touch controls. Durability should be reasonable for daily use in a fast-paced environment.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top need is [[a mic that doesn\u2019t send tons of background noise on calls]].",
+        "I prefer [[true wireless so I can move around]].",
+        "My budget is [[around $70, max $100]].",
+        "Comfort matters for [[a few hours at a time]].",
+        "I want [[controls that aren\u2019t overly sensitive]].",
+        "Music quality is [[secondary to calls]].",
+        "They should be [[durable enough for daily use]]."
+      ]
+    },
+    {
+      "id": "earbuds_035",
+      "gender": "male",
+      "background": "Lifts weights and keeps breaking earbuds through rough handling, prioritizing toughness over perfect sound.",
+      "ground_truth_need": "He needs workout earbuds where durability is the dominant priority, since his gear gets dropped, stuffed in pockets, and used while sweating. He prefers a simple, rugged design with strong strain relief and materials that can take abuse. Budget is tight: target $40 with a hard max of $70. Sound quality can be average, but they must stay reasonably secure during exercise. He prefers wired or wireless, whichever is tougher, and doesn\u2019t care about fancy noise cancellation.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[a pair that can take a beating and not break]].",
+        "They need to [[handle sweat during workouts]].",
+        "I\u2019m trying to keep it [[around $40, max $70]].",
+        "Sound quality can be [[just average]].",
+        "They should [[stay reasonably secure while lifting]].",
+        "I don\u2019t care about [[noise cancellation]].",
+        "I\u2019m open to wired or wireless, but [[toughness comes first]]."
+      ]
+    },
+    {
+      "id": "earbuds_036",
+      "gender": "female",
+      "background": "Watches videos on a tablet and wants a simple, comfortable wired option that won\u2019t turn into a recurring replacement.",
+      "ground_truth_need": "She wants wired in-ear earbuds with comfort as the top priority, because uncomfortable tips make her stop using them. Durability is next since she\u2019s had repeated single-ear failures. Budget is modest: target $25\u2013$35 with a hard cap of $60 if they clearly last longer. Sound quality should be clear enough for dialogue and casual music. She prefers a straightforward design without excessive bass emphasis and doesn\u2019t need a microphone.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[a comfortable fit that doesn\u2019t irritate my ears]].",
+        "I need them to [[not fail on one side after a short time]].",
+        "I\u2019m aiming for [[$35 or less, max $60]].",
+        "Sound should be [[clear for voices and videos]].",
+        "I prefer [[a straightforward wired design]].",
+        "I don\u2019t want [[overly boosted bass]].",
+        "A microphone is [[not necessary for me]]."
+      ]
+    },
+    {
+      "id": "earbuds_037",
+      "gender": "male",
+      "background": "Spends time outdoors hiking and jogging, and wants wireless earbuds that actually last through sweat and long sessions.",
+      "ground_truth_need": "He needs durable wireless earbuds for outdoor activity, with the primary requirement being a secure fit that doesn\u2019t loosen during movement. Sweat resistance and reliability come next because his past pairs died quickly. He targets $100 and will not exceed $160. Battery life should support long outings, and connectivity should remain stable with the phone in a pocket. Sound quality should be enjoyable but is less important than durability and fit.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[a secure fit that stays put outdoors]].",
+        "They must [[handle sweat and rough use]].",
+        "My budget is [[around $100, max $160]].",
+        "Battery life should [[last through long outings]].",
+        "The connection needs to [[stay stable with my phone in my pocket]].",
+        "Sound quality should be [[enjoyable but not the main focus]].",
+        "I care more about [[reliability than extra features]]."
+      ]
+    },
+    {
+      "id": "earbuds_038",
+      "gender": "unspecified",
+      "background": "Listens to music while working and prefers minimal daily maintenance, valuing longevity over new tech.",
+      "ground_truth_need": "They want earbuds that last for years, prioritizing long-term reliability above all else. They are open to either wired or wireless, but if wireless, they want proven battery longevity and a case that doesn\u2019t become a failure point. Budget target is $150 with a hard cap of $220 if durability is convincingly better. Comfort for multi-hour listening matters, and they want consistent sound without buzzing developing over time. They don\u2019t need high-end noise cancellation or app-heavy customization.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[long-term reliability that doesn\u2019t degrade quickly]].",
+        "I need them to [[avoid developing buzzing or weird audio issues]].",
+        "My budget is [[around $150, max $220]].",
+        "Comfort matters for [[multi-hour listening]].",
+        "If they\u2019re wireless, I want [[a case that won\u2019t become the weak point]].",
+        "I don\u2019t need [[strong noise cancellation]].",
+        "I\u2019d rather avoid [[app-heavy customization]]."
+      ]
+    },
+    {
+      "id": "earbuds_039",
+      "gender": "female",
+      "background": "Prefers phone-style earbuds that sit more shallowly and wants Android-compatible controls without trial-and-error purchases.",
+      "ground_truth_need": "She wants comfortable earbuds that don\u2019t insert deeply, similar to shallow-fit designs, with Android-compatible media controls as a key requirement. Comfort is the top priority, followed by reliable play/pause and volume control behavior on Android. Budget target is $35\u2013$45 with a hard maximum of $70. Durability matters because she\u2019s tired of replacing pairs, and sound quality should be at least comparable to standard included earbuds. She prefers wired for simplicity.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[a shallow-fit style that doesn\u2019t go deep in my ear]].",
+        "I need [[media controls that actually work properly on Android]].",
+        "I\u2019m aiming for [[around $45, max $70]].",
+        "I want them to [[last longer than my usual pairs]].",
+        "Sound should be [[at least as good as standard earbuds]].",
+        "I prefer [[wired for simplicity]].",
+        "I don\u2019t need [[premium noise cancellation]]."
+      ]
+    },
+    {
+      "id": "earbuds_040",
+      "gender": "male",
+      "background": "Commutes with a backpack and tends to toss earbuds in quickly, repeatedly damaging cables and housings.",
+      "ground_truth_need": "He needs earbuds that survive rough storage and frequent tangling, with durability as the primary requirement. He wants reinforced cable entry points and strain relief to prevent the common wire separation that has ruined past pairs. Budget is a major constraint: target $20 with a hard cap of $40. Sound quality should be good enough for daily music, and he prefers a straightforward wired pair so there\u2019s no charging. He dislikes flimsy cables and wants something he can toss into a bag without babying.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[durability when they\u2019re shoved into a backpack]].",
+        "I need [[reinforced cable entry points so wires don\u2019t separate]].",
+        "I\u2019m trying to keep it [[around $20, max $40]].",
+        "I prefer [[wired so there\u2019s no charging hassle]].",
+        "Sound quality should be [[good enough for daily music]].",
+        "I want a cable that [[doesn\u2019t feel flimsy]].",
+        "I don\u2019t want to [[have to baby them to keep them working]]."
+      ]
+    },
+    {
+      "id": "earbuds_041",
+      "gender": "female",
+      "background": "Lives in a city with a noisy household and wants earbuds mainly to peacefully listen to music in shared spaces.",
+      "ground_truth_need": "She needs earbuds with strong passive or active noise isolation because loud background sounds at home distract her while listening to music or podcasts. Noise isolation is the top priority, followed by comfort for extended wear. Her budget is modest, targeting $80 with a hard maximum of $120 for effective noise-blocking. Bluetooth stability matters because frequent disconnects frustrate her, and battery life should cover long listening sessions. She prefers wireless for freedom of movement and dislikes bulky charging cases.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[effective noise isolation]].",
+        "Comfort matters for [[long listening sessions]].",
+        "My budget is [[around $80, max $120]].",
+        "I want [[wireless for freedom of movement]].",
+        "Bluetooth needs to [[stay stable without frequent dropouts]].",
+        "Battery life should [[cover extended use without charging often]].",
+        "I dislike [[bulky charging cases]]."
+      ]
+    },
+    {
+      "id": "earbuds_042",
+      "gender": "male",
+      "background": "Runs marathons and wants earbuds that can last long distances outdoors with minimal chafing or movement.",
+      "ground_truth_need": "He is looking for wireless earbuds for marathon running where secure fit and sweat resistance are his most important criteria. The top requirement is that they stay reliably in place even during long races. Battery life should support up to 10+ hours of use without requiring a mid-run charge. His budget target is $150 with a hard maximum of $200 if the features are truly marathon-worthy. Sound quality should be energetic and motivating, and he prefers earbuds with intuitive physical controls that don\u2019t slip when wet.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[a secure fit that won\u2019t loosen on long runs]].",
+        "They need [[serious sweat resistance]].",
+        "I\u2019m aiming for [[about $150, max $200]].",
+        "Battery life should [[last 10+ hours without charging]].",
+        "Sound should be [[energetic and motivating]].",
+        "I want [[intuitive physical controls that don\u2019t slip when wet]].",
+        "I care less about [[noise cancellation features]]."
+      ]
+    },
+    {
+      "id": "earbuds_043",
+      "gender": "unspecified",
+      "background": "Enjoys audiobooks and podcasts while doing chores and small tasks around the house.",
+      "ground_truth_need": "They need earbuds that emphasize clear midrange and vocal reproduction, with that clarity as the top priority. Budget is secondary, around $60 with a hard cap at $85. Comfort matters for extended use, and they prefer wired earbuds to avoid battery and charging concerns. Durability is necessary because earbuds often get pulled accidentally during tasks. Noise isolation is nice but not essential, and inline controls should be easy to use without fumbling.",
+      "context_trail": [
+        "I want to buy earbuds.",
+        "My main priority is [[clear voice and midrange reproduction]].",
+        "I\u2019d like [[a comfortable fit for long chores]].",
+        "My budget is [[around $60, max $85]].",
+        "I prefer [[wired to avoid charging hassles]].",
+        "They must [[remain durable despite occasional tugs]].",
+        "Some noise isolation is [[a nice bonus]].",
+        "I want [[inline controls that are easy to use]]."
+      ]
+    },
+    {
+      "id": "earbuds_044",
+      "gender": "female",
+      "background": "Works from co-working spaces and hears chatter around her frequently.",
+      "ground_truth_need": "She wants wireless earbuds with active noise cancellation because background chatter at co-working spaces makes focusing difficult. Noise cancellation performance is the top requirement, followed by comfort for prolonged sessions. Budget is around $150 with a hard maximum of $220 for strong ANC. Battery life should support long working days without frequent charges. She prefers stable Bluetooth connectivity and desires intuitive controls. Sound quality should be neutral and non-fatiguing for extended listening.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My biggest priority is [[strong active noise cancellation]].",
+        "Comfort matters for [[prolonged sessions]].",
+        "My budget is [[around $150, max $220]].",
+        "Battery life should [[last all day without frequent charging]].",
+        "I want [[stable Bluetooth connectivity]].",
+        "Controls should be [[intuitive and easy to use]].",
+        "Sound should be [[neutral and non-fatiguing]]."
+      ]
+    },
+    {
+      "id": "earbuds_045",
+      "gender": "male",
+      "background": "Listens to audio for long stretches while working at a desk and doesn\u2019t want to recharge often.",
+      "ground_truth_need": "He needs wireless earbuds with exceptional battery longevity because he frequently works 10+ hours wearing them. Battery life is the primary priority, followed by stable connectivity to his laptop and phone. His budget target is $180 with a hard cap of $240 if the battery life justifies it. Comfort is important for all-day wear, and sound quality should be clear and balanced. He doesn\u2019t care much for active noise cancellation but dislikes flimsy build quality.",
+      "context_trail": [
+        "I want earbuds.",
+        "My main priority is [[exceptional battery longevity for 10+ hours of use]].",
+        "I also need [[stable connectivity to laptop and phone]].",
+        "My budget is [[around $180, max $240]].",
+        "Comfort is important for [[all-day wear]].",
+        "Sound should be [[clear and balanced]].",
+        "I don\u2019t need [[active noise cancellation]].",
+        "I dislike [[flimsy build quality]]."
+      ]
+    },
+    {
+      "id": "earbuds_046",
+      "gender": "unspecified",
+      "background": "Has sensitive ears that hurt after standard in-ear tips and wants something softer and gentler.",
+      "ground_truth_need": "They want earbuds designed for maximum comfort and soft, hypoallergenic tips because typical silicone tips cause soreness. Comfort and skin-friendly materials are the top requirement. Budget is modest, targeting $50 with a hard maximum of $90 if truly comfortable ear tips are included. Sound quality doesn\u2019t need to be premium but should be smooth and gentle, not sharp. Wiring or wireless is secondary, and they dislike deep insertion styles.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[maximum comfort with soft, hypoallergenic tips]].",
+        "I need them to [[not cause soreness after a while]].",
+        "My budget is [[around $50, max $90]].",
+        "Sound should be [[smooth and gentle, not sharp]].",
+        "I\u2019m fine with [[wired or wireless alike]].",
+        "I hate [[deep insertion styles]].",
+        "I care less about [[extra features like ANC]]."
+      ]
+    },
+    {
+      "id": "earbuds_047",
+      "gender": "female",
+      "background": "Likes listening to music while cooking and cleaning and gets annoyed by cords snagging on objects.",
+      "ground_truth_need": "She wants wireless earbuds with reliable Bluetooth because cords constantly snag on kitchen and household items. Wireless connectivity stability is the top priority, followed by a comfortable fit that doesn\u2019t fall out while moving around the house. Her budget is budget-conscious, targeting $60 with a hard cap of $90. Sound quality should be clear for music and podcasts, and battery life should last through typical household tasks. She dislikes overly complex controls.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[reliable Bluetooth connectivity without dropouts]].",
+        "They should [[stay comfortable while I move around]].",
+        "My budget is [[around $60, max $90]].",
+        "Sound should be [[clear for music and podcasts]].",
+        "Battery life should [[cover typical household tasks]].",
+        "I really dislike [[overly complex controls]].",
+        "Wireless is [[important to avoid cords snagging]]."
+      ]
+    },
+    {
+      "id": "earbuds_048",
+      "gender": "male",
+      "background": "Student who frequently watches lecture videos and wants earbuds that don\u2019t fall out during long sessions.",
+      "ground_truth_need": "He is looking for earbuds prioritizing secure fit for long lecture videos, as frequently losing fit has disrupted his learning. Comfort comes next for hours of wear. Budget is tight: target $30 with a hard maximum of $50 if they offer better fit and comfort. Wired earbuds are acceptable for simplicity. Sound quality should be clear for speech. He dislikes earbuds that press too hard into his ear canals.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[a secure fit that stays put during long videos]].",
+        "Comfort matters for [[hours of wear]].",
+        "I\u2019m trying to keep it [[around $30, max $50]].",
+        "I\u2019m fine with [[wired for simplicity]].",
+        "Sound should be [[clear for speech and lectures]].",
+        "I don\u2019t want [[earbuds that press too hard]].",
+        "Durability just needs to [[hold up to regular use]]."
+      ]
+    },
+    {
+      "id": "earbuds_049",
+      "gender": "unspecified",
+      "background": "Frequently edits audio and video at home and wants accurate sound reproduction.",
+      "ground_truth_need": "They want earbuds with accurate, flat sound response for editing work where neutral tuning is critical. Sound accuracy is the dominant priority. Budget is flexible: target $200 with a hard maximum of $300 if professional-level tuning is provided. Comfort is next because they listen for extended periods. Durability and stable connectivity matter if wireless, and they want minimal latency for syncing audio and video. They dislike overly colored or bass-heavy sound signatures.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[accurate, flat sound for editing]].",
+        "I need [[comfort for extended listen sessions]].",
+        "My budget is [[around $200, max $300]].",
+        "Durability matters whether [[wired or wireless]].",
+        "If wireless, I need [[stable connectivity]].",
+        "I want [[minimal latency for audio/video sync]].",
+        "I dislike [[overly colored or bass-heavy sound]]."
+      ]
+    },
+    {
+      "id": "earbuds_050",
+      "gender": "female",
+      "background": "Enjoys podcasts in transit and wants earbuds that give clear speech even at low volume to avoid hearing damage.",
+      "ground_truth_need": "She wants earbuds with excellent clarity in vocal frequencies and balanced sound so she can hear podcasts at low volumes. Speech clarity is the primary priority, followed by durability for daily transit use. Budget is moderate: target $70 with a hard maximum of $100 if the clarity is significantly better. Comfortable fit is necessary, and she prefers wired earbuds to bypass battery concerns. Noise isolation is helpful but not essential.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[excellent speech clarity at low volumes]].",
+        "They should [[hold up to daily transit use]].",
+        "My budget is [[around $70, max $100]].",
+        "Comfort matters for [[long listening sessions]].",
+        "I prefer [[wired to avoid battery fuss]].",
+        "Some noise isolation is [[helpful but not essential]].",
+        "I don\u2019t want [[earbuds that hurt after a while]]."
+      ]
+    },
+    {
+      "id": "earbuds_051",
+      "gender": "male",
+      "background": "Spends long hours on calls with clients and wants earbuds that help him sound professional in noisy environments.",
+      "ground_truth_need": "He needs true wireless earbuds with excellent microphone clarity and strong noise reduction for the mic, because background noise frequently disrupts calls. The top priority is voice pickup quality and noise suppression on the outgoing mic. His budget target is $120 with a hard maximum of $180 if the mic performance is significantly better. Comfort for long calls and stable Bluetooth connectivity come next. He dislikes touch controls that misfire and prefers physical buttons or reliable tap control.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[outstanding microphone clarity in noisy places]].",
+        "I want them to [[reduce background noise in calls]].",
+        "My budget is [[around $120, no more than $180]].",
+        "Comfort for long calls matters because I [[use them many hours a day]].",
+        "I need [[stable Bluetooth connectivity with my devices]].",
+        "I don\u2019t like [[touch controls that misfire by accident]].",
+        "I prefer [[physical buttons or reliable tap controls]]."
+      ]
+    },
+    {
+      "id": "earbuds_052",
+      "gender": "female",
+      "background": "Prefers wired earbuds and is tired of replacing cheaply made ones that break quickly.",
+      "ground_truth_need": "She wants wired earbuds emphasizing durability and a reinforced strain relief at the cable entry points, since past pairs have failed near there. The top priority is a robust build that resists daily handling and pocket storage. Her budget target is $30 with a hard maximum of $60. Sound quality should be clear with solid mids, and comfort should support longer listening sessions. She dislikes very thin cables and fragile connectors.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[durability with reinforced strain relief at the cable entry]].",
+        "I need them to [[resist daily handling and pocket storage]].",
+        "I\u2019m aiming for [[around $30, max $60]].",
+        "Sound should be [[clear with solid mids]].",
+        "Comfort matters for [[long listening sessions]].",
+        "I dislike [[very thin, flimsy cables]].",
+        "I don\u2019t want [[fragile connectors]]."
+      ]
+    },
+    {
+      "id": "earbuds_053",
+      "gender": "non-binary",
+      "background": "Often watches long films and series on the go and wants earbuds with reliable battery life and comfort.",
+      "ground_truth_need": "They want true wireless earbuds with long battery life that lasts through multiple films without needing to recharge. Battery life is the top priority. Comfort for extended wear comes next, as ear fatigue ruins long sessions. Their budget is around $150 with a hard cap of $220 if the battery and comfort are exceptional. Sound quality should be rich and full, enhancing immersive audio. They dislike earbuds that slip out during movement or have touch controls that misregister frequently.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[very long battery life for multiple movies]].",
+        "Comfort matters for [[extended wear without fatigue]].",
+        "My budget is [[around $150, max $220]].",
+        "I want [[rich and full sound quality]].",
+        "They must [[stay secure while I move around]].",
+        "I dislike [[touch controls that misregister]].",
+        "I don\u2019t want [[earbuds that slip out easily]]."
+      ]
+    },
+    {
+      "id": "earbuds_054",
+      "gender": "male",
+      "background": "Runs and cycles outdoors and needs earbuds that can withstand sweat and occasional rain.",
+      "ground_truth_need": "He needs wireless earbuds with high sweat and moisture resistance because outdoor workouts frequently expose them to harsh conditions. Sweat resistance is the dominant priority, followed by secure fit. His budget is around $100 with a hard cap at $150 if the water resistance and fit are top-tier. Battery life should last through long workouts, and sound quality should stay consistent in humid conditions. He prefers earbuds with simple physical controls over touch controls that misfire when wet.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[high sweat and moisture resistance]].",
+        "They must [[stay secure during runs and rides]].",
+        "My budget is [[around $100, up to $150]].",
+        "Battery life should [[last through long workouts]].",
+        "Sound should [[stay consistent in humidity]].",
+        "I prefer [[simple physical controls]].",
+        "I don\u2019t want [[touch controls that misfire when wet]]."
+      ]
+    },
+    {
+      "id": "earbuds_055",
+      "gender": "female",
+      "background": "Frequently uses earbuds at work and wants something that stays comfortable all day.",
+      "ground_truth_need": "She wants earbuds that emphasize ergonomic comfort for long hours because discomfort makes her avoid wearing them all day. Comfort is the chief priority. Her budget is modest, targeting $50 with a hard cap at $80. Sound quality should be balanced without harsh highs, and durability should support daily wear. Wireless is preferred for convenience but battery longevity is secondary. She dislikes heavy earbuds that press too hard into her ears.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[ergonomic comfort for long all-day wear]].",
+        "I want them to [[avoid discomfort in my ears]].",
+        "My budget is [[around $50, max $80]].",
+        "Sound should be [[balanced without harsh highs]].",
+        "I prefer [[wireless for convenience]].",
+        "Battery longevity is [[secondary to comfort]].",
+        "I dislike [[heavy earbuds that press too hard]]."
+      ]
+    },
+    {
+      "id": "earbuds_056",
+      "gender": "unspecified",
+      "background": "Prefers earbuds that don\u2019t need to be charged and has an older phone without Bluetooth pairing.",
+      "ground_truth_need": "They want wired earbuds compatible with their older phone\u2019s 3.5mm jack, primarily to avoid charging hassles. Wired compatibility is the top priority. Their budget target is $30 with a firm cap of $50. Durability is next, because frequent use has broken past cheap pairs quickly. Sound quality should be decent, and comfort matters for daily listening. They dislike cables that feel too thin or tangled easily.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[wired earbuds that don\u2019t require charging]].",
+        "My budget is [[around $30, no more than $50]].",
+        "I need them to [[hold up through frequent use]].",
+        "Sound should be [[decent for everyday listening]].",
+        "Comfort matters for [[daily use]].",
+        "I dislike [[too-thin cables]].",
+        "I hate [[cables that tangle easily]]."
+      ]
+    },
+    {
+      "id": "earbuds_057",
+      "gender": "male",
+      "background": "Is investing in earbuds largely for watching videos and dislikes audio lag on wireless models.",
+      "ground_truth_need": "He needs earbuds with ultra-low latency because audio lag ruins video-watching experiences. Latency is the top priority. His budget target is $80 with a hard cap at $120 if lag reduction is significantly better. Bluetooth stability comes next to avoid dropouts. Comfort should support longer sessions, and sound quality should be clear for dialog and sound effects. He dislikes touch controls that accidentally pause or skip playback.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[ultra-low latency for videos]].",
+        "My budget is [[around $80, max $120]].",
+        "I need [[stable Bluetooth without dropouts]].",
+        "Comfort matters for [[long watch sessions]].",
+        "Sound should be [[clear for dialog and effects]].",
+        "I dislike [[touch controls that pause accidentally]].",
+        "I want [[controls that are reliable and simple]]."
+      ]
+    },
+    {
+      "id": "earbuds_058",
+      "gender": "female",
+      "background": "Likes frequent phone calls and wants earbuds that make her voice sound natural to listeners.",
+      "ground_truth_need": "She wants earbuds with a top-notch microphone that captures her voice naturally because others often complain she sounds distant or muffled. The mic quality is the primary priority. Her budget target is $90 with a hard cap at $130 if the voice clarity is excellent. Bluetooth stability comes next because frequent mid-call dropouts are frustrating. Comfort for multiple calls daily matters, and she prefers true wireless. She dislikes bulky earbuds that feel heavy.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[a microphone that captures my voice naturally]].",
+        "My budget is [[around $90, max $130]].",
+        "I need [[stable Bluetooth without mid-call dropouts]].",
+        "Comfort matters for [[multiple calls daily]].",
+        "I prefer [[true wireless for convenience]].",
+        "I dislike [[bulky earbuds that feel heavy]].",
+        "I want [[clear sound for calls and music]]."
+      ]
+    },
+    {
+      "id": "earbuds_059",
+      "gender": "non-binary",
+      "background": "Primarily listens to podcasts and wants earbuds that emphasize vocal clarity and minimal distortion.",
+      "ground_truth_need": "They need earbuds with excellent vocal clarity and minimal distortion, as podcasts are their main use case. Vocab clarity is the top requirement. Budget is moderate, targeting $70 with a hard maximum of $100. Comfortable fit comes next for long-listening sessions. Wired earbuds are fine to avoid Bluetooth hassles, and durability should prevent short-term failures. Passive isolation is appreciated but not essential.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[excellent vocal clarity with minimal distortion]].",
+        "My budget is [[around $70, max $100]].",
+        "Comfort matters for [[long podcast sessions]].",
+        "I\u2019m fine with [[wired to avoid Bluetooth issues]].",
+        "They should [[not fail after short use]].",
+        "Some passive isolation is [[appreciated but not essential]].",
+        "I don\u2019t need [[extra fancy features]]."
+      ]
+    },
+    {
+      "id": "earbuds_060",
+      "gender": "male",
+      "background": "Watches movies and streams at home and wants earbuds that offer immersive, wide sound for media.",
+      "ground_truth_need": "He wants earbuds with an immersive, wide sound stage because media consumption is his primary use. Sound signature and richness are the top priority. His budget target is $150 with a hard cap at $250 if audio quality is excellent. Comfort for long streaming sessions is next, and wireless with low latency is preferred. Battery life should support multiple episodes without charging. He dislikes overly bass-heavy tuning that drowns out dialogue.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[immersive, wide sound for movies and media]].",
+        "My budget is [[around $150, max $250]].",
+        "Comfort matters for [[long streaming sessions]].",
+        "I prefer [[wireless with low latency]].",
+        "Battery life should [[cover multiple episodes without charging]].",
+        "I dislike [[overly bass-heavy tuning]].",
+        "I want [[clear dialogue alongside rich sound]]."
+      ]
+    },
+    {
+      "id": "earbuds_061",
+      "gender": "female",
+      "background": "Commutes by bus and keeps earbuds in her coat pocket, where cables often kink and fail after a few months.",
+      "ground_truth_need": "She needs wired earbuds where long-term durability is the top priority, specifically a tough cable and strain relief that won\u2019t crack from pocket use. She targets $25 and has a hard maximum of $45 if the build quality is clearly sturdier than budget pairs. Sound quality should be clean for pop and podcasts, but she\u2019s not chasing audiophile tuning. Comfort matters for 1\u20132 hour sessions, and she prefers a simple design without heavy inline modules that tug the cable.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[a cable that won\u2019t crack or fail from pocket use]].",
+        "I need them to [[last longer than a few months]].",
+        "I\u2019m trying to spend [[about $25, max $45]].",
+        "Sound quality should be [[clean for music and podcasts]].",
+        "Comfort matters for [[hour-long listening]].",
+        "I prefer [[a simple design without bulky modules]].",
+        "I don\u2019t care about [[extra features if they add fragility]]."
+      ]
+    },
+    {
+      "id": "earbuds_062",
+      "gender": "male",
+      "background": "Gym regular who sweats heavily and keeps replacing workout earbuds that stop working after moisture exposure.",
+      "ground_truth_need": "He needs wireless earbuds for workouts with sweat and water resistance as the primary dealbreaker, because moisture has repeatedly killed his pairs. The next priority is durability over time, aiming for at least a year of heavy use. Budget is $120 target with a hard cap of $170 if water protection is truly strong. Fit should stay secure during lifting and cardio, battery should cover long sessions, and sound quality just needs to be motivating rather than precise.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top requirement is [[serious sweat and water resistance]].",
+        "I need them to [[last through heavy gym use over time]].",
+        "My budget is [[around $120, max $170]].",
+        "They should [[stay secure during workouts]].",
+        "Battery life needs to [[cover long sessions]].",
+        "Sound just has to [[feel energetic]].",
+        "I don\u2019t need [[premium extras if they reduce durability]]."
+      ]
+    },
+    {
+      "id": "earbuds_063",
+      "gender": "non-binary",
+      "background": "Works in a shared apartment and wants to focus while studying without blasting volume.",
+      "ground_truth_need": "They need earbuds that block ambient noise effectively so they can study at low volume. Noise isolation is the top priority, followed by comfort for multi-hour use. Budget is constrained: target $90 with a hard maximum of $140 if the isolation is genuinely effective. Wireless is preferred for convenience, but stable connectivity matters more than range. Sound quality should be balanced, especially clear mids for spoken content, and they prefer a compact case.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[strong noise isolation so I can study]].",
+        "Comfort matters for [[multi-hour sessions]].",
+        "My budget is [[around $90, max $140]].",
+        "I prefer [[wireless for convenience]].",
+        "Bluetooth needs to [[stay stable and reliable]].",
+        "Sound should be [[balanced with clear mids]].",
+        "I\u2019d like [[a compact charging case]]."
+      ]
+    },
+    {
+      "id": "earbuds_064",
+      "gender": "male",
+      "background": "Takes calls while walking outside and wants people to hear him clearly even with traffic nearby.",
+      "ground_truth_need": "He wants true wireless earbuds primarily for call performance, where the microphone must keep his voice clear and reduce wind/traffic noise. That outgoing call quality is the top priority. Budget target is $100 with a hard cap of $160 if the mic performance is notably better. Comfort matters for frequent short calls, and he needs stable Bluetooth when his phone stays in a pocket. Music sound quality is secondary, and he dislikes overly sensitive touch controls.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[a microphone that keeps my voice clear outdoors]].",
+        "I need [[less wind and traffic noise on calls]].",
+        "My budget is [[around $100, max $160]].",
+        "Bluetooth should [[stay stable with my phone in my pocket]].",
+        "Comfort matters for [[frequent calls]].",
+        "Music quality is [[secondary to call quality]].",
+        "I want [[controls that don\u2019t trigger accidentally]]."
+      ]
+    },
+    {
+      "id": "earbuds_065",
+      "gender": "female",
+      "background": "Watches shows on a tablet nightly and wants earbuds that won\u2019t hurt when leaning on a pillow.",
+      "ground_truth_need": "She needs low-profile earbuds comfortable enough for side-leaning and light sleep, with comfort as the main priority. The next priority is a design that doesn\u2019t protrude or press painfully. Budget is modest: target $35 with a hard maximum of $70 if comfort is truly better. She prefers wired earbuds to avoid charging routines. Sound quality should be clear for dialogue, and durability should handle occasional tugs and twists at night.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[comfort for side-leaning or light sleep]].",
+        "I need them to [[sit low-profile and not stick out]].",
+        "I\u2019m aiming for [[about $35, max $70]].",
+        "I prefer [[wired so I don\u2019t have to charge]].",
+        "Sound should be [[clear for dialogue]].",
+        "They should [[hold up to occasional tugs at night]].",
+        "I don\u2019t need [[extra controls or features]]."
+      ]
+    },
+    {
+      "id": "earbuds_066",
+      "gender": "unspecified",
+      "background": "Casual listener who keeps buying ultra-cheap earbuds and wants a modest upgrade that still fits a tight budget.",
+      "ground_truth_need": "They want earbuds where price is the top priority, because they\u2019re replacing gear too often and don\u2019t want to spend much. Their target is $20 and their hard maximum is $35. Durability is next, aiming to avoid one-ear failures and cable splits. Sound quality should be acceptable for daily music and videos, but premium tuning isn\u2019t needed. Comfort matters for moderate sessions, and they prefer a straightforward wired option with a durable plug.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[keeping them cheap, around $20]].",
+        "My hard cap is [[$35, no more than that]].",
+        "I need them to [[last longer than super-cheap pairs]].",
+        "They should [[not cut out in one ear]].",
+        "Sound just needs to [[be fine for everyday use]].",
+        "Comfort matters for [[moderate sessions]].",
+        "I want [[a plug and cable that don\u2019t feel flimsy]]."
+      ]
+    },
+    {
+      "id": "earbuds_067",
+      "gender": "male",
+      "background": "Uses earbuds while mountain biking and hates cords snagging, plus his gear gets bumped around a lot.",
+      "ground_truth_need": "He needs Bluetooth earbuds with durability as the top priority because biking and outdoor use is hard on equipment. Wireless is required to avoid cord snags. Budget target is $120 with a hard maximum of $180 if they are genuinely rugged. Sweat and dust resistance are important, and the fit must stay secure during movement. Sound quality can be \u201cgood enough,\u201d and he wants a reliable mic for occasional quick calls without focusing on studio-grade audio.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[durability that can handle outdoor abuse]].",
+        "I need [[Bluetooth so cords don\u2019t snag while biking]].",
+        "My budget is [[around $120, max $180]].",
+        "They should [[handle sweat and dust]].",
+        "Fit has to [[stay secure during movement]].",
+        "Sound quality can be [[just good enough]].",
+        "A mic is [[nice for quick calls]]."
+      ]
+    },
+    {
+      "id": "earbuds_068",
+      "gender": "female",
+      "background": "Works in an open office and wants to drown out chatter while keeping earbuds comfortable for hours.",
+      "ground_truth_need": "She needs wireless earbuds with active noise cancellation as the top priority, because open-office chatter breaks her focus. Comfort for long wear is next. Budget target is $160 with a hard maximum of $240 if ANC performance is excellent. Battery life should last through a workday, and connectivity should be stable with a laptop and phone. Sound should be balanced and not overly bass-heavy, and she prefers controls that are simple and consistent.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[strong active noise cancellation for the office]].",
+        "Comfort matters for [[hours of wear]].",
+        "My budget is [[around $160, max $240]].",
+        "Battery life should [[last a full workday]].",
+        "I need [[stable connection to laptop and phone]].",
+        "Sound should be [[balanced, not overly bassy]].",
+        "I want [[simple, consistent controls]]."
+      ]
+    },
+    {
+      "id": "earbuds_069",
+      "gender": "male",
+      "background": "Keeps earbuds in his pocket while commuting and constantly gets static from worn headphone jacks.",
+      "ground_truth_need": "He needs wired earbuds with a tough 3.5mm connector and strong strain relief, because connector wear and static are his main failure mode. That plug durability is the top priority. Budget is secondary, targeting $50 with a hard cap of $90 if the connector is truly robust. Cable durability matters next, as twisting and bending causes failures. Sound quality should be solid for commuting music, and he doesn\u2019t care about inline controls or a microphone.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[a strong 3.5mm plug that won\u2019t cause static]].",
+        "I need [[serious strain relief to survive pocket use]].",
+        "My budget is [[around $50, max $90]].",
+        "The cable should [[resist twisting and bending]].",
+        "Sound quality should be [[solid for commuting]].",
+        "I\u2019d rather skip [[bulky inline controls]].",
+        "A mic is [[not important to me]]."
+      ]
+    },
+    {
+      "id": "earbuds_070",
+      "gender": "non-binary",
+      "background": "Upgraded to a phone without a headphone jack and wants reliable non-wireless audio without carrying extra accessories.",
+      "ground_truth_need": "They need USB-C wired earbuds as the top priority, because they don\u2019t want dongles or charging routines. Next, they want durability at the cable, since past wired sets frayed near the earbud housing. Budget is $30 target with a hard maximum of $55 if durability is clearly better. Sound quality should be clear and balanced for mixed use, and comfort matters for daily commuting. They prefer a simple design without gimmicky controls.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[USB-C wired earbuds so I don\u2019t need a dongle]].",
+        "I need [[a cable that won\u2019t fray near the earbuds]].",
+        "I\u2019m aiming for [[around $30, max $55]].",
+        "Sound should be [[clear and balanced]].",
+        "Comfort matters for [[daily commuting]].",
+        "I prefer [[a simple, no-fuss design]].",
+        "I don\u2019t need [[lots of controls or features]]."
+      ]
+    },
+    {
+      "id": "earbuds_071",
+      "gender": "female",
+      "background": "Listens to music at the gym and hates when earbuds pop out during jumping and quick movements.",
+      "ground_truth_need": "She needs workout earbuds where a secure fit is the top priority, because earbuds slipping out ruins her sessions. Sweat resistance is next since she uses them during intense classes. Budget target is $80 with a strict maximum of $130 if fit is truly locked-in. Wireless is preferred to avoid cords, battery should last several workouts, and sound quality should be punchy but doesn\u2019t need to be extremely detailed.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My top priority is [[a secure fit that won\u2019t pop out during workouts]].",
+        "They must [[handle sweat from intense classes]].",
+        "My budget is [[around $80, max $130]].",
+        "I prefer [[wireless so cords don\u2019t get in the way]].",
+        "Battery should [[last several workouts]].",
+        "Sound should be [[punchy and motivating]].",
+        "I don\u2019t need [[premium features over fit and durability]]."
+      ]
+    },
+    {
+      "id": "earbuds_072",
+      "gender": "male",
+      "background": "Works long retail shifts and listens to music most of the day, needing earbuds that don\u2019t die mid-shift.",
+      "ground_truth_need": "He needs wireless earbuds with battery life as the top priority, because he listens for 8+ hours per day and hates frequent recharging. Reliability over months of daily use is next, since his cheaper sets start buzzing or losing charge capacity. Budget target is $120 with a hard cap of $170. Comfort for all-day wear matters, and he wants a stable connection with the phone in his pocket. Sound quality should be clear and non-fatiguing.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[battery life that can handle an 8-hour shift]].",
+        "I need them to [[stay reliable over months of daily use]].",
+        "My budget is [[around $120, max $170]].",
+        "Comfort matters for [[all-day wear]].",
+        "The connection should [[stay stable with my phone in my pocket]].",
+        "Sound should be [[clear and not fatiguing]].",
+        "I don\u2019t want [[buzzing or battery drop-off over time]]."
+      ]
+    },
+    {
+      "id": "earbuds_073",
+      "gender": "female",
+      "background": "Prefers shallow-fit earbuds and keeps returning in-ear models that feel invasive or painful.",
+      "ground_truth_need": "She needs earbuds with a shallow-fit style as the top priority, avoiding deep in-ear insertion that causes discomfort. Next, she needs Android-compatible controls for play/pause and volume because inconsistent controls have annoyed her before. Budget target is $40 with a hard maximum of $75 if the fit is truly comfortable. Durability matters but is secondary, and sound quality should be clear for everyday listening without harsh treble.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[a shallow-fit style that doesn\u2019t go deep in my ear]].",
+        "I need [[media controls that work properly on Android]].",
+        "My budget is [[around $40, max $75]].",
+        "Comfort matters because I [[get pain from deep in-ear tips]].",
+        "Sound should be [[clear without harsh treble]].",
+        "I want them to [[hold up better than cheap pairs]].",
+        "I don\u2019t need [[noise cancellation or fancy apps]]."
+      ]
+    },
+    {
+      "id": "earbuds_074",
+      "gender": "male",
+      "background": "Wants a premium listening setup and is willing to spend for top-tier audio while still needing practicality.",
+      "ground_truth_need": "He wants Bluetooth earbuds with sound quality as the top priority, aiming for detailed clarity and controlled bass. Battery life is next, since he uses them for long listening blocks. Budget is high: target $300 with a hard maximum of $500 for truly top-tier sound. Comfort is important for extended sessions, and he expects stable connectivity. Durability should be good, but he\u2019s willing to accept slightly less ruggedness for better audio fidelity.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[top-tier sound quality and detail]].",
+        "I need [[strong battery life for long sessions]].",
+        "My budget is [[up to $500, though I\u2019d prefer around $300]].",
+        "Comfort matters for [[extended listening]].",
+        "Bluetooth should [[stay stable and reliable]].",
+        "I want [[controlled bass without muddying vocals]].",
+        "I\u2019m okay trading some ruggedness if [[the audio is truly better]]."
+      ]
+    },
+    {
+      "id": "earbuds_075",
+      "gender": "unspecified",
+      "background": "Uses a laptop at work and wants a discreet earbud option that can be worn in one ear during calls.",
+      "ground_truth_need": "They want small, discreet earbuds suitable for workplace use, with compact size as the top priority so they don\u2019t look bulky. Next, they need good clarity at low volume and the ability to use just one ear sometimes. Budget target is $50 with a hard maximum of $85. Durability matters for daily use but doesn\u2019t need to be extreme sports-grade. A microphone is helpful but not the main focus, and they prefer simple controls.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[a small, discreet design for work]].",
+        "I need [[clear audio even at low volume]].",
+        "My budget is [[around $50, max $85]].",
+        "It helps if I can [[use only one ear sometimes]].",
+        "They should [[hold up to daily use]].",
+        "A mic is [[nice but not the main thing]].",
+        "I prefer [[simple, predictable controls]]."
+      ]
+    },
+    {
+      "id": "earbuds_076",
+      "gender": "female",
+      "background": "Goes on long walks and listens to podcasts, getting annoyed when earbuds tangle and snag on her jacket.",
+      "ground_truth_need": "She wants wireless earbuds where freedom from cords is the top priority, because snagging and tangling ruins her walks. Next, she needs stable Bluetooth because dropouts are frustrating outdoors. Budget target is $70 with a hard maximum of $110. Comfort matters for hour-long walks, and sound should emphasize clear voices. Battery life should cover multiple days of casual use. She dislikes bulky earbuds that feel heavy.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[wireless earbuds so I don\u2019t deal with snagging cords]].",
+        "I need [[a stable connection without dropouts]].",
+        "My budget is [[around $70, max $110]].",
+        "Comfort matters for [[long walks]].",
+        "I want [[clear vocals for podcasts]].",
+        "Battery should [[last through multiple days of casual use]].",
+        "I dislike [[bulky, heavy earbuds]]."
+      ]
+    },
+    {
+      "id": "earbuds_077",
+      "gender": "male",
+      "background": "Uses earbuds at home daily and keeps breaking them by twisting the cord when taking them off quickly.",
+      "ground_truth_need": "He needs wired earbuds with cable durability as the top priority, since twisting and bending while removing them keeps damaging his sets. Next, he wants a design that doesn\u2019t lose audio in one ear. Budget target is $60 with a hard maximum of $100 if durability is proven. Comfort matters for daily use, and sound quality should be solid for music and videos. He prefers no-frills earbuds and is fine without a microphone.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[a durable cord that survives twisting and bending]].",
+        "I need them to [[not lose sound in one ear]].",
+        "My budget is [[around $60, max $100]].",
+        "Comfort matters for [[daily use at home]].",
+        "Sound quality should be [[solid for music and videos]].",
+        "I prefer [[simple earbuds without fancy extras]].",
+        "A mic is [[not important to me]]."
+      ]
+    },
+    {
+      "id": "earbuds_078",
+      "gender": "non-binary",
+      "background": "Travels frequently and wants earbuds that reduce plane and bus noise without carrying big over-ear headphones.",
+      "ground_truth_need": "They want earbuds with noise reduction as the top priority, aiming to cut down engine and crowd noise during travel. Comfort for long trips is next. Budget target is $140 with a hard maximum of $220 if the noise reduction is excellent. Wireless is preferred for portability, battery should last through travel days, and sound quality should be clear for podcasts and music. They prefer a case that\u2019s easy to pocket and controls that are straightforward.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[reducing loud travel noise]].",
+        "Comfort matters for [[long trips]].",
+        "My budget is [[around $140, max $220]].",
+        "I prefer [[wireless for portability]].",
+        "Battery life should [[last through travel days]].",
+        "I want [[a pocketable case]].",
+        "Controls should be [[simple and straightforward]]."
+      ]
+    },
+    {
+      "id": "earbuds_079",
+      "gender": "female",
+      "background": "Does quick workouts and wants an affordable wireless option that won\u2019t die from sweat or lose connection easily.",
+      "ground_truth_need": "She needs wireless earbuds for workouts where budget is the top priority, since she doesn\u2019t want to overspend on something that might break. She targets $50 with a hard maximum of $80. Next, she needs sweat resistance so they don\u2019t fail quickly at the gym. Fit should stay secure, battery should cover multiple short workouts, and sound quality just needs to be decent. She prefers minimal bulk and doesn\u2019t care about premium noise cancellation.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[keeping it around $50, max $80]].",
+        "They need to [[handle sweat at the gym]].",
+        "I want [[wireless so cords don\u2019t get in the way]].",
+        "Fit has to [[stay secure during workouts]].",
+        "Battery should [[cover multiple short sessions]].",
+        "Sound quality should be [[decent, not amazing]].",
+        "I don\u2019t need [[premium noise cancellation]]."
+      ]
+    },
+    {
+      "id": "earbuds_080",
+      "gender": "male",
+      "background": "Wants an everyday pair for phone and tablet use and is tired of cheap earbuds failing after a few weeks.",
+      "ground_truth_need": "He needs earbuds primarily for durability because repeated inexpensive purchases keep ending with one-side failures or cable issues. Durability is the top requirement, followed by sound quality that feels clearly better than bargain sets. Budget target is $80 with a hard maximum of $130 if they\u2019ll last significantly longer. He prefers a comfortable in-ear fit that stays put during light activity, and he dislikes fragile cables and weak plugs. Inline mic is optional, but reliability is critical.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[durability so they don\u2019t fail after a few weeks]].",
+        "I want [[sound quality that\u2019s clearly better than cheap pairs]].",
+        "My budget is [[around $80, max $130]].",
+        "I need [[a cable and plug that feel reinforced]].",
+        "Comfort matters for [[everyday listening]].",
+        "They should [[stay put during light activity]].",
+        "A mic is [[optional if it doesn\u2019t reduce reliability]]."
+      ]
+    },
+    {
+      "id": "earbuds_081",
+      "gender": "female",
+      "background": "Works from home with kids around and wants to focus without turning volume up too high.",
+      "ground_truth_need": "She needs earbuds with strong noise isolation as the primary requirement so household sounds don\u2019t force her to raise volume. Comfort for long work sessions is next, since she wears them for hours. Budget target is $120 with a hard maximum of $180 if isolation is clearly effective. Wireless is preferred for convenience, battery life should last most of a workday, and sound quality should be balanced and non-fatiguing. She dislikes bulky earbuds that cause ear pressure.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[blocking household noise so I can focus]].",
+        "Comfort matters for [[long work sessions]].",
+        "My budget is [[around $120, max $180]].",
+        "I prefer [[wireless for convenience]].",
+        "Battery life should [[last most of the workday]].",
+        "Sound should be [[balanced and not fatiguing]].",
+        "I don\u2019t want [[bulky earbuds that cause pressure]]."
+      ]
+    },
+    {
+      "id": "earbuds_082",
+      "gender": "male",
+      "background": "Commutes daily and listens to music while walking, often pulling earbuds in and out of pockets.",
+      "ground_truth_need": "He wants wired earbuds with durability as the top priority, specifically resistance to cable fatigue from constant pocketing. The next priority is a strong plug that won\u2019t develop static. Budget target is $40 with a hard maximum of $70 if the build is clearly tougher. Sound quality should be good for commuting music, comfort should allow hour-long walks, and he prefers minimal inline hardware that doesn\u2019t snag.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[a cable that survives constant pocket use]].",
+        "I need [[a plug that won\u2019t cause static]].",
+        "My budget is [[around $40, max $70]].",
+        "Sound quality should be [[good for commuting]].",
+        "Comfort matters for [[long walks]].",
+        "I prefer [[minimal inline hardware]].",
+        "I don\u2019t need [[extra features]]."
+      ]
+    },
+    {
+      "id": "earbuds_083",
+      "gender": "non-binary",
+      "background": "Watches videos and edits clips casually and is sensitive to audio delay.",
+      "ground_truth_need": "They need earbuds where low latency is the top priority, because audio delay makes video viewing and editing frustrating. Stable connection is next to avoid dropouts. Budget target is $90 with a hard cap of $140 if latency is demonstrably low. Comfort matters for extended sessions, sound quality should be clear and neutral, and wireless is preferred for convenience. They dislike touch controls that trigger unintentionally.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[very low audio latency]].",
+        "I need [[a stable connection without dropouts]].",
+        "My budget is [[around $90, max $140]].",
+        "Comfort matters for [[long sessions]].",
+        "Sound should be [[clear and neutral]].",
+        "I prefer [[wireless for convenience]].",
+        "I dislike [[touch controls that misfire]]."
+      ]
+    },
+    {
+      "id": "earbuds_084",
+      "gender": "female",
+      "background": "Listens to calming music before bed and wants something gentle and unobtrusive.",
+      "ground_truth_need": "She wants earbuds where comfort is the top priority, especially designs that don\u2019t cause pressure when lying down. Next, she wants a gentle sound signature that isn\u2019t sharp or fatiguing. Budget target is $30 with a hard maximum of $60. She prefers wired earbuds to avoid charging routines, and durability should handle nightly use. Noise isolation is a bonus but not essential.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[comfort when lying down or relaxing]].",
+        "I want [[a gentle, non-fatiguing sound]].",
+        "My budget is [[around $30, max $60]].",
+        "I prefer [[wired so I don\u2019t have to charge]].",
+        "They should [[hold up to nightly use]].",
+        "Noise isolation is [[nice but not required]].",
+        "I don\u2019t need [[extra controls or features]]."
+      ]
+    },
+    {
+      "id": "earbuds_085",
+      "gender": "male",
+      "background": "Uses earbuds mainly for phone calls during short walks and errands.",
+      "ground_truth_need": "He needs earbuds where call clarity is the top priority, since phone conversations are his main use. The next priority is reliable connectivity so calls don\u2019t drop while walking. Budget target is $70 with a hard maximum of $120 if mic quality is noticeably better. Comfort matters for short but frequent use, and sound quality for music is secondary. He prefers true wireless and dislikes bulky earbuds.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[clear call quality for phone conversations]].",
+        "I need [[reliable connectivity while walking]].",
+        "My budget is [[around $70, max $120]].",
+        "Comfort matters for [[frequent short use]].",
+        "I prefer [[true wireless]].",
+        "Music quality is [[less important than calls]].",
+        "I dislike [[bulky earbuds]]."
+      ]
+    },
+    {
+      "id": "earbuds_086",
+      "gender": "female",
+      "background": "Exercises lightly at home and wants something simple that won\u2019t break from sweat.",
+      "ground_truth_need": "She wants wireless earbuds where basic sweat resistance is the top priority, because moisture has killed cheap pairs before. Budget is very important, targeting $40 with a hard cap of $70. Fit should be stable for light exercise, battery should last a few sessions, and sound quality just needs to be acceptable. She doesn\u2019t want complex apps or controls and prefers lightweight designs.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[basic sweat resistance so they don\u2019t die quickly]].",
+        "I need to keep the cost [[around $40, max $70]].",
+        "They should [[stay in place for light workouts]].",
+        "Battery should [[last a few sessions]].",
+        "Sound quality can be [[just acceptable]].",
+        "I don\u2019t want [[complex apps or setup]].",
+        "I prefer [[lightweight earbuds]]."
+      ]
+    },
+    {
+      "id": "earbuds_087",
+      "gender": "non-binary",
+      "background": "Spends hours listening to ambient music while studying and wants consistent, unobtrusive sound.",
+      "ground_truth_need": "They want earbuds where comfort and consistency are the top priorities, avoiding pressure points and sound changes over time. Budget target is $60 with a hard maximum of $100. Sound quality should be smooth and even, not punchy or aggressive. Wired earbuds are acceptable, and durability should prevent sudden one-ear failures. Noise isolation is not critical since they listen at low volumes.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[comfortable, pressure-free long listening]].",
+        "I want [[consistent sound that doesn\u2019t change over time]].",
+        "My budget is [[around $60, max $100]].",
+        "Sound should be [[smooth and unobtrusive]].",
+        "Wired is [[fine for my setup]].",
+        "They should [[not fail in one ear suddenly]].",
+        "Noise isolation is [[not very important to me]]."
+      ]
+    },
+    {
+      "id": "earbuds_088",
+      "gender": "male",
+      "background": "Travels by plane often and wants a compact alternative to over-ear headphones.",
+      "ground_truth_need": "He needs earbuds with strong noise reduction as the top priority to cut down engine noise during flights. Comfort for long travel is next, since flights can last several hours. Budget target is $180 with a hard maximum of $260 if noise reduction is excellent. Wireless is preferred, battery should last through long flights, and sound quality should be clear for movies and podcasts. He wants a compact case for travel.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[reducing airplane engine noise]].",
+        "Comfort matters for [[long flights]].",
+        "My budget is [[around $180, max $260]].",
+        "I prefer [[wireless for travel convenience]].",
+        "Battery life should [[last through long flights]].",
+        "Sound should be [[clear for movies and podcasts]].",
+        "I want [[a compact travel-friendly case]]."
+      ]
+    },
+    {
+      "id": "earbuds_089",
+      "gender": "female",
+      "background": "Uses earbuds occasionally and just wants something that works reliably without fuss.",
+      "ground_truth_need": "She wants earbuds where reliability is the top priority, because she\u2019s tired of troubleshooting audio issues. Budget is limited, targeting $30 with a hard cap of $55. Sound quality should be decent for casual listening, and comfort should be fine for moderate sessions. She prefers wired earbuds to avoid charging, and durability should be better than bargain-bin models. She doesn\u2019t care about brand or extra features.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[something that just works reliably]].",
+        "I need to keep it [[around $30, max $55]].",
+        "Sound quality should be [[decent for casual use]].",
+        "Comfort matters for [[moderate sessions]].",
+        "I prefer [[wired to avoid charging]].",
+        "They should [[last longer than bargain earbuds]].",
+        "I don\u2019t care about [[brands or extra features]]."
+      ]
+    },
+    {
+      "id": "earbuds_090",
+      "gender": "male",
+      "background": "Listens to music while jogging lightly and wants earbuds that don\u2019t fall out.",
+      "ground_truth_need": "He needs earbuds where secure fit is the top priority, because earbuds falling out disrupts his jogs. Sweat resistance is next for reliability. Budget target is $60 with a hard maximum of $100. Wireless is preferred to avoid cord bounce, battery should last several jogs, and sound quality should be motivating. He doesn\u2019t need premium ANC or app features.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[a secure fit that doesn\u2019t fall out]].",
+        "They need [[basic sweat resistance]].",
+        "My budget is [[around $60, max $100]].",
+        "I prefer [[wireless for jogging]].",
+        "Battery should [[last several jogs]].",
+        "Sound should be [[motivating enough]].",
+        "I don\u2019t need [[premium extras]]."
+      ]
+    },
+    {
+      "id": "earbuds_091",
+      "gender": "non-binary",
+      "background": "Works at a desk and listens to background music quietly for focus.",
+      "ground_truth_need": "They want earbuds where comfort and non-fatiguing sound are the top priorities, since they wear them for hours at low volume. Budget target is $50 with a hard maximum of $80. Sound quality should be smooth and balanced, not aggressive. Wired or wireless is fine, but reliability matters more than features. They dislike earbuds that press too deeply into the ear canal.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[comfortable all-day wear at low volume]].",
+        "I want [[smooth, non-fatiguing sound]].",
+        "My budget is [[around $50, max $80]].",
+        "Reliability matters more than [[extra features]].",
+        "Wired or wireless is [[fine with me]].",
+        "I dislike [[deep in-ear pressure]].",
+        "I don\u2019t need [[strong noise cancellation]]."
+      ]
+    },
+    {
+      "id": "earbuds_092",
+      "gender": "female",
+      "background": "Calls family frequently and wants earbuds that make her voice sound natural.",
+      "ground_truth_need": "She needs earbuds with microphone quality as the top priority, since calls are her main use. Budget target is $80 with a hard maximum of $130 if voice clarity is significantly better. Comfort matters for longer conversations, and wireless is preferred for ease of movement. Sound quality for music is secondary, and she dislikes earbuds that feel heavy or unstable.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[a mic that makes my voice sound natural]].",
+        "My budget is [[around $80, max $130]].",
+        "Comfort matters for [[long conversations]].",
+        "I prefer [[wireless for convenience]].",
+        "Music quality is [[secondary to calls]].",
+        "I dislike [[heavy or unstable earbuds]].",
+        "I want [[reliable connection during calls]]."
+      ]
+    },
+    {
+      "id": "earbuds_093",
+      "gender": "male",
+      "background": "Uses earbuds during DIY projects and needs something that won\u2019t break from rough handling.",
+      "ground_truth_need": "He wants earbuds where ruggedness is the top priority, because his environment involves drops, dust, and rough handling. Budget target is $70 with a hard maximum of $120 if build quality is clearly tougher. Sound quality just needs to be audible and clear. Wired or wireless is fine, but durability trumps everything else. He doesn\u2019t care about comfort beyond basic fit and dislikes fragile controls.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[ruggedness for rough handling]].",
+        "They need to [[survive drops and dust]].",
+        "My budget is [[around $70, max $120]].",
+        "Sound quality just needs to [[be clear enough]].",
+        "Wired or wireless is [[fine as long as they\u2019re tough]].",
+        "Comfort is [[not a big concern]].",
+        "I don\u2019t want [[fragile controls]]."
+      ]
+    },
+    {
+      "id": "earbuds_094",
+      "gender": "female",
+      "background": "Commutes early in the morning and wants quiet listening without disturbing others.",
+      "ground_truth_need": "She needs earbuds with good noise isolation as the top priority, so she can listen quietly in public spaces. Budget target is $60 with a hard maximum of $100. Comfort matters for commuting sessions, and sound quality should be clear for podcasts and music. Wired earbuds are acceptable, and durability should handle daily bag storage. She doesn\u2019t need ANC if passive isolation is sufficient.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[good noise isolation at low volume]].",
+        "My budget is [[around $60, max $100]].",
+        "Comfort matters for [[daily commuting]].",
+        "Sound should be [[clear for podcasts and music]].",
+        "Wired is [[fine for me]].",
+        "They should [[hold up to daily bag storage]].",
+        "I don\u2019t need [[active noise cancellation]]."
+      ]
+    },
+    {
+      "id": "earbuds_095",
+      "gender": "non-binary",
+      "background": "Plays mobile games casually and wants responsive audio without spending too much.",
+      "ground_truth_need": "They want earbuds where low latency is the top priority, because audio lag ruins gaming. Budget is also important, targeting $50 with a hard cap of $90. Comfort matters for hour-long sessions, and sound quality should be clear enough for effects. Wireless is preferred, but only if latency is low. They dislike complicated controls and don\u2019t need noise cancellation.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[low latency for mobile gaming]].",
+        "I\u2019m trying to keep it [[around $50, max $90]].",
+        "Comfort matters for [[gaming sessions]].",
+        "Sound quality should be [[clear for effects]].",
+        "I prefer [[wireless if latency is low]].",
+        "I dislike [[complicated controls]].",
+        "I don\u2019t need [[noise cancellation]]."
+      ]
+    },
+    {
+      "id": "earbuds_096",
+      "gender": "male",
+      "background": "Listens to audiobooks while doing chores and wants clear narration.",
+      "ground_truth_need": "He needs earbuds with vocal clarity as the top priority, because narration intelligibility matters most. Budget target is $40 with a hard maximum of $70. Comfort matters for extended listening, and wired earbuds are preferred to avoid charging. Durability should prevent early failures, and sound quality for music is secondary. He dislikes earbuds with overly boosted bass.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[clear vocals for audiobooks]].",
+        "My budget is [[around $40, max $70]].",
+        "Comfort matters for [[long listening sessions]].",
+        "I prefer [[wired to avoid charging]].",
+        "They should [[last longer than cheap pairs]].",
+        "Music quality is [[secondary]].",
+        "I dislike [[heavy bass emphasis]]."
+      ]
+    },
+    {
+      "id": "earbuds_097",
+      "gender": "female",
+      "background": "Uses earbuds sporadically at work and home and just wants a balanced, comfortable option.",
+      "ground_truth_need": "She wants earbuds with overall comfort as the top priority, because discomfort makes her stop using them. Budget target is $45 with a hard maximum of $75. Sound quality should be balanced and pleasant for mixed use. Durability matters for everyday handling, and wired or wireless is fine. She doesn\u2019t want anything flashy or complicated.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[comfortable fit for mixed use]].",
+        "My budget is [[around $45, max $75]].",
+        "Sound quality should be [[balanced and pleasant]].",
+        "They should [[hold up to everyday handling]].",
+        "Wired or wireless is [[fine]].",
+        "I don\u2019t want [[flashy designs]].",
+        "I prefer [[simple, hassle-free use]]."
+      ]
+    },
+    {
+      "id": "earbuds_098",
+      "gender": "male",
+      "background": "Works out occasionally and wants a cheap pair that won\u2019t immediately break.",
+      "ground_truth_need": "He wants workout earbuds where low price is the top priority, since he uses them only occasionally. Budget target is $30 with a hard maximum of $50. Sweat resistance is next to avoid quick failure. Fit should be acceptable for light workouts, and sound quality just needs to be decent. Wireless is preferred, but he\u2019s flexible if wired options are tougher.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[keeping the price very low]].",
+        "My budget is [[around $30, max $50]].",
+        "They need [[basic sweat resistance]].",
+        "Fit should [[work for light workouts]].",
+        "Sound quality can be [[just decent]].",
+        "I prefer [[wireless but I\u2019m flexible]].",
+        "I don\u2019t need [[anything fancy]]."
+      ]
+    },
+    {
+      "id": "earbuds_099",
+      "gender": "non-binary",
+      "background": "Listens to music quietly while reading and wants earbuds that disappear in use.",
+      "ground_truth_need": "They need earbuds with minimal physical presence as the top priority, wanting something light and unobtrusive. Budget target is $60 with a hard maximum of $100. Comfort for long reading sessions is next, followed by sound quality that\u2019s smooth and balanced. Wired earbuds are fine, and durability should handle careful daily use. They dislike bulky housings and aggressive sound signatures.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[lightweight, unobtrusive earbuds]].",
+        "Comfort matters for [[long reading sessions]].",
+        "My budget is [[around $60, max $100]].",
+        "Sound should be [[smooth and balanced]].",
+        "Wired is [[fine for me]].",
+        "They should [[last with daily use]].",
+        "I dislike [[bulky housings or aggressive tuning]]."
+      ]
+    },
+    {
+      "id": "earbuds_100",
+      "gender": "male",
+      "background": "Needs a dependable everyday pair for phone, tablet, and laptop without constant replacements.",
+      "ground_truth_need": "He wants earbuds where reliability is the top priority, because he\u2019s tired of replacing sets every few months. Budget target is $90 with a hard maximum of $150 if longevity is convincing. Sound quality should be clearly better than bargain earbuds but not necessarily audiophile-grade. Comfort matters for daily use, and wired or wireless is acceptable. He dislikes fragile cables, weak plugs, and gimmicky features that add failure points.",
+      "context_trail": [
+        "I\u2019m looking for earbuds.",
+        "My main priority is [[long-term reliability without frequent replacements]].",
+        "I want [[sound quality better than bargain earbuds]].",
+        "My budget is [[around $90, max $150]].",
+        "Comfort matters for [[daily use]].",
+        "Wired or wireless is [[fine if it\u2019s reliable]].",
+        "I dislike [[fragile cables and weak plugs]].",
+        "I don\u2019t want [[gimmicky features]]."
+      ]
+    }
+  ]
+}

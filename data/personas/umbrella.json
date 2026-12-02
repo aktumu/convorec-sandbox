@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "umbrella_001",
+      "gender": "female",
+      "background": "Commutes by bus and walks several blocks daily in a rainy coastal city, carrying a laptop bag and small tote. ",
+      "ground_truth_need": "She needs a truly wind-resistant umbrella that won\u2019t invert during gusts on exposed streets, since reliability in wind is the dealbreaker. It must be compact enough to live in a work bag every day and light enough to not feel like dead weight. Target budget is $45 with a hard max of $70 if durability and warranty are strong. She prefers an automatic open mechanism for one-handed use at the bus stop, but can sacrifice automation for better wind performance. She dislikes bulky golf umbrellas and flimsy ribs that loosen after a few months. Neutral colors are fine, but she\u2019d rather avoid plain black if options exist.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[it must stay stable in strong wind without flipping inside out]].",
+        "I also need [[it to fold down small enough to fit in a work bag]].",
+        "After that, [[keeping it lightweight for daily carry]] matters to me.",
+        "I'd prefer [[an automatic open so I can deploy it one-handed]].",
+        "I'd like [[a solid warranty or easy repair option if something breaks]].",
+        "Price-wise, [[I want to stay around $45 and not exceed $70]].",
+        "If possible, [[I'd rather not get a plain black color]]."
+      ]
+    },
+    {
+      "id": "umbrella_002",
+      "gender": "male",
+      "background": "Lives in a windy downtown neighborhood and walks to errands year-round, often getting caught in sudden storms.",
+      "ground_truth_need": "He wants a Buy-It-For-Life style umbrella that survives frequent windy rain without breaking spokes, because he\u2019s tired of replacing cheap ones after a single bad storm. Wind performance and structural durability are the top priorities, followed by a sturdy canopy that won\u2019t flex excessively. He\u2019s open to either compact or full-length, but it must feel robust and not rattle. Target budget is $80 with a hard max of $150 if it demonstrably lasts years and has a strong warranty. He prefers a comfortable handle and solid build materials (metal/fiberglass ribs), and he dislikes umbrellas that feel wobbly or have weak joints.",
+      "context_trail": [
+        "I want to buy an umbrella.",
+        "The top thing for me is [[it must be genuinely windproof and not invert]].",
+        "Next, [[it needs ribs and joints that won't snap with regular use]].",
+        "I'd also like [[a canopy that doesn't flex like crazy in gusts]].",
+        "I'd prefer [[a warranty that actually covers breakage]].",
+        "Comfort matters too, so [[the handle should feel secure and non-slippery]].",
+        "Budget-wise, [[I'd aim for about $80 and cap it at $150]].",
+        "I don't mind the style, but [[I want it to feel solid with minimal rattling]]."
+      ]
+    },
+    {
+      "id": "umbrella_003",
+      "gender": "female",
+      "background": "Student on a tight budget who walks across campus and uses public transit, carrying a small backpack.",
+      "ground_truth_need": "She needs a compact, reliable folding umbrella that won\u2019t fail quickly, because replacing broken umbrellas is frustrating and wasteful. Price is the primary constraint: target $20 with a hard max of $35. Within that, she prioritizes basic wind resistance (no easy inversion) and a size that fits in a backpack side pocket. She prefers something not-black for visibility and personality, but it\u2019s secondary to function and price. She\u2019s fine with manual open/close if it\u2019s sturdier. She dislikes oversized canopies that snag in crowds and cheap mechanisms that jam or loosen after a few weeks.",
+      "context_trail": [
+        "I need an umbrella.",
+        "Honestly, [[my budget is tight\u2014around $20 and no more than $35]].",
+        "Within that, [[it needs to be compact enough for my backpack]].",
+        "The next priority is [[it shouldn't flip inside out in normal windy rain]].",
+        "I also want [[a frame that won't break spokes after a few months]].",
+        "I'd rather have [[a manual mechanism if it's more durable]].",
+        "If there are options, [[I'd like a color other than plain black]].",
+        "Finally, [[I don't want an oversized canopy that gets in people's way]]."
+      ]
+    },
+    {
+      "id": "umbrella_004",
+      "gender": "unspecified",
+      "background": "Takes frequent weekend trips to sunny, hot destinations and spends hours walking outdoors in summer.",
+      "ground_truth_need": "They want a dual-purpose umbrella that provides meaningful UV protection for intense sun exposure while still working well in rain. UV performance is the dealbreaker, ideally with a high UPF-rated canopy and heat-reducing lining. It must be portable enough for day trips and large enough to cover two people in a pinch. Target budget is $50 with a hard max of $100 if the UV claims are credible and construction is sturdy. Wind resistance is important but secondary to sun protection. They prefer a comfortable grip for long carries and dislike heavy, bulky beach umbrellas that are awkward to bring around.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main need is [[strong UV protection for hot, sunny days]].",
+        "Next, [[it should be big enough to cover two people comfortably]].",
+        "I also need [[it to stay reasonably portable for walking around]].",
+        "After that, [[durability matters so it doesn't fall apart quickly]].",
+        "I'd like [[decent wind resistance for sudden weather changes]].",
+        "For cost, [[I'm aiming near $50 and won't go over $100]].",
+        "And for comfort, [[a handle that's easy to hold for long periods]] would help."
+      ]
+    },
+    {
+      "id": "umbrella_005",
+      "gender": "male",
+      "background": "Works in an office and carries a slim messenger bag, often walking between buildings during unpredictable weather.",
+      "ground_truth_need": "He wants a compact folding umbrella that balances packability with real durability, because his current small umbrellas either invert easily or break ribs after repeated use. The top priority is a strong wind-capable frame that doesn\u2019t permanently deform. Second is a folded size that fits in a slim bag without bulging, and third is a reliable open/close mechanism that won\u2019t jam. Target budget is $60 with a hard max of $120 if build quality and warranty are convincing. He prefers understated styling and a canopy that sheds water quickly. He dislikes oversized golf umbrellas and cheap plastic handles.",
+      "context_trail": [
+        "I want to buy an umbrella.",
+        "The biggest thing is [[a wind-resistant frame that won't bend or invert]].",
+        "Next, [[it has to fold small enough for a slim messenger bag]].",
+        "I also care about [[a mechanism that doesn't jam or feel flimsy]].",
+        "Then, [[it should handle frequent use without snapping spokes]].",
+        "I'd like [[a canopy fabric that dries quickly and doesn't stay soaked]].",
+        "Budget-wise, [[I'd target $60 and cap it at $120]].",
+        "Finally, [[I'd prefer a more understated look without flashy branding]]."
+      ]
+    },
+    {
+      "id": "umbrella_006",
+      "gender": "female",
+      "background": "Lives in a tropical, humid climate and gets caught in frequent downpours where raincoats feel unbearable.",
+      "ground_truth_need": "She needs a folding umbrella that tolerates frequent daily use in heavy rain without breaking spokes, because repeated failures have been the main annoyance. Structural durability is the top priority, especially strong ribs and joints. Next is canopy coverage that keeps her dry during intense downpours while still being foldable for everyday carry. Target budget is $55 with a hard max of $110 if it demonstrably lasts and includes warranty support. Wind resistance matters but she mostly faces sudden storms rather than constant gales. She prefers a grippy handle and dislikes umbrellas that become loose, wobbly, or leaky at seams.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My #1 requirement is [[a folding model that won't break ribs with frequent use]].",
+        "Next, [[it needs enough coverage for heavy downpours]].",
+        "I also need [[it to still fold up for everyday carry]].",
+        "After that, [[good seam construction so it doesn't start leaking]] matters.",
+        "I'd like [[a handle that stays grippy when everything is wet]].",
+        "For price, [[I'd aim around $55 and not exceed $110]].",
+        "Lastly, [[it shouldn't feel wobbly or loose after a few months]]."
+      ]
+    },
+    {
+      "id": "umbrella_007",
+      "gender": "non-binary",
+      "background": "Keeps a compact emergency kit in a car and wants gear that won\u2019t need frequent replacement.",
+      "ground_truth_need": "They want a durable umbrella primarily for emergencies and occasional use, with a priority on reliability in strong wind when caught off guard. It should be robust enough to survive being stored in a trunk and still function, and ideally have a protective sleeve to keep the car tidy. Target budget is $40 with a hard max of $90, but they\u2019re willing to pay more if the umbrella is clearly sturdier than typical drugstore options. Compact storage is important, though not at the expense of structural strength. They prefer simple operation and dislike umbrellas that rust or stick after sitting unused.",
+      "context_trail": [
+        "I need an umbrella.",
+        "The main thing is [[it has to work reliably in strong wind when I really need it]].",
+        "Next, [[it should hold up to being stored in a car without degrading]].",
+        "I also want [[a compact fold so it fits in an emergency kit]].",
+        "After that, [[materials that won't rust or seize over time]] matter to me.",
+        "I'd prefer [[a sleeve or case to keep things dry in the trunk]].",
+        "Budget-wise, [[I'd like around $40 and won't go over $90]].",
+        "Finally, [[simple, no-fuss operation is better than gimmicky features]]."
+      ]
+    },
+    {
+      "id": "umbrella_008",
+      "gender": "female",
+      "background": "Enjoys classic accessories and often dresses formally, walking to dinners and events in a rainy city center.",
+      "ground_truth_need": "She wants a long, classic stick umbrella with a wooden handle for a timeless look, and aesthetics are a primary driver as long as quality is real. The top requirement is a traditional, elegant build with a sturdy shaft and well-finished wood. Next is durability for regular rain use, and third is wind tolerance that\u2019s decent for city gusts (not necessarily hurricane-proof). Target budget is $120 with a hard max of $220 if craftsmanship is excellent and repair is possible. She prefers a comfortable crook handle and dislikes cheap-looking plastics, rattly frames, or bargain finishes.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My top priority is [[a classic long stick umbrella with a real wooden handle]].",
+        "Next, [[it needs to feel well-made and durable for years of use]].",
+        "I also want [[respectable wind performance for normal city gusts]].",
+        "After that, [[a comfortable crook handle]] is important to me.",
+        "I'd like [[high-quality finishing that doesn't look cheap up close]].",
+        "My budget is [[around $120 with a hard cap near $220]].",
+        "Lastly, [[I'd prefer something that can be repaired rather than thrown away]]."
+      ]
+    },
+    {
+      "id": "umbrella_009",
+      "gender": "male",
+      "background": "Plays golf occasionally but mainly wants a large canopy for walking longer distances in open, windy areas.",
+      "ground_truth_need": "He needs a larger umbrella that offers maximum coverage and stands up to wind, because smaller umbrellas leave him soaked and larger cheap ones have failed quickly. The primary requirement is a strong, wind-stable structure that won\u2019t collapse or flex excessively. Secondary is a large canopy that keeps shoulders and backpack dry. He\u2019s not concerned about portability as much as performance, but he still wants manageable weight. Target budget is $90 with a hard max of $180 for proven durability and warranty. He prefers a straight handle for control and dislikes umbrellas that feel top-heavy or have flimsy tips.",
+      "context_trail": [
+        "I want to buy an umbrella.",
+        "The key thing is [[it must be very sturdy in wind without collapsing]].",
+        "Next, [[I need a large canopy for better coverage]].",
+        "I also care about [[a frame that doesn't flex a lot when it gusts]].",
+        "After that, [[reasonable weight so it isn't exhausting to carry]] matters.",
+        "I'd prefer [[a straight handle that feels controllable]].",
+        "Budget-wise, [[I'm aiming around $90 and will cap it at $180]].",
+        "Finally, [[I don't want it to feel top-heavy or awkward]] in use."
+      ]
+    },
+    {
+      "id": "umbrella_010",
+      "gender": "unspecified",
+      "background": "Walks slowly due to mobility limitations and prefers items that reduce what they need to carry separately.",
+      "ground_truth_need": "They need a cane umbrella that functions as both a walking aid and rain protection, prioritizing safety and stability first. The umbrella must support comfortable walking with a dependable grip and strong shaft, and it must not wobble under body weight. Secondary requirements include a canopy large enough to keep upper body dry and a mechanism that\u2019s easy to operate with limited hand strength. Target budget is $75 with a hard max of $160 for a reputable build. They prefer a non-slip handle and dislike gimmicky combo products that feel flimsy or unsafe.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My top priority is [[an umbrella that can reliably function as a walking cane]].",
+        "Next, [[it has to feel stable and not wobble when I lean on it]].",
+        "I also need [[a handle that's secure and non-slip]].",
+        "After that, [[a canopy size that keeps my upper body dry]] matters.",
+        "I'd like [[a mechanism that's easy to operate with limited hand strength]].",
+        "My budget is [[about $75 with a hard cap around $160]].",
+        "Lastly, [[I want to avoid flimsy 'combo' designs that feel unsafe]]."
+      ]
+    },
+    {
+      "id": "umbrella_011",
+      "gender": "female",
+      "background": "Frequently attends outdoor festivals and wants hands-free solutions while carrying snacks, bags, and a phone.",
+      "ground_truth_need": "She wants a durable umbrella hat for hands-free rain protection, mainly for long outdoor days where holding an umbrella is annoying. The top priority is comfort and wearability\u2014stable fit, not too heavy, and not painful after an hour. Next is sturdiness in wind so it doesn\u2019t flip or snap easily. She also wants decent coverage to keep her face and shoulders dry. Target budget is $25 with a hard max of $60 if the build is clearly better than novelty items. She prefers adjustable straps and dislikes flimsy plastic frames and irritating headbands.",
+      "context_trail": [
+        "I\u2019m looking for an umbrella.",
+        "The main thing is [[a hands-free umbrella hat that's comfortable to wear for a long time]].",
+        "Next, [[it needs to stay put and feel stable on my head]].",
+        "I also need [[it to handle wind without flipping or breaking]].",
+        "After that, [[coverage that keeps my face and shoulders reasonably dry]] matters.",
+        "I'd like [[adjustable straps that don't pinch or irritate]].",
+        "Budget-wise, [[I'd like $25-ish and won't go over $60]].",
+        "Finally, [[I want it to feel like real gear, not a flimsy novelty]]."
+      ]
+    },
+    {
+      "id": "umbrella_012",
+      "gender": "male",
+      "background": "Works long hours and values paying once for dependable items rather than repeatedly replacing cheap gear.",
+      "ground_truth_need": "He wants a premium umbrella where money is not the limiter; he\u2019s optimizing for maximum durability and wind stability in everyday storms. The dealbreaker is a frame that doesn\u2019t break or permanently bend, with strong ribs and secure joints. Next is a canopy that remains taut and doesn\u2019t flutter, followed by a warranty that makes the purchase feel protected. Portability is secondary; he\u2019s fine with a regular length if it performs better. Budget target is $150 with a hard max of $300 for exceptional build quality. He dislikes flimsy mass-market umbrellas and weak handles.",
+      "context_trail": [
+        "I want to buy an umbrella.",
+        "My top priority is [[maximum durability so it won't break or bend over time]].",
+        "Next, [[it should stay stable in strong wind without flexing a lot]].",
+        "I also want [[a canopy that stays taut and doesn't flutter]].",
+        "After that, [[a strong warranty that actually backs the product]] matters.",
+        "Portability is less important, but [[I'm fine with a full-size umbrella if it performs better]].",
+        "For budget, [[I'm willing to spend around $150 and up to $300]].",
+        "Finally, [[the handle should feel sturdy and not cheap]] in the hand."
+      ]
+    },
+    {
+      "id": "umbrella_013",
+      "gender": "female",
+      "background": "Carries a small purse and walks between transit stops, prioritizing minimal bulk in daily essentials.",
+      "ground_truth_need": "She needs an ultra-compact umbrella that actually survives typical windy rain, because the tiny ones she buys either invert instantly or snap ribs quickly. The primary constraint is very small packed size for a purse, followed closely by wind resistance that prevents frequent inversion. Third is light weight, since she carries it daily. Target budget is $35 with a hard max of $80 if it\u2019s notably sturdier than average. She\u2019d like an easy open mechanism but can compromise. She dislikes oversized canopies and umbrellas that drip everywhere when closed.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main requirement is [[an ultra-compact fold that fits in a small purse]].",
+        "Next, [[it needs to resist wind so it doesn't invert easily]].",
+        "I also care about [[keeping it lightweight for everyday carry]].",
+        "After that, [[a reliable frame that won't snap ribs quickly]] matters.",
+        "I'd prefer [[a quick, easy open for when I'm rushing]].",
+        "Budget-wise, [[I'd like around $35 and won't go over $80]].",
+        "Lastly, [[I want it to close neatly without dripping everywhere]]."
+      ]
+    },
+    {
+      "id": "umbrella_014",
+      "gender": "male",
+      "background": "Lives in the UK and walks to work with a normal-sized work bag, dealing with frequent gusty rain.",
+      "ground_truth_need": "He wants a fold-up umbrella that can survive typical UK wind without turning inside out, because his family\u2019s past umbrellas failed either by inversion or by being too bulky to carry. The dealbreaker is wind stability in gusts, but it must still fold to fit a standard work bag. Durability over years matters more than fancy features. Target budget is \u00a340 equivalent (about $50) with a hard max of $120 if it truly lasts and has support. He prefers straightforward manual operation and dislikes huge \u201cmonster\u201d umbrellas that are inconvenient for commuting.",
+      "context_trail": [
+        "I need an umbrella.",
+        "The most important thing is [[it must handle gusty wind without flipping inside out]].",
+        "Next, [[it needs to fold up small enough for a normal work bag]].",
+        "I also want [[something that will last for years, not months]].",
+        "After that, [[a sturdy frame that doesn't loosen over time]] matters to me.",
+        "I'd prefer [[a simple manual open/close rather than finicky mechanics]].",
+        "Budget-wise, [[I'd aim around $50 and cap it near $120]].",
+        "Lastly, [[I want to avoid oversized umbrellas that are annoying to carry]]."
+      ]
+    },
+    {
+      "id": "umbrella_015",
+      "gender": "female",
+      "background": "Works outdoors at times and often walks with a partner, wanting shared coverage without hauling bulky gear.",
+      "ground_truth_need": "She needs an umbrella that can comfortably cover two people while remaining reasonably portable, since she often shares it during walks. The top priority is canopy size and shape that provides real two-person coverage. Next is durability in rain and moderate wind, followed by portability\u2014she doesn\u2019t want a huge beach-style umbrella. Target budget is $65 with a hard max of $140 if the umbrella is well-built and stable. UV protection is a nice-to-have but secondary to coverage and build quality. She prefers a comfortable grip and dislikes umbrellas that feel heavy or awkward in crowds.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[a canopy that can actually cover two people]].",
+        "Next, [[it should still be portable enough to carry around easily]].",
+        "I also need [[durable construction so it doesn't fall apart quickly]].",
+        "After that, [[reasonable wind stability for normal breezy rain]] matters.",
+        "I'd like [[a handle that's comfortable for longer walks]].",
+        "For budget, [[I'd target about $65 and not exceed $140]].",
+        "Lastly, [[I want it to feel manageable in crowds, not oversized and clumsy]]."
+      ]
+    },
+    {
+      "id": "umbrella_016",
+      "gender": "unspecified",
+      "background": "Prefers maintaining items rather than replacing them and is willing to visit repair services if it extends lifespan.",
+      "ground_truth_need": "They want a sturdy umbrella backed by repairability, because longevity matters as much as initial performance. The dealbreaker is access to repairs or replaceable parts (or a brand known for servicing), followed by solid durability for frequent rainy-day use. Wind resistance is important but not the sole focus; they mainly want something that can be kept going over years. Target budget is $90 with a hard max of $180 if repair support is real. They prefer a classic full-size umbrella but will accept compact if serviceable. They dislike disposable designs with proprietary parts and no support.",
+      "context_trail": [
+        "I want to buy an umbrella.",
+        "My top priority is [[having a repairable umbrella or a brand that offers real service]].",
+        "Next, [[it needs to be durable enough for frequent rainy-day use]].",
+        "I also want [[a frame that doesn't snap spokes under normal stress]].",
+        "After that, [[decent wind resistance so it doesn't invert easily]] matters.",
+        "I'd prefer [[a more classic full-size feel over a tiny travel one]].",
+        "Budget-wise, [[I'm aiming near $90 and will cap it at $180]].",
+        "Lastly, [[I want to avoid disposable designs with no support]]."
+      ]
+    },
+    {
+      "id": "umbrella_017",
+      "gender": "male",
+      "background": "Moves between meetings all day and wants a tool-like umbrella that deploys quickly and packs neatly afterward.",
+      "ground_truth_need": "He needs a compact umbrella optimized for fast use: quick deployment and tidy storage matter because he\u2019s constantly in and out of buildings. The primary requirement is a dependable auto open/close mechanism that works one-handed without sticking. Second is a compact folded size for a briefcase, and third is enough durability to avoid frequent failures in moderate wind. Target budget is $50 with a hard max of $120 if the mechanism is reliable and warranty is strong. He prefers a sleeve that prevents drips and dislikes umbrellas that spring back unpredictably or feel fragile at the hinge.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[a reliable one-handed auto open/close mechanism]].",
+        "Next, [[it has to fold small enough for my briefcase]].",
+        "I also want [[a design that closes neatly without fighting me]].",
+        "After that, [[it should hold up in moderate wind without breaking]].",
+        "I'd like [[a good sleeve that helps prevent dripping after use]].",
+        "Budget-wise, [[I'd aim around $50 and not go over $120]].",
+        "Lastly, [[I want to avoid flimsy hinges that feel like they'll fail]]."
+      ]
+    },
+    {
+      "id": "umbrella_018",
+      "gender": "female",
+      "background": "Spends time outdoors with sensitive skin and tries to avoid overheating while still being prepared for sudden rain.",
+      "ground_truth_need": "She wants a sun-and-rain umbrella that noticeably reduces heat and blocks UV, because sun sensitivity is a daily constraint. The dealbreaker is credible UV shielding and a canopy that feels cooler (e.g., reflective or lined) without being overly heavy. It must be portable enough for errands and walks, and it should be decently durable since she\u2019ll use it often. Target budget is $40 with a hard max of $95 if the UV protection is convincing. Wind resistance is helpful but secondary. She dislikes umbrellas with strong chemical smells, flimsy fabric, or coatings that peel.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main requirement is [[credible UV blocking that helps with sun sensitivity]].",
+        "Next, [[I want it to feel cooler under the canopy, not like an oven]].",
+        "I also need [[it to stay portable for errands and walks]].",
+        "After that, [[durability matters because I'll use it frequently]].",
+        "I'd like [[a coating/lining that doesn't peel or wear off quickly]].",
+        "Budget-wise, [[I'm aiming around $40 and won't exceed $95]].",
+        "Lastly, [[I want to avoid strong chemical smells or weird off-gassing]]."
+      ]
+    },
+    {
+      "id": "umbrella_019",
+      "gender": "unspecified",
+      "background": "Lives in a very windy city and has been disappointed by both cheap umbrellas and oversized ones that are hard to carry.",
+      "ground_truth_need": "They need a practical umbrella that survives high winds without being a huge, awkward golf umbrella. The dealbreaker is high wind performance\u2014no inversion, no broken ribs\u2014because daily gusts make weak designs pointless. Second is a reasonable size for commuting, ideally foldable or at least not oversized. Target budget is $70 with a hard max of $160, but they want value and longevity rather than flashy branding. They prefer a comfortable handle and decent water shedding. They dislike umbrellas that feel like \u201cone storm and it\u2019s done,\u201d as well as those too large to fit anywhere.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "The #1 thing is [[it must survive very windy conditions without failing]].",
+        "Next, [[I need a commuting-friendly size, not a giant golf umbrella]].",
+        "I also care about [[a frame that won't snap ribs during normal storms]].",
+        "After that, [[something that fits into daily life without being awkward]] matters.",
+        "I'd like [[a handle that's comfortable and secure in wet weather]].",
+        "Budget-wise, [[I'd aim for about $70 and cap it at $160]].",
+        "Lastly, [[I'd prefer a canopy that sheds water well and doesn't stay soggy]]."
+      ]
+    },
+    {
+      "id": "umbrella_020",
+      "gender": "male",
+      "background": "Likes minimalist gear and wants a compact umbrella that performs like a full-size one during stormy commutes.",
+      "ground_truth_need": "He wants a compact telescopic umbrella that feels \u201cunbreakable\u201d in normal use, prioritizing toughness and wind resistance first. The dealbreaker is a rigid, resilient frame that doesn\u2019t permanently bend and can handle gusty rain without inverting. Next is compactness for daily carry, then overall build quality (tight joints, strong shaft). Target budget is $100 with a hard max of $200 if the durability claims are backed by warranty and real-world reputation. He prefers a clean, understated design and dislikes loose telescoping sections, rattling, or fragile tips.",
+      "context_trail": [
+        "I want to buy an umbrella.",
+        "My main priority is [[a very tough, wind-resistant frame that won\u2019t invert]].",
+        "Next, [[I want a telescopic/compact design for daily carry]].",
+        "I also care about [[tight construction with no rattling or loose joints]].",
+        "After that, [[a strong shaft that doesn't permanently bend]] matters to me.",
+        "I'd like [[a solid warranty that matches the durability claims]].",
+        "Budget-wise, [[I'm aiming around $100 and won't exceed $200]].",
+        "Finally, [[I prefer a clean, understated look without loud branding]]."
+      ]
+    },
+    {
+      "id": "umbrella_021",
+      "gender": "female",
+      "background": "Walks her dog multiple times a day in a rainy neighborhood and needs gear that\u2019s quick to use and reliable.",
+      "ground_truth_need": "She needs a dependable umbrella that opens quickly with one hand while holding a leash, because fumbling in the rain is the main frustration. The top priority is easy one-handed operation with a smooth automatic open. Next is reliable wind resistance so it doesn\u2019t flip during sudden gusts. Third is enough canopy coverage to keep both her and the dog reasonably dry. Target budget is $45 with a hard max of $90 if the mechanism is durable. She prefers a wrist strap and dislikes stiff buttons, jerky motion, or umbrellas that collapse unexpectedly.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My biggest need is [[a smooth one-handed automatic open]].",
+        "Next, [[it has to resist flipping in sudden wind]].",
+        "I also want [[enough coverage to keep me and my dog mostly dry]].",
+        "After that, [[a mechanism that won\u2019t jam over time]] matters.",
+        "I'd like [[a wrist strap for extra security]].",
+        "Budget-wise, [[I\u2019m aiming around $45 and won\u2019t go over $90]].",
+        "Lastly, [[I want to avoid stiff buttons or jerky opening motion]]."
+      ]
+    },
+    {
+      "id": "umbrella_022",
+      "gender": "male",
+      "background": "Travels frequently for work and wants a compact umbrella that survives being tossed into luggage.",
+      "ground_truth_need": "He wants a travel umbrella that packs small but doesn\u2019t break after a few trips, since constant replacements are annoying. The dealbreaker is durability under frequent packing and unpacking, especially strong ribs and joints. Next is compact folded size for carry-on luggage, followed by decent wind resistance for unfamiliar cities. Target budget is $60 with a hard max of $130 if build quality is clearly above average. He prefers a protective sleeve and dislikes umbrellas that snag fabric, feel flimsy, or loosen after flights.",
+      "context_trail": [
+        "I need an umbrella.",
+        "The top priority is [[durability that holds up to frequent travel]].",
+        "Next, [[it must fold down small for carry-on luggage]].",
+        "I also care about [[wind resistance for unpredictable weather]].",
+        "After that, [[a sturdy frame that won\u2019t loosen over time]] matters.",
+        "I'd like [[a sleeve to protect other items in my bag]].",
+        "Budget-wise, [[I\u2019m targeting about $60 and max $130]].",
+        "Lastly, [[I want to avoid flimsy or snag-prone materials]]."
+      ]
+    },
+    {
+      "id": "umbrella_023",
+      "gender": "female",
+      "background": "Prefers eco-conscious purchases and tries to avoid disposable consumer goods whenever possible.",
+      "ground_truth_need": "She wants an environmentally responsible umbrella designed to last, prioritizing longevity over low upfront cost. The main requirement is durability and long service life, ideally with repair options or replaceable parts. Next is responsible material use, such as recycled fabric or sustainably sourced components, as long as performance isn\u2019t compromised. Wind resistance and everyday usability matter but come after durability. Target budget is $70 with a hard max of $150 if sustainability claims are credible. She dislikes greenwashing, ultra-cheap builds, and products meant to be thrown away.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My top priority is [[long-lasting durability instead of a disposable design]].",
+        "Next, [[I want materials that are genuinely eco-conscious]].",
+        "I also need [[it to work well in regular rainy conditions]].",
+        "After that, [[repairability or replaceable parts]] are important to me.",
+        "I'd like [[solid wind resistance for daily use]].",
+        "Budget-wise, [[I\u2019m comfortable around $70 and up to $150]].",
+        "Lastly, [[I want to avoid anything that feels like greenwashing]]."
+      ]
+    },
+    {
+      "id": "umbrella_024",
+      "gender": "male",
+      "background": "Uses a bicycle for commuting and wants rain protection that works while stopped at lights.",
+      "ground_truth_need": "He needs an umbrella mainly for brief stops and walking with his bike, so stability in wind is crucial when exposed. The dealbreaker is strong wind resistance without inversion, since bikes amplify gusts. Next is a compact or strap-friendly design that\u2019s easy to carry while riding. Target budget is $50 with a hard max of $110 if the umbrella is robust. He prefers lightweight construction and dislikes overly long umbrellas that interfere with cycling or catch wind like a sail.",
+      "context_trail": [
+        "I want to buy an umbrella.",
+        "The most important thing is [[strong wind resistance without flipping]].",
+        "Next, [[it should be easy to carry while biking]].",
+        "I also want [[a lightweight build that\u2019s not cumbersome]].",
+        "After that, [[a compact or strap-friendly design]] matters.",
+        "I'd like [[durable ribs that won\u2019t bend easily]].",
+        "Budget-wise, [[I\u2019m aiming around $50 and not over $110]].",
+        "Lastly, [[I want to avoid long umbrellas that catch wind]]."
+      ]
+    },
+    {
+      "id": "umbrella_025",
+      "gender": "female",
+      "background": "Enjoys colorful accessories and wants functional items that also feel expressive.",
+      "ground_truth_need": "She needs a reliable everyday umbrella but strongly values expressive design, because she\u2019s bored of purely utilitarian black ones. The primary requirement is solid wind and rain performance so it doesn\u2019t sacrifice function. Next is distinctive color or pattern options that still look tasteful. Target budget is $40 with a hard max of $85 if quality and design both deliver. She wants a compact fold for daily carry and dislikes novelty designs that compromise durability or fade quickly.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main requirement is [[reliable performance in rain and wind]].",
+        "Next, [[I want a colorful or distinctive design]].",
+        "I also need [[a compact size for everyday carry]].",
+        "After that, [[fabric that won\u2019t fade or peel]] matters.",
+        "I'd like [[a frame that feels sturdy, not novelty-grade]].",
+        "Budget-wise, [[I\u2019m targeting $40 and won\u2019t exceed $85]].",
+        "Lastly, [[I want it to still look tasteful, not gimmicky]]."
+      ]
+    },
+    {
+      "id": "umbrella_026",
+      "gender": "male",
+      "background": "Lives in a snowy climate and wants something that works for sleet and heavy wet snow.",
+      "ground_truth_need": "He wants an umbrella that handles heavy, wet snow as well as rain, because winter precipitation destroys standard umbrellas. The dealbreaker is a strong frame that won\u2019t collapse under snow load. Next is a canopy material that sheds snow and water easily. Target budget is $65 with a hard max of $140 if it\u2019s proven in winter conditions. Wind resistance matters but slightly less than load-bearing strength. He dislikes flimsy ribs, sticky fabric, and umbrellas that ice up or sag.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My top priority is [[a frame strong enough for heavy wet snow]].",
+        "Next, [[the canopy should shed snow and water easily]].",
+        "I also want [[durability in cold winter conditions]].",
+        "After that, [[decent wind resistance for winter gusts]] matters.",
+        "I'd like [[materials that don\u2019t ice up or stiffen]].",
+        "Budget-wise, [[I\u2019m aiming around $65 and max $140]].",
+        "Lastly, [[I want to avoid sagging or collapsing under load]]."
+      ]
+    },
+    {
+      "id": "umbrella_027",
+      "gender": "female",
+      "background": "Often juggles groceries and a phone while walking home from nearby shops.",
+      "ground_truth_need": "She needs an umbrella that\u2019s easy to manage while carrying other items, with simplicity and control being the main concerns. The dealbreaker is smooth automatic open and close that works reliably one-handed. Next is moderate wind resistance so it doesn\u2019t flip during short walks. Target budget is $35 with a hard max of $75. She prefers a compact, lightweight design and dislikes umbrellas that spring open aggressively or require two hands to close.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "The most important thing is [[a reliable one-handed open and close]].",
+        "Next, [[it should resist flipping in light to moderate wind]].",
+        "I also want [[a lightweight design for short errands]].",
+        "After that, [[a compact fold that\u2019s easy to stash]] matters.",
+        "I'd like [[a button that doesn\u2019t require a lot of force]].",
+        "Budget-wise, [[I\u2019m aiming for $35 and won\u2019t exceed $75]].",
+        "Lastly, [[I want to avoid umbrellas that snap open violently]]."
+      ]
+    },
+    {
+      "id": "umbrella_028",
+      "gender": "unspecified",
+      "background": "Keeps an umbrella at the office and only uses it occasionally for short walks.",
+      "ground_truth_need": "They need a simple, dependable office umbrella that works when needed without fuss. The top priority is reliability after sitting unused for weeks, so it should open smoothly and not seize. Next is basic rain coverage for short walks, followed by compact storage near a desk. Target budget is $25 with a hard max of $60. Durability matters, but extreme wind resistance isn\u2019t critical. They dislike umbrellas that rust, stick, or smell musty after storage.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[reliable opening after sitting unused]].",
+        "Next, [[it should provide basic coverage for short walks]].",
+        "I also want [[a compact size for desk storage]].",
+        "After that, [[materials that won\u2019t rust or seize]] matter.",
+        "I'd like [[a simple design without unnecessary features]].",
+        "Budget-wise, [[I\u2019m aiming around $25 and max $60]].",
+        "Lastly, [[I want to avoid musty smells from storage]]."
+      ]
+    },
+    {
+      "id": "umbrella_029",
+      "gender": "male",
+      "background": "Prefers premium accessories and values tactile quality and materials.",
+      "ground_truth_need": "He wants a high-quality umbrella that feels premium in hand, prioritizing craftsmanship and materials over price. The dealbreaker is overall build quality\u2014solid shaft, smooth action, and tight tolerances. Next is good wind performance for urban use, followed by a refined aesthetic. Target budget is $120 with a hard max of $250 if craftsmanship is exceptional. He prefers metal and wood elements and dislikes hollow-feeling plastic parts, rattling, or cheap finishes.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My top priority is [[premium build quality and craftsmanship]].",
+        "Next, [[it should handle wind well in city conditions]].",
+        "I also care about [[materials that feel solid and refined]].",
+        "After that, [[smooth opening and closing action]] matters.",
+        "I'd like [[an elegant, understated aesthetic]].",
+        "Budget-wise, [[I\u2019m comfortable around $120 and up to $250]].",
+        "Lastly, [[I want to avoid hollow-feeling plastic components]]."
+      ]
+    },
+    {
+      "id": "umbrella_030",
+      "gender": "female",
+      "background": "Uses public transit daily and wants gear that doesn\u2019t drip all over trains and buses.",
+      "ground_truth_need": "She needs an umbrella that minimizes mess after use, because dripping water on public transit is frustrating and awkward. The top priority is a design that closes neatly and contains water. Next is compactness for crowded buses, followed by reliable rain protection. Target budget is $45 with a hard max of $90 if the drip-control design actually works. Wind resistance is secondary. She dislikes umbrellas that soak her bag or require shaking water everywhere.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main requirement is [[a design that contains water when closed]].",
+        "Next, [[it should be compact for crowded transit]].",
+        "I also want [[reliable rain coverage without leaks]].",
+        "After that, [[a sleeve or folding system that prevents drips]] matters.",
+        "I'd like [[easy handling without splashing water around]].",
+        "Budget-wise, [[I\u2019m aiming around $45 and max $90]].",
+        "Lastly, [[I want to avoid soaking my bag or clothes]]."
+      ]
+    },
+    {
+      "id": "umbrella_031",
+      "gender": "male",
+      "background": "Walks long distances daily and wants gear that feels balanced and comfortable over time.",
+      "ground_truth_need": "He needs an umbrella that\u2019s comfortable to carry and use for extended walks, because hand fatigue is a real issue. The dealbreaker is a comfortable, ergonomic handle that doesn\u2019t cause strain. Next is balanced weight distribution so it doesn\u2019t feel top-heavy. Target budget is $55 with a hard max of $110. Wind resistance and durability matter, but comfort comes first. He dislikes thin handles, sharp edges, or umbrellas that pull awkwardly in the wind.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My top priority is [[a comfortable, ergonomic handle]].",
+        "Next, [[it should feel well-balanced and not top-heavy]].",
+        "I also want [[reasonable durability for daily walking]].",
+        "After that, [[wind resistance that doesn\u2019t fight me]] matters.",
+        "I'd like [[a grip that stays comfortable over long distances]].",
+        "Budget-wise, [[I\u2019m aiming around $55 and won\u2019t exceed $110]].",
+        "Lastly, [[I want to avoid thin or sharp-edged handles]]."
+      ]
+    },
+    {
+      "id": "umbrella_032",
+      "gender": "female",
+      "background": "Shops primarily online and wants confidence she won\u2019t need to return the product.",
+      "ground_truth_need": "She wants an umbrella with predictable, reliable quality backed by reviews and warranty, because returns are a hassle. The dealbreaker is consistent build quality with low defect rates. Next is solid everyday performance in rain and moderate wind. Target budget is $40 with a hard max of $85. Compact size is helpful but secondary. She dislikes inconsistent manufacturing, vague specs, and brands with poor customer support.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[reliable quality with low chance of defects]].",
+        "Next, [[it should perform well in everyday rain]].",
+        "I also want [[decent wind resistance for normal conditions]].",
+        "After that, [[a clear warranty or support policy]] matters.",
+        "I'd like [[honest specs that match real performance]].",
+        "Budget-wise, [[I\u2019m aiming around $40 and up to $85]].",
+        "Lastly, [[I want to avoid brands with inconsistent quality]]."
+      ]
+    },
+    {
+      "id": "umbrella_033",
+      "gender": "unspecified",
+      "background": "Keeps an umbrella in a shared household space and wants something everyone can use easily.",
+      "ground_truth_need": "They need a simple, durable umbrella that works for multiple people without special handling. The dealbreaker is ease of use\u2014straightforward opening, comfortable grip, and intuitive design. Next is durability so it survives varied users. Target budget is $30 with a hard max of $70. It should be reasonably sized for adults and teens. They dislike complex mechanisms, fragile parts, and umbrellas that require careful handling.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "The most important thing is [[simple, intuitive use for anyone]].",
+        "Next, [[it needs to be durable enough for shared use]].",
+        "I also want [[a size that works for most adults]].",
+        "After that, [[a comfortable grip for different hand sizes]] matters.",
+        "I'd like [[a straightforward mechanism without quirks]].",
+        "Budget-wise, [[I\u2019m aiming around $30 and max $70]].",
+        "Lastly, [[I want to avoid anything fragile or fussy]]."
+      ]
+    },
+    {
+      "id": "umbrella_034",
+      "gender": "male",
+      "background": "Enjoys hiking and outdoor walks where weather can change quickly.",
+      "ground_truth_need": "He wants an umbrella suitable for outdoor walks, prioritizing wind resistance and durability over compactness. The dealbreaker is stability in exposed, windy conditions. Next is rugged construction that can handle occasional bumps. Target budget is $70 with a hard max of $150 if performance is proven outdoors. Portability matters but less than reliability. He dislikes flimsy frames and umbrellas that feel designed only for city sidewalks.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My top priority is [[stability in exposed, windy conditions]].",
+        "Next, [[it needs rugged construction for outdoor use]].",
+        "I also want [[reliable rain coverage during long walks]].",
+        "After that, [[materials that handle bumps and drops]] matter.",
+        "I'd like [[a design that feels purpose-built, not flimsy]].",
+        "Budget-wise, [[I\u2019m aiming around $70 and max $150]].",
+        "Lastly, [[I\u2019m less concerned about ultra-compact size]]."
+      ]
+    },
+    {
+      "id": "umbrella_035",
+      "gender": "female",
+      "background": "Often walks with a child and wants something easy to manage while multitasking.",
+      "ground_truth_need": "She needs an umbrella that\u2019s easy to control while managing a child, with safety and simplicity being critical. The dealbreaker is smooth, predictable operation that won\u2019t surprise her or the child. Next is enough canopy coverage for two. Target budget is $50 with a hard max of $100. Durability matters, but ease of use is paramount. She dislikes umbrellas that snap open aggressively or require awkward movements.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[smooth, predictable opening and closing]].",
+        "Next, [[it should provide enough coverage for me and a child]].",
+        "I also want [[easy control without sudden movements]].",
+        "After that, [[durable construction for daily use]] matters.",
+        "I'd like [[a handle that feels secure in one hand]].",
+        "Budget-wise, [[I\u2019m aiming around $50 and max $100]].",
+        "Lastly, [[I want to avoid umbrellas that snap open violently]]."
+      ]
+    },
+    {
+      "id": "umbrella_036",
+      "gender": "male",
+      "background": "Uses an umbrella mainly at night and values visibility for safety.",
+      "ground_truth_need": "He wants an umbrella that improves visibility at night, because he walks near traffic in low light. The dealbreaker is enhanced visibility through reflective elements or bright accents. Next is standard rain protection and basic wind resistance. Target budget is $45 with a hard max of $90. Compact size is useful but secondary. He dislikes purely black umbrellas that blend into the dark and unsafe low-visibility designs.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My top priority is [[high visibility for walking at night]].",
+        "Next, [[it should provide solid rain protection]].",
+        "I also want [[basic wind resistance for city use]].",
+        "After that, [[reflective or bright accents]] matter to me.",
+        "I'd like [[a design that\u2019s visible without being flashy]].",
+        "Budget-wise, [[I\u2019m aiming around $45 and max $90]].",
+        "Lastly, [[I want to avoid low-visibility all-black designs]]."
+      ]
+    },
+    {
+      "id": "umbrella_037",
+      "gender": "unspecified",
+      "background": "Keeps backup umbrellas in multiple locations and wants consistency across them.",
+      "ground_truth_need": "They want a dependable, reasonably priced umbrella model they can buy multiple times, prioritizing consistency and availability. The dealbreaker is predictable quality across units. Next is decent durability for everyday rain. Target budget is $30 per umbrella with a hard max of $60. They prefer a simple design that\u2019s easy to replace. They dislike models that change design frequently or vary in quality between batches.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[consistent quality across multiple purchases]].",
+        "Next, [[it should be durable enough for everyday rain]].",
+        "I also want [[a design that\u2019s easy to buy again later]].",
+        "After that, [[simple construction without fragile parts]] matters.",
+        "I'd like [[a model that doesn\u2019t change every season]].",
+        "Budget-wise, [[I\u2019m aiming around $30 and max $60 each]].",
+        "Lastly, [[I want to avoid quality variation between units]]."
+      ]
+    },
+    {
+      "id": "umbrella_038",
+      "gender": "female",
+      "background": "Lives in a hot climate and dislikes heavy items that add to heat discomfort.",
+      "ground_truth_need": "She needs a very lightweight umbrella that doesn\u2019t add to heat or fatigue, because heavy gear makes outdoor errands uncomfortable. The dealbreaker is minimal weight. Next is adequate rain and sun protection. Target budget is $35 with a hard max of $75. Durability matters but she\u2019s willing to trade some toughness for lightness. She dislikes bulky frames and thick handles.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My top priority is [[extremely lightweight construction]].",
+        "Next, [[it should still provide decent rain coverage]].",
+        "I also want [[some sun protection for hot days]].",
+        "After that, [[reasonable durability for light daily use]] matters.",
+        "I'd like [[a slim profile that\u2019s easy to carry]].",
+        "Budget-wise, [[I\u2019m aiming around $35 and max $75]].",
+        "Lastly, [[I want to avoid bulky or thick designs]]."
+      ]
+    },
+    {
+      "id": "umbrella_039",
+      "gender": "male",
+      "background": "Enjoys gear with clever engineering and values function-driven design.",
+      "ground_truth_need": "He wants an umbrella with thoughtful engineering that genuinely improves performance, not gimmicks. The dealbreaker is functional innovation that enhances durability or usability. Next is strong wind resistance. Target budget is $80 with a hard max of $160 if the design delivers real benefits. Compactness is helpful but secondary. He dislikes marketing-driven features that don\u2019t improve real-world use.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[smart engineering that improves real performance]].",
+        "Next, [[it should handle wind very well]].",
+        "I also want [[durable construction that matches the design claims]].",
+        "After that, [[clean, function-driven design]] matters to me.",
+        "I'd like [[features that solve real problems, not gimmicks]].",
+        "Budget-wise, [[I\u2019m aiming around $80 and max $160]].",
+        "Lastly, [[I want to avoid marketing-heavy but fragile products]]."
+      ]
+    },
+    {
+      "id": "umbrella_040",
+      "gender": "female",
+      "background": "Uses an umbrella daily for short walks and wants something worry-free and predictable.",
+      "ground_truth_need": "She needs a straightforward, reliable umbrella that just works every day, with no surprises. The dealbreaker is consistent reliability\u2014opening smoothly and staying intact through normal use. Next is durability over months of daily use. Target budget is $40 with a hard max of $85. She prefers compact size and neutral styling. She dislikes overcomplicated features, squeaky joints, and umbrellas that degrade quickly.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My top priority is [[consistent, everyday reliability]].",
+        "Next, [[it needs to hold up to daily use without issues]].",
+        "I also want [[smooth, predictable opening and closing]].",
+        "After that, [[a compact size for regular carrying]] matters.",
+        "I'd like [[quiet joints that don\u2019t squeak or grind]].",
+        "Budget-wise, [[I\u2019m aiming around $40 and max $85]].",
+        "Lastly, [[I want to avoid unnecessary or fussy features]]."
+      ]
+    },
+    {
+      "id": "umbrella_041",
+      "gender": "male",
+      "background": "Lives in a high-rise apartment and walks several blocks daily, often dealing with sudden wind tunnels between buildings.",
+      "ground_truth_need": "He needs an umbrella that can reliably handle sudden, strong gusts caused by tall buildings, because frequent inversion is his main frustration. The dealbreaker is excellent wind resistance with flexible but resilient ribs. Next is durability over time, since replacements add up. Target budget is $60 with a hard max of $130 if performance is proven. Compactness is helpful but secondary to stability. He prefers a firm grip and dislikes umbrellas that feel flimsy or twist in the hand.",
+      "context_trail": [
+        "I\u2019m looking for an umbrella.",
+        "My main priority is [[strong wind resistance in sudden gusts]].",
+        "Next, [[it needs to stay durable over long-term use]].",
+        "I also want [[a frame that flexes without breaking]].",
+        "After that, [[a handle that feels firm and secure]] matters.",
+        "I'd like [[a design that doesn't twist in my hand]].",
+        "Budget-wise, [[I'm aiming around $60 and not over $130]].",
+        "Lastly, [[compactness is nice but less important than stability]]."
+      ]
+    },
+    {
+      "id": "umbrella_042",
+      "gender": "female",
+      "background": "Commutes early mornings and evenings and often deals with light rain combined with strong wind.",
+      "ground_truth_need": "She wants an umbrella that performs well in light rain with wind, prioritizing stability over heavy-duty storm protection. The dealbreaker is not having the canopy flip or collapse in breezy conditions. Next is lightweight construction for everyday carry. Target budget is $35 with a hard max of $75. She prefers simple manual operation and dislikes umbrellas that are overbuilt, heavy, or awkward to store.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My top requirement is [[stability in windy but light rain]].",
+        "Next, [[it should be lightweight for daily commuting]].",
+        "I also want [[a simple manual open and close]].",
+        "After that, [[a compact fold for easy storage]] matters.",
+        "I'd like [[a design that isn\u2019t overly bulky]].",
+        "Budget-wise, [[I'm aiming around $35 and max $75]].",
+        "Lastly, [[I want to avoid heavy, overbuilt umbrellas]]."
+      ]
+    },
+    {
+      "id": "umbrella_043",
+      "gender": "unspecified",
+      "background": "Keeps an umbrella in a backpack for spontaneous hikes and long walks in changing weather.",
+      "ground_truth_need": "They need a versatile umbrella that works both in the city and on casual outdoor walks, with reliability as the core need. The dealbreaker is durability in moderate wind and rain. Next is packability for a backpack. Target budget is $55 with a hard max of $120. Weight matters but not at the expense of toughness. They dislike umbrellas that feel designed only for urban use and fail outdoors.",
+      "context_trail": [
+        "I\u2019m looking for an umbrella.",
+        "My main priority is [[durability in moderate wind and rain]].",
+        "Next, [[it needs to pack easily into a backpack]].",
+        "I also want [[a design that works beyond city sidewalks]].",
+        "After that, [[reasonable weight for longer walks]] matters.",
+        "I'd like [[a frame that doesn't feel delicate]].",
+        "Budget-wise, [[I'm aiming around $55 and max $120]].",
+        "Lastly, [[I want to avoid umbrellas meant only for urban use]]."
+      ]
+    },
+    {
+      "id": "umbrella_044",
+      "gender": "female",
+      "background": "Frequently shops with reusable bags and wants to keep hands as free as possible.",
+      "ground_truth_need": "She needs an umbrella that\u2019s easy to manage while carrying shopping bags, prioritizing control and convenience. The dealbreaker is reliable one-handed operation. Next is a comfortable grip that doesn\u2019t slip. Target budget is $40 with a hard max of $85. Wind resistance matters but is secondary. She dislikes umbrellas that require awkward hand positions or forceful button presses.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main requirement is [[easy one-handed operation]].",
+        "Next, [[the handle must be comfortable and non-slip]].",
+        "I also want [[smooth opening without forceful buttons]].",
+        "After that, [[basic wind resistance for errands]] matters.",
+        "I'd like [[a compact size for crowded shops]].",
+        "Budget-wise, [[I'm aiming around $40 and max $85]].",
+        "Lastly, [[I want to avoid awkward or stiff mechanisms]]."
+      ]
+    },
+    {
+      "id": "umbrella_045",
+      "gender": "male",
+      "background": "Lives in a coastal town and deals with frequent sideways rain.",
+      "ground_truth_need": "He needs an umbrella that can handle rain driven by wind, because sideways rain makes many umbrellas useless. The dealbreaker is canopy stability that maintains coverage even when rain isn\u2019t vertical. Next is durable fabric that doesn\u2019t soak through. Target budget is $70 with a hard max of $150. Portability matters less than protection. He dislikes thin fabric and frames that collapse under angled wind.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My top priority is [[maintaining coverage in sideways rain]].",
+        "Next, [[the fabric needs to resist soaking through]].",
+        "I also want [[a frame that stays stable under angled wind]].",
+        "After that, [[durability for frequent coastal use]] matters.",
+        "I'd like [[a canopy that doesn\u2019t flutter excessively]].",
+        "Budget-wise, [[I'm aiming around $70 and max $150]].",
+        "Lastly, [[portability is less important than protection]]."
+      ]
+    },
+    {
+      "id": "umbrella_046",
+      "gender": "female",
+      "background": "Prefers very simple possessions and avoids anything that requires special care.",
+      "ground_truth_need": "She wants a no-nonsense umbrella that works with minimal attention, prioritizing simplicity above all. The dealbreaker is straightforward operation without fragile parts. Next is durability for everyday rain. Target budget is $30 with a hard max of $65. Compact size is nice but secondary. She dislikes umbrellas with complex mechanisms or care instructions.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[simple, no-nonsense operation]].",
+        "Next, [[it needs to be durable for everyday rain]].",
+        "I also want [[a design without fragile parts]].",
+        "After that, [[basic comfort in the handle]] matters.",
+        "I'd like [[something that doesn\u2019t require special care]].",
+        "Budget-wise, [[I'm aiming around $30 and max $65]].",
+        "Lastly, [[I want to avoid complicated mechanisms]]."
+      ]
+    },
+    {
+      "id": "umbrella_047",
+      "gender": "male",
+      "background": "Walks to and from the gym and wants something that fits easily into a locker.",
+      "ground_truth_need": "He needs a compact umbrella that fits easily into a gym locker or bag, prioritizing portability first. The dealbreaker is a very small folded size. Next is enough durability to survive regular use. Target budget is $35 with a hard max of $80. Wind resistance is helpful but secondary. He dislikes bulky handles and umbrellas that don\u2019t collapse tightly.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My top priority is [[a very compact folded size]].",
+        "Next, [[it should be durable enough for frequent use]].",
+        "I also want [[a design that collapses tightly]].",
+        "After that, [[basic wind resistance]] matters.",
+        "I'd like [[a slim handle that doesn\u2019t take space]].",
+        "Budget-wise, [[I'm aiming around $35 and max $80]].",
+        "Lastly, [[I want to avoid bulky or loose designs]]."
+      ]
+    },
+    {
+      "id": "umbrella_048",
+      "gender": "female",
+      "background": "Often lends her umbrella to others and wants something that can withstand rough handling.",
+      "ground_truth_need": "She needs a tough umbrella that can handle being borrowed and returned without breaking. The dealbreaker is resilience to rough handling. Next is reliable wind resistance. Target budget is $50 with a hard max of $110. Compactness is helpful but not critical. She dislikes delicate umbrellas and flimsy joints.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main requirement is [[durability under rough handling]].",
+        "Next, [[it should resist flipping in wind]].",
+        "I also want [[a sturdy frame with solid joints]].",
+        "After that, [[consistent performance across users]] matters.",
+        "I'd like [[materials that don\u2019t feel delicate]].",
+        "Budget-wise, [[I'm aiming around $50 and max $110]].",
+        "Lastly, [[I want to avoid anything fragile]]."
+      ]
+    },
+    {
+      "id": "umbrella_049",
+      "gender": "unspecified",
+      "background": "Keeps an umbrella near the front door for quick use during surprise rain.",
+      "ground_truth_need": "They want an umbrella that\u2019s always ready to go, prioritizing quick access and reliability. The dealbreaker is smooth, instant opening without sticking. Next is basic durability. Target budget is $25 with a hard max of $55. Style and advanced features don\u2019t matter. They dislike umbrellas that seize up or need adjustment before use.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My top priority is [[smooth, instant opening every time]].",
+        "Next, [[it should be durable for casual daily use]].",
+        "I also want [[a simple design with no prep needed]].",
+        "After that, [[a handle that's easy to grab]] matters.",
+        "I'd like [[a frame that doesn\u2019t stick or jam]].",
+        "Budget-wise, [[I'm aiming around $25 and max $55]].",
+        "Lastly, [[I want to avoid any fiddly adjustments]]."
+      ]
+    },
+    {
+      "id": "umbrella_050",
+      "gender": "male",
+      "background": "Walks to work in business attire and prefers accessories that match a professional look.",
+      "ground_truth_need": "He wants a professional-looking umbrella that performs well in daily commuting rain. The dealbreaker is a clean, professional appearance. Next is durability for everyday use. Target budget is $70 with a hard max of $140. Wind resistance is important but secondary to aesthetics. He dislikes flashy colors and cheap finishes.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[a clean, professional appearance]].",
+        "Next, [[it needs to be durable for daily commuting]].",
+        "I also want [[solid performance in regular rain]].",
+        "After that, [[good wind resistance for city conditions]] matters.",
+        "I'd like [[quality materials that look refined]].",
+        "Budget-wise, [[I'm aiming around $70 and max $140]].",
+        "Lastly, [[I want to avoid flashy or cheap-looking designs]]."
+      ]
+    },
+    {
+      "id": "umbrella_051",
+      "gender": "female",
+      "background": "Frequently attends outdoor markets and festivals where rain protection needs to last for hours.",
+      "ground_truth_need": "She needs an umbrella that remains comfortable and effective over long outdoor sessions. The dealbreaker is comfort during extended use. Next is reliable rain coverage. Target budget is $55 with a hard max of $120. Weight matters, but durability is more important. She dislikes handles that cause hand fatigue.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My top priority is [[comfort during long periods of use]].",
+        "Next, [[it should provide consistent rain coverage]].",
+        "I also want [[durability for hours outdoors]].",
+        "After that, [[balanced weight to reduce fatigue]] matters.",
+        "I'd like [[a handle that stays comfortable]].",
+        "Budget-wise, [[I'm aiming around $55 and max $120]].",
+        "Lastly, [[I want to avoid strain on my hand]]."
+      ]
+    },
+    {
+      "id": "umbrella_052",
+      "gender": "male",
+      "background": "Enjoys minimalist travel and wants gear that packs down as small as possible.",
+      "ground_truth_need": "He wants an ultra-packable umbrella for minimalist travel, prioritizing size over everything else. The dealbreaker is extremely small packed dimensions. Next is acceptable durability for occasional use. Target budget is $40 with a hard max of $90. Wind resistance is secondary. He dislikes umbrellas that advertise compactness but don\u2019t actually pack small.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[the smallest possible packed size]].",
+        "Next, [[it should still be reasonably durable]].",
+        "I also want [[a design that fits minimalist travel]].",
+        "After that, [[basic rain protection]] matters.",
+        "I'd like [[lightweight construction]].",
+        "Budget-wise, [[I'm aiming around $40 and max $90]].",
+        "Lastly, [[I want to avoid misleading size claims]]."
+      ]
+    },
+    {
+      "id": "umbrella_053",
+      "gender": "female",
+      "background": "Prefers bright accessories that are easy to spot and less likely to be lost.",
+      "ground_truth_need": "She wants an umbrella that\u2019s visually distinctive so it\u2019s easy to find and less likely to be forgotten. The dealbreaker is a bright, recognizable appearance. Next is dependable rain protection. Target budget is $35 with a hard max of $80. Durability matters but not at premium levels. She dislikes muted colors and easily confused designs.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My top priority is [[a bright, easy-to-spot design]].",
+        "Next, [[it should provide reliable rain protection]].",
+        "I also want [[decent durability for daily use]].",
+        "After that, [[a compact size for convenience]] matters.",
+        "I'd like [[colors that don\u2019t fade quickly]].",
+        "Budget-wise, [[I'm aiming around $35 and max $80]].",
+        "Lastly, [[I want to avoid dull or generic looks]]."
+      ]
+    },
+    {
+      "id": "umbrella_054",
+      "gender": "male",
+      "background": "Frequently walks with a backpack and wants coverage that protects both him and his gear.",
+      "ground_truth_need": "He needs an umbrella that provides enough coverage to protect a backpack as well as himself. The dealbreaker is canopy size and shape that extends coverage backward. Next is wind resistance to maintain that coverage. Target budget is $65 with a hard max of $140. Portability is secondary. He dislikes small canopies that leave bags soaked.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[coverage that protects my backpack]].",
+        "Next, [[it should stay stable in wind]].",
+        "I also want [[a canopy shape that extends coverage]].",
+        "After that, [[durable construction]] matters.",
+        "I'd like [[a handle that gives good control]].",
+        "Budget-wise, [[I'm aiming around $65 and max $140]].",
+        "Lastly, [[I want to avoid small canopies]]."
+      ]
+    },
+    {
+      "id": "umbrella_055",
+      "gender": "female",
+      "background": "Prefers lightweight purses and wants accessories that don\u2019t add noticeable weight.",
+      "ground_truth_need": "She needs an umbrella that adds minimal weight to her purse, prioritizing lightness above all. The dealbreaker is very low weight. Next is acceptable rain protection. Target budget is $30 with a hard max of $70. Durability matters but she\u2019s willing to trade some toughness. She dislikes heavy frames and thick handles.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[extremely low weight]].",
+        "Next, [[it should still block rain effectively]].",
+        "I also want [[a slim profile for my purse]].",
+        "After that, [[reasonable durability for light use]] matters.",
+        "I'd like [[a thin, lightweight handle]].",
+        "Budget-wise, [[I'm aiming around $30 and max $70]].",
+        "Lastly, [[I want to avoid bulky construction]]."
+      ]
+    },
+    {
+      "id": "umbrella_056",
+      "gender": "unspecified",
+      "background": "Lives in an area with frequent drizzle rather than heavy storms.",
+      "ground_truth_need": "They want a simple umbrella optimized for frequent light rain, not extreme weather. The dealbreaker is ease of use and convenience. Next is light weight. Target budget is $25 with a hard max of $60. Wind resistance is less important. They dislike overbuilt umbrellas meant for storms.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My top priority is [[easy, convenient use for light rain]].",
+        "Next, [[it should be lightweight and comfortable]].",
+        "I also want [[a simple design without storm features]].",
+        "After that, [[basic durability]] matters.",
+        "I'd like [[a compact form for everyday carry]].",
+        "Budget-wise, [[I'm aiming around $25 and max $60]].",
+        "Lastly, [[I want to avoid heavy, storm-focused umbrellas]]."
+      ]
+    },
+    {
+      "id": "umbrella_057",
+      "gender": "male",
+      "background": "Often walks in crowded areas and wants an umbrella that\u2019s easy to maneuver.",
+      "ground_truth_need": "He needs an umbrella that\u2019s easy to control in crowds, prioritizing maneuverability. The dealbreaker is a manageable canopy size. Next is responsive handling. Target budget is $45 with a hard max of $95. Wind resistance matters but less than control. He dislikes oversized umbrellas that bump into people.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[a canopy size that's easy to maneuver]].",
+        "Next, [[it should feel responsive and controllable]].",
+        "I also want [[basic wind resistance]].",
+        "After that, [[a lightweight feel]] matters.",
+        "I'd like [[a handle that gives precise control]].",
+        "Budget-wise, [[I'm aiming around $45 and max $95]].",
+        "Lastly, [[I want to avoid bumping people in crowds]]."
+      ]
+    },
+    {
+      "id": "umbrella_058",
+      "gender": "female",
+      "background": "Keeps emergency supplies in her car and wants gear that lasts years without attention.",
+      "ground_truth_need": "She needs a long-lasting emergency umbrella that won\u2019t degrade sitting in a car. The dealbreaker is resistance to aging, heat, and neglect. Next is basic reliability when needed. Target budget is $40 with a hard max of $85. Portability is secondary. She dislikes materials that crack or stick after long storage.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[long-term durability during car storage]].",
+        "Next, [[it should work reliably after long periods unused]].",
+        "I also want [[materials that resist heat and aging]].",
+        "After that, [[basic rain protection]] matters.",
+        "I'd like [[a design that doesn\u2019t stick or seize]].",
+        "Budget-wise, [[I'm aiming around $40 and max $85]].",
+        "Lastly, [[I want to avoid cracking or brittle materials]]."
+      ]
+    },
+    {
+      "id": "umbrella_059",
+      "gender": "male",
+      "background": "Prefers well-known brands and feels more confident buying recognized names.",
+      "ground_truth_need": "He wants an umbrella from a reputable, well-known brand because trust and predictability matter to him. The dealbreaker is brand reputation. Next is solid everyday performance. Target budget is $60 with a hard max of $130. Design and advanced features are secondary. He dislikes unknown brands with unclear quality.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My top priority is [[a reputable, well-known brand]].",
+        "Next, [[it should perform reliably in daily rain]].",
+        "I also want [[consistent build quality]].",
+        "After that, [[a decent warranty]] matters.",
+        "I'd like [[straightforward design without gimmicks]].",
+        "Budget-wise, [[I'm aiming around $60 and max $130]].",
+        "Lastly, [[I want to avoid unknown or untrusted brands]]."
+      ]
+    },
+    {
+      "id": "umbrella_060",
+      "gender": "female",
+      "background": "Uses an umbrella mainly for short walks between parked cars and buildings.",
+      "ground_truth_need": "She needs a compact umbrella that\u2019s quick to deploy for very short walks. The dealbreaker is fast, effortless opening. Next is compact storage. Target budget is $30 with a hard max of $70. Durability matters less due to infrequent use. She dislikes umbrellas that take effort to open or close.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[fast, effortless opening]].",
+        "Next, [[it should store compactly]].",
+        "I also want [[simple operation for short trips]].",
+        "After that, [[basic durability]] matters.",
+        "I'd like [[a lightweight feel]].",
+        "Budget-wise, [[I'm aiming around $30 and max $70]].",
+        "Lastly, [[I want to avoid stiff or slow mechanisms]]."
+      ]
+    },
+    {
+      "id": "umbrella_061",
+      "gender": "male",
+      "background": "Lives in a rainy city and keeps replacing broken umbrellas, wanting one that finally lasts through bad weather.",
+      "ground_truth_need": "He needs a long-lasting umbrella that survives repeated storms, because frequent breakage is the core pain point. The dealbreaker is durability\u2014strong ribs, solid joints, and a shaft that won\u2019t bend permanently. Next is excellent wind resistance to avoid inversion in gusts. Target budget is $70 with a hard max of $160 if longevity is proven and warranty is meaningful. Compactness is secondary; he\u2019ll accept a larger umbrella if it performs. He dislikes flimsy frames, loose telescoping sections, and umbrellas that wobble after a few uses.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[serious durability so it won\u2019t break after a few storms]].",
+        "Next, [[it has to resist flipping inside out in gusty wind]].",
+        "I also want [[a frame with strong ribs and tight joints]].",
+        "After that, [[a warranty that actually covers failures]] matters to me.",
+        "I'd prefer [[something that doesn\u2019t wobble or loosen over time]].",
+        "Budget-wise, [[I\u2019m aiming around $70 and won\u2019t exceed $160]].",
+        "Lastly, [[I\u2019m okay with less compactness if performance is better]]."
+      ]
+    },
+    {
+      "id": "umbrella_062",
+      "gender": "female",
+      "background": "Commutes with a small handbag and wants something compact that won\u2019t sacrifice too much reliability.",
+      "ground_truth_need": "She needs a compact umbrella that fits in a small handbag, because she won\u2019t carry anything bulky. The dealbreaker is compact folded size. Next is low weight so she can keep it with her daily, followed by acceptable wind resistance for city gusts. Target budget is $35 with a hard max of $80 if it\u2019s noticeably sturdier than typical compact options. She prefers a neat closure and dislikes umbrellas that are tiny but fragile, or that drip all over her bag when stored.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main requirement is [[a compact fold that fits in a small handbag]].",
+        "Next, [[it should be lightweight enough to carry every day]].",
+        "I also want [[decent wind resistance for city gusts]].",
+        "After that, [[a frame that isn\u2019t fragile despite the small size]] matters.",
+        "I'd like [[a closure that stays neat and doesn\u2019t pop open]].",
+        "Budget-wise, [[I\u2019m aiming around $35 and not over $80]].",
+        "Lastly, [[I want to avoid it dripping all over my bag]]."
+      ]
+    },
+    {
+      "id": "umbrella_063",
+      "gender": "non-binary",
+      "background": "Spends time outdoors in hot sun and light rain, preferring multipurpose items for day trips.",
+      "ground_truth_need": "They want a dual-purpose umbrella for sun and rain, with sun protection as the top priority because heat and UV exposure are the main concern. The dealbreaker is credible UV blocking and a canopy that noticeably reduces glare/heat. Next is portability for day trips, followed by adequate durability for frequent use. Target budget is $50 with a hard max of $110 if UV protection is verified and build quality is solid. Wind resistance is helpful but secondary. They dislike coatings that peel and umbrellas that feel heavy in the heat.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[strong UV protection for sunny days]].",
+        "Next, [[it should feel cooler under the canopy, not glaring]].",
+        "I also need [[portable size for day trips]].",
+        "After that, [[durability for frequent use]] matters to me.",
+        "I'd like [[a lining or coating that won\u2019t peel off quickly]].",
+        "Budget-wise, [[I\u2019m aiming around $50 and max $110]].",
+        "Lastly, [[I want to avoid anything that feels heavy in the heat]]."
+      ]
+    },
+    {
+      "id": "umbrella_064",
+      "gender": "female",
+      "background": "Walks to school with kids and needs something easy to handle while keeping everyone reasonably covered.",
+      "ground_truth_need": "She needs an umbrella that provides good two-person coverage while remaining easy to control, because juggling kids and bags is the challenge. The dealbreaker is canopy coverage that\u2019s genuinely roomy. Next is manageable handling so it\u2019s not awkward in crowds, followed by safe, smooth operation. Target budget is $55 with a hard max of $120. Durability is important, but comfort and control come first. She dislikes umbrellas that are huge but clumsy, or that snap open unpredictably around children.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[enough canopy coverage for two people]].",
+        "Next, [[it has to be easy to control in crowds]].",
+        "I also want [[smooth, safe opening without sudden snaps]].",
+        "After that, [[a comfortable handle for longer walks]] matters.",
+        "I'd like [[durable construction that holds up to daily use]].",
+        "Budget-wise, [[I\u2019m aiming around $55 and not over $120]].",
+        "Lastly, [[I want to avoid oversized umbrellas that feel clumsy]]."
+      ]
+    },
+    {
+      "id": "umbrella_065",
+      "gender": "male",
+      "background": "Works in a warehouse and wants something tough that won\u2019t feel precious or delicate.",
+      "ground_truth_need": "He needs a rugged umbrella that can take rough daily handling, because delicate umbrellas don\u2019t survive his routine. The dealbreaker is sturdy construction that resists bending and snapping. Next is dependable wind performance in open parking lots, followed by a grip that stays secure with wet hands. Target budget is $40 with a hard max of $95. Compactness is less important than toughness. He dislikes umbrellas with thin shafts, weak hinges, and slippery handles.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My top requirement is [[rugged construction that can take rough handling]].",
+        "Next, [[it should stay stable in wind in open areas]].",
+        "I also want [[a frame that won\u2019t bend or snap easily]].",
+        "After that, [[a grip that stays secure with wet hands]] matters.",
+        "I'd like [[a design that doesn\u2019t feel delicate or precious]].",
+        "Budget-wise, [[I\u2019m aiming around $40 and max $95]].",
+        "Lastly, [[I want to avoid slippery handles and weak hinges]]."
+      ]
+    },
+    {
+      "id": "umbrella_066",
+      "gender": "female",
+      "background": "Buys gifts often and wants something practical that feels nice and won\u2019t look cheap.",
+      "ground_truth_need": "She wants an umbrella suitable as a gift, prioritizing premium feel and presentation while still being genuinely functional. The dealbreaker is a gift-worthy look and build quality, including materials and finish that feel upscale. Next is reliable performance in rain and moderate wind. Target budget is $60 with a hard max of $130. She prefers tasteful colors and a nice sleeve or case. She dislikes cheap packaging, flimsy frames, and designs that look generic or bargain-bin.",
+      "context_trail": [
+        "I want to buy an umbrella.",
+        "My main priority is [[a gift-worthy premium look and feel]].",
+        "Next, [[it should still perform reliably in rain]].",
+        "I also want [[solid build quality that doesn\u2019t feel flimsy]].",
+        "After that, [[a tasteful design that isn\u2019t generic]] matters.",
+        "I'd like [[a nice sleeve or case for presentation]].",
+        "Budget-wise, [[I\u2019m aiming around $60 and not over $130]].",
+        "Lastly, [[I want to avoid cheap packaging or bargain finishes]]."
+      ]
+    },
+    {
+      "id": "umbrella_067",
+      "gender": "unspecified",
+      "background": "Gets frequent drizzle and wants something they can keep in a jacket pocket or small bag.",
+      "ground_truth_need": "They need a very portable umbrella for frequent light rain, because convenience is the main driver. The dealbreaker is compactness and easy carry, ideally small enough for a pocketable setup or tiny bag. Next is quick deployment, followed by adequate rain coverage for short walks. Target budget is $25 with a hard max of $60. Wind resistance is not a major concern. They dislike bulky umbrellas that feel like a chore to carry for drizzle.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[maximum portability for everyday drizzle]].",
+        "Next, [[it should deploy quickly and easily]].",
+        "I also want [[enough coverage for short walks]].",
+        "After that, [[lightweight carry]] matters to me.",
+        "I'd like [[a design that fits in a very small bag]].",
+        "Budget-wise, [[I\u2019m aiming around $25 and max $60]].",
+        "Lastly, [[I want to avoid anything bulky for light rain]]."
+      ]
+    },
+    {
+      "id": "umbrella_068",
+      "gender": "male",
+      "background": "Walks a lot in winter and wants gear that holds up in cold, wet conditions without becoming stiff or brittle.",
+      "ground_truth_need": "He needs an umbrella that performs reliably in cold weather, because standard ones become stiff or fail when temperatures drop. The dealbreaker is cold-weather durability\u2014materials that don\u2019t crack or seize. Next is strong wind resistance for winter gusts, followed by a canopy that sheds water and slush. Target budget is $65 with a hard max of $140. He prefers a sturdy handle and dislikes umbrellas that ice up, get stuck, or feel fragile in the cold.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[reliable performance in cold weather without stiffening]].",
+        "Next, [[it should handle winter gusts without flipping]].",
+        "I also want [[materials that won\u2019t crack or seize]].",
+        "After that, [[a canopy that sheds water and slush]] matters.",
+        "I'd like [[a sturdy handle that stays comfortable in the cold]].",
+        "Budget-wise, [[I\u2019m aiming around $65 and max $140]].",
+        "Lastly, [[I want to avoid mechanisms that get stuck or ice up]]."
+      ]
+    },
+    {
+      "id": "umbrella_069",
+      "gender": "female",
+      "background": "Takes crowded trains and values items that minimize dripping and mess in small spaces.",
+      "ground_truth_need": "She needs an umbrella optimized for public transit, because dripping water on people and floors is embarrassing and inconvenient. The dealbreaker is drip control\u2014closing in a way that keeps wet fabric contained. Next is compactness for crowded trains, followed by easy handling. Target budget is $50 with a hard max of $100 if the design truly reduces mess. Wind resistance is secondary. She dislikes umbrellas that soak her bag or require shaking water off indoors.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[minimizing drips and mess when I close it]].",
+        "Next, [[it needs to be compact for crowded trains]].",
+        "I also want [[easy handling without splashing water everywhere]].",
+        "After that, [[a sleeve or closure that keeps wet fabric contained]] matters.",
+        "I'd like [[reliable rain protection for daily commuting]].",
+        "Budget-wise, [[I\u2019m aiming around $50 and max $100]].",
+        "Lastly, [[I want to avoid soaking my bag or other people]]."
+      ]
+    },
+    {
+      "id": "umbrella_070",
+      "gender": "male",
+      "background": "Prefers to spend more for products with strong warranties and predictable support.",
+      "ground_truth_need": "He wants an umbrella purchase that feels protected, because he\u2019s tired of products failing with no recourse. The dealbreaker is a strong warranty and responsive customer support. Next is durability that reduces the chance of needing warranty at all, followed by wind resistance for typical storms. Target budget is $80 with a hard max of $170 if warranty terms and support reputation are excellent. He prefers a well-known maker and dislikes unclear policies or hard-to-use claim processes.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[a strong warranty with responsive support]].",
+        "Next, [[it should be durable enough to rarely need repairs]].",
+        "I also want [[good wind resistance for typical storms]].",
+        "After that, [[clear warranty terms that are easy to understand]] matter.",
+        "I'd like [[a brand with a good support reputation]].",
+        "Budget-wise, [[I\u2019m aiming around $80 and not over $170]].",
+        "Lastly, [[I want to avoid a painful claims process]]."
+      ]
+    },
+    {
+      "id": "umbrella_071",
+      "gender": "female",
+      "background": "Often forgets umbrellas and wants something affordable enough to replace but still not junky.",
+      "ground_truth_need": "She needs a reasonably priced umbrella because she sometimes loses them, but she still wants it to be decent quality. The dealbreaker is affordability: target $20 with a hard max of $40. Next is basic durability so it doesn\u2019t break immediately, followed by a compact size she\u2019ll actually carry. Wind resistance is helpful but not critical. She dislikes overly expensive umbrellas and also hates ones that fall apart in a week.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[keeping it around $20 and not over $40]].",
+        "Next, [[it should be decent quality and not fall apart instantly]].",
+        "I also want [[a compact size so I\u2019ll actually bring it]].",
+        "After that, [[basic wind resistance]] matters.",
+        "I'd like [[something that's easy to replace if I lose it]].",
+        "And still, [[it shouldn\u2019t feel like total junk]] matters to me.",
+        "Lastly, [[I want to avoid paying premium prices for an umbrella]]."
+      ]
+    },
+    {
+      "id": "umbrella_072",
+      "gender": "unspecified",
+      "background": "Works on film sets and spends long hours outdoors, needing equipment that functions reliably in changing weather.",
+      "ground_truth_need": "They need a highly reliable umbrella for long outdoor days, where failure disrupts work. The dealbreaker is sturdy performance in wind and rain, since conditions vary and exposure is long. Next is a larger canopy for better coverage, followed by durability under frequent opening/closing. Target budget is $90 with a hard max of $180 if the umbrella is work-grade. Portability is secondary. They dislike consumer-grade umbrellas that break under repeated use.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[work-grade reliability in wind and rain]].",
+        "Next, [[I want a larger canopy for better coverage]].",
+        "I also need [[durability under frequent open/close cycles]].",
+        "After that, [[a frame that won\u2019t snap under regular stress]] matters.",
+        "I'd like [[a handle that stays comfortable for long hours]].",
+        "Budget-wise, [[I\u2019m aiming around $90 and max $180]].",
+        "Lastly, [[I want to avoid consumer-grade flimsy designs]]."
+      ]
+    },
+    {
+      "id": "umbrella_073",
+      "gender": "male",
+      "background": "Walks near traffic in a rainy city and wants safety-minded gear that is visible and durable.",
+      "ground_truth_need": "He needs an umbrella that improves his visibility to drivers, because safety is the top concern during rainy, dark commutes. The dealbreaker is high visibility via reflective accents or bright color placement. Next is wind resistance to keep it usable in bad weather, followed by durability for daily use. Target budget is $50 with a hard max of $110. He prefers functional design over style. He dislikes low-visibility black umbrellas and reflective elements that peel off quickly.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[high visibility for safety near traffic]].",
+        "Next, [[it should be wind-resistant for stormy commutes]].",
+        "I also want [[durability for daily use]].",
+        "After that, [[reflective details that won\u2019t peel off]] matter.",
+        "I'd like [[a design that's visible without being flashy]].",
+        "Budget-wise, [[I\u2019m aiming around $50 and max $110]].",
+        "Lastly, [[I want to avoid all-black low-visibility umbrellas]]."
+      ]
+    },
+    {
+      "id": "umbrella_074",
+      "gender": "female",
+      "background": "Commutes with a stroller and needs accessories that are easy to manage in tight sidewalks.",
+      "ground_truth_need": "She needs an umbrella that\u2019s easy to use while pushing a stroller, prioritizing one-handed handling and maneuverability. The dealbreaker is one-handed operation that doesn\u2019t interfere with the stroller. Next is a canopy shape that provides forward coverage without poking others. Target budget is $55 with a hard max of $120. Durability matters, but control in tight sidewalks is key. She dislikes bulky umbrellas that bump people or require two hands to close.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[easy one-handed use while pushing a stroller]].",
+        "Next, [[it should be easy to maneuver on tight sidewalks]].",
+        "I also want [[a canopy shape that provides good forward coverage]].",
+        "After that, [[a mechanism that doesn\u2019t require two hands]] matters.",
+        "I'd like [[a handle that feels secure and controllable]].",
+        "Budget-wise, [[I\u2019m aiming around $55 and max $120]].",
+        "Lastly, [[I want to avoid bulky umbrellas that bump people]]."
+      ]
+    },
+    {
+      "id": "umbrella_075",
+      "gender": "unspecified",
+      "background": "Likes to buy once and keep items for years, preferring classic designs that don\u2019t go out of style.",
+      "ground_truth_need": "They want a classic umbrella that lasts for years and still looks appropriate, prioritizing longevity and timeless design. The dealbreaker is long-term durability with solid construction. Next is classic styling that won\u2019t feel dated. Target budget is $85 with a hard max of $180 if quality and warranty support are strong. Wind resistance is important but secondary to build. They dislike trendy gimmicks and cheap finishes that wear quickly.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[long-term durability for years of use]].",
+        "Next, [[I want a classic style that won\u2019t look dated]].",
+        "I also need [[solid construction with quality materials]].",
+        "After that, [[good wind resistance for everyday storms]] matters.",
+        "I'd like [[a finish that won\u2019t wear or peel quickly]].",
+        "Budget-wise, [[I\u2019m aiming around $85 and max $180]].",
+        "Lastly, [[I want to avoid gimmicky or trendy features]]."
+      ]
+    },
+    {
+      "id": "umbrella_076",
+      "gender": "male",
+      "background": "Carries a laptop daily and hates when water drips onto electronics after coming indoors.",
+      "ground_truth_need": "He needs an umbrella that minimizes water transfer to his bag and laptop, because protecting electronics is the main concern. The dealbreaker is drip control and tidy closure so water doesn\u2019t pour onto his belongings. Next is compactness to fit alongside a laptop, followed by reliable rain protection. Target budget is $60 with a hard max of $120 if it truly keeps things drier. Wind resistance is secondary. He dislikes umbrellas that soak sleeves, leak water, or have useless cases.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[reducing dripping so my laptop bag stays dry]].",
+        "Next, [[it should close neatly and contain the wet fabric]].",
+        "I also want [[a compact size that fits with my laptop]].",
+        "After that, [[reliable rain protection]] matters.",
+        "I'd like [[a sleeve that actually helps with wet storage]].",
+        "Budget-wise, [[I\u2019m aiming around $60 and max $120]].",
+        "Lastly, [[I want to avoid cases that feel useless or flimsy]]."
+      ]
+    },
+    {
+      "id": "umbrella_077",
+      "gender": "female",
+      "background": "Walks to yoga and prefers quiet, smooth products without loud clicks or squeaks.",
+      "ground_truth_need": "She needs an umbrella that operates smoothly and quietly, because noisy mechanisms annoy her in calm spaces. The dealbreaker is quiet, smooth opening and closing. Next is lightweight carry for short walks. Target budget is $40 with a hard max of $90. Durability matters but is secondary to feel. She dislikes squeaky joints, grinding parts, and umbrellas that feel rough or jerky.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[quiet, smooth opening and closing]].",
+        "Next, [[it should be lightweight for short walks]].",
+        "I also want [[a mechanism that doesn\u2019t feel jerky]].",
+        "After that, [[basic durability for regular use]] matters.",
+        "I'd like [[joints that won\u2019t squeak over time]].",
+        "Budget-wise, [[I\u2019m aiming around $40 and max $90]].",
+        "Lastly, [[I want to avoid rough, clicky mechanisms]]."
+      ]
+    },
+    {
+      "id": "umbrella_078",
+      "gender": "male",
+      "background": "Lives in a humid region and dislikes anything that holds moisture and develops odors.",
+      "ground_truth_need": "He needs an umbrella that dries quickly and resists musty smells, because humidity makes stored wet fabric unpleasant. The dealbreaker is fast drying and low odor retention. Next is a canopy material that sheds water well. Target budget is $45 with a hard max of $95. Durability matters, but moisture management is the key. He dislikes umbrellas that stay damp for hours and develop mildew smell.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[fast drying so it doesn\u2019t get musty in humidity]].",
+        "Next, [[the canopy should shed water really well]].",
+        "I also want [[materials that resist odor and mildew]].",
+        "After that, [[basic durability for regular rain]] matters.",
+        "I'd like [[a sleeve that doesn\u2019t trap moisture]].",
+        "Budget-wise, [[I\u2019m aiming around $45 and max $95]].",
+        "Lastly, [[I want to avoid umbrellas that stay damp for hours]]."
+      ]
+    },
+    {
+      "id": "umbrella_079",
+      "gender": "unspecified",
+      "background": "Does short walks in rain and wants the simplest, cheapest solution that still works.",
+      "ground_truth_need": "They want the most affordable umbrella that still provides basic function, because cost is the main driver. The dealbreaker is price: target $15 with a hard max of $30. Next is basic reliability for short walks, followed by acceptable coverage. Durability and wind resistance are secondary; they just don\u2019t want it to fail instantly. They dislike upsells, premium pricing, and umbrellas that break on the first use.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[keeping it around $15 and not over $30]].",
+        "Next, [[it should work reliably for short walks]].",
+        "I also want [[basic rain coverage without leaking]].",
+        "After that, [[it shouldn\u2019t break on the first use]] matters.",
+        "I'd like [[a simple design with no premium add-ons]].",
+        "And still, [[I want the best value for the price]] matters to me.",
+        "Lastly, [[I want to avoid getting pushed into expensive options]]."
+      ]
+    },
+    {
+      "id": "umbrella_080",
+      "gender": "female",
+      "background": "Prefers products that feel sturdy and hates items that rattle or feel loose when handled.",
+      "ground_truth_need": "She needs an umbrella that feels solid and stable in hand, because rattling and looseness make her distrust the product. The dealbreaker is tight, solid construction with minimal play in parts. Next is durability over time, followed by wind resistance for everyday storms. Target budget is $60 with a hard max of $130 if the build quality is excellent. Compactness is secondary. She dislikes wobbly shafts, rattling ribs, and flimsy joints.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[a solid, tight build with no rattling or wobble]].",
+        "Next, [[it should stay durable over time]].",
+        "I also want [[good wind resistance for everyday storms]].",
+        "After that, [[a shaft that doesn\u2019t feel loose]] matters.",
+        "I'd like [[joints and ribs that feel firmly assembled]].",
+        "Budget-wise, [[I\u2019m aiming around $60 and max $130]].",
+        "Lastly, [[I want to avoid flimsy, loose-feeling umbrellas]]."
+      ]
+    },
+    {
+      "id": "umbrella_081",
+      "gender": "male",
+      "background": "Works night shifts and often walks home in poor weather with limited visibility.",
+      "ground_truth_need": "He needs an umbrella that improves safety during night walks, because visibility to drivers matters more than style. The dealbreaker is high visibility through reflective accents or bright panels. Next is reliable rain protection in steady showers, followed by wind resistance for exposed streets. Target budget is $45 with a hard max of $95 if visibility features are durable. Compactness is secondary. He dislikes purely black umbrellas and reflective elements that peel or fade quickly.",
+      "context_trail": [
+        "I\u2019m looking for an umbrella.",
+        "My top priority is [[high visibility for walking at night]].",
+        "Next, [[it needs to provide reliable rain coverage]].",
+        "I also want [[decent wind resistance for open streets]].",
+        "After that, [[reflective details that don\u2019t peel]] matter.",
+        "I'd like [[a design that's visible without looking flashy]].",
+        "Budget-wise, [[I\u2019m aiming around $45 and not over $95]].",
+        "Lastly, [[I want to avoid all-black low-visibility umbrellas]]."
+      ]
+    },
+    {
+      "id": "umbrella_082",
+      "gender": "female",
+      "background": "Carries a camera bag and frequently worries about gear getting wet during unexpected rain.",
+      "ground_truth_need": "She needs an umbrella that prioritizes protecting sensitive equipment, because replacing damaged gear is costly. The dealbreaker is coverage that extends far enough to shield a camera bag. Next is drip control when closing to prevent water from running onto equipment. Target budget is $70 with a hard max of $150 if protection is clearly superior. Wind resistance is important but secondary to coverage. She dislikes narrow canopies and sleeves that trap water.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[coverage that protects my camera bag]].",
+        "Next, [[it should minimize dripping when I close it]].",
+        "I also want [[a canopy shape that shields gear effectively]].",
+        "After that, [[good wind stability]] matters.",
+        "I'd like [[a sleeve that doesn't trap moisture]].",
+        "Budget-wise, [[I\u2019m aiming around $70 and max $150]].",
+        "Lastly, [[I want to avoid narrow or short canopies]]."
+      ]
+    },
+    {
+      "id": "umbrella_083",
+      "gender": "unspecified",
+      "background": "Keeps a spare umbrella in a shared office space for visitors and coworkers.",
+      "ground_truth_need": "They need a dependable umbrella suitable for shared use, because multiple people may handle it without care. The dealbreaker is robustness against misuse. Next is simple, intuitive operation so anyone can use it. Target budget is $35 with a hard max of $80. It should be neutral in appearance and reasonably sized. They dislike fragile mechanisms and confusing designs.",
+      "context_trail": [
+        "I\u2019m looking for an umbrella.",
+        "My main priority is [[durability for shared, careless use]].",
+        "Next, [[it should be easy for anyone to operate]].",
+        "I also want [[a neutral design suitable for an office]].",
+        "After that, [[a sturdy frame that won\u2019t snap easily]] matters.",
+        "I'd like [[a size that works for most adults]].",
+        "Budget-wise, [[I\u2019m aiming around $35 and max $80]].",
+        "Lastly, [[I want to avoid fragile or confusing mechanisms]]."
+      ]
+    },
+    {
+      "id": "umbrella_084",
+      "gender": "female",
+      "background": "Walks daily for exercise and wants weather gear that doesn\u2019t interrupt her routine.",
+      "ground_truth_need": "She needs an umbrella that feels comfortable and unobtrusive during long walks, because consistency matters for daily exercise. The dealbreaker is comfort in hand over extended use. Next is balanced weight so it doesn\u2019t tire her arm. Target budget is $55 with a hard max of $120. Wind resistance matters but less than ergonomics. She dislikes heavy umbrellas and hard, slippery handles.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My top priority is [[comfort during long walks]].",
+        "Next, [[it should feel well-balanced and not heavy]].",
+        "I also want [[a handle that\u2019s easy on my hand]].",
+        "After that, [[reliable rain protection]] matters.",
+        "I'd like [[a design that doesn\u2019t interrupt my pace]].",
+        "Budget-wise, [[I\u2019m aiming around $55 and max $120]].",
+        "Lastly, [[I want to avoid bulky or fatiguing designs]]."
+      ]
+    },
+    {
+      "id": "umbrella_085",
+      "gender": "male",
+      "background": "Frequently forgets to dry umbrellas and dislikes dealing with mildew or rust later.",
+      "ground_truth_need": "He needs an umbrella that tolerates poor drying habits, because he often forgets to open it after use. The dealbreaker is resistance to mildew, rust, and odor. Next is quick-drying fabric. Target budget is $40 with a hard max of $90. Durability matters, but moisture management is key. He dislikes umbrellas that smell bad or rust at joints.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[resistance to mildew and rust]].",
+        "Next, [[it should dry quickly after use]].",
+        "I also want [[materials that don\u2019t hold moisture]].",
+        "After that, [[basic durability for everyday rain]] matters.",
+        "I'd like [[a sleeve that doesn\u2019t trap dampness]].",
+        "Budget-wise, [[I\u2019m aiming around $40 and max $90]].",
+        "Lastly, [[I want to avoid musty smells over time]]."
+      ]
+    },
+    {
+      "id": "umbrella_086",
+      "gender": "female",
+      "background": "Uses ride-shares and short walks and wants something quick and effortless to use.",
+      "ground_truth_need": "She needs an umbrella that\u2019s fast and effortless to deploy for short walks, because convenience matters more than heavy-duty protection. The dealbreaker is smooth, fast opening. Next is compact storage in a purse. Target budget is $35 with a hard max of $75. Durability matters but only for light use. She dislikes stiff buttons and umbrellas that take effort to close.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[quick, effortless opening]].",
+        "Next, [[it should store compactly in a purse]].",
+        "I also want [[easy closing without a struggle]].",
+        "After that, [[lightweight feel]] matters.",
+        "I'd like [[a button that doesn\u2019t require force]].",
+        "Budget-wise, [[I\u2019m aiming around $35 and max $75]].",
+        "Lastly, [[I want to avoid stiff or slow mechanisms]]."
+      ]
+    },
+    {
+      "id": "umbrella_087",
+      "gender": "unspecified",
+      "background": "Lives in a very windy inland area and has given up on cheap umbrellas entirely.",
+      "ground_truth_need": "They need an umbrella that actually works in consistently windy conditions, because cheap options fail immediately. The dealbreaker is extreme wind resistance without permanent damage. Next is durable construction that holds up over time. Target budget is $85 with a hard max of $180 if performance is proven. Compactness is secondary. They dislike umbrellas that invert or permanently bend after one storm.",
+      "context_trail": [
+        "I\u2019m looking for an umbrella.",
+        "My main priority is [[handling strong, constant wind without failure]].",
+        "Next, [[it needs durable construction that lasts]].",
+        "I also want [[a frame that flexes without breaking]].",
+        "After that, [[consistent performance storm after storm]] matters.",
+        "I'd like [[materials that don\u2019t permanently bend]].",
+        "Budget-wise, [[I\u2019m aiming around $85 and max $180]].",
+        "Lastly, [[I want to avoid disposable, cheap umbrellas]]."
+      ]
+    },
+    {
+      "id": "umbrella_088",
+      "gender": "male",
+      "background": "Carries a briefcase and dislikes anything that looks casual or sloppy.",
+      "ground_truth_need": "He wants an umbrella that matches formal attire, because appearance matters in professional settings. The dealbreaker is a polished, formal look. Next is solid build quality so it doesn\u2019t undermine that impression. Target budget is $75 with a hard max of $150. Wind resistance matters but less than aesthetics. He dislikes loud colors and casual-looking materials.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My top priority is [[a formal, professional appearance]].",
+        "Next, [[it should feel solid and well-made]].",
+        "I also want [[reliable rain protection for commuting]].",
+        "After that, [[decent wind resistance]] matters.",
+        "I'd like [[materials that look refined, not casual]].",
+        "Budget-wise, [[I\u2019m aiming around $75 and max $150]].",
+        "Lastly, [[I want to avoid loud or playful designs]]."
+      ]
+    },
+    {
+      "id": "umbrella_089",
+      "gender": "female",
+      "background": "Frequently attends outdoor events and wants something stylish but not fragile.",
+      "ground_truth_need": "She needs an umbrella that looks stylish but can handle real weather, because fashion-only options fail too easily. The dealbreaker is a balance of style and durability. Next is reliable rain coverage. Target budget is $50 with a hard max of $110. Wind resistance matters but is secondary. She dislikes novelty umbrellas that sacrifice function.",
+      "context_trail": [
+        "I\u2019m looking for an umbrella.",
+        "My main priority is [[a balance of style and real durability]].",
+        "Next, [[it should provide reliable rain coverage]].",
+        "I also want [[materials that don\u2019t feel delicate]].",
+        "After that, [[decent wind resistance]] matters.",
+        "I'd like [[a design that looks good in photos]].",
+        "Budget-wise, [[I\u2019m aiming around $50 and max $110]].",
+        "Lastly, [[I want to avoid purely fashion-only designs]]."
+      ]
+    },
+    {
+      "id": "umbrella_090",
+      "gender": "unspecified",
+      "background": "Keeps minimal belongings and wants one umbrella that covers most situations.",
+      "ground_truth_need": "They want a versatile, do-it-all umbrella that works across most everyday scenarios. The dealbreaker is overall reliability in mixed conditions. Next is balanced size\u2014not too big, not too small. Target budget is $60 with a hard max of $130. Wind resistance and durability matter equally. They dislike specialized designs that only work in narrow use cases.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[reliable performance across many situations]].",
+        "Next, [[it should be a balanced, versatile size]].",
+        "I also want [[durability for regular use]].",
+        "After that, [[good wind resistance]] matters.",
+        "I'd like [[a simple, adaptable design]].",
+        "Budget-wise, [[I\u2019m aiming around $60 and max $130]].",
+        "Lastly, [[I want to avoid overly specialized umbrellas]]."
+      ]
+    },
+    {
+      "id": "umbrella_091",
+      "gender": "male",
+      "background": "Lives in an apartment with limited storage and wants items that don\u2019t take much space.",
+      "ground_truth_need": "He needs an umbrella that stores efficiently, because space at home is limited. The dealbreaker is compact storage footprint. Next is acceptable durability for city rain. Target budget is $35 with a hard max of $80. Wind resistance is secondary. He dislikes long umbrellas that clutter closets.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[compact storage at home]].",
+        "Next, [[it should handle everyday rain reliably]].",
+        "I also want [[a fold that doesn\u2019t take much space]].",
+        "After that, [[basic durability]] matters.",
+        "I'd like [[a simple design without bulk]].",
+        "Budget-wise, [[I\u2019m aiming around $35 and max $80]].",
+        "Lastly, [[I want to avoid long, space-hogging umbrellas]]."
+      ]
+    },
+    {
+      "id": "umbrella_092",
+      "gender": "female",
+      "background": "Often lends umbrellas to friends and wants something she won\u2019t worry about losing.",
+      "ground_truth_need": "She needs an umbrella that\u2019s affordable enough to lend out without stress, but still not junk. The dealbreaker is reasonable price. Next is basic durability so it survives being borrowed. Target budget is $25 with a hard max of $50. Compactness is helpful. She dislikes expensive umbrellas and also hates ones that break immediately.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[keeping the price reasonable if it gets lost]].",
+        "Next, [[it should be durable enough for borrowing]].",
+        "I also want [[basic rain protection]].",
+        "After that, [[a compact size for convenience]] matters.",
+        "I'd like [[a simple, no-frills design]].",
+        "Budget-wise, [[I\u2019m aiming around $25 and max $50]].",
+        "Lastly, [[I want to avoid both overpriced and flimsy options]]."
+      ]
+    },
+    {
+      "id": "umbrella_093",
+      "gender": "male",
+      "background": "Frequently walks long distances with a backpack and wants reliable weather coverage.",
+      "ground_truth_need": "He needs an umbrella that provides enough coverage to protect both himself and a backpack, because wet gear is the main annoyance. The dealbreaker is canopy coverage that extends backward. Next is wind resistance to maintain that coverage. Target budget is $65 with a hard max of $140. Portability is secondary. He dislikes small canopies that leave packs soaked.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[coverage that keeps my backpack dry]].",
+        "Next, [[it should stay stable in wind]].",
+        "I also want [[a canopy shape that extends coverage]].",
+        "After that, [[durable construction]] matters.",
+        "I'd like [[a handle that offers good control]].",
+        "Budget-wise, [[I\u2019m aiming around $65 and max $140]].",
+        "Lastly, [[I want to avoid undersized canopies]]."
+      ]
+    },
+    {
+      "id": "umbrella_094",
+      "gender": "female",
+      "background": "Prefers lightweight accessories and gets tired quickly when carrying heavy items.",
+      "ground_truth_need": "She needs a very lightweight umbrella, because arm fatigue is a real issue for her. The dealbreaker is minimal weight. Next is adequate rain coverage for everyday use. Target budget is $30 with a hard max of $70. Durability matters but is secondary. She dislikes thick frames and heavy handles.",
+      "context_trail": [
+        "I\u2019m looking for an umbrella.",
+        "My main priority is [[very low weight to avoid fatigue]].",
+        "Next, [[it should still block rain effectively]].",
+        "I also want [[a slim, easy-to-carry profile]].",
+        "After that, [[reasonable durability for light use]] matters.",
+        "I'd like [[a handle that doesn\u2019t add weight]].",
+        "Budget-wise, [[I\u2019m aiming around $30 and max $70]].",
+        "Lastly, [[I want to avoid thick, heavy frames]]."
+      ]
+    },
+    {
+      "id": "umbrella_095",
+      "gender": "unspecified",
+      "background": "Lives in a humid apartment and hates dealing with lingering dampness from wet umbrellas.",
+      "ground_truth_need": "They need an umbrella that dries fast and doesn\u2019t make their home smell damp, because storage space is limited. The dealbreaker is fast drying. Next is water-shedding fabric. Target budget is $40 with a hard max of $85. Durability matters but moisture management is key. They dislike umbrellas that stay wet for hours.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[fast drying to avoid indoor dampness]].",
+        "Next, [[the fabric should shed water easily]].",
+        "I also want [[materials that resist mildew]].",
+        "After that, [[basic durability]] matters.",
+        "I'd like [[a sleeve that doesn\u2019t trap moisture]].",
+        "Budget-wise, [[I\u2019m aiming around $40 and max $85]].",
+        "Lastly, [[I want to avoid umbrellas that stay wet too long]]."
+      ]
+    },
+    {
+      "id": "umbrella_096",
+      "gender": "male",
+      "background": "Buys practical gifts and wants something useful that won\u2019t need explanation.",
+      "ground_truth_need": "He wants an umbrella that makes a safe, practical gift, because he doesn\u2019t want to explain how it works. The dealbreaker is intuitive, straightforward use. Next is solid build quality. Target budget is $45 with a hard max of $95. Design should be neutral. He dislikes gimmicky features and complicated mechanisms.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[simple, intuitive operation]].",
+        "Next, [[it should feel solid and well-built]].",
+        "I also want [[reliable rain protection]].",
+        "After that, [[a neutral, widely acceptable design]] matters.",
+        "I'd like [[a product that doesn\u2019t need explanation]].",
+        "Budget-wise, [[I\u2019m aiming around $45 and max $95]].",
+        "Lastly, [[I want to avoid gimmicky features]]."
+      ]
+    },
+    {
+      "id": "umbrella_097",
+      "gender": "female",
+      "background": "Commutes daily and wants one umbrella that reliably lives in her bag without fuss.",
+      "ground_truth_need": "She needs a dependable everyday umbrella that she can keep in her bag full-time, because reliability matters more than special features. The dealbreaker is consistent reliability. Next is compact size for daily carry. Target budget is $45 with a hard max of $95. Durability matters but she\u2019s not chasing extreme performance. She dislikes umbrellas that randomly fail or feel inconsistent.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[consistent everyday reliability]].",
+        "Next, [[it should be compact enough to live in my bag]].",
+        "I also want [[smooth opening and closing]].",
+        "After that, [[durability for daily use]] matters.",
+        "I'd like [[a design that doesn\u2019t surprise me]].",
+        "Budget-wise, [[I\u2019m aiming around $45 and max $95]].",
+        "Lastly, [[I want to avoid umbrellas with random failures]]."
+      ]
+    },
+    {
+      "id": "umbrella_098",
+      "gender": "male",
+      "background": "Lives in a rural area and walks in open fields where wind is constant.",
+      "ground_truth_need": "He needs an umbrella that can survive constant exposure to wind, because there\u2019s little shelter. The dealbreaker is strong wind performance without inversion. Next is durable construction that doesn\u2019t fatigue over time. Target budget is $80 with a hard max of $170. Compactness is secondary. He dislikes umbrellas that bend permanently.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[strong wind performance in open areas]].",
+        "Next, [[it needs durable construction that lasts]].",
+        "I also want [[a frame that flexes without permanent bending]].",
+        "After that, [[reliable rain coverage]] matters.",
+        "I'd like [[materials suited for constant exposure]].",
+        "Budget-wise, [[I\u2019m aiming around $80 and max $170]].",
+        "Lastly, [[I want to avoid umbrellas that invert easily]]."
+      ]
+    },
+    {
+      "id": "umbrella_099",
+      "gender": "female",
+      "background": "Uses umbrellas mainly in spring showers and wants something cheerful but functional.",
+      "ground_truth_need": "She wants an umbrella that feels cheerful and pleasant to use, while still working properly in rain. The dealbreaker is a pleasant, uplifting design. Next is reliable rain protection. Target budget is $35 with a hard max of $80. Durability matters but isn\u2019t extreme. She dislikes dull, gloomy designs.",
+      "context_trail": [
+        "I need an umbrella.",
+        "My main priority is [[a cheerful, uplifting design]].",
+        "Next, [[it should provide reliable rain coverage]].",
+        "I also want [[decent durability for seasonal use]].",
+        "After that, [[a lightweight feel]] matters.",
+        "I'd like [[colors that don\u2019t fade quickly]].",
+        "Budget-wise, [[I\u2019m aiming around $35 and max $80]].",
+        "Lastly, [[I want to avoid gloomy or dull designs]]."
+      ]
+    },
+    {
+      "id": "umbrella_100",
+      "gender": "unspecified",
+      "background": "Wants a single umbrella to keep by the door that works for most guests and situations.",
+      "ground_truth_need": "They need a universally useful umbrella that anyone can grab and use without thinking. The dealbreaker is ease of use for all users. Next is durability so it survives varied handling. Target budget is $40 with a hard max of $90. It should be neutral in style and size. They dislike specialized designs and fragile parts.",
+      "context_trail": [
+        "I'm looking for an umbrella.",
+        "My main priority is [[easy use for anyone who grabs it]].",
+        "Next, [[it should be durable for varied handling]].",
+        "I also want [[a neutral, widely acceptable design]].",
+        "After that, [[reliable rain protection]] matters.",
+        "I'd like [[a size that works for most adults]].",
+        "Budget-wise, [[I\u2019m aiming around $40 and max $90]].",
+        "Lastly, [[I want to avoid specialized or fragile designs]]."
+      ]
+    }
+  ]
+}

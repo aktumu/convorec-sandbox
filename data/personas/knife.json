@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "knife_001",
+      "gender": "male",
+      "background": "Early-career professional who cooks most nights at home and prefers buying durable tools once rather than upgrading repeatedly.",
+      "ground_truth_need": "He wants a single all-purpose kitchen knife that can handle vegetables, meats, and herbs with minimal fuss. The top priority is long-term durability and edge retention, since he dislikes frequent sharpening and plans to keep the knife for decades. A comfortable handle that doesn\u2019t slip when wet is important but secondary. He prefers stainless steel over carbon to avoid rust or extra maintenance. Budget-wise, he targets around $120 and has a hard maximum of $160, believing durability justifies moderate spending. Aesthetics matter a little, but performance clearly outweighs looks.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife.",
+        "My main concern is [[something that will hold an edge for years without feeling flimsy]].",
+        "I also really need [[a handle that stays comfortable and secure even when my hands are wet]].",
+        "I strongly prefer [[stainless steel so I don\u2019t have to worry about rust]].",
+        "I\u2019m aiming to keep the cost [[around $120 unless there\u2019s a strong reason to go higher]].",
+        "I\u2019d like [[one versatile chef-style blade rather than a whole set]].",
+        "I don\u2019t care much about branding, but [[I dislike overly flashy designs]].",
+        "It would be nice if [[the knife isn\u2019t excessively heavy]]."
+      ]
+    },
+    {
+      "id": "knife_002",
+      "gender": "female",
+      "background": "Home cook and parent who prepares large family meals and values tools that are safe, predictable, and easy to maintain.",
+      "ground_truth_need": "She wants a small set of kitchen knives that can handle daily cooking without requiring special care. Safety and ease of use are the most important factors, especially balance and predictable handling. Dishwasher tolerance is highly valued, even if it slightly compromises edge longevity. She prefers mid-range stainless steel and dislikes extremely sharp, brittle blades. Her target budget is $150 for a small set, with a hard cap at $200. Visual simplicity matters, but only after safety and ease of cleaning are satisfied.",
+      "context_trail": [
+        "I want to buy some kitchen knives.",
+        "The most important thing for me is [[that they feel safe and predictable to use]].",
+        "I really want [[knives that won\u2019t be ruined if they go in the dishwasher]].",
+        "I prefer [[stainless steel over anything that needs special care]].",
+        "My budget is [[around $150 total and definitely under $200]].",
+        "I\u2019m looking for [[a small practical set, not a big block]].",
+        "I don\u2019t like [[overly sharp, fragile blades that chip easily]].",
+        "Clean, simple looks matter, but [[appearance is a low priority]]."
+      ]
+    },
+    {
+      "id": "knife_003",
+      "gender": "unspecified",
+      "background": "Frequent hiker and camper who relies on compact gear for multi-day outdoor trips.",
+      "ground_truth_need": "They want a folding outdoor knife suitable for hiking and light survival tasks like food prep, cord cutting, and small wood work. Reliability is the top priority, especially a strong locking mechanism that won\u2019t fail. Blade length must stay compact for legal and packability reasons. Corrosion resistance matters due to exposure to moisture. They aim to spend around $80, with a strict maximum of $120. Weight and aesthetics matter less than trustworthiness and safety during repeated outdoor use.",
+      "context_trail": [
+        "I\u2019m looking for a folding knife.",
+        "The biggest priority is [[a lock that\u2019s extremely reliable and won\u2019t fail]].",
+        "I need [[a compact blade that\u2019s easy to carry while hiking]].",
+        "It\u2019s important that [[the steel resists rust and moisture]].",
+        "I want to spend [[around $80 and not more than $120]].",
+        "I\u2019ll mainly use it for [[camping and light survival tasks]].",
+        "I\u2019m fine sacrificing looks if [[the knife feels solid and safe]].",
+        "Extra tools aren\u2019t necessary, so [[simplicity is preferred]]."
+      ]
+    },
+    {
+      "id": "knife_004",
+      "gender": "male",
+      "background": "Warehouse worker who uses a knife repeatedly throughout the day for cutting packaging materials.",
+      "ground_truth_need": "He needs a folding work knife that can handle constant daily use without loosening or breaking. Durability under repetitive stress is the top priority. One-handed opening is critical for efficiency on the job. Blade steel should resist dulling from cardboard and plastic. His target budget is $60, with a firm maximum of $90. Comfort during extended use matters more than aesthetics, and he prefers a practical, no-nonsense design.",
+      "context_trail": [
+        "I need a folding knife for work.",
+        "What matters most is [[that it can survive heavy daily use without wearing out]].",
+        "I really need [[easy one-handed opening while I\u2019m working]].",
+        "The blade should [[stay sharp cutting cardboard and plastic]].",
+        "I want to keep the price [[around $60 and under $90]].",
+        "Comfort matters because [[I use it constantly throughout the day]].",
+        "I don\u2019t care about looks, but [[I want a solid, no-frills design]].",
+        "I don\u2019t need extra tools, just [[a reliable blade]]."
+      ]
+    },
+    {
+      "id": "knife_005",
+      "gender": "female",
+      "background": "Food enthusiast who enjoys making sushi and precision-focused cooking projects at home.",
+      "ground_truth_need": "She wants a specialized Japanese-style kitchen knife for precise slicing of fish and vegetables. Sharpness and thin blade geometry are the top priorities, as clean cuts are essential. She is comfortable with some maintenance but prefers minimal rust risk. Handle comfort and traditional aesthetics matter moderately. Her target budget is $180, with a hard limit of $250, justified by performance and craftsmanship. She is willing to sacrifice versatility for precision.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife.",
+        "My top priority is [[extreme sharpness and a thin blade for clean cuts]].",
+        "I specifically want [[a Japanese-style profile for precision work]].",
+        "I can handle some care, but [[I don\u2019t want constant rust issues]].",
+        "I\u2019m planning to spend [[around $180 but not more than $250]].",
+        "This will mostly be used for [[sushi and fine vegetable slicing]].",
+        "I prefer [[traditional-looking handles over modern ones]].",
+        "I\u2019m okay if [[it\u2019s less versatile than a standard chef\u2019s knife]]."
+      ]
+    },
+    {
+      "id": "knife_006",
+      "gender": "male",
+      "background": "College student just learning to cook regularly and building a basic kitchen setup.",
+      "ground_truth_need": "He wants an affordable starter kitchen knife that performs well enough to learn proper technique. Budget is the most important constraint, since he plans to upgrade later. He needs reasonable sharpness out of the box and low maintenance. Durability matters, but he accepts that it may not last a lifetime. His target price is $40, with a hard maximum of $60. Comfort and versatility are secondary considerations.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife.",
+        "The biggest thing for me is [[keeping the price as low as possible]].",
+        "I still want [[decent sharpness for learning to cook]].",
+        "I prefer [[something low-maintenance and forgiving]].",
+        "My budget is [[around $40 and absolutely under $60]].",
+        "It should be [[versatile enough for basic meals]].",
+        "I\u2019m okay if [[it\u2019s not truly buy-it-for-life]].",
+        "Looks don\u2019t matter much, so [[function comes first]]."
+      ]
+    },
+    {
+      "id": "knife_007",
+      "gender": "unspecified",
+      "background": "Urban professional who carries a pocket knife daily for light tasks and convenience.",
+      "ground_truth_need": "They want a slim everyday carry pocket knife that disappears in a pocket. Low profile and lightweight design are the top priorities. Safety is critical, with a secure lock and no accidental opening. Blade length must stay modest for legal comfort. They target a budget of $90, with a maximum of $130. A clean, non-threatening appearance is preferred over tactical styling.",
+      "context_trail": [
+        "I\u2019m looking for a pocket knife.",
+        "My top priority is [[a very slim, low-profile carry]].",
+        "It must have [[a lock that prevents accidental opening]].",
+        "I want [[a modest blade length for everyday legality]].",
+        "I\u2019m comfortable spending [[around $90, up to $130 max]].",
+        "I\u2019ll use it for [[small daily tasks, not heavy work]].",
+        "I prefer [[a discreet, non-tactical look]].",
+        "Extra features aren\u2019t needed, so [[simplicity is ideal]]."
+      ]
+    },
+    {
+      "id": "knife_008",
+      "gender": "female",
+      "background": "Gardener who spends weekends maintaining flower beds and vegetable plots.",
+      "ground_truth_need": "She needs a sturdy gardening knife suitable for digging, cutting roots, and general outdoor use. Durability against soil and moisture is the top concern. A comfortable grip that reduces hand fatigue is important. The blade should be easy to clean and resist corrosion. Her target budget is $50, with a firm cap at $80. A sheath for safe storage is a secondary but desirable feature.",
+      "context_trail": [
+        "I\u2019m looking for a gardening knife.",
+        "The most important thing is [[durability when used in soil and roots]].",
+        "I really need [[a handle that\u2019s comfortable for longer sessions]].",
+        "The blade should [[clean easily and resist corrosion]].",
+        "I want to spend [[around $50 and no more than $80]].",
+        "I\u2019ll mainly use it for [[digging and cutting plants]].",
+        "A sheath would be nice, but [[it\u2019s not a dealbreaker]].",
+        "I don\u2019t care much about looks, just [[practical performance]]."
+      ]
+    },
+    {
+      "id": "knife_009",
+      "gender": "male",
+      "background": "Outdoor enthusiast who fishes regularly and camps near freshwater and coastal areas.",
+      "ground_truth_need": "He wants a fixed-blade outdoor knife that can handle fishing tasks and camp chores. Corrosion resistance is the top priority due to frequent water exposure. The blade must hold an edge but also be tough enough to avoid chipping. He prefers a secure, non-slip handle. His target budget is $140, with a maximum of $200. Weight and appearance are secondary to performance in wet environments.",
+      "context_trail": [
+        "I\u2019m looking for an outdoor knife.",
+        "The most important thing is [[excellent resistance to rust and corrosion]].",
+        "I also need [[a blade that balances toughness with edge retention]].",
+        "A [[secure, non-slip handle]] is really important for wet use.",
+        "I\u2019m aiming to spend [[around $140 and not exceed $200]].",
+        "This will mostly be used for [[fishing and campsite tasks]].",
+        "I don\u2019t mind a bit of weight if [[it feels solid]].",
+        "Looks are secondary, so [[function comes first]]."
+      ]
+    },
+    {
+      "id": "knife_010",
+      "gender": "female",
+      "background": "Gift buyer searching for a reliable and attractive kitchen tool for a family member.",
+      "ground_truth_need": "She wants to buy a single high-quality kitchen knife as a gift that feels special but is still practical. Durability and long-term usefulness are the most important factors. The knife should look refined and gift-worthy without being flashy. Low maintenance stainless steel is preferred. Her target budget is $100, with a hard cap of $150. Ease of use for a non-expert cook is an important secondary concern.",
+      "context_trail": [
+        "I\u2019m looking to buy a kitchen knife as a gift.",
+        "The most important thing is [[long-term durability so it feels meaningful]].",
+        "I want [[something attractive but not overly flashy]].",
+        "It should be [[easy to use for a non-expert cook]].",
+        "My budget is [[around $100 and no more than $150]].",
+        "I strongly prefer [[low-maintenance stainless steel]].",
+        "It should feel [[special enough to give as a gift]].",
+        "Versatility matters more than specialization, so [[a general-purpose blade is ideal]]."
+      ]
+    },
+    {
+      "id": "knife_011",
+      "gender": "male",
+      "background": "Young professional who enjoys minimalist tools and carries only essentials.",
+      "ground_truth_need": "He wants a very small keychain knife for light everyday tasks like opening packages. Compactness is the top priority, even over cutting performance. It must stay securely closed to avoid accidents. Build quality matters, despite the small size. His target budget is $30, with a hard limit of $50. He prefers simple, understated design and accepts limited cutting capability.",
+      "context_trail": [
+        "I\u2019m looking for a tiny knife.",
+        "The most important thing is [[extreme compactness for keychain carry]].",
+        "It absolutely needs [[to stay securely closed at all times]].",
+        "I still want [[solid build quality despite the size]].",
+        "I\u2019m trying to keep it [[around $30 and under $50]].",
+        "This will be used for [[very light everyday tasks]].",
+        "I prefer [[a simple, minimalist design]].",
+        "I accept that [[cutting power will be limited]]."
+      ]
+    },
+    {
+      "id": "knife_012",
+      "gender": "female",
+      "background": "Home entertainer who hosts dinners and values cohesive, polished table settings.",
+      "ground_truth_need": "She wants a set of steak knives that feel good in the hand and elevate the dining experience. Comfort and smooth cutting during meals are the top priorities. Dishwasher safety is important for convenience. She wants a set that looks cohesive and elegant on the table. Her target budget is $120 for a set, with a maximum of $180. Long-term durability matters, but not at the expense of comfort.",
+      "context_trail": [
+        "I\u2019m looking for steak knives.",
+        "The most important thing is [[comfortable, smooth cutting while eating]].",
+        "I really want [[a set that looks cohesive on the table]].",
+        "Dishwasher safety is important, so [[easy cleaning matters]].",
+        "I\u2019m aiming for [[around $120, with $180 as a hard max]].",
+        "These will be used mainly for [[hosting dinners]].",
+        "I want them to last, but [[comfort matters more than extreme hardness]].",
+        "I don\u2019t need sharpening perfection, just [[consistent performance]]."
+      ]
+    },
+    {
+      "id": "knife_013",
+      "gender": "unspecified",
+      "background": "DIY hobbyist who works on crafts, stencils, and small precision projects.",
+      "ground_truth_need": "They want a precision craft knife that stays sharp and feels controlled. Blade stability and accuracy are the top priorities, since sloppy cuts ruin projects. Replacement blades should be readily available. Comfort during extended detail work matters. Their target budget is $25, with a hard cap at $40. Durability is important, but precision outweighs raw toughness.",
+      "context_trail": [
+        "I\u2019m looking for a craft knife.",
+        "My main priority is [[precise, controlled cutting for detail work]].",
+        "I need [[a blade that doesn\u2019t wobble during use]].",
+        "It\u2019s important that [[replacement blades are easy to find]].",
+        "I want to spend [[around $25 and no more than $40]].",
+        "I\u2019ll use it for [[stencils and fine DIY projects]].",
+        "Comfort matters because [[I work for long periods]].",
+        "I care less about toughness as long as [[precision is excellent]]."
+      ]
+    },
+    {
+      "id": "knife_014",
+      "gender": "male",
+      "background": "Former military trainee who values rugged tools with proven reliability.",
+      "ground_truth_need": "He wants a fixed-blade tactical-style knife that can handle abuse without failure. Strength and reliability are the top priorities, even over cutting finesse. A secure grip and solid sheath are essential. He prefers straightforward designs without gimmicks. His target budget is $180, with a maximum of $250. Weight is acceptable if it contributes to toughness.",
+      "context_trail": [
+        "I\u2019m looking for a fixed-blade knife.",
+        "The most important thing is [[absolute reliability under hard use]].",
+        "I need [[a strong blade that won\u2019t snap or chip]].",
+        "A [[secure grip and dependable sheath]] are essential.",
+        "I\u2019m planning to spend [[around $180, up to $250 max]].",
+        "This will be used for [[training and outdoor abuse]].",
+        "I prefer [[simple designs without gimmicks]].",
+        "I don\u2019t mind extra weight if [[it adds strength]]."
+      ]
+    },
+    {
+      "id": "knife_015",
+      "gender": "female",
+      "background": "Busy professional who wants kitchen tools that minimize effort and maintenance.",
+      "ground_truth_need": "She wants a general-purpose kitchen knife that stays sharp with minimal upkeep. Low maintenance is the top priority, since she doesn\u2019t enjoy sharpening. The knife should be forgiving and durable. Comfort is important but secondary. Her target budget is $90, with a hard limit of $130. She prefers neutral styling that fits any kitchen.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife.",
+        "My biggest priority is [[minimal maintenance and easy ownership]].",
+        "I want [[a blade that stays sharp without frequent sharpening]].",
+        "It should be [[durable and forgiving, not fragile]].",
+        "I\u2019m aiming for [[around $90 and no more than $130]].",
+        "This will be used for [[everyday home cooking]].",
+        "Comfort matters, but [[it\u2019s secondary to convenience]].",
+        "I prefer [[neutral, simple styling]]."
+      ]
+    },
+    {
+      "id": "knife_016",
+      "gender": "male",
+      "background": "Traveler preparing for a long backpacking trip across multiple countries.",
+      "ground_truth_need": "He wants a legally compliant pocket knife suitable for travel and general utility. Legal blade length is the top priority to avoid issues. Reliability and durability are next, followed by corrosion resistance. He wants a simple, non-threatening appearance. His target budget is $70, with a hard maximum of $110. Multi-tools are acceptable but not required.",
+      "context_trail": [
+        "I\u2019m looking for a pocket knife.",
+        "The most important thing is [[staying within legal blade limits]].",
+        "I need [[reliable durability for long-term travel]].",
+        "Rust resistance matters because [[I\u2019ll be in varied climates]].",
+        "I want to spend [[around $70 and no more than $110]].",
+        "This will be used for [[general travel utility]].",
+        "I prefer [[a simple, non-threatening design]].",
+        "Extra tools are optional, so [[a plain blade is fine]]."
+      ]
+    },
+    {
+      "id": "knife_017",
+      "gender": "unspecified",
+      "background": "New homeowner investing in long-lasting kitchen essentials for the first time.",
+      "ground_truth_need": "They want a solid starter knife set that can last many years. Durability and value are the top priorities. The set should cover basic needs without unnecessary pieces. Ease of maintenance is important. Their target budget is $200, with a firm cap at $300. Matching style across the set is preferred but secondary.",
+      "context_trail": [
+        "I\u2019m looking for a knife set.",
+        "The most important thing is [[long-term durability and value]].",
+        "I want [[only the essential knives, not extras]].",
+        "Easy care matters, so [[low-maintenance materials are preferred]].",
+        "My budget is [[around $200 and no more than $300]].",
+        "This will be used for [[everyday home cooking]].",
+        "I\u2019d like the knives to [[match in style]].",
+        "Fancy features aren\u2019t needed, just [[reliable basics]]."
+      ]
+    },
+    {
+      "id": "knife_018",
+      "gender": "male",
+      "background": "Knife enthusiast who enjoys ownership pride but still values practical use.",
+      "ground_truth_need": "He wants a premium folding knife that feels heirloom-quality. Build quality and materials are the top priorities. Smooth action and precise fit matter greatly. He is willing to pay more for craftsmanship but still expects usability. His target budget is $200, with a maximum of $350. Aesthetic appeal matters more here than in purely utilitarian knives.",
+      "context_trail": [
+        "I\u2019m looking for a folding knife.",
+        "The top priority for me is [[exceptional build quality and materials]].",
+        "I really care about [[smooth action and precise fit]].",
+        "It still needs to be [[practical for real use]].",
+        "I\u2019m comfortable spending [[around $200, up to $350]].",
+        "This is partly about [[long-term ownership pride]].",
+        "Aesthetics matter more than usual, so [[design is important]].",
+        "I\u2019m okay sacrificing some features for [[overall refinement]]."
+      ]
+    },
+    {
+      "id": "knife_019",
+      "gender": "female",
+      "background": "Retired hobby cook who values comfort and reduced hand strain.",
+      "ground_truth_need": "She wants a kitchen knife that minimizes hand fatigue during prep. Ergonomic comfort is the top priority. The blade should be sharp enough without requiring force. Weight should be moderate and well-balanced. Her target budget is $100, with a maximum of $150. Ease of cleaning and maintenance are important but secondary.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife.",
+        "The most important thing is [[comfort and reduced hand strain]].",
+        "I want [[a blade that cuts without much force]].",
+        "Balance matters more than weight, so [[it should feel well-balanced]].",
+        "I\u2019m aiming for [[around $100 and under $150]].",
+        "This will be used for [[regular home cooking]].",
+        "Easy cleaning is nice, but [[comfort comes first]].",
+        "I don\u2019t need anything fancy, just [[reliable performance]]."
+      ]
+    },
+    {
+      "id": "knife_020",
+      "gender": "male",
+      "background": "Minimalist camper who packs light and avoids unnecessary gear.",
+      "ground_truth_need": "He wants a lightweight fixed or folding knife suitable for camping food prep and small tasks. Weight is the top priority, even over toughness. The knife must still be reliable and safe. Corrosion resistance is important for outdoor use. His target budget is $70, with a hard cap of $120. He prefers straightforward designs without extra features.",
+      "context_trail": [
+        "I\u2019m looking for a camping knife.",
+        "My top priority is [[keeping weight as low as possible]].",
+        "It still needs [[reliable strength and safety]].",
+        "Rust resistance matters because [[it\u2019ll be used outdoors]].",
+        "I want to spend [[around $70 and not more than $120]].",
+        "This will be used for [[light camping tasks and food prep]].",
+        "I don\u2019t want extra features, so [[simple designs are best]].",
+        "Looks don\u2019t matter much as long as [[it packs easily]]."
+      ]
+    },
+    {
+      "id": "knife_021",
+      "gender": "female",
+      "background": "Apartment-dweller who cooks casually and wants a small, tidy setup that won\u2019t clutter limited counter and drawer space.",
+      "ground_truth_need": "She wants a compact kitchen knife set focused on essentials: chef\u2019s knife, paring knife, and a serrated utility for bread and tomatoes. Her top priority is convenience and low maintenance, including materials that tolerate occasional dishwasher use without immediate rusting or staining. She dislikes bulky blocks and prefers storage that fits in a drawer. She targets $120 for the whole setup with a hard maximum of $170, prioritizing value over prestige. Comfort and balanced weight matter, but she\u2019ll trade those for easier care and compact storage.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife set.",
+        "My main priority is [[low-maintenance knives that don\u2019t feel fussy to own]].",
+        "I really want [[a compact setup that doesn\u2019t take over my counter]].",
+        "If possible, I\u2019d like [[something that can survive occasional dishwasher runs]].",
+        "I\u2019m trying to keep it [[around $120 total and under $170 max]].",
+        "I only need [[the basic essentials, not a huge collection]].",
+        "I prefer [[storage that fits in a drawer instead of a big block]].",
+        "I\u2019d rather avoid [[handles that get slippery when wet]]."
+      ]
+    },
+    {
+      "id": "knife_022",
+      "gender": "male",
+      "background": "Outdoor hobbyist who camps on weekends and likes carving small pieces of wood while relaxing by the fire.",
+      "ground_truth_need": "He wants a dependable camping knife that\u2019s good for whittling and general camp chores. The top priority is edge stability and control for carving\u2014he dislikes blades that feel chunky or wander in wood. He prefers a fixed blade for reliability, but will accept a folder if it locks securely. He wants a comfortable grip that avoids hotspots. He targets $90 and won\u2019t spend over $140. Corrosion resistance is helpful but secondary, and he prefers a plain-edge blade for easier maintenance.",
+      "context_trail": [
+        "I\u2019m looking for a camping knife.",
+        "The biggest thing for me is [[good control for whittling without fighting the blade]].",
+        "I strongly prefer [[a fixed blade for reliability at camp]].",
+        "A [[comfortable grip that won\u2019t create hotspots]] matters a lot to me.",
+        "I\u2019d like to keep it [[around $90 and definitely under $140]].",
+        "I want [[a plain edge rather than partial serrations]].",
+        "I\u2019d like [[a sheath that carries securely on my belt or pack]].",
+        "Rust resistance is nice, but [[it\u2019s not my top concern]]."
+      ]
+    },
+    {
+      "id": "knife_023",
+      "gender": "unspecified",
+      "background": "Home cook who is tired of dull blades and wants a straightforward way to keep knives consistently sharp.",
+      "ground_truth_need": "They want a knife sharpener that is simple, repeatable, and hard to mess up. The top priority is ease of use\u2014especially avoiding techniques that risk making the edge worse. Portability is important because they want something that can go in a small emergency kit, but it still needs to work for kitchen knives and a pocket knife. They prefer a solution that\u2019s durable and doesn\u2019t require frequent replacements. Budget target is $45 with a hard max of $80, prioritizing function over premium materials.",
+      "context_trail": [
+        "I\u2019m looking for a knife sharpener.",
+        "My main priority is [[something easy and foolproof so I don\u2019t ruin the edge]].",
+        "I\u2019d really like [[a portable option that can fit in a small kit]].",
+        "It needs to [[work on both kitchen knives and a pocket knife]].",
+        "I want to spend [[around $45 and not more than $80]].",
+        "I prefer [[a system that doesn\u2019t rely on perfect technique]].",
+        "I want [[durable construction that won\u2019t wear out quickly]].",
+        "I\u2019m fine if it\u2019s slower as long as [[results are consistent]]."
+      ]
+    },
+    {
+      "id": "knife_024",
+      "gender": "male",
+      "background": "Knife owner learning sharpening basics and trying to set up a reliable maintenance routine at home.",
+      "ground_truth_need": "He wants a high-quality sharpening stone setup to maintain kitchen knives and an everyday pocket knife. The top priority is long-term durability and consistent grit performance, because he dislikes stones that dish quickly or lose cutting speed. He\u2019s open to diamond plates and water stones, but wants something that feels dependable and not overly complicated. He targets $90 for the sharpening kit and has a firm maximum of $140, willing to pay more for longevity. He also prefers a setup that\u2019s easy to store and doesn\u2019t require messy soaking every time.",
+      "context_trail": [
+        "I\u2019m looking for a sharpening stone.",
+        "The most important thing is [[a stone/plate that stays consistent and doesn\u2019t wear out fast]].",
+        "I\u2019d prefer [[something that doesn\u2019t need a long soak or a messy setup]].",
+        "I want it to [[work well for both kitchen knives and a pocket knife]].",
+        "I\u2019m aiming for [[about $90 total and under $140 max]].",
+        "I\u2019m open to options, but [[I want predictable grit performance]].",
+        "I need [[something that stores neatly in a small space]].",
+        "I\u2019m fine learning technique, but [[I don\u2019t want a fragile stone]]."
+      ]
+    },
+    {
+      "id": "knife_025",
+      "gender": "female",
+      "background": "Frequent host who cooks roasts and holiday meals and prefers electric tools to reduce fatigue during carving.",
+      "ground_truth_need": "She wants an electric carving knife that can handle repeated holiday use without burning out or feeling flimsy. The top priority is motor reliability and clean slicing through meat and crusty bread. Comfort and low vibration matter because she carves for large gatherings. She wants easy blade removal for cleaning and prefers a sturdy case for storage. Budget target is $70 with a strict max of $110. She values practicality over brand name, and doesn\u2019t want a gadget that feels disposable after a season.",
+      "context_trail": [
+        "I\u2019m looking for an electric carving knife.",
+        "The most important thing is [[a reliable motor that doesn\u2019t bog down or die quickly]].",
+        "I need [[clean slicing for roasts and crusty bread]].",
+        "I want [[comfortable handling with low vibration]].",
+        "I\u2019m trying to keep it [[around $70 and under $110 max]].",
+        "It should have [[easy blade removal for cleaning]].",
+        "A storage case is a plus, but [[it\u2019s not essential]].",
+        "I don\u2019t care about fancy extras, just [[durability]]."
+      ]
+    },
+    {
+      "id": "knife_026",
+      "gender": "male",
+      "background": "Desk worker who carries a pocket knife for small daily tasks and wants something safe and reassuring to operate.",
+      "ground_truth_need": "He wants a folding pocket knife designed to minimize accidental cuts during opening and closing. The top priority is safety: a secure lock, controlled closing, and minimal risk of accidental deployment in-pocket. He prefers a blade length around 3 inches for comfort and legality. He targets $80 with a hard cap of $130, willing to pay for safer ergonomics and reliable mechanics. He dislikes aggressive \u2018tactical\u2019 styling and wants something that feels friendly for everyday use.",
+      "context_trail": [
+        "I\u2019m looking for a pocket knife.",
+        "My top priority is [[a very safe mechanism that prevents accidental cuts or openings]].",
+        "I\u2019d like [[a secure lock with controlled closing]].",
+        "I prefer [[a blade length around three inches]].",
+        "I\u2019m aiming to spend [[about $80 and no more than $130]].",
+        "I want [[a design that doesn\u2019t look overly aggressive]].",
+        "Pocket carry matters, so [[it should sit comfortably with a clip]].",
+        "I don\u2019t need exotic steel, just [[reliable build quality]]."
+      ]
+    },
+    {
+      "id": "knife_027",
+      "gender": "unspecified",
+      "background": "Sailor who spends many days on the water and needs tools that withstand wet, salty conditions.",
+      "ground_truth_need": "They want a folding sailing knife that won\u2019t rust in repeated exposure to water, including occasional saltwater trips. Corrosion resistance is the top priority, followed by a secure grip when wet. A blade that can handle rope and general onboard tasks is important, but they prefer a straightforward setup rather than lots of add-ons. They target $110 with a hard maximum of $170, prioritizing reliability in harsh conditions. They also want a lock that inspires confidence while working one-handed on deck.",
+      "context_trail": [
+        "I\u2019m looking for a sailing knife.",
+        "The most important thing is [[excellent corrosion resistance for wet and salty conditions]].",
+        "I need [[a grip that stays secure when everything is wet]].",
+        "A [[trustworthy lock for one-handed work]] is really important.",
+        "I want to keep it [[around $110 and under $170 max]].",
+        "It should handle rope well, but [[I don\u2019t need a complicated multi-tool]].",
+        "I prefer [[a blade size that\u2019s easy to control on deck]].",
+        "I care more about function than looks, so [[plain styling is fine]]."
+      ]
+    },
+    {
+      "id": "knife_028",
+      "gender": "female",
+      "background": "Newlywed building a registry and trying to choose kitchen gear that will last through years of everyday cooking.",
+      "ground_truth_need": "She wants a knife block set suitable for a registry that prioritizes long-term durability and everyday usability. The top priority is build quality\u2014full tang, sturdy construction, and blades that don\u2019t feel loose or \u2018wobbly.\u2019 She wants a practical assortment rather than lots of filler pieces, and prefers comfortable handles for shared use. Budget target is $300 with a hard max of $450, viewing it as a one-time household purchase. She also cares about storage quality and wants a block that won\u2019t shed dust or damage edges.",
+      "context_trail": [
+        "I\u2019m looking for a knife block set.",
+        "The main priority is [[sturdy, long-lasting build quality without loose blades]].",
+        "I want [[a practical set without a bunch of filler knives]].",
+        "Handle comfort matters because [[multiple people will use them]].",
+        "Our budget is [[around $300 and we won\u2019t go over $450]].",
+        "I want [[full-tang style construction if possible]].",
+        "The block itself should be good, so [[no dusty slots or gritty interiors]].",
+        "Matching aesthetics are nice, but [[durability comes first]]."
+      ]
+    },
+    {
+      "id": "knife_029",
+      "gender": "male",
+      "background": "Home cook who prefers Japanese-style knives and likes thin blades for fast vegetable prep and precision cuts.",
+      "ground_truth_need": "He wants a santoku knife that feels nimble and stays sharp longer than budget knives he\u2019s used before. The top priority is edge retention and cutting feel through vegetables\u2014he dislikes knives that dull quickly or start tearing tomatoes. He prefers a thinner grind and good fit-and-finish, with a handle that doesn\u2019t get slick. He is okay with basic maintenance but wants to avoid obvious rust near the handle. Budget target is $100 with a hard cap of $160, and he prioritizes performance over a large set.",
+      "context_trail": [
+        "I\u2019m looking for a santoku knife.",
+        "My top priority is [[strong edge retention so it doesn\u2019t dull after small tasks]].",
+        "I really want [[a thin, nimble cutting feel for vegetables]].",
+        "I want to avoid problems, so [[no rust-prone spots near the handle]].",
+        "I\u2019m aiming for [[around $100 and under $160 max]].",
+        "Handle comfort matters, so [[it shouldn\u2019t feel slick when damp]].",
+        "I\u2019d rather buy one great knife than [[a big set]].",
+        "I\u2019m fine with basic care, but [[I don\u2019t want a high-maintenance diva knife]]."
+      ]
+    },
+    {
+      "id": "knife_030",
+      "gender": "unspecified",
+      "background": "Restaurant line cook who transports knives frequently and needs safe, durable storage between shifts.",
+      "ground_truth_need": "They want a knife roll for transporting several kitchen knives safely. The top priority is protection\u2014secure slots, edge-safe lining, and a closure that won\u2019t pop open during transit. Durability matters because it will be used daily. They prefer leather for longevity and feel, but will accept rugged fabric if it\u2019s better engineered. They target $120 and won\u2019t exceed $200, prioritizing build over branding. They also want it to stay reasonably slim and comfortable to carry.",
+      "context_trail": [
+        "I\u2019m looking for a knife roll.",
+        "The biggest priority is [[secure protection so blades don\u2019t bang around or get dulled]].",
+        "I need [[a closure that won\u2019t come undone during transit]].",
+        "It has to survive daily use, so [[durability is key]].",
+        "I\u2019m aiming for [[around $120 and under $200 max]].",
+        "I prefer leather, but [[engineering matters more than material]].",
+        "I don\u2019t want it bulky, so [[a slim carry profile is ideal]].",
+        "Extra pockets are nice, but [[safety comes first]]."
+      ]
+    },
+    {
+      "id": "knife_031",
+      "gender": "female",
+      "background": "Home cook replacing cheap knives that break at weak points and wants sturdier construction for routine prep.",
+      "ground_truth_need": "She wants a set of kitchen knives with robust construction, specifically avoiding the common failure of handles or tang areas cracking. The top priority is structural durability\u2014full tang or otherwise strongly built knives that can handle everyday chopping without loosening over time. She wants stainless for easy care and prefers comfortable handles over flashy styling. Budget target is $180 with a strict maximum of $260. She would rather have fewer, better knives than a large block full of duplicates.",
+      "context_trail": [
+        "I\u2019m looking for kitchen knives.",
+        "My main priority is [[strong construction so they don\u2019t break where the handle meets the blade]].",
+        "I prefer [[stainless steel for easy maintenance]].",
+        "I\u2019d rather have [[a smaller set of better knives]].",
+        "I\u2019m trying to stay [[around $180 and under $260 max]].",
+        "Comfort matters, so [[no harsh handles that irritate my hands]].",
+        "I don\u2019t need specialty pieces, just [[the core kitchen basics]].",
+        "Looks are secondary, but [[I prefer a simple, classic style]]."
+      ]
+    },
+    {
+      "id": "knife_032",
+      "gender": "male",
+      "background": "Festival-goer planning a long summer trip who needs a practical blade that stays within local carry rules.",
+      "ground_truth_need": "He wants a compact outdoor knife for travel and rough daily use, but must comply with a strict maximum blade length for legality. Legality is the top priority, followed by versatility for cutting food, cord, and light wood tasks. He prefers a sturdy folder with a dependable lock and a non-intimidating look. Budget target is $60 with a hard cap of $100, because he expects potential loss or heavy wear. Corrosion resistance is a bonus but not the main driver.",
+      "context_trail": [
+        "I\u2019m looking for an outdoor knife.",
+        "The most important thing is [[staying within a strict legal blade length limit]].",
+        "I need [[a versatile blade for food, cord, and light wood]].",
+        "I want [[a dependable lock that feels safe during use]].",
+        "I\u2019m trying to keep it [[around $60 and under $100 max]].",
+        "I prefer [[a non-threatening look rather than something tactical]].",
+        "It should be sturdy, but [[I\u2019m okay with minor tradeoffs since it\u2019s for travel]].",
+        "Rust resistance is nice, but [[it\u2019s not my top priority]]."
+      ]
+    },
+    {
+      "id": "knife_033",
+      "gender": "female",
+      "background": "Parent caring for livestock who repeatedly cuts large quantities of feed materials and needs to reduce hand strain.",
+      "ground_truth_need": "She needs an electric knife for repetitive cutting of soft but high-volume materials, used several times a week. The top priority is longevity under sustained workload\u2014she\u2019s replacing a prior electric knife that failed early. She also needs comfortable ergonomics since long cutting sessions are tiring. Easy-to-clean design matters because it\u2019s used around food items. Budget target is $80 with a firm max of $130. She doesn\u2019t care about fancy features, just a tool that keeps working season after season.",
+      "context_trail": [
+        "I\u2019m looking for an electric knife.",
+        "My top priority is [[lasting through heavy, repetitive use without failing]].",
+        "I need [[comfortable ergonomics to reduce fatigue]].",
+        "It should be [[easy to clean after frequent use]].",
+        "I\u2019m aiming for [[about $80 and under $130 max]].",
+        "I don\u2019t need fancy options, just [[reliable performance]].",
+        "Storage is helpful, but [[it\u2019s not essential]].",
+        "Noise doesn\u2019t have to be perfect, as long as [[it works consistently]]."
+      ]
+    },
+    {
+      "id": "knife_034",
+      "gender": "unspecified",
+      "background": "Office worker who opens boxes and packages constantly and wants a better utility tool than flimsy disposable cutters.",
+      "ground_truth_need": "They want a utility knife/box cutter that feels premium and saves time during repeated daily use. The top priority is carry convenience: a secure belt clip or holster so it\u2019s always accessible. Durability of the mechanism is next, especially the lockup and blade retention. They prefer a folding format for safety when not in use. Budget target is $35 with a hard max of $60, expecting a meaningful upgrade in ergonomics and reliability. They want standard replaceable blades and easy blade changes.",
+      "context_trail": [
+        "I\u2019m looking for a utility knife.",
+        "The most important thing is [[a belt clip or holster so it\u2019s always accessible]].",
+        "I want [[a durable mechanism that won\u2019t loosen over time]].",
+        "I\u2019d prefer [[a folding design for safer carry]].",
+        "I\u2019m trying to keep it [[around $35 and under $60 max]].",
+        "It should use [[standard replaceable blades]].",
+        "I want [[easy blade changes without fiddly tools]].",
+        "I don\u2019t care about style, just [[daily reliability]]."
+      ]
+    },
+    {
+      "id": "knife_035",
+      "gender": "male",
+      "background": "Backyard griller who buys thick cuts often and wants table knives that actually cut without sawing forever.",
+      "ground_truth_need": "He wants a set of steak knives that stay effective for years with minimal maintenance. The top priority is cutting performance at the table, especially through seared meat without tearing. He prefers serrated edges so they stay functional longer without regular sharpening. Dishwasher safety is important for convenience. Budget target is $60 with a hard cap of $100, viewing them as durable but not precious. He also wants a comfortable handle with decent heft.",
+      "context_trail": [
+        "I\u2019m looking for steak knives.",
+        "My top priority is [[clean cutting at the table without shredding the meat]].",
+        "I\u2019d prefer [[serrated edges so they stay useful longer]].",
+        "Dishwasher safety matters, so [[easy cleaning is important]].",
+        "I\u2019m aiming for [[around $60 and under $100 max]].",
+        "I want [[comfortable handles with a solid feel]].",
+        "I don\u2019t need a fancy set, just [[consistent performance for years]].",
+        "Appearance is secondary, but [[I\u2019d like them to look decent]]."
+      ]
+    },
+    {
+      "id": "knife_036",
+      "gender": "female",
+      "background": "Small-kitchen organizer who already owns many knives and is focused on storage that fits odd blade sizes neatly.",
+      "ground_truth_need": "She wants a traditional knife block that can accommodate a specific mix of long slicing and bread knives, multiple chef\u2019s knives, smaller blades, kitchen shears, and a honing steel. The top priority is slot compatibility and safe fit, because she dislikes blocks that force blades or scrape edges. She strongly prefers a real block rather than a magnetic strip. Build quality matters and she wants a stable, tip-resistant base. Budget target is $90 with a hard maximum of $160, since she\u2019s buying storage rather than new knives. She also wants minimal internal debris or wood dust.",
+      "context_trail": [
+        "I\u2019m looking for a knife block.",
+        "The main priority is [[slots that actually fit long and wide blades without scraping]].",
+        "I specifically want [[a traditional block, not a magnetic strip]].",
+        "It needs to [[hold a honing steel and kitchen shears too]].",
+        "I\u2019m aiming for [[around $90 and under $160 max]].",
+        "I want [[a stable base that won\u2019t tip easily]].",
+        "I\u2019d like [[clean slots without dusty debris inside]].",
+        "Looks matter a little, but [[function matters more]]."
+      ]
+    },
+    {
+      "id": "knife_037",
+      "gender": "unspecified",
+      "background": "Beginner cook who wants one dependable knife and is overwhelmed by choices between different blade styles.",
+      "ground_truth_need": "They want a single do-it-all kitchen knife for everyday meals, mostly vegetables and occasional chicken. The top priority is versatility\u2014one knife that can cover most tasks without feeling awkward. They prefer a blade that\u2019s not too hard or brittle, since they\u2019re still learning and don\u2019t want chipping surprises. Comfort and balance are important. Budget target is $100 with a hard maximum of $150, including a basic honing option. They prefer stainless to reduce maintenance and would rather avoid overly specialized shapes.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife.",
+        "The most important thing is [[one versatile knife that can handle most tasks]].",
+        "I want [[something forgiving that won\u2019t chip easily while I\u2019m learning]].",
+        "Comfort matters a lot, so [[good balance in the hand is important]].",
+        "I\u2019m aiming for [[around $100 and under $150 max]].",
+        "I prefer [[stainless steel for easier upkeep]].",
+        "I\u2019m not chasing exotic styles, so [[a practical general shape is fine]].",
+        "I\u2019d like to maintain it, but [[I want simple sharpening guidance]]."
+      ]
+    },
+    {
+      "id": "knife_038",
+      "gender": "male",
+      "background": "Hunter who processes game seasonally and wants gear that won\u2019t corrode in damp conditions or lose an edge quickly.",
+      "ground_truth_need": "He wants hunting knives that stay sharp through field dressing and resist corrosion during wet, muddy use. Edge retention is the top priority, since he dislikes frequent touch-ups mid-task. Corrosion resistance is second, especially for storage between trips. He prefers a fixed blade for cleaning ease and reliability. Budget target is $220 with a hard max of $350, viewing it as serious gear. He wants a handle that\u2019s grippy even with gloves or slick hands, and a sheath that holds securely without rattling.",
+      "context_trail": [
+        "I\u2019m looking for a hunting knife.",
+        "The top priority is [[edge retention so it stays sharp through real field work]].",
+        "I also need [[strong corrosion resistance for wet, dirty conditions]].",
+        "I prefer [[a fixed blade for reliability and easy cleaning]].",
+        "I\u2019m comfortable spending [[around $220 and under $350 max]].",
+        "The handle needs [[good grip even with gloves or slick hands]].",
+        "I want [[a secure sheath that doesn\u2019t rattle loose]].",
+        "I don\u2019t care about looks as long as [[performance is excellent]]."
+      ]
+    },
+    {
+      "id": "knife_039",
+      "gender": "female",
+      "background": "Everyday household user replacing dull dinner knives and wanting table cutlery that feels solid and doesn\u2019t rust easily.",
+      "ground_truth_need": "She wants dinner knives that cut better than butter knives and feel sturdy during meals. The top priority is corrosion resistance and finish quality, because she has had cutlery rust after washing. She wants decent weight and a comfortable shape for daily use. Dishwasher compatibility is strongly preferred for convenience. Budget target is $50 with a hard maximum of $90, since she\u2019s upgrading basic cutlery rather than buying luxury pieces. She prefers a classic look that fits mixed table settings.",
+      "context_trail": [
+        "I\u2019m looking for dinner knives.",
+        "The most important thing is [[not rusting or staining after normal washing]].",
+        "I want [[a solid feel with decent weight in the hand]].",
+        "Dishwasher friendliness matters, so [[easy care is important]].",
+        "I\u2019m aiming for [[around $50 and under $90 max]].",
+        "I want [[knives that actually cut food at the table]].",
+        "I prefer [[a classic look that fits most settings]].",
+        "I don\u2019t need perfection, just [[a clear upgrade from basic butter knives]]."
+      ]
+    },
+    {
+      "id": "knife_040",
+      "gender": "non-binary",
+      "background": "Daily multitool user who likes having compact tools on hand but is frustrated by hinges and joints wearing out quickly.",
+      "ground_truth_need": "They want a simple multi-tool pocket knife focused on a reliable blade plus a few everyday tools. The top priority is hinge and joint durability\u2014no wobble or stiffening after a year. They also want corrosion resistance for pocket carry and occasional outdoor use. A good warranty is important as a safety net. Budget target is $70 with a strict max of $120. They prefer a compact profile that\u2019s comfortable in the pocket, and they dislike overly bulky \u2018brick\u2019 multitools.",
+      "context_trail": [
+        "I\u2019m looking for a pocket multi-tool knife.",
+        "My top priority is [[hinges and joints that won\u2019t loosen or fail over time]].",
+        "I need [[good corrosion resistance for pocket carry]].",
+        "A [[strong warranty and support]] matters to me.",
+        "I\u2019m trying to spend [[around $70 and under $120 max]].",
+        "I want [[a compact profile that isn\u2019t a pocket brick]].",
+        "I only need a few tools, so [[simplicity is preferred]].",
+        "I don\u2019t care about flashy styling, just [[reliable daily function]]."
+      ]
+    },
+    {
+      "id": "knife_041",
+      "gender": "male",
+      "background": "Recent graduate setting up his first independent kitchen and trying to avoid buying disposable tools twice.",
+      "ground_truth_need": "He wants a robust kitchen knife set that can realistically last decades with reasonable care. Longevity is the top priority, especially blades that don\u2019t loosen, warp, or feel flimsy over time. He wants a practical mix of knives rather than novelty pieces, and prefers stainless steel to keep maintenance simple. His target budget is $220 with a hard cap of $300, justified as a one-time investment. Aesthetics matter a little, but reliability and usefulness clearly come first.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife set.",
+        "My main priority is [[long-term durability so I don\u2019t have to replace them later]].",
+        "I want [[a practical set with knives I\u2019ll actually use]].",
+        "I prefer [[stainless steel for easier maintenance]].",
+        "I\u2019m planning to spend [[around $220 and no more than $300]].",
+        "I\u2019d rather have fewer knives than [[a big block full of extras]].",
+        "Comfort matters, but [[reliability matters more]].",
+        "I don\u2019t need luxury branding, just [[solid performance]]."
+      ]
+    },
+    {
+      "id": "knife_042",
+      "gender": "female",
+      "background": "Creative hobbyist who does paper crafts and model work requiring steady hands and clean cuts.",
+      "ground_truth_need": "She wants a high-quality hobby knife similar to an X-Acto but noticeably better built. Precision and blade stability are the top priorities, since any flex ruins detailed work. She wants a comfortable grip that reduces hand fatigue during long sessions. Easy access to replacement blades is important. Her target budget is $30 with a hard max of $55, valuing performance over decorative extras. She doesn\u2019t need heavy-duty strength, just accuracy and consistency.",
+      "context_trail": [
+        "I\u2019m looking for a hobby knife.",
+        "The most important thing is [[precision and zero blade wobble]].",
+        "I really need [[a grip that\u2019s comfortable for long sessions]].",
+        "It should use [[easy-to-find replacement blades]].",
+        "I\u2019m aiming for [[around $30 and under $55 max]].",
+        "I don\u2019t need it super tough, just [[accurate and consistent]].",
+        "I prefer [[a simple, well-balanced design]].",
+        "Fancy extras don\u2019t matter as long as [[cuts are clean]]."
+      ]
+    },
+    {
+      "id": "knife_043",
+      "gender": "unspecified",
+      "background": "Minimalist commuter who wants an ultra-thin everyday carry tool that disappears in a wallet.",
+      "ground_truth_need": "They want an extremely thin and lightweight pocket knife that can live in a wallet without discomfort. Slimness is the absolute top priority, even above cutting power. Safety is critical\u2014the blade must stay closed securely. They only need light cutting ability for packages or tape. Budget target is $40 with a hard maximum of $70. They prefer simple designs and are willing to sacrifice ergonomics and blade size for minimal bulk.",
+      "context_trail": [
+        "I\u2019m looking for a pocket knife.",
+        "The top priority for me is [[extreme thinness so it fits in a wallet]].",
+        "It absolutely needs [[a secure closure that won\u2019t open accidentally]].",
+        "I only need [[light-duty cutting for small tasks]].",
+        "I want to spend [[around $40 and under $70 max]].",
+        "I\u2019m fine sacrificing comfort if [[it stays ultra-slim]].",
+        "I prefer [[very simple, minimalist designs]].",
+        "Blade size isn\u2019t important as long as [[it\u2019s discreet]]."
+      ]
+    },
+    {
+      "id": "knife_044",
+      "gender": "male",
+      "background": "Warehouse supervisor who already carries a box cutter but needs a stronger backup blade.",
+      "ground_truth_need": "He wants a folding knife for work that\u2019s tougher than disposable box cutters. Strength under repeated cutting is the top priority, especially a lock that won\u2019t develop play. He prefers one-handed opening for speed. Blade steel should resist dulling from plastic strapping. His target budget is $120 with a hard cap of $170, seeing it as a professional tool. He doesn\u2019t care about looks and dislikes flashy or tactical styling.",
+      "context_trail": [
+        "I\u2019m looking for a folding work knife.",
+        "My main priority is [[strength and lock reliability for heavy daily use]].",
+        "I really want [[fast one-handed opening]].",
+        "The blade should [[handle plastic strapping without dulling quickly]].",
+        "I\u2019m aiming for [[around $120 and no more than $170]].",
+        "I don\u2019t need extra tools, just [[a strong, simple knife]].",
+        "Looks don\u2019t matter, and I actually dislike [[flashy designs]].",
+        "Comfort matters, but [[durability comes first]]."
+      ]
+    },
+    {
+      "id": "knife_045",
+      "gender": "female",
+      "background": "Home cook who primarily prepares vegetables and wants effortless slicing without crushing produce.",
+      "ground_truth_need": "She wants a chef\u2019s knife that stays sharp and glides through vegetables without wedging or tearing. Cutting performance is the top priority, especially on tomatoes and herbs. She prefers a thinner blade and good edge geometry. She\u2019s fine with some maintenance but wants to avoid constant sharpening. Budget target is $140 with a hard maximum of $200. Comfort and balance matter, but she\u2019s willing to compromise slightly for superior cutting feel.",
+      "context_trail": [
+        "I\u2019m looking for a chef\u2019s knife.",
+        "The most important thing is [[clean slicing without crushing vegetables]].",
+        "I really want [[a thinner blade with good edge geometry]].",
+        "I don\u2019t mind some care, but [[I don\u2019t want to sharpen constantly]].",
+        "I\u2019m planning to spend [[around $140 and under $200 max]].",
+        "Comfort matters, but [[cutting performance matters more]].",
+        "I prefer [[a neutral, non-flashy look]].",
+        "I\u2019d rather buy one great knife than [[a full set]]."
+      ]
+    },
+    {
+      "id": "knife_046",
+      "gender": "male",
+      "background": "Frequent backpacker who counts every gram and needs tools that justify their weight.",
+      "ground_truth_need": "He wants a lightweight outdoor knife for backpacking where weight savings are critical. Weight is the top priority, even ahead of extreme toughness. The knife must still feel trustworthy for food prep and light camp tasks. Corrosion resistance matters due to exposure to rain. He targets $80 with a hard max of $130. He prefers simple designs without bulky handles or unnecessary features.",
+      "context_trail": [
+        "I\u2019m looking for an outdoor knife.",
+        "My top priority is [[keeping the weight as low as possible]].",
+        "It still needs [[enough strength for food prep and camp use]].",
+        "I want [[good corrosion resistance for wet conditions]].",
+        "I\u2019m aiming for [[around $80 and no more than $130]].",
+        "I prefer [[simple designs without bulky handles]].",
+        "I don\u2019t need extreme toughness if [[weight savings are real]].",
+        "Appearance doesn\u2019t matter as long as [[it packs small]]."
+      ]
+    },
+    {
+      "id": "knife_047",
+      "gender": "unspecified",
+      "background": "Culinary enthusiast interested in Japanese craftsmanship and traditional materials.",
+      "ground_truth_need": "They want a handmade Japanese-style kitchen knife with a traditional wooden handle. Craftsmanship and cutting feel are the top priorities, with a thin blade and refined finish. They are comfortable with careful use but want reasonable corrosion resistance near the handle. Budget target is $220 with a hard cap of $320, justified by artisanal quality. They value performance over brand hype and want something that feels personal rather than mass-produced.",
+      "context_trail": [
+        "I\u2019m looking for a Japanese kitchen knife.",
+        "My main priority is [[craftsmanship and refined cutting feel]].",
+        "I specifically want [[a traditional wooden handle]].",
+        "I\u2019m okay with care, but [[I want to avoid rust around the handle area]].",
+        "I\u2019m planning to spend [[around $220 and under $320 max]].",
+        "I prefer [[a thinner blade over a chunky one]].",
+        "Brand names matter less than [[how it performs]].",
+        "I want it to feel special, not [[mass-produced]]."
+      ]
+    },
+    {
+      "id": "knife_048",
+      "gender": "female",
+      "background": "Practical household manager who prioritizes easy cleanup and tools that tolerate imperfect care.",
+      "ground_truth_need": "She wants a general kitchen knife set that can survive dishwasher use without quickly rusting or degrading. Ease of cleaning is the top priority, even if edge retention isn\u2019t perfect. She wants a basic assortment for daily meals and prefers stainless steel. Budget target is $130 with a hard max of $200. She values convenience over enthusiast-level performance and wants tools that fit into a busy routine.",
+      "context_trail": [
+        "I\u2019m looking for kitchen knives.",
+        "The most important thing is [[being able to clean them easily, even in the dishwasher]].",
+        "I want [[stainless steel that resists rust]].",
+        "I only need [[a basic set for everyday cooking]].",
+        "I\u2019m aiming for [[around $130 and under $200 max]].",
+        "I\u2019m fine sacrificing some sharpness for [[convenience]].",
+        "I don\u2019t want anything delicate, just [[forgiving tools]].",
+        "Looks are secondary as long as [[they\u2019re practical]]."
+      ]
+    },
+    {
+      "id": "knife_049",
+      "gender": "male",
+      "background": "Outdoor survival hobbyist who wants a do-it-all blade for emergencies and rough conditions.",
+      "ground_truth_need": "He wants a mid-sized survival knife capable of cutting wood, food, and other materials reliably. Versatility and toughness are the top priorities, especially a blade that won\u2019t chip under stress. He prefers a non-synthetic handle with good grip. Budget target is $160 with a hard max of $240. Weight is less important than confidence in extreme situations, and he prefers a plain edge for easier field maintenance.",
+      "context_trail": [
+        "I\u2019m looking for a survival knife.",
+        "The most important thing is [[toughness for mixed tasks like wood and food]].",
+        "I want [[a blade that won\u2019t chip under stress]].",
+        "I prefer [[a non-synthetic handle with good grip]].",
+        "I\u2019m planning to spend [[around $160 and under $240 max]].",
+        "Weight isn\u2019t a big concern if [[it feels dependable]].",
+        "I\u2019d rather have [[a plain edge for field sharpening]].",
+        "I don\u2019t care about looks, just [[survival reliability]]."
+      ]
+    },
+    {
+      "id": "knife_050",
+      "gender": "female",
+      "background": "Gift shopper choosing a meaningful, long-lasting knife for a close friend\u2019s milestone birthday.",
+      "ground_truth_need": "She wants a high-quality kitchen knife that feels special enough as a gift and lasts for years. Longevity is the top priority, followed by appearance that communicates quality without being flashy. She wants something easy to use for a non-expert cook. Budget target is $150 with a hard maximum of $220. She prefers stainless steel to reduce maintenance concerns for the recipient.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife as a gift.",
+        "The most important thing is [[long-term durability so it feels meaningful]].",
+        "I want [[a design that looks high-quality but not flashy]].",
+        "It should be [[easy to use for someone who isn\u2019t an expert]].",
+        "I\u2019m aiming for [[around $150 and under $220 max]].",
+        "I prefer [[stainless steel for low maintenance]].",
+        "I want it to feel special, but [[still practical]].",
+        "I\u2019d rather buy one excellent knife than [[several average ones]]."
+      ]
+    },
+    {
+      "id": "knife_051",
+      "gender": "male",
+      "background": "Keychain minimalist who relies on a tiny blade daily and wants a sturdier replacement.",
+      "ground_truth_need": "He wants a very small folding knife for keychain carry that feels significantly sturdier than novelty options. Reliability at small scale is the top priority\u2014no wobble or weak pivot. It must stay closed securely in a pocket. Budget target is $25 with a hard cap of $45. Cutting ability is secondary to compactness and durability.",
+      "context_trail": [
+        "I\u2019m looking for a keychain knife.",
+        "The main priority is [[solid construction with no wobble]].",
+        "It needs [[to stay securely closed in my pocket]].",
+        "Size matters most, so [[very compact carry is essential]].",
+        "I\u2019m aiming for [[around $25 and under $45 max]].",
+        "I only need [[basic cutting ability]].",
+        "I prefer [[simple designs without gimmicks]].",
+        "I\u2019m okay if the blade is small as long as [[it\u2019s dependable]]."
+      ]
+    },
+    {
+      "id": "knife_052",
+      "gender": "unspecified",
+      "background": "New cook experimenting with different cuisines and trying to learn knife skills without frustration.",
+      "ground_truth_need": "They want a forgiving kitchen knife that supports skill development without punishing mistakes. The top priority is ease of use\u2014balanced, predictable handling, and a blade that doesn\u2019t chip easily. They want reasonable sharpness but not an ultra-brittle edge. Budget target is $90 with a hard maximum of $140. Stainless steel is preferred for easier care while learning.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife.",
+        "The most important thing is [[easy, forgiving handling while I\u2019m learning]].",
+        "I want [[a blade that won\u2019t chip easily]].",
+        "It should be [[sharp enough without being fragile]].",
+        "I\u2019m aiming for [[around $90 and under $140 max]].",
+        "I prefer [[stainless steel for simple care]].",
+        "Comfort and balance matter more than [[extreme sharpness]].",
+        "I want one knife that works for [[most cuisines]]."
+      ]
+    },
+    {
+      "id": "knife_053",
+      "gender": "female",
+      "background": "Gardener who spends long days weeding and cutting roots and wants a purpose-built hand tool.",
+      "ground_truth_need": "She wants a hori hori-style garden knife for digging, cutting roots, and dividing plants. Durability in soil is the top priority, followed by a comfortable handle that reduces wrist strain. She prefers stainless steel for rust resistance. Budget target is $45 with a hard max of $80. A sheath for safe carry is important but secondary.",
+      "context_trail": [
+        "I\u2019m looking for a garden knife.",
+        "The most important thing is [[durability when digging and cutting roots]].",
+        "I need [[a comfortable handle for long sessions]].",
+        "I prefer [[stainless steel to avoid rust]].",
+        "I\u2019m aiming for [[around $45 and under $80 max]].",
+        "A sheath is important, but [[it\u2019s not the top priority]].",
+        "I don\u2019t care about looks, just [[functionality]].",
+        "Weight doesn\u2019t matter much as long as [[it\u2019s sturdy]]."
+      ]
+    },
+    {
+      "id": "knife_054",
+      "gender": "male",
+      "background": "Knife collector who wants a modern tactical-style knife without going overboard on price.",
+      "ground_truth_need": "He wants a tactical folding knife that feels modern, safe, and multifunctional without being excessively expensive. Build quality and lock strength are the top priorities. He prefers a design that feels substantial but not overly heavy. Budget target is $140 with a hard cap of $220. He values quality materials and safety features more than aggressive styling.",
+      "context_trail": [
+        "I\u2019m looking for a tactical knife.",
+        "My top priority is [[strong build quality and a reliable lock]].",
+        "I want [[a modern design that still feels safe to use]].",
+        "It should feel solid but [[not overly heavy]].",
+        "I\u2019m aiming for [[around $140 and under $220 max]].",
+        "I like multifunctional designs, but [[not at the expense of reliability]].",
+        "I care more about materials than [[aggressive looks]].",
+        "I don\u2019t need luxury pricing, just [[good value]]."
+      ]
+    },
+    {
+      "id": "knife_055",
+      "gender": "female",
+      "background": "Host who frequently prepares large meals and wants tools that reduce prep time and frustration.",
+      "ground_truth_need": "She wants a high-quality chef\u2019s knife that speeds up prep and stays sharp through big cooking sessions. Edge retention is the top priority, followed by comfort during long use. She prefers stainless or semi-stainless steel to avoid rust anxiety. Budget target is $180 with a hard max of $260. She is less concerned with brand names and more focused on how efficiently the knife works.",
+      "context_trail": [
+        "I\u2019m looking for a chef\u2019s knife.",
+        "The most important thing is [[edge retention for long prep sessions]].",
+        "I need [[comfort that reduces hand fatigue]].",
+        "I prefer [[steel that doesn\u2019t rust easily]].",
+        "I\u2019m aiming for [[around $180 and under $260 max]].",
+        "I care more about performance than [[brand reputation]].",
+        "Balance matters more than [[overall weight]].",
+        "I\u2019d rather buy one excellent knife than [[upgrade repeatedly]]."
+      ]
+    },
+    {
+      "id": "knife_056",
+      "gender": "unspecified",
+      "background": "Long-distance traveler preparing for months on the road with limited gear access.",
+      "ground_truth_need": "They want a simple, durable pocket knife that\u2019s legal in most regions and easy to maintain. Legality and simplicity are the top priorities. They prefer a non-automatic folder with modest blade length. Budget target is $60 with a hard max of $100. They value reliability and ease of sharpening over premium materials.",
+      "context_trail": [
+        "I\u2019m looking for a pocket knife.",
+        "The most important thing is [[staying legal and low-profile in many places]].",
+        "I want [[a simple, non-automatic folding design]].",
+        "It should be [[easy to maintain and sharpen]].",
+        "I\u2019m aiming for [[around $60 and under $100 max]].",
+        "I prefer reliability over [[premium materials]].",
+        "Extra features aren\u2019t needed, just [[a dependable blade]].",
+        "I want something I won\u2019t worry about losing or abusing [[on the road]]."
+      ]
+    },
+    {
+      "id": "knife_057",
+      "gender": "male",
+      "background": "Home butcher processing large cuts of meat and wanting a dedicated tool rather than abusing a chef\u2019s knife.",
+      "ground_truth_need": "He wants a meat cleaver that can handle repeated chopping without damaging the edge or handle. Durability is the top priority, especially through bone and dense cuts. He prefers a comfortable, shock-absorbing handle. Budget target is $90 with a hard max of $150. He wants something purpose-built rather than decorative, and is fine with a heavier tool if it performs better.",
+      "context_trail": [
+        "I\u2019m looking for a meat cleaver.",
+        "The most important thing is [[durability for chopping through tough cuts]].",
+        "I need [[a handle that absorbs shock and stays comfortable]].",
+        "Weight is fine as long as [[it helps with cutting power]].",
+        "I\u2019m aiming for [[around $90 and under $150 max]].",
+        "I want [[a tool designed specifically for meat, not a gimmick]].",
+        "I don\u2019t care about looks, just [[reliable performance]].",
+        "Edge retention matters, but [[toughness comes first]]."
+      ]
+    },
+    {
+      "id": "knife_058",
+      "gender": "female",
+      "background": "Detail-oriented cook who values thin, precise blades for delicate prep tasks.",
+      "ground_truth_need": "She wants a paring knife that feels precise and stays sharp for fine work. Control and sharpness are the top priorities, especially for peeling and trimming. She wants good balance and a comfortable grip. Budget target is $25 with a hard max of $45. Durability matters, but she values cutting feel over brute strength.",
+      "context_trail": [
+        "I\u2019m looking for a paring knife.",
+        "The most important thing is [[precise control for delicate tasks]].",
+        "I really want [[strong sharpness that lasts]].",
+        "Comfort matters, so [[good balance in the hand is important]].",
+        "I\u2019m aiming for [[around $25 and under $45 max]].",
+        "I don\u2019t need it heavy-duty, just [[accurate and nimble]].",
+        "I prefer [[simple, clean design]].",
+        "I\u2019d rather replace it eventually than [[overpay now]]."
+      ]
+    },
+    {
+      "id": "knife_059",
+      "gender": "male",
+      "background": "Everyday carry enthusiast upgrading from cheap knives that wear out quickly.",
+      "ground_truth_need": "He wants a spring-assisted folding knife that feels durable and opens reliably. Longevity is the top priority\u2014he\u2019s tired of mechanisms failing. He prefers a blade length around 3.5 inches. Budget target is $100 with a hard max of $160. He values smooth action and solid lockup more than flashy styling.",
+      "context_trail": [
+        "I\u2019m looking for a folding knife.",
+        "My top priority is [[a mechanism that won\u2019t fail after heavy use]].",
+        "I want [[smooth, reliable assisted opening]].",
+        "I prefer [[a blade length around three and a half inches]].",
+        "I\u2019m aiming for [[around $100 and under $160 max]].",
+        "Lockup strength matters more than [[cosmetic design]].",
+        "I want something I can carry daily without [[babying it]].",
+        "I don\u2019t need it flashy, just [[solid and dependable]]."
+      ]
+    },
+    {
+      "id": "knife_060",
+      "gender": "unspecified",
+      "background": "Household upgrading basic tools and wanting table knives that don\u2019t feel disposable.",
+      "ground_truth_need": "They want a set of steak knives that balance durability, ease of care, and decent looks. The top priority is consistent cutting performance without constant sharpening. Dishwasher safety is important for daily use. Budget target is $70 with a hard max of $120. They want something that feels like a real upgrade from cheap sets but isn\u2019t overly precious.",
+      "context_trail": [
+        "I\u2019m looking for steak knives.",
+        "The most important thing is [[consistent cutting without frequent sharpening]].",
+        "Dishwasher safety matters, so [[easy care is important]].",
+        "I want [[a noticeable upgrade from cheap sets]].",
+        "I\u2019m aiming for [[around $70 and under $120 max]].",
+        "Comfort matters, but [[durability matters more]].",
+        "I\u2019d like them to look decent, but [[not be delicate]].",
+        "I want something that lasts years, not [[a disposable set]]."
+      ]
+    },
+    {
+      "id": "knife_061",
+      "gender": "female",
+      "background": "Busy parent cooking nightly meals who wants tools that tolerate rushed cleaning and imperfect care.",
+      "ground_truth_need": "She wants a general kitchen knife set that can survive frequent dishwasher use without quickly rusting or loosening. Ease of care is the top priority, even above peak sharpness. She wants a small, practical assortment rather than a large block full of extras. Stainless steel is strongly preferred. Her target budget is $150 with a hard cap of $220. Comfort matters for daily prep, but she will trade some ergonomics for durability and convenience.",
+      "context_trail": [
+        "I\u2019m looking for kitchen knives.",
+        "The most important thing is [[being able to clean them easily, even when I\u2019m rushed]].",
+        "I really want [[stainless steel that won\u2019t rust quickly]].",
+        "I prefer [[a small practical set instead of lots of extras]].",
+        "I\u2019m aiming for [[around $150 and under $220 max]].",
+        "Comfort matters, but [[durability matters more]].",
+        "I don\u2019t want anything delicate, just [[forgiving everyday tools]].",
+        "Looks are secondary as long as [[they work reliably]]."
+      ]
+    },
+    {
+      "id": "knife_062",
+      "gender": "male",
+      "background": "Knife enthusiast looking to upgrade to a single premium pocket knife he can carry for decades.",
+      "ground_truth_need": "He wants a high-quality everyday carry pocket knife that feels like a lifetime tool. Build quality and materials are the top priorities, especially precise fit and strong lockup. He prefers a blade around 3 inches for balance and legality. Budget target is $180 with a hard max of $260, justified by long-term ownership. Smooth action and refined feel matter more than aggressive styling.",
+      "context_trail": [
+        "I\u2019m looking for a pocket knife.",
+        "My top priority is [[exceptional build quality that feels heirloom-level]].",
+        "I want [[a strong, confidence-inspiring lock]].",
+        "I prefer [[a blade length around three inches]].",
+        "I\u2019m planning to spend [[around $180 and under $260 max]].",
+        "Smooth action matters more than [[flashy features]].",
+        "I want something I can carry daily without [[wearing it out quickly]].",
+        "I value refinement over [[tactical styling]]."
+      ]
+    },
+    {
+      "id": "knife_063",
+      "gender": "unspecified",
+      "background": "Home cook frustrated by dull knives and seeking an affordable but effective sharpening solution.",
+      "ground_truth_need": "They want a simple, budget-friendly knife sharpener that reliably improves edge performance. Ease of use is the top priority, since they are nervous about ruining blades. They want something compact that fits in a drawer. It should work for both kitchen knives and a pocket knife. Budget target is $30 with a hard cap of $55. Longevity matters, but they accept slower results if the system is forgiving.",
+      "context_trail": [
+        "I\u2019m looking for a knife sharpener.",
+        "The most important thing is [[ease of use so I don\u2019t mess up my knives]].",
+        "I want [[something compact that fits in a drawer]].",
+        "It should [[work on both kitchen and pocket knives]].",
+        "I\u2019m aiming for [[around $30 and under $55 max]].",
+        "I\u2019m fine if it\u2019s slower as long as [[results are consistent]].",
+        "I prefer [[a forgiving system over perfect sharpness]].",
+        "I don\u2019t need premium materials, just [[reliable improvement]]."
+      ]
+    },
+    {
+      "id": "knife_064",
+      "gender": "female",
+      "background": "Gardening enthusiast who spends weekends maintaining beds and wants a tough, soil-ready hand tool.",
+      "ground_truth_need": "She wants a hori hori-style garden knife for digging, cutting roots, and transplanting. Durability in soil is the top priority, especially a blade that won\u2019t bend or chip. A comfortable handle that reduces wrist fatigue is important. Stainless steel is preferred for rust resistance. Budget target is $50 with a hard max of $90. A sheath for safe carry is desired but secondary.",
+      "context_trail": [
+        "I\u2019m looking for a garden knife.",
+        "The most important thing is [[durability for digging and cutting roots]].",
+        "I need [[a handle that stays comfortable during long sessions]].",
+        "I prefer [[stainless steel to avoid rust issues]].",
+        "I\u2019m aiming for [[around $50 and under $90 max]].",
+        "A sheath is useful, but [[it\u2019s not the main factor]].",
+        "Weight isn\u2019t critical as long as [[it feels solid]].",
+        "I don\u2019t care about looks, just [[reliable garden performance]]."
+      ]
+    },
+    {
+      "id": "knife_065",
+      "gender": "male",
+      "background": "Outdoor camper who wants a dependable fixed blade for food prep and light camp chores.",
+      "ground_truth_need": "He wants a small-to-mid-sized fixed blade camping knife that feels trustworthy. Reliability is the top priority, especially a blade that won\u2019t loosen or fail. He prefers a comfortable grip and a plain edge for easy sharpening. Corrosion resistance matters for outdoor use. Budget target is $100 with a hard max of $160. He\u2019s less concerned with looks than with consistent performance.",
+      "context_trail": [
+        "I\u2019m looking for a camping knife.",
+        "The most important thing is [[reliability so it won\u2019t fail at camp]].",
+        "I want [[a comfortable grip for food prep and chores]].",
+        "I prefer [[a plain edge for easy sharpening]].",
+        "I\u2019m aiming for [[around $100 and under $160 max]].",
+        "Rust resistance is important because [[it\u2019ll be used outdoors]].",
+        "I don\u2019t need anything tactical, just [[a practical tool]].",
+        "Weight is secondary as long as [[it feels dependable]]."
+      ]
+    },
+    {
+      "id": "knife_066",
+      "gender": "unspecified",
+      "background": "New apartment resident with limited storage space and a preference for minimalist kitchens.",
+      "ground_truth_need": "They want one versatile kitchen knife rather than a full set. Versatility is the top priority\u2014one blade that can handle vegetables, meat, and herbs. They prefer stainless steel for easy care and a balanced feel. Budget target is $90 with a hard cap of $140. They want something that stores easily in a drawer or on a small magnetic strip, and they dislike bulky handles.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife.",
+        "The most important thing is [[one versatile knife instead of a full set]].",
+        "I prefer [[stainless steel for low maintenance]].",
+        "I want [[a balanced feel that\u2019s easy to control]].",
+        "I\u2019m aiming for [[around $90 and under $140 max]].",
+        "Storage matters, so [[it should fit easily in a drawer]].",
+        "I don\u2019t like bulky handles, so [[a slimmer grip is better]].",
+        "I care more about function than [[brand names]]."
+      ]
+    },
+    {
+      "id": "knife_067",
+      "gender": "female",
+      "background": "Frequent host who entertains guests and wants table knives that feel premium but are easy to live with.",
+      "ground_truth_need": "She wants a set of steak knives that feel comfortable and upscale during meals. Cutting performance at the table is the top priority, followed by ease of cleaning. She prefers dishwasher-safe knives that still look good. Budget target is $120 with a hard max of $180. She wants something that feels like an upgrade without requiring special care or sharpening routines.",
+      "context_trail": [
+        "I\u2019m looking for steak knives.",
+        "The most important thing is [[smooth, effective cutting during meals]].",
+        "I really want [[knives that are easy to clean in the dishwasher]].",
+        "They should feel nice in the hand, so [[comfort matters]].",
+        "I\u2019m aiming for [[around $120 and under $180 max]].",
+        "I want them to look good, but [[not be delicate]].",
+        "I don\u2019t want to sharpen often, so [[long-lasting edges are preferred]].",
+        "I want a set that feels like [[a real upgrade]]."
+      ]
+    },
+    {
+      "id": "knife_068",
+      "gender": "male",
+      "background": "Warehouse worker opening boxes all day who wants a safer, sturdier alternative to disposable cutters.",
+      "ground_truth_need": "He wants a premium utility knife with a secure locking mechanism and belt carry. Carry convenience is the top priority\u2014easy access without digging in pockets. Durability of the lock and blade retention matter greatly. He prefers a folding design with replaceable blades. Budget target is $40 with a hard max of $70. He values function and safety over appearance.",
+      "context_trail": [
+        "I\u2019m looking for a utility knife.",
+        "The most important thing is [[easy belt carry so it\u2019s always accessible]].",
+        "I need [[a strong lock that won\u2019t slip during cuts]].",
+        "I prefer [[a folding design for safer carry]].",
+        "I\u2019m aiming for [[around $40 and under $70 max]].",
+        "It should use [[standard replaceable blades]].",
+        "I don\u2019t care about looks, just [[daily reliability]].",
+        "Safety matters more than [[extra features]]."
+      ]
+    },
+    {
+      "id": "knife_069",
+      "gender": "unspecified",
+      "background": "Outdoor traveler preparing for extended trips and needing a legal, low-profile everyday blade.",
+      "ground_truth_need": "They want a simple pocket knife that stays within common legal limits and doesn\u2019t attract attention. Legality is the top priority, followed by reliability. They prefer a modest blade length and a straightforward non-assisted opening. Budget target is $60 with a hard max of $100. They want something easy to maintain and not devastating to lose while traveling.",
+      "context_trail": [
+        "I\u2019m looking for a pocket knife.",
+        "The most important thing is [[staying within common legal blade limits]].",
+        "I want [[a simple, non-assisted opening]].",
+        "Reliability matters, but [[it doesn\u2019t need to be fancy]].",
+        "I\u2019m aiming for [[around $60 and under $100 max]].",
+        "I prefer [[a low-profile, non-threatening look]].",
+        "Easy maintenance is important since [[I\u2019ll be traveling]].",
+        "I want something I won\u2019t stress about [[losing or abusing]]."
+      ]
+    },
+    {
+      "id": "knife_070",
+      "gender": "male",
+      "background": "Home butcher processing whole chickens and large cuts and wanting a purpose-built blade.",
+      "ground_truth_need": "He wants a butcher\u2019s knife or cleaver designed for breaking down meat efficiently. Durability is the top priority, especially through joints and dense cuts. He prefers a handle that offers grip even when wet. Budget target is $110 with a hard max of $180. Weight is acceptable if it improves cutting efficiency. He cares far more about function than aesthetics.",
+      "context_trail": [
+        "I\u2019m looking for a butcher knife.",
+        "The most important thing is [[durability for breaking down meat and joints]].",
+        "I need [[a handle that stays grippy when wet]].",
+        "Extra weight is fine if [[it improves cutting efficiency]].",
+        "I\u2019m aiming for [[around $110 and under $180 max]].",
+        "I want [[a tool designed specifically for meat processing]].",
+        "Looks don\u2019t matter as long as [[performance is reliable]].",
+        "Edge retention matters, but [[toughness comes first]]."
+      ]
+    },
+    {
+      "id": "knife_071",
+      "gender": "female",
+      "background": "Careful home cook who wants her knives to last decades and is willing to learn basic maintenance.",
+      "ground_truth_need": "She wants a high-quality chef\u2019s knife that can realistically last a lifetime with proper care. Longevity is the top priority, followed by cutting performance. She\u2019s open to learning sharpening and honing, but prefers stainless or semi-stainless steel. Budget target is $160 with a hard max of $240. Comfort and balance matter for daily cooking, and she prefers understated aesthetics.",
+      "context_trail": [
+        "I\u2019m looking for a chef\u2019s knife.",
+        "The most important thing is [[long-term durability with proper care]].",
+        "I want [[excellent cutting performance for daily cooking]].",
+        "I\u2019m willing to learn maintenance, but [[I prefer stainless or semi-stainless steel]].",
+        "I\u2019m aiming for [[around $160 and under $240 max]].",
+        "Comfort matters, so [[good balance is important]].",
+        "I don\u2019t need flashy design, just [[timeless looks]].",
+        "I want one knife I won\u2019t need to [[replace later]]."
+      ]
+    },
+    {
+      "id": "knife_072",
+      "gender": "male",
+      "background": "First responder looking for a duty knife that works reliably under stress.",
+      "ground_truth_need": "He wants a robust duty knife suitable for emergency situations. Reliability under stress is the top priority, including a strong lock and dependable opening. He prefers partial serrations and safety-oriented features. Budget target is $300 with a hard max of $450. He values function and durability far above aesthetics, and wants something that inspires confidence in critical moments.",
+      "context_trail": [
+        "I\u2019m looking for a duty knife.",
+        "The most important thing is [[reliability under extreme conditions]].",
+        "I need [[a strong lock and dependable opening mechanism]].",
+        "I prefer [[partial serrations for emergency use]].",
+        "I\u2019m aiming for [[around $300 and under $450 max]].",
+        "Safety features matter more than [[appearance]].",
+        "I want something I can trust without [[second-guessing it]].",
+        "Weight is acceptable if [[it adds strength]]."
+      ]
+    },
+    {
+      "id": "knife_073",
+      "gender": "unspecified",
+      "background": "Home cook upgrading from inherited, wobbly knives and wanting a noticeable quality jump.",
+      "ground_truth_need": "They want new kitchen knives that feel solid and well-made, unlike the loose, wobbly set they inherited. Structural integrity is the top priority, especially blades that feel firmly mounted. They prefer a modest set focused on essentials. Budget target is $150 with a hard max of $230. They want stainless steel for easy care and consistent performance.",
+      "context_trail": [
+        "I\u2019m looking for kitchen knives.",
+        "The most important thing is [[solid construction with no wobble]].",
+        "I\u2019d prefer [[a small set of essential knives]].",
+        "I want [[stainless steel for easier maintenance]].",
+        "I\u2019m aiming for [[around $150 and under $230 max]].",
+        "Comfort matters, but [[build quality matters more]].",
+        "I want knives that feel [[clearly higher quality than what I have]].",
+        "I don\u2019t need luxury branding, just [[reliable tools]]."
+      ]
+    },
+    {
+      "id": "knife_074",
+      "gender": "female",
+      "background": "DIY enthusiast who cuts cardboard, foam, and packaging materials daily for craft projects.",
+      "ground_truth_need": "She wants a high-quality utility knife that feels sturdy and comfortable for frequent use. Ergonomics are the top priority, since she cuts for long stretches. She also wants a reliable locking mechanism and easy blade changes. Budget target is $30 with a hard max of $55. She prefers a folding design for safe storage and carry.",
+      "context_trail": [
+        "I\u2019m looking for a utility knife.",
+        "The most important thing is [[comfortable ergonomics for long cutting sessions]].",
+        "I need [[a reliable lock that feels safe]].",
+        "Easy blade changes matter, so [[quick replacement is important]].",
+        "I\u2019m aiming for [[around $30 and under $55 max]].",
+        "I prefer [[a folding design for safety]].",
+        "I don\u2019t care about looks, just [[comfort and function]].",
+        "I want something sturdier than [[cheap disposable cutters]]."
+      ]
+    },
+    {
+      "id": "knife_075",
+      "gender": "male",
+      "background": "Backcountry traveler who wants one knife that can handle food prep and emergency tasks.",
+      "ground_truth_need": "He wants a compact fixed blade knife for backpacking and emergency use. Versatility is the top priority\u2014able to prep food, cut cord, and handle light survival tasks. He prefers a secure grip and corrosion-resistant steel. Budget target is $120 with a hard max of $180. He wants something dependable without unnecessary bulk or features.",
+      "context_trail": [
+        "I\u2019m looking for an outdoor knife.",
+        "The most important thing is [[versatility for food prep and emergency tasks]].",
+        "I need [[a secure grip that feels safe]].",
+        "I prefer [[corrosion-resistant steel]].",
+        "I\u2019m aiming for [[around $120 and under $180 max]].",
+        "I want [[a compact fixed blade rather than a large one]].",
+        "I don\u2019t need gimmicks, just [[dependable performance]].",
+        "Weight matters, but [[reliability matters more]]."
+      ]
+    },
+    {
+      "id": "knife_076",
+      "gender": "unspecified",
+      "background": "Home cook who wants to experiment with sushi and precise slicing techniques.",
+      "ground_truth_need": "They want a sushi or sashimi-style knife for clean, precise fish cuts. Sharpness and blade geometry are the top priorities. They prefer a thin blade that minimizes tearing. They are open to learning careful use but want reasonable corrosion resistance. Budget target is $140 with a hard max of $220. This knife is for specialized use, not general chopping.",
+      "context_trail": [
+        "I\u2019m looking for a sushi knife.",
+        "The most important thing is [[extreme sharpness for clean fish cuts]].",
+        "I really want [[a thin blade with proper geometry]].",
+        "I\u2019m okay with care, but [[I want some corrosion resistance]].",
+        "I\u2019m aiming for [[around $140 and under $220 max]].",
+        "This is for [[precision slicing, not general chopping]].",
+        "I\u2019m willing to learn technique, but [[I don\u2019t want a fragile blade]].",
+        "A traditional look is nice, but [[performance comes first]]."
+      ]
+    },
+    {
+      "id": "knife_077",
+      "gender": "male",
+      "background": "Office worker who carries a knife daily for convenience but dislikes bulky pocket items.",
+      "ground_truth_need": "He wants a slim everyday carry folding knife that\u2019s comfortable in dress pants. Low profile is the top priority, followed by a safe, reliable lock. He prefers a blade under 3.5 inches. Budget target is $80 with a hard max of $130. He values subtle design and smooth operation over tactical features.",
+      "context_trail": [
+        "I\u2019m looking for an everyday carry knife.",
+        "My top priority is [[a slim, low-profile carry]].",
+        "I need [[a reliable lock that feels safe]].",
+        "I prefer [[a blade under three and a half inches]].",
+        "I\u2019m aiming for [[around $80 and under $130 max]].",
+        "I want [[smooth operation for daily use]].",
+        "I dislike bulky or tactical designs, so [[subtle styling is important]].",
+        "I don\u2019t need extra features, just [[consistent performance]]."
+      ]
+    },
+    {
+      "id": "knife_078",
+      "gender": "female",
+      "background": "Home cook shopping for her parents and wanting a final, no-fuss knife set.",
+      "ground_truth_need": "She wants a kitchen knife set that will be easy for her parents to use and maintain. Ease of use is the top priority, including comfortable handles and predictable cutting. She prefers stainless steel and a classic design. Budget target is $200 with a hard max of $300. She wants something durable that won\u2019t require special care or frequent sharpening.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife set.",
+        "The most important thing is [[easy, comfortable use for everyday cooking]].",
+        "I want [[stainless steel for simple maintenance]].",
+        "I prefer [[a classic, familiar knife shape]].",
+        "I\u2019m aiming for [[around $200 and under $300 max]].",
+        "I want something durable that [[won\u2019t need constant sharpening]].",
+        "A matching set is nice, but [[usability matters more]].",
+        "I want this to be [[their last knife set]]."
+      ]
+    },
+    {
+      "id": "knife_079",
+      "gender": "unspecified",
+      "background": "Craft-focused DIYer replacing flimsy hobby knives that fail under moderate pressure.",
+      "ground_truth_need": "They want a craft knife that feels sturdier than typical disposable models. Blade stability is the top priority, especially under moderate pressure. Ergonomics matter for control. Budget target is $35 with a hard max of $60. They want something that feels professional without requiring specialty blades.",
+      "context_trail": [
+        "I\u2019m looking for a craft knife.",
+        "The most important thing is [[a stable blade that doesn\u2019t flex]].",
+        "I want [[comfortable ergonomics for control]].",
+        "It should [[handle moderate pressure without failing]].",
+        "I\u2019m aiming for [[around $35 and under $60 max]].",
+        "I prefer [[standard blades over proprietary ones]].",
+        "I want something that feels [[more professional than disposable]].",
+        "I don\u2019t need extras, just [[reliable cutting]]."
+      ]
+    },
+    {
+      "id": "knife_080",
+      "gender": "male",
+      "background": "Knife hobbyist searching for a modern design that stands out without sacrificing usability.",
+      "ground_truth_need": "He wants a slim, uniquely designed folding knife that\u2019s still practical for everyday carry. Design uniqueness is the top priority, but it must remain comfortable and functional. He prefers a reliable locking mechanism and good materials. Budget target is $110 with a hard max of $170. He values originality but won\u2019t compromise safety or daily usability.",
+      "context_trail": [
+        "I\u2019m looking for a folding knife.",
+        "The most important thing is [[a unique, slim design that stands out]].",
+        "It still needs [[a reliable lock for daily use]].",
+        "Comfort matters, so [[it shouldn\u2019t feel awkward in hand]].",
+        "I\u2019m aiming for [[around $110 and under $170 max]].",
+        "I want [[quality materials, not novelty junk]].",
+        "I\u2019m fine with unconventional looks if [[function isn\u2019t compromised]].",
+        "I want something distinctive but [[still practical]]."
+      ]
+    },
+    {
+      "id": "knife_081",
+      "gender": "female",
+      "background": "Home cook with small hands who struggles with oversized handles and heavy blades.",
+      "ground_truth_need": "She wants a kitchen knife that feels manageable and comfortable for smaller hands. Ergonomics are the top priority, especially handle size and grip shape. She prefers a lighter knife with good balance rather than a thick, heavy blade. Stainless steel is preferred for easy care. Budget target is $90 with a hard max of $140. Cutting performance matters, but she will sacrifice some edge retention if the knife feels comfortable and controllable.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife.",
+        "The most important thing is [[a handle that fits smaller hands comfortably]].",
+        "I prefer [[a lighter knife that\u2019s easy to control]].",
+        "Balance matters more than power, so [[it shouldn\u2019t feel blade-heavy]].",
+        "I\u2019m aiming for [[around $90 and under $140 max]].",
+        "I want [[stainless steel for easy care]].",
+        "I don\u2019t need extreme sharpness if [[comfort is better]].",
+        "I want something that feels [[easy and confidence-inspiring]]."
+      ]
+    },
+    {
+      "id": "knife_082",
+      "gender": "male",
+      "background": "Outdoor handyman who wants one tough knife to keep in his truck for unpredictable tasks.",
+      "ground_truth_need": "He wants a rugged fixed-blade knife that can live in a truck and handle abuse. Toughness is the top priority, including resistance to chipping and handle failure. He prefers a full-tang construction and a secure sheath. Corrosion resistance matters due to temperature swings. Budget target is $130 with a hard max of $200. Weight and looks are secondary to reliability and strength.",
+      "context_trail": [
+        "I\u2019m looking for a fixed-blade knife.",
+        "The most important thing is [[overall toughness for unpredictable jobs]].",
+        "I really want [[full-tang construction for strength]].",
+        "It needs [[a secure sheath for truck storage]].",
+        "I\u2019m aiming for [[around $130 and under $200 max]].",
+        "Rust resistance matters because [[it\u2019ll live in my vehicle]].",
+        "Weight isn\u2019t an issue if [[it\u2019s strong]].",
+        "I don\u2019t care about looks, just [[reliability]]."
+      ]
+    },
+    {
+      "id": "knife_083",
+      "gender": "unspecified",
+      "background": "Caterer who transports knives frequently between events and shared kitchens.",
+      "ground_truth_need": "They want a protective knife case that keeps blades safe during transport. Protection is the top priority, especially preventing edge damage and accidental cuts. They prefer a hard or semi-rigid case over a soft roll. Durability and secure closures matter. Budget target is $100 with a hard max of $170. Weight is less important than peace of mind when traveling.",
+      "context_trail": [
+        "I\u2019m looking for a knife case.",
+        "The most important thing is [[strong protection for blades during transport]].",
+        "I prefer [[a hard or semi-rigid case instead of a soft roll]].",
+        "It needs [[secure closures that won\u2019t pop open]].",
+        "I\u2019m aiming for [[around $100 and under $170 max]].",
+        "Durability matters since [[it\u2019ll be used constantly]].",
+        "I don\u2019t mind extra weight if [[knives are safer]].",
+        "Looks are secondary to [[peace of mind]]."
+      ]
+    },
+    {
+      "id": "knife_084",
+      "gender": "male",
+      "background": "Home cook who loves baking and needs a dedicated blade for crusty bread and pastries.",
+      "ground_truth_need": "He wants a bread knife that cuts cleanly through crusty loaves without crushing the interior. Cutting performance is the top priority, especially effective serrations. He prefers a longer blade for large loaves. Stainless steel is preferred for easy cleaning. Budget target is $45 with a hard max of $80. Comfort matters, but he\u2019s focused on function over aesthetics.",
+      "context_trail": [
+        "I\u2019m looking for a bread knife.",
+        "The most important thing is [[clean slicing through crusty bread]].",
+        "I prefer [[effective serrations that don\u2019t tear the crumb]].",
+        "I want [[a longer blade for big loaves]].",
+        "I\u2019m aiming for [[around $45 and under $80 max]].",
+        "I prefer [[stainless steel for easy cleaning]].",
+        "Comfort matters, but [[cutting ability matters more]].",
+        "I don\u2019t care about looks, just [[performance]]."
+      ]
+    },
+    {
+      "id": "knife_085",
+      "gender": "female",
+      "background": "Eco-conscious shopper trying to reduce waste by buying durable tools once.",
+      "ground_truth_need": "She wants a kitchen knife made to last decades rather than a disposable product. Longevity is the top priority, including quality steel and solid construction. She prefers brands with good repair or sharpening support. Stainless or semi-stainless steel is preferred. Budget target is $150 with a hard max of $230. She values function over trends and wants something timeless.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife.",
+        "The most important thing is [[long-term durability to avoid replacements]].",
+        "I care about [[quality materials and solid construction]].",
+        "I prefer [[brands that support repair or sharpening]].",
+        "I\u2019m aiming for [[around $150 and under $230 max]].",
+        "I want [[stainless or semi-stainless steel]].",
+        "I don\u2019t follow trends, so [[timeless design matters]].",
+        "I\u2019d rather pay once than [[replace often]]."
+      ]
+    },
+    {
+      "id": "knife_086",
+      "gender": "male",
+      "background": "Security professional needing a discreet, reliable blade for controlled environments.",
+      "ground_truth_need": "He wants a discreet folding knife suitable for professional environments. Low-profile appearance is the top priority, followed by reliable locking and controlled opening. He prefers a modest blade length and non-reflective finish. Budget target is $140 with a hard max of $220. He values reliability and discretion over aggressive styling or novelty features.",
+      "context_trail": [
+        "I\u2019m looking for a folding knife.",
+        "The most important thing is [[a discreet, professional appearance]].",
+        "I need [[a reliable lock and controlled opening]].",
+        "I prefer [[a modest blade length]].",
+        "I\u2019m aiming for [[around $140 and under $220 max]].",
+        "I want [[a non-reflective finish]].",
+        "I don\u2019t want anything flashy, just [[reliable function]].",
+        "Comfort matters, but [[discretion matters more]]."
+      ]
+    },
+    {
+      "id": "knife_087",
+      "gender": "unspecified",
+      "background": "Senior home cook who values safety and confidence when handling sharp tools.",
+      "ground_truth_need": "They want a kitchen knife that feels safe and predictable in use. Safety is the top priority, including stable grip and balanced handling. They prefer moderate sharpness rather than razor-thin edges. Stainless steel is preferred for low maintenance. Budget target is $80 with a hard max of $130. Comfort and ease of control outweigh peak cutting performance.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife.",
+        "The most important thing is [[feeling safe and in control while cutting]].",
+        "I want [[a stable grip that doesn\u2019t slip]].",
+        "I prefer [[moderate sharpness over extreme sharpness]].",
+        "I\u2019m aiming for [[around $80 and under $130 max]].",
+        "I want [[stainless steel for easy care]].",
+        "Comfort matters more than [[cutting speed]].",
+        "I want something that [[builds confidence]]."
+      ]
+    },
+    {
+      "id": "knife_088",
+      "gender": "male",
+      "background": "Collector interested in traditional European knife styles and heritage craftsmanship.",
+      "ground_truth_need": "He wants a European-style chef\u2019s knife with classic proportions and traditional construction. Cutting feel and heritage style are the top priorities. He prefers a slightly heavier knife with a familiar profile. Stainless steel is preferred for daily usability. Budget target is $180 with a hard max of $280. He values authenticity and function over modern trends.",
+      "context_trail": [
+        "I\u2019m looking for a chef\u2019s knife.",
+        "The most important thing is [[a classic European cutting feel]].",
+        "I prefer [[traditional proportions and profile]].",
+        "I like [[a bit of weight for confidence]].",
+        "I\u2019m aiming for [[around $180 and under $280 max]].",
+        "I want [[stainless steel for daily use]].",
+        "I care about heritage more than [[modern trends]].",
+        "I want something that feels [[authentic]]."
+      ]
+    },
+    {
+      "id": "knife_089",
+      "gender": "female",
+      "background": "Meal-prep enthusiast cooking in batches and wanting tools that speed repetitive tasks.",
+      "ground_truth_need": "She wants a chef\u2019s knife that stays sharp through large meal-prep sessions. Edge retention is the top priority, followed by comfort during extended cutting. She prefers stainless or semi-stainless steel. Budget target is $160 with a hard max of $240. She\u2019s less concerned with aesthetics and more focused on efficiency and consistency.",
+      "context_trail": [
+        "I\u2019m looking for a chef\u2019s knife.",
+        "The most important thing is [[edge retention for long prep sessions]].",
+        "I need [[comfort to reduce hand fatigue]].",
+        "I prefer [[steel that doesn\u2019t rust easily]].",
+        "I\u2019m aiming for [[around $160 and under $240 max]].",
+        "I care more about efficiency than [[appearance]].",
+        "Balance matters more than [[overall weight]].",
+        "I want consistent results every time [[I prep in bulk]]."
+      ]
+    },
+    {
+      "id": "knife_090",
+      "gender": "unspecified",
+      "background": "Frequent flyer wanting a knife strictly for checked luggage and destination use.",
+      "ground_truth_need": "They want a small fixed or folding knife to keep in checked luggage for trips. Portability is the top priority, followed by versatility for food and light tasks. They prefer corrosion resistance due to travel environments. Budget target is $60 with a hard max of $100. They don\u2019t want anything too valuable or irreplaceable.",
+      "context_trail": [
+        "I\u2019m looking for a travel knife.",
+        "The most important thing is [[easy portability in checked luggage]].",
+        "I want [[a versatile blade for food and light tasks]].",
+        "Rust resistance matters because [[I travel to different climates]].",
+        "I\u2019m aiming for [[around $60 and under $100 max]].",
+        "I don\u2019t want something too expensive, just [[functional]].",
+        "Simple designs are best since [[I may replace it]].",
+        "I care more about utility than [[collectibility]]."
+      ]
+    },
+    {
+      "id": "knife_091",
+      "gender": "male",
+      "background": "Professional chef looking for a backup knife that mirrors his primary tool\u2019s feel.",
+      "ground_truth_need": "He wants a backup chef\u2019s knife that closely matches the balance and feel of his main knife. Consistency is the top priority, especially grip and blade profile. He wants solid edge retention but accepts easier sharpening. Budget target is $140 with a hard max of $220. He values function over aesthetics and wants minimal adjustment when switching knives.",
+      "context_trail": [
+        "I\u2019m looking for a chef\u2019s knife.",
+        "The most important thing is [[a familiar balance and feel]].",
+        "I want [[a similar blade profile to my main knife]].",
+        "Edge retention matters, but [[easy sharpening is also important]].",
+        "I\u2019m aiming for [[around $140 and under $220 max]].",
+        "I don\u2019t care about looks, just [[consistency]].",
+        "Comfort is critical since [[I switch knives during service]].",
+        "I want minimal adjustment when [[changing tools]]."
+      ]
+    },
+    {
+      "id": "knife_092",
+      "gender": "female",
+      "background": "Home organizer who prefers drawer storage and wants blades that won\u2019t damage each other.",
+      "ground_truth_need": "She wants a set of kitchen knives with safe drawer storage solutions. Safe storage is the top priority, including blade guards or in-drawer trays. She prefers stainless steel for easy care. Budget target is $120 with a hard max of $180. She values organization and safety over premium materials.",
+      "context_trail": [
+        "I\u2019m looking for kitchen knives.",
+        "The most important thing is [[safe drawer storage for the blades]].",
+        "I want [[stainless steel for easy maintenance]].",
+        "I prefer [[a small, organized set]].",
+        "I\u2019m aiming for [[around $120 and under $180 max]].",
+        "Safety matters more than [[top-tier sharpness]].",
+        "I want knives that won\u2019t [[damage each other in storage]].",
+        "Looks are secondary to [[organization]]."
+      ]
+    },
+    {
+      "id": "knife_093",
+      "gender": "male",
+      "background": "Urban cyclist carrying minimal gear and wanting a lightweight emergency blade.",
+      "ground_truth_need": "He wants a lightweight folding knife that\u2019s easy to carry while cycling. Weight and slimness are the top priorities. He needs a reliable lock and corrosion resistance. Budget target is $70 with a hard max of $120. Cutting power is secondary to portability and safety.",
+      "context_trail": [
+        "I\u2019m looking for a folding knife.",
+        "The most important thing is [[low weight for easy carry]].",
+        "I want [[a slim profile that doesn\u2019t get in the way]].",
+        "I need [[a reliable lock for safety]].",
+        "I\u2019m aiming for [[around $70 and under $120 max]].",
+        "Rust resistance matters because [[I\u2019m outdoors a lot]].",
+        "I don\u2019t need huge cutting power, just [[basic utility]].",
+        "I want something I barely notice [[until I need it]]."
+      ]
+    },
+    {
+      "id": "knife_094",
+      "gender": "unspecified",
+      "background": "Cooking hobbyist who enjoys experimenting with unusual ingredients and prep techniques.",
+      "ground_truth_need": "They want a versatile kitchen knife that handles varied ingredients well. Versatility is the top priority, especially a blade that transitions easily between meat and vegetables. They prefer good balance and moderate sharpness. Budget target is $110 with a hard max of $170. They enjoy experimenting but don\u2019t want a fragile specialty knife.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife.",
+        "The most important thing is [[versatility across many ingredients]].",
+        "I want [[good balance for different techniques]].",
+        "I prefer [[moderate sharpness over fragility]].",
+        "I\u2019m aiming for [[around $110 and under $170 max]].",
+        "I don\u2019t want a niche tool, just [[a flexible one]].",
+        "Comfort matters, but [[adaptability matters more]].",
+        "I want something that supports [[experimentation]]."
+      ]
+    },
+    {
+      "id": "knife_095",
+      "gender": "male",
+      "background": "Woodworker who needs a sharp, controllable blade for marking and fine cuts.",
+      "ground_truth_need": "He wants a small fixed or folding knife for woodworking tasks like marking lines and trimming joints. Precision is the top priority, followed by blade stability. He prefers a fine tip and plain edge. Budget target is $80 with a hard max of $140. He values control and sharpness over durability for rough use.",
+      "context_trail": [
+        "I\u2019m looking for a small knife.",
+        "The most important thing is [[precision for fine woodworking tasks]].",
+        "I need [[a stable blade that doesn\u2019t flex]].",
+        "I prefer [[a fine tip and plain edge]].",
+        "I\u2019m aiming for [[around $80 and under $140 max]].",
+        "I don\u2019t need it rugged, just [[accurate]].",
+        "Comfort matters because [[I make controlled cuts]].",
+        "I value sharpness more than [[toughness]]."
+      ]
+    },
+    {
+      "id": "knife_096",
+      "gender": "female",
+      "background": "Host who sets formal tables and wants table knives that look refined and cut cleanly.",
+      "ground_truth_need": "She wants formal dinner knives that look elegant and perform better than basic flatware. Appearance and cutting ability are the top priorities. She prefers a classic, polished look. Dishwasher safety is desirable but not required. Budget target is $90 with a hard max of $150. She wants something refined but not overly delicate.",
+      "context_trail": [
+        "I\u2019m looking for dinner knives.",
+        "The most important thing is [[a refined, elegant appearance]].",
+        "I want [[better cutting performance than standard flatware]].",
+        "I prefer [[a classic, polished look]].",
+        "I\u2019m aiming for [[around $90 and under $150 max]].",
+        "Dishwasher safety is nice, but [[not essential]].",
+        "I want something elegant without [[feeling fragile]].",
+        "These are for special meals, so [[presentation matters]]."
+      ]
+    },
+    {
+      "id": "knife_097",
+      "gender": "unspecified",
+      "background": "Home cook who frequently cuts acidic foods and wants blades that won\u2019t discolor.",
+      "ground_truth_need": "They want a kitchen knife that resists staining and discoloration from acidic ingredients. Corrosion and stain resistance are the top priorities. They prefer stainless steel and smooth finishes. Budget target is $100 with a hard max of $160. Cutting performance matters, but they prioritize appearance stability and ease of cleaning.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife.",
+        "The most important thing is [[resistance to staining and discoloration]].",
+        "I want [[stainless steel with a smooth finish]].",
+        "Easy cleaning matters because [[I cook with acidic foods]].",
+        "I\u2019m aiming for [[around $100 and under $160 max]].",
+        "Performance matters, but [[appearance stability matters more]].",
+        "I don\u2019t want patina or color changes, just [[clean steel]].",
+        "I want something that looks good [[over time]]."
+      ]
+    },
+    {
+      "id": "knife_098",
+      "gender": "male",
+      "background": "Backyard hobbyist who sharpens his own tools and wants steel that responds well to honing.",
+      "ground_truth_need": "He wants a kitchen knife with steel that sharpens easily and responds well to honing. Sharpenability is the top priority. He\u2019s comfortable maintaining edges regularly. He prefers a simple blade profile and comfortable handle. Budget target is $120 with a hard max of $190. He values ease of maintenance over maximum edge retention.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen knife.",
+        "The most important thing is [[steel that sharpens easily]].",
+        "I want [[a blade that responds well to honing]].",
+        "I prefer [[a simple, straightforward profile]].",
+        "I\u2019m aiming for [[around $120 and under $190 max]].",
+        "I\u2019m fine with more maintenance if [[sharpening is easy]].",
+        "Comfort matters, but [[maintenance matters more]].",
+        "I enjoy upkeep, so [[forgiving steel is ideal]]."
+      ]
+    },
+    {
+      "id": "knife_099",
+      "gender": "female",
+      "background": "Student living with roommates and wanting knives that are durable and replaceable.",
+      "ground_truth_need": "She wants affordable kitchen knives that can survive shared use without constant worry. Durability is the top priority, followed by low cost. She prefers stainless steel and basic designs. Budget target is $60 with a hard max of $100. She wants functional tools she won\u2019t stress about if damaged or lost.",
+      "context_trail": [
+        "I\u2019m looking for kitchen knives.",
+        "The most important thing is [[durability in a shared kitchen]].",
+        "I want [[something affordable and easy to replace]].",
+        "I prefer [[stainless steel for low maintenance]].",
+        "I\u2019m aiming for [[around $60 and under $100 max]].",
+        "I don\u2019t need premium performance, just [[reliable basics]].",
+        "Looks don\u2019t matter much, so [[simple designs are fine]].",
+        "I want knives I won\u2019t worry about [[others using]]."
+      ]
+    },
+    {
+      "id": "knife_100",
+      "gender": "unspecified",
+      "background": "Outdoor educator teaching basic skills and needing gear that works for many different users.",
+      "ground_truth_need": "They want a safe, durable outdoor knife suitable for teaching beginners. Safety and predictability are the top priorities, including stable grip and moderate sharpness. They prefer corrosion-resistant steel and a straightforward design. Budget target is $90 with a hard max of $140. They want something durable enough for repeated use by different people without constant maintenance.",
+      "context_trail": [
+        "I\u2019m looking for an outdoor knife.",
+        "The most important thing is [[safe, predictable handling for beginners]].",
+        "I need [[a stable grip that works for many users]].",
+        "I prefer [[moderate sharpness over extreme sharpness]].",
+        "I\u2019m aiming for [[around $90 and under $140 max]].",
+        "Rust resistance matters because [[it\u2019ll be used outdoors]].",
+        "I want a simple design that [[doesn\u2019t confuse learners]].",
+        "Durability matters more than [[high-end materials]]."
+      ]
+    }
+  ]
+}

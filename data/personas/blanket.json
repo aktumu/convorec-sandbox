@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "blanket_001",
+      "gender": "unspecified",
+      "background": "Lives alone in a drafty older apartment and keeps utilities low, spending evenings reading or streaming on the couch. ",
+      "ground_truth_need": "They need a twin-size electric blanket primarily to reduce heating costs while staying comfortable during long winter nights. The top priority is safety for overnight use (reliable sensors and auto shutoff), followed by durability because past heated throws failed early. They prefer a soft, non-scratchy fabric that won\u2019t pill, with simple controls and multiple heat settings. Machine-washable construction is strongly preferred. Target budget is $90 with a hard max of $140 if it demonstrably lasts longer; they\u2019ll trade fancy features for proven reliability and warranty support.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[safe for overnight use]].",
+        "I need it to be [[durable and not prone to shorting out]].",
+        "Please keep it [[soft and comfortable against skin]].",
+        "I want [[easy-to-use controls with multiple heat levels]].",
+        "It should be [[machine washable without falling apart]].",
+        "I\u2019m aiming for [[a target around $90 and max $140]].",
+        "I\u2019d prefer [[a warranty that actually covers failures]]."
+      ]
+    },
+    {
+      "id": "blanket_002",
+      "gender": "female",
+      "background": "Shares a bed with a partner and gets cold easily at night, but hates clutter and complicated gadgets.",
+      "ground_truth_need": "She wants a queen electric blanket for nightly use because the home heat is unreliable, and she needs consistent warmth without overheating. The dealbreaker is dual-zone control so each side can be set differently, plus automatic shutoff for safety. She also cares about even heating with minimal hot spots and a cord layout that won\u2019t tangle. Fabric should feel plush rather than plasticky. Target budget is $120 with a hard max of $180 if it includes strong safety features and a solid warranty; she dislikes noisy controllers and stiff wiring.",
+      "context_trail": [
+        "I want to buy an electric blanket.",
+        "I need [[dual controls for each side of the bed]].",
+        "It must have [[automatic shut-off for safety]].",
+        "I care about [[even heating without hot spots]].",
+        "I\u2019d like [[soft, plush fabric rather than slick material]].",
+        "Please make sure [[the cords and controller aren\u2019t bulky]].",
+        "My budget is [[about $120, hard max $180]].",
+        "I strongly prefer [[a model that can run all night safely]]."
+      ]
+    },
+    {
+      "id": "blanket_003",
+      "gender": "male",
+      "background": "Camp-and-road-trip oriented, keeps gear in the car year-round, and values rugged items over comfort details.",
+      "ground_truth_need": "He needs a true workhorse wool blanket for car and outdoor use\u2014something that can handle abrasion, dirt, and frequent folding without thinning. The top priority is durability and high wool content (he wants to avoid misleading \u2018wool\u2019 blends), with warmth as the next driver. It can be itchy and plain; looks don\u2019t matter. He\u2019d like a size large enough for emergencies or sleeping in the car. Target budget is $160 with a hard max of $260 if it\u2019s genuinely long-lasting; he\u2019s fine buying used if authenticity and condition are verifiable.",
+      "context_trail": [
+        "I\u2019m looking for a wool blanket.",
+        "My top priority is [[extreme durability for car and outdoor use]].",
+        "I want [[high wool content, not a misleading blend]].",
+        "It should be [[warm enough for cold nights]].",
+        "I prefer [[a larger size for emergencies]].",
+        "I\u2019m okay with [[itchy texture if it lasts]].",
+        "My budget is [[target $160, hard max $260]].",
+        "I\u2019d consider [[used options if authenticity is clear]]."
+      ]
+    },
+    {
+      "id": "blanket_004",
+      "gender": "non-binary",
+      "background": "Works from home and runs hot while sleeping, using a fan most nights and layering only when needed.",
+      "ground_truth_need": "They want a queen bed blanket that feels present but doesn\u2019t trap heat, because comforters make them sweat. The key requirement is breathability and low heat retention, followed by being lightweight enough to move easily yet not flimsy. They prefer natural fibers like cotton or linen and dislike crinkly or scratchy textures. It must be washable at home without special care. Target budget is $110 with a hard max of $150; they\u2019ll sacrifice decorative patterns for a cooler feel and longer lifespan than bargain bedding.",
+      "context_trail": [
+        "I need a blanket for my bed.",
+        "The most important thing is [[it stays cool and breathable]].",
+        "I want [[very low heat retention for hot sleeping]].",
+        "It should be [[lightweight but not flimsy]].",
+        "I prefer [[natural fibers like cotton or linen]].",
+        "I need [[easy washing with no special care]].",
+        "My budget is [[under $150, ideally around $110]].",
+        "I\u2019d rather skip patterns and get [[better long-term durability]]."
+      ]
+    },
+    {
+      "id": "blanket_005",
+      "gender": "female",
+      "background": "New parent who wants one blanket that can handle messy days, frequent laundering, and occasional outdoor use.",
+      "ground_truth_need": "She needs a multi-purpose baby/picnic blanket that survives constant washing, drool, spills, and grass. The dealbreaker is durability through repeated wash-and-dry cycles without pilling or fraying, followed closely by easy cleaning and quick drying. She wants a soft top surface for a baby and a more rugged underside that can sit on damp ground. Medium size is fine, and portability matters for stroller outings. Target budget is $55 with a hard max of $90 if construction is truly tough; she dislikes delicate trims and fussy care labels.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "I need [[something that holds up to constant washing and drying]].",
+        "It should be [[durable and resistant to pilling or fraying]].",
+        "I want [[a soft surface comfortable for a baby]].",
+        "It needs [[a tougher underside for outdoor ground]].",
+        "Please make it [[easy to clean after spills]].",
+        "My budget is [[around $55, max $90]].",
+        "I\u2019d like [[portable sizing for stroller and park trips]]."
+      ]
+    },
+    {
+      "id": "blanket_006",
+      "gender": "male",
+      "background": "Lives in a coastal city with mild winters and hot summers, and prefers minimal bedding that still feels substantial.",
+      "ground_truth_need": "He wants a year-round bed blanket that can handle warm nights yet provide enough comfort in cooler months with light layering. The top requirement is temperature regulation for a hot sleeper, then a slightly heavier drape that feels calming without acting like a sauna. He prefers breathable materials and avoids high-loft fills. Washability matters because he won\u2019t dry clean. Target budget is $130 with a hard max of $200 for a proven long-lasting option; he dislikes overly fluffy, noisy, or slippery fabrics and would accept a duvet cover if needed.",
+      "context_trail": [
+        "I want a blanket for my bed.",
+        "My main priority is [[temperature regulation for a hot sleeper]].",
+        "I want [[a slightly heavier drape without extra insulation]].",
+        "It should be [[breathable, not high-loft and puffy]].",
+        "I need [[no dry-clean-only care]].",
+        "I prefer [[materials that don\u2019t feel slippery or noisy]].",
+        "My budget is [[target $130, hard max $200]].",
+        "I\u2019m okay using [[a duvet cover if it helps longevity]]."
+      ]
+    },
+    {
+      "id": "blanket_007",
+      "gender": "female",
+      "background": "Decor-focused homeowner furnishing a mountain cabin lounge area, hosting guests and wanting a cohesive, upscale look.",
+      "ground_truth_need": "She needs two throw blankets for a cabin living room that look elevated by the fireplace but are still genuinely warm and pleasant to touch. The key priority is aesthetics that match an elegant interior (rich texture, refined colors), followed by softness since guests will use them on the couch. She still wants durability and easy care, ideally machine washable or at least low-maintenance. She prefers smaller makers but will buy mainstream if quality is clear. Target budget is $180 per throw with a hard max of $300; she refuses ultra-luxury pricing and dislikes faux-fur shedding.",
+      "context_trail": [
+        "I\u2019m looking for throw blankets.",
+        "The most important thing is [[a classy look that fits upscale decor]].",
+        "I need [[softness for guests using it on the couch]].",
+        "It should still be [[warm enough for chilly cabin evenings]].",
+        "I want [[low-maintenance care, preferably washable]].",
+        "I prefer [[minimal shedding and no faux-fur mess]].",
+        "My budget is [[about $180 each, max $300]].",
+        "I\u2019d like to support [[smaller makers if quality is comparable]]."
+      ]
+    },
+    {
+      "id": "blanket_008",
+      "gender": "unspecified",
+      "background": "Weekend picnic regular who bikes to parks and wants gear that packs neatly and cleans fast after use.",
+      "ground_truth_need": "They need a picnic blanket that can handle damp grass and sandy surfaces without soaking through. The dealbreaker is a waterproof or water-resistant backing, followed by portability\u2014ideally something that folds into a tote shape or has a shoulder strap. They want durability in the stitching and edges because cheap mats delaminate. Cleaning should be easy: shake off debris, wipe down, or hose it off. Size should fit two adults sitting comfortably. Target budget is $45 with a hard max of $80 for sturdier construction; they dislike bulky rolls and slippery tops.",
+      "context_trail": [
+        "I\u2019m looking for a picnic blanket.",
+        "I need [[a waterproof bottom for damp grass]].",
+        "It should have [[a tote or shoulder-strap carry option]].",
+        "I want [[durable backing that won\u2019t peel or delaminate]].",
+        "Cleaning must be [[easy to wipe or hose off]].",
+        "I prefer [[a non-slippery top surface]].",
+        "My budget is [[around $45, max $80]].",
+        "I need [[a size that fits two adults comfortably]]."
+      ]
+    },
+    {
+      "id": "blanket_009",
+      "gender": "male",
+      "background": "Tall side-sleeper who uses heavy bedding for comfort but struggles with overheating and night sweats.",
+      "ground_truth_need": "He wants a heavyweight blanket for a king bed that provides calming pressure without retaining much heat, especially for warmer months. The top priority is \u2018heavy but cool\u2019 performance (dense weave, breathable fibers), followed by a size that drapes well on a larger bed. He prefers cotton or linen-like materials and dislikes synthetic heat-trapping plush. It must tolerate regular washing. Target budget is $160 with a hard max of $220; he\u2019ll trade softness for cooler sleep but wants it to feel substantial rather than flimsy.",
+      "context_trail": [
+        "I need a blanket.",
+        "The big thing is [[it feels heavy but stays cool]].",
+        "I need [[king size coverage with good drape]].",
+        "I prefer [[breathable fibers like cotton or linen]].",
+        "It must be [[washable without special treatment]].",
+        "I want [[dense construction rather than fluffy loft]].",
+        "My budget is [[target $160, max $220]].",
+        "I can compromise on softness if [[it reduces overheating]]."
+      ]
+    },
+    {
+      "id": "blanket_010",
+      "gender": "female",
+      "background": "College student who uses a blanket for sleep and studying, and wants something comforting without spending luxury money.",
+      "ground_truth_need": "She wants a weighted blanket for a queen bed because the pressure helps with rest and focus. The dealbreaker is the right weight range (roughly 15\u201318 lb) that feels secure without being unmanageable, followed by durability so seams don\u2019t burst and beads don\u2019t leak. She prefers a removable cover that\u2019s easy to wash and a breathable feel to avoid overheating. Target budget is $95 with a hard max of $140; she\u2019d pay extra only for a reliable warranty and strong stitching, and she dislikes scratchy covers.",
+      "context_trail": [
+        "I\u2019m looking for a weighted blanket.",
+        "My top priority is [[a 15\u201318 lb weight that feels calming]].",
+        "I need [[strong stitching so it won\u2019t leak or tear]].",
+        "I want [[a washable removable cover]].",
+        "It should be [[breathable so I don\u2019t overheat]].",
+        "I prefer [[a soft cover fabric, not scratchy]].",
+        "My budget is [[around $95, max $140]].",
+        "I\u2019d value [[a warranty that covers defects]]."
+      ]
+    },
+    {
+      "id": "blanket_011",
+      "gender": "non-binary",
+      "background": "Sensitive to textures and cleans bedding frequently, frustrated by fuzzy throws that degrade quickly after drying.",
+      "ground_truth_need": "They want a plush, fuzzy-feel throw blanket that stays soft after repeated washer and dryer cycles. The dealbreaker is resisting pilling and the \u2018turns scratchy\u2019 problem that happens with many fluffy synthetics. Next priorities are minimal shedding and a consistent hand-feel over time. They want a medium-large couch throw, not a huge bed blanket. Easy care is essential\u2014no special detergents or line-dry-only rules. Target budget is $70 with a hard max of $120 if it truly holds up; they dislike blankets that trap lint and hair.",
+      "context_trail": [
+        "I want to buy a soft blanket.",
+        "I need [[it to stay soft after washer and dryer use]].",
+        "It must [[resist pilling and turning scratchy]].",
+        "I want [[minimal shedding]].",
+        "It should be [[a couch-throw size, not huge]].",
+        "I need [[simple care with no special rules]].",
+        "My budget is [[around $70, max $120]].",
+        "I\u2019d like [[fabric that doesn\u2019t grab lint and hair]]."
+      ]
+    },
+    {
+      "id": "blanket_012",
+      "gender": "male",
+      "background": "Minimalist renter who replaces cheap bedding too often and wants one solid-color blanket that works year-round.",
+      "ground_truth_need": "He needs a simple, durable all-season blanket that can handle daily use and frequent washing without thinning or seams failing. The top priority is longevity over plushness, followed by versatility across seasons\u2014comfortable alone in warmer months and layerable in winter. He prefers a solid color with no loud patterns, and he wants something that doesn\u2019t feel clammy. Machine wash and tumble dry are important because he uses shared laundry. Target budget is $80 with a hard max of $140; he\u2019s skeptical of blends that pill quickly and avoids fragile decorative edging.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[long-term durability for everyday use]].",
+        "I need [[something that works across seasons]].",
+        "It must be [[machine washable and dryer friendly]].",
+        "I prefer [[a simple solid color design]].",
+        "I want [[fabric that won\u2019t feel clammy or plasticky]].",
+        "My budget is [[target $80, max $140]].",
+        "I\u2019d like [[no fragile trim or edging that frays]]."
+      ]
+    },
+    {
+      "id": "blanket_013",
+      "gender": "female",
+      "background": "Design-conscious shopper who loves wool warmth but dislikes traditional patterns and needs practical care for city living.",
+      "ground_truth_need": "She wants a merino wool blanket for a queen bed with a modern, understated look. The dealbreaker is a contemporary aesthetic (clean colors, minimal motifs), followed by manageable care\u2014machine washable or at least easy hang-dry without constant dry cleaning. Warmth matters, but she values softness and low itch too. She prefers real wool rather than heavy synthetics and wants edging that won\u2019t curl. Target budget is $170 with a hard max of $250 if it\u2019s clearly better made; she dislikes loud stripes and scratchy military-style wool.",
+      "context_trail": [
+        "I\u2019m looking for a wool blanket.",
+        "The biggest thing is [[a modern design without traditional patterns]].",
+        "I need [[easy care like machine wash or hang-dry]].",
+        "It should be [[soft with low itch]].",
+        "I want [[queen size coverage]].",
+        "I prefer [[real wool rather than synthetic warmth]].",
+        "My budget is [[around $170, max $250]].",
+        "I\u2019d like [[edges that won\u2019t curl or fray]]."
+      ]
+    },
+    {
+      "id": "blanket_014",
+      "gender": "unspecified",
+      "background": "Thrifty enthusiast of heritage goods who wants a premium wool blanket but watches for deals and avoids overpaying.",
+      "ground_truth_need": "They want a classic heritage-style wool blanket in queen size, but the real goal is getting authentic quality without paying full premium pricing. Dealbreaker is authenticity from a trustworthy seller (they\u2019re wary of counterfeits and misleading listings), followed by thick, warm wool suitable for winter bedding. They want the blanket to last for decades with basic care like airing out and occasional professional cleaning. Target budget is $250 with a hard max of $380; they\u2019re willing to wait for discounts, outlet deals, or reputable resale, and they dislike lightweight versions that feel thin.",
+      "context_trail": [
+        "I\u2019m looking for a wool blanket.",
+        "My top priority is [[authenticity from a trustworthy source]].",
+        "I want [[thick, very warm wool]].",
+        "I need [[queen size dimensions]].",
+        "I\u2019d like [[something that can last for decades]].",
+        "I\u2019m okay with [[occasional professional cleaning]].",
+        "My budget is [[target $250, max $380]].",
+        "I\u2019m interested in [[finding deals or outlet pricing]]."
+      ]
+    },
+    {
+      "id": "blanket_015",
+      "gender": "male",
+      "background": "Couch napper who dislikes oversized throws and wants a just-right wrap for TV nights and quick warm-ups.",
+      "ground_truth_need": "He needs a smaller throw blanket sized to wrap a single adult without excessive extra fabric pooling on the floor. The dealbreaker is the right dimensions for one person on a couch, followed by warmth-to-bulk balance so it feels cozy but not cumbersome. He wants soft hand-feel and decent durability because it will be used daily. Easy washing matters, and he prefers a neutral color that looks tidy in a living room. Target budget is $45 with a hard max of $85; he dislikes thin throws that stretch out and blankets that shed lint.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "I mainly need [[a smaller throw that\u2019s easy to manage]].",
+        "It should be [[warm without being bulky]].",
+        "I want [[soft feel for couch lounging]].",
+        "It needs [[daily-use durability]].",
+        "I prefer [[machine washable care]].",
+        "My budget is [[around $45, max $85]].",
+        "I\u2019d like [[minimal shedding and lint]]."
+      ]
+    },
+    {
+      "id": "blanket_016",
+      "gender": "female",
+      "background": "Beach-going friend group organizer who hosts outdoor hangouts and wants a blanket that survives sand, spills, and frequent rinsing.",
+      "ground_truth_need": "She needs a beach/picnic blanket that resists moisture and can be cleaned aggressively after sand and snacks. The dealbreaker is an easy-clean surface and backing that can be hosed off, followed by a waterproof or water-resistant layer that prevents dampness from wicking through. She wants strong stitching so edges don\u2019t unravel and a foldable form that\u2019s easy to carry. Size should fit three people sitting. Target budget is $60 with a hard max of $100; she dislikes blankets that trap sand and fabrics that snag easily.",
+      "context_trail": [
+        "I need a picnic blanket.",
+        "My top priority is [[easy cleaning, including hosing it off]].",
+        "I need [[a waterproof or water-resistant backing]].",
+        "It should be [[durable with strong edge stitching]].",
+        "I want [[a carry-friendly fold or strap]].",
+        "It needs [[a size for three people sitting]].",
+        "My budget is [[around $60, max $100]].",
+        "I\u2019d like [[material that doesn\u2019t trap sand]]."
+      ]
+    },
+    {
+      "id": "blanket_017",
+      "gender": "non-binary",
+      "background": "Artist and fandom collector who wants a printed throw for the couch but hates when colors fade quickly in the wash.",
+      "ground_truth_need": "They want a custom-printed couch throw with vivid artwork that stays sharp after many washes. The dealbreaker is print durability (colorfastness and minimal cracking), followed by overall blanket durability so it doesn\u2019t thin out or pill. They want a comfortable feel, not a stiff tapestry texture, and they expect it to be washable at home. Size should be a standard throw for movie nights. Target budget is $75 with a hard max of $130; they\u2019re skeptical of print-on-demand quality and will accept fewer print options for better materials.",
+      "context_trail": [
+        "I\u2019m looking for a throw blanket.",
+        "The most important thing is [[a print that won\u2019t fade in the wash]].",
+        "I need [[material that won\u2019t pill or thin quickly]].",
+        "It should feel [[comfortable, not stiff like a tapestry]].",
+        "I need [[home-washable care]].",
+        "I want [[vivid colors and crisp details]].",
+        "My budget is [[around $75, max $130]].",
+        "I\u2019m okay with fewer designs if [[quality control is better]]."
+      ]
+    },
+    {
+      "id": "blanket_018",
+      "gender": "female",
+      "background": "Very cold sleeper who uses heated bedding nightly and is frustrated by electric blankets failing within weeks or months.",
+      "ground_truth_need": "She needs a portable electric blanket (not a fitted heated pad) that can be used for long hours daily, including overnight. The dealbreaker is longevity under heavy use, followed by safety features that prevent overheating and allow worry-free sleep. She wants consistent heat output, a flexible cord that doesn\u2019t kink, and a fabric that feels cozy. Washability is important but secondary to reliability. Target budget is $140 with a hard max of $220 if the build quality and warranty are strong; she dislikes flimsy controllers and brands with frequent DOA reports.",
+      "context_trail": [
+        "I want an electric blanket.",
+        "My main priority is [[it lasts under heavy daily use]].",
+        "I need [[overheat protection for overnight safety]].",
+        "It should provide [[consistent heat without cold zones]].",
+        "I want [[portable blanket style, not a fitted pad]].",
+        "I prefer [[flexible cords and a non-bulky controller]].",
+        "My budget is [[target $140, max $220]].",
+        "I\u2019d like [[a solid warranty with easy replacement]]."
+      ]
+    },
+    {
+      "id": "blanket_019",
+      "gender": "male",
+      "background": "Practical shopper who wants the warmest possible blanket but insists it survives the washer and dryer without special treatment.",
+      "ground_truth_need": "He wants a very warm blanket for winter that can be laundered easily, because he refuses dry-clean-only bedding. The dealbreaker is full machine-wash and tumble-dry compatibility, followed by high warmth for cold nights. He prefers something that stays intact and doesn\u2019t distort or shrink, with a comfortable texture that isn\u2019t overly scratchy. He\u2019s open to different materials as long as care is simple and performance is strong. Budget is flexible with a target of $200 and a hard max of $400 for \u201cbest available\u201d quality; he dislikes delicate weaves and fussy instructions.",
+      "context_trail": [
+        "I\u2019m looking for a warm blanket.",
+        "The most important thing is [[it can be washed and dried at home]].",
+        "I need [[maximum warmth for winter nights]].",
+        "It should be [[durable and not shrink or warp]].",
+        "I want [[a comfortable feel that isn\u2019t overly scratchy]].",
+        "I\u2019m fine with [[any material if care is simple]].",
+        "My budget is [[target $200, hard max $400]].",
+        "I\u2019d like [[a blanket that won\u2019t fall apart after many cycles]]."
+      ]
+    },
+    {
+      "id": "blanket_020",
+      "gender": "unspecified",
+      "background": "New to bedding shopping, sleeps warm but wants a premium-feeling bed layer that looks tidy and lasts years.",
+      "ground_truth_need": "They need a full/queen bed blanket that runs cooler than a standard comforter, suitable for a warm climate with mild winters. The dealbreaker is cool sleep performance (breathable, not heat-trapping), followed by long-term durability because they\u2019re tired of cheap bedding degrading. They prefer something that looks clean and elevated, possibly with a duvet cover option, and it must be washable. They want enough versatility to add a thin layer in winter rather than buying multiple bulky comforters. Target budget is $150 with a hard max of $250 for truly higher quality; they dislike overly fluffy fills and synthetic sheen.",
+      "context_trail": [
+        "I\u2019m looking for a bed blanket.",
+        "My main priority is [[it sleeps cool and breathable]].",
+        "I need [[durability that beats cheap comforters]].",
+        "It should be [[full/queen size]].",
+        "I want [[a clean, elevated look for the bed]].",
+        "It must be [[washable without special care]].",
+        "My budget is [[around $150, max $250]].",
+        "I prefer [[something layerable instead of bulky fill]]."
+      ]
+    },
+    {
+      "id": "blanket_021",
+      "gender": "female",
+      "background": "Lives in a small studio with limited storage and rotates bedding seasonally to save space.",
+      "ground_truth_need": "She needs a lightweight but warm bed blanket that compresses well for storage when not in use. The top priority is packability without losing warmth, followed by easy care since she uses a shared laundry room. She prefers smooth fabrics that don\u2019t snag on jewelry and a neutral color that works year-round. Durability matters, but she\u2019s willing to trade extreme longevity for compactness. Target budget is $70 with a hard max of $120; she dislikes bulky knits and blankets that permanently crease when folded.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[it packs down small for storage]].",
+        "I still need [[decent warmth despite being lightweight]].",
+        "It should be [[easy to wash in shared machines]].",
+        "I prefer [[smooth fabric that won\u2019t snag]].",
+        "I want [[a neutral color for year-round use]].",
+        "My budget is [[around $70, max $120]].",
+        "I\u2019d like [[a blanket that doesn\u2019t crease permanently]]."
+      ]
+    },
+    {
+      "id": "blanket_022",
+      "gender": "male",
+      "background": "Frequent traveler who sleeps cold in hotels and wants something he can take on long trips.",
+      "ground_truth_need": "He wants a travel-friendly blanket that provides reliable warmth in unfamiliar sleeping environments like hotels or rentals. The dealbreaker is portability without sacrificing insulation, followed by durability to withstand frequent packing. He prefers materials that don\u2019t absorb odors and can be washed easily between trips. Size should cover one adult comfortably. Target budget is $90 with a hard max of $150; he dislikes overly thin travel throws that feel flimsy and blankets that take forever to dry.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "The biggest thing is [[easy portability for travel]].",
+        "I need [[real warmth in cold hotel rooms]].",
+        "It should be [[durable for frequent packing]].",
+        "I prefer [[materials that don\u2019t hold odors]].",
+        "I need [[fast and simple washing]].",
+        "My budget is [[around $90, max $150]].",
+        "I want [[enough size to cover one adult fully]]."
+      ]
+    },
+    {
+      "id": "blanket_023",
+      "gender": "non-binary",
+      "background": "Has sensory sensitivities and carefully curates textiles to avoid irritation during rest.",
+      "ground_truth_need": "They need a bed blanket with an ultra-consistent, non-irritating texture to support restful sleep. The dealbreaker is texture consistency with no rough patches, followed by breathable warmth that doesn\u2019t cause overheating. They want a mid-weight feel and prefer natural or well-finished fibers. Noise from fabric movement is a negative. It must tolerate regular washing without texture changes. Target budget is $140 with a hard max of $200; they\u2019ll trade decorative design for predictable comfort and stability.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[a consistently smooth, non-irritating texture]].",
+        "I need [[breathable warmth without overheating]].",
+        "I want [[a mid-weight feel, not too light or heavy]].",
+        "It should be [[quiet fabric that doesn\u2019t rustle]].",
+        "I need [[washability without texture changes]].",
+        "My budget is [[around $140, max $200]].",
+        "I\u2019m fine skipping design if [[comfort stays predictable]]."
+      ]
+    },
+    {
+      "id": "blanket_024",
+      "gender": "female",
+      "background": "Lives in a humid climate and struggles with mildew smells in bedding during rainy seasons.",
+      "ground_truth_need": "She wants a bed blanket that resists moisture retention and odor in a humid environment. The dealbreaker is quick-drying performance, followed by breathability to prevent that damp feeling. She prefers materials that don\u2019t trap smells and can be washed frequently. Medium warmth is enough since winters are mild. Target budget is $100 with a hard max of $160; she dislikes thick blankets that stay wet for hours and fabrics that develop mildew smells quickly.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "The most important thing is [[quick drying in humid conditions]].",
+        "I need [[breathable fabric that doesn\u2019t feel damp]].",
+        "I want [[materials that resist odor buildup]].",
+        "It should be [[medium warmth for mild winters]].",
+        "I need [[frequent wash compatibility]].",
+        "My budget is [[around $100, max $160]].",
+        "I want [[something that won\u2019t mildew easily]]."
+      ]
+    },
+    {
+      "id": "blanket_025",
+      "gender": "male",
+      "background": "Keeps the house cold at night for better sleep and layers bedding aggressively in winter.",
+      "ground_truth_need": "He needs a very warm layering blanket to use on top of existing bedding during winter. The dealbreaker is high insulation value, followed by durability since it will be compressed under other layers. He prefers a dense feel rather than fluffy loft and wants something that won\u2019t slide around at night. Washability is a plus but secondary. Target budget is $180 with a hard max of $280; he dislikes lightweight blankets marketed as warm but lacking real performance.",
+      "context_trail": [
+        "I need a blanket.",
+        "My main priority is [[maximum warmth for winter layering]].",
+        "I want [[dense insulation rather than fluffy loft]].",
+        "It needs [[durability under heavy layering]].",
+        "I prefer [[a blanket that stays in place]].",
+        "Washability is [[nice but not critical]].",
+        "My budget is [[around $180, max $280]].",
+        "I don\u2019t want [[something thin pretending to be warm]]."
+      ]
+    },
+    {
+      "id": "blanket_026",
+      "gender": "female",
+      "background": "Hosts movie nights often and wants couch blankets that guests fight over.",
+      "ground_truth_need": "She wants multiple throw blankets that feel immediately cozy and inviting for guests. The dealbreaker is instant softness, followed by enough warmth for sitting still during long movies. She still wants decent durability and easy cleaning since they\u2019ll be used often. Neutral but stylish colors matter for living room aesthetics. Target budget is $60 per blanket with a hard max of $100 each; she dislikes scratchy throws and anything that sheds excessively onto clothes.",
+      "context_trail": [
+        "I\u2019m looking for throw blankets.",
+        "The most important thing is [[instant softness]].",
+        "I need [[enough warmth for sitting still]].",
+        "It should be [[durable for frequent use]].",
+        "I want [[easy cleaning at home]].",
+        "I prefer [[neutral, stylish colors]].",
+        "My budget is [[around $60 each, max $100]].",
+        "I don\u2019t want [[heavy shedding onto clothes]]."
+      ]
+    },
+    {
+      "id": "blanket_027",
+      "gender": "unspecified",
+      "background": "Lives with pets that love nesting on blankets and routinely snag or shed on fabrics.",
+      "ground_truth_need": "They need a couch blanket that stands up to pet claws, fur, and frequent washing. The dealbreaker is snag resistance, followed closely by ease of hair removal. They want a comfortable feel for humans too, but durability outweighs plushness. Machine washing and fast drying are important. Target budget is $75 with a hard max of $130; they dislike loose weaves, delicate knits, and fabrics that permanently trap pet hair.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[resistance to snags from pets]].",
+        "I need [[easy pet hair removal]].",
+        "It should be [[durable enough for daily use]].",
+        "I still want [[a comfortable feel for people]].",
+        "I need [[machine wash and quick dry]].",
+        "My budget is [[around $75, max $130]].",
+        "I want [[no loose or delicate weaves]]."
+      ]
+    },
+    {
+      "id": "blanket_028",
+      "gender": "male",
+      "background": "Budget-focused shopper furnishing a guest room that\u2019s used a few times per year.",
+      "ground_truth_need": "He needs a guest-room bed blanket that looks decent and provides adequate warmth without spending much. The dealbreaker is low price for acceptable quality, followed by neutral appearance that works for most guests. Durability matters but only for occasional use. Washability is important for turnover between guests. Target budget is $40 with a hard max of $70; he dislikes flashy designs and doesn\u2019t need luxury softness.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[keeping the cost low]].",
+        "It needs [[a neutral look for guests]].",
+        "It should be [[warm enough for most people]].",
+        "Durability only needs to handle [[occasional use]].",
+        "I want [[easy washing between guests]].",
+        "My budget is [[around $40, max $70]].",
+        "I don\u2019t need [[luxury softness or premium branding]]."
+      ]
+    },
+    {
+      "id": "blanket_029",
+      "gender": "female",
+      "background": "Enjoys cozy aesthetics and wants a chunky-knit look without the usual downsides.",
+      "ground_truth_need": "She wants a chunky-knit style blanket for visual impact on a bed or sofa. The dealbreaker is minimal shedding and fraying, followed by a soft feel that doesn\u2019t irritate skin. She wants warmth but not excessive weight, and she needs it to survive at least gentle washing. Appearance is important, but she won\u2019t accept something purely decorative. Target budget is $120 with a hard max of $200; she dislikes loose roving yarns that unravel or attract debris.",
+      "context_trail": [
+        "I\u2019m looking for a chunky knit blanket.",
+        "The most important thing is [[it doesn\u2019t shed or unravel]].",
+        "I need [[a soft feel against skin]].",
+        "It should be [[warm without being overly heavy]].",
+        "I want [[something usable, not just decorative]].",
+        "It needs [[gentle wash compatibility]].",
+        "My budget is [[around $120, max $200]].",
+        "I want [[a knit that doesn\u2019t trap debris]]."
+      ]
+    },
+    {
+      "id": "blanket_030",
+      "gender": "non-binary",
+      "background": "Works night shifts and sleeps during the day, needing comfort without overheating.",
+      "ground_truth_need": "They need a bed blanket that provides a comforting weight while remaining cool enough for daytime sleep. The dealbreaker is heat dissipation, followed by a calming drape that blocks light drafts. They want quiet fabric and easy washing due to an irregular schedule. Durability is important since the blanket is used daily. Target budget is $130 with a hard max of $190; they dislike shiny synthetics and blankets that trap heat quickly.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[staying cool while sleeping]].",
+        "I need [[a calming weight without heat buildup]].",
+        "It should be [[quiet fabric for daytime sleep]].",
+        "I want [[durability for daily use]].",
+        "I need [[easy washing on odd schedules]].",
+        "My budget is [[around $130, max $190]].",
+        "I don\u2019t want [[shiny or heat-trapping synthetics]]."
+      ]
+    },
+    {
+      "id": "blanket_031",
+      "gender": "male",
+      "background": "Outdoor sports parent who spends long evenings on cold bleachers and sidelines.",
+      "ground_truth_need": "He needs a stadium blanket that provides real warmth in cold outdoor conditions. The dealbreaker is insulation against wind and cold, followed by portability so it\u2019s easy to carry to games. He wants durable materials that can handle dirt and moisture, and easy cleaning matters. Size should cover one adult sitting. Target budget is $65 with a hard max of $120; he dislikes thin promotional blankets and flimsy stitching.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "The most important thing is [[real warmth outdoors]].",
+        "I need [[wind resistance for cold bleachers]].",
+        "It should be [[easy to carry to games]].",
+        "I want [[durable material for dirt and moisture]].",
+        "I need [[simple cleaning after use]].",
+        "My budget is [[around $65, max $120]].",
+        "I don\u2019t want [[thin promotional-quality blankets]]."
+      ]
+    },
+    {
+      "id": "blanket_032",
+      "gender": "female",
+      "background": "Eco-conscious shopper trying to reduce synthetic materials in the home.",
+      "ground_truth_need": "She wants a bed or couch blanket made primarily from natural fibers with transparent sourcing. The dealbreaker is minimal synthetic content, followed by decent durability and everyday usability. She still wants comfort and warmth appropriate for indoor use. Washability matters, but she\u2019s open to gentler care if longevity improves. Target budget is $150 with a hard max of $230; she dislikes vague material claims and overly delicate eco products.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[mostly natural fiber materials]].",
+        "I need [[clear sourcing and material transparency]].",
+        "It should be [[durable for regular use]].",
+        "I want [[comfortable indoor warmth]].",
+        "I\u2019m okay with [[gentler washing if it lasts longer]].",
+        "My budget is [[around $150, max $230]].",
+        "I don\u2019t want [[vague or misleading material labels]]."
+      ]
+    },
+    {
+      "id": "blanket_033",
+      "gender": "unspecified",
+      "background": "Lives in an RV full-time and needs bedding that adapts to rapidly changing temperatures.",
+      "ground_truth_need": "They need a versatile blanket that works across a wide range of temperatures in a small RV space. The dealbreaker is adaptability for both cold nights and warmer days, followed by compact storage. Durability is important due to constant use and vibration while traveling. Easy washing is necessary with limited laundry access. Target budget is $110 with a hard max of $170; they dislike bulky bedding and fabrics that retain odors.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[working across big temperature swings]].",
+        "I need [[compact storage for small spaces]].",
+        "It should be [[durable for constant travel use]].",
+        "I want [[easy washing with limited access]].",
+        "I prefer [[materials that don\u2019t hold odors]].",
+        "My budget is [[around $110, max $170]].",
+        "I don\u2019t want [[bulky or space-hogging bedding]]."
+      ]
+    },
+    {
+      "id": "blanket_034",
+      "gender": "male",
+      "background": "Tech worker who values performance specs and dislikes vague marketing language.",
+      "ground_truth_need": "He wants a bed blanket with clearly defined performance characteristics rather than lifestyle branding. The dealbreaker is measurable warmth and weight specifications, followed by durability metrics like fabric density or stitch count. He wants predictable care instructions and consistent sizing. Comfort matters, but transparency matters more. Target budget is $140 with a hard max of $220; he dislikes buzzwords and unsubstantiated claims.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[clear, measurable performance specs]].",
+        "I need [[documented durability metrics]].",
+        "It should have [[consistent, predictable sizing]].",
+        "I want [[straightforward care instructions]].",
+        "Comfort matters but [[transparency matters more]].",
+        "My budget is [[around $140, max $220]].",
+        "I don\u2019t want [[vague marketing buzzwords]]."
+      ]
+    },
+    {
+      "id": "blanket_035",
+      "gender": "female",
+      "background": "Gift shopper trying to buy a universally liked blanket without knowing the recipient\u2019s preferences well.",
+      "ground_truth_need": "She wants a safe, broadly appealing throw blanket suitable as a gift. The dealbreaker is universal comfort that most people will enjoy, followed by neutral styling that fits many homes. She wants decent quality and easy care to avoid gifting problems. Size should work on a couch or bed. Target budget is $65 with a hard max of $120; she dislikes polarizing colors and anything requiring special care.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[broad appeal for gifting]].",
+        "I need [[neutral styling that fits most homes]].",
+        "It should be [[comfortable for most people]].",
+        "I want [[easy-care instructions]].",
+        "I need [[decent quality that won\u2019t disappoint]].",
+        "My budget is [[around $65, max $120]].",
+        "I want [[a size that works on couch or bed]]."
+      ]
+    },
+    {
+      "id": "blanket_036",
+      "gender": "non-binary",
+      "background": "Minimalist who hates visual clutter and wants bedding that disappears into the room.",
+      "ground_truth_need": "They need a bed blanket that blends seamlessly into a minimalist bedroom. The dealbreaker is a clean, unobtrusive look, followed by a smooth drape that lays flat without bunching. They want moderate warmth and easy care, with durability for daily use. Texture should be subtle rather than plush. Target budget is $120 with a hard max of $180; they dislike busy weaves, logos, and anything visually loud.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[a clean, minimalist appearance]].",
+        "I need [[a smooth drape that lays flat]].",
+        "It should be [[moderate warmth for daily use]].",
+        "I want [[easy washing and care]].",
+        "I prefer [[subtle texture over plushness]].",
+        "My budget is [[around $120, max $180]].",
+        "I don\u2019t want [[logos or busy design elements]]."
+      ]
+    },
+    {
+      "id": "blanket_037",
+      "gender": "male",
+      "background": "Sleeps on a leather couch during night shifts and needs warmth without sliding off.",
+      "ground_truth_need": "He wants a couch blanket that stays put on smooth leather surfaces. The dealbreaker is grip or weight that prevents sliding, followed by enough warmth for overnight naps. He wants something durable and washable, with a comfortable feel against skin. Size should cover one adult without excess. Target budget is $55 with a hard max of $95; he dislikes ultra-light throws that slide off constantly.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "The most important thing is [[it doesn\u2019t slide on leather]].",
+        "I need [[enough warmth for overnight naps]].",
+        "It should be [[durable for frequent couch use]].",
+        "I want [[a comfortable feel on skin]].",
+        "I need [[machine washable care]].",
+        "My budget is [[around $55, max $95]].",
+        "I don\u2019t want [[ultra-light throws that slip]]."
+      ]
+    },
+    {
+      "id": "blanket_038",
+      "gender": "female",
+      "background": "Cold office worker who keeps a personal blanket at her desk year-round.",
+      "ground_truth_need": "She needs a desk-sized blanket that provides warmth without being bulky or distracting at work. The dealbreaker is sufficient warmth while sitting still, followed by compact size that fits in a drawer or bag. She wants a professional-looking design and easy washing. Durability matters due to daily use. Target budget is $50 with a hard max of $90; she dislikes oversized throws and flashy patterns.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[warmth while sitting at a desk]].",
+        "I need [[a compact size for storage]].",
+        "It should look [[professional and understated]].",
+        "I want [[durability for daily use]].",
+        "I need [[easy washing at home]].",
+        "My budget is [[around $50, max $90]].",
+        "I don\u2019t want [[oversized or flashy designs]]."
+      ]
+    },
+    {
+      "id": "blanket_039",
+      "gender": "unspecified",
+      "background": "Upgrading from old scratchy wool blankets inherited from family.",
+      "ground_truth_need": "They want a modern wool blanket that retains warmth without the traditional scratchiness. The dealbreaker is low itch and improved softness, followed by genuine warmth for winter use. They want something that feels updated but still durable. Care should be manageable, even if not fully machine washable. Target budget is $160 with a hard max of $260; they dislike nostalgia looks that feel outdated and rough.",
+      "context_trail": [
+        "I\u2019m looking for a wool blanket.",
+        "My top priority is [[low itch and improved softness]].",
+        "I need [[real warmth for winter]].",
+        "It should feel [[modern rather than old-fashioned]].",
+        "I want [[durability similar to classic wool]].",
+        "I\u2019m okay with [[some care requirements]].",
+        "My budget is [[around $160, max $260]].",
+        "I don\u2019t want [[scratchy traditional textures]]."
+      ]
+    },
+    {
+      "id": "blanket_040",
+      "gender": "female",
+      "background": "Lives in a rental with poor insulation and relies on layered bedding to stay comfortable.",
+      "ground_truth_need": "She needs a reliable everyday blanket that adds warmth without driving up heating costs. The dealbreaker is warmth efficiency, followed by durability since it will be used nightly. She prefers something soft enough for direct skin contact and easy to wash. Appearance matters less than performance. Target budget is $85 with a hard max of $140; she dislikes flimsy blankets that lose loft quickly and anything that feels plasticky.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[efficient warmth for nightly use]].",
+        "I need [[durability that holds up over time]].",
+        "It should be [[soft enough for skin contact]].",
+        "I want [[easy washing and drying]].",
+        "Looks matter less than [[actual performance]].",
+        "My budget is [[around $85, max $140]].",
+        "I don\u2019t want [[plasticky-feeling materials]]."
+      ]
+    },
+    {
+      "id": "blanket_041",
+      "gender": "male",
+      "background": "Lives in a basement unit that stays cold year-round and layers bedding heavily at night.",
+      "ground_truth_need": "He needs a very warm bed blanket that can act as the primary insulation layer in a cold basement apartment. The dealbreaker is heat retention, followed by durability because the blanket will be used nightly for years. He wants something thick and substantial rather than airy. Washability is important, but he\u2019ll accept heavier care if warmth is exceptional. Target budget is $150 with a hard max of $250; he dislikes thin blankets that promise warmth but underperform.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[maximum heat retention]].",
+        "I need [[durability for nightly long-term use]].",
+        "It should be [[thick and substantial, not airy]].",
+        "I want [[something suitable as a main insulation layer]].",
+        "I\u2019m okay with [[heavier care if warmth is better]].",
+        "My budget is [[around $150, max $250]].",
+        "I don\u2019t want [[thin blankets that underperform]]."
+      ]
+    },
+    {
+      "id": "blanket_042",
+      "gender": "female",
+      "background": "Yoga practitioner who uses blankets for relaxation, stretching, and meditation at home.",
+      "ground_truth_need": "She needs a versatile blanket that works for yoga poses, floor relaxation, and occasional couch use. The dealbreaker is flexibility and foldability for props, followed by comfortable texture against skin. She wants moderate warmth and easy washing. Size should be large enough for floor work but manageable to fold. Target budget is $65 with a hard max of $110; she dislikes stiff fabrics and overly plush blankets that don\u2019t fold cleanly.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[flexibility for yoga and floor use]].",
+        "I need [[a comfortable texture against skin]].",
+        "It should be [[easy to fold and shape]].",
+        "I want [[moderate warmth for relaxation]].",
+        "I need [[machine washable care]].",
+        "My budget is [[around $65, max $110]].",
+        "I don\u2019t want [[stiff or overly plush fabric]]."
+      ]
+    },
+    {
+      "id": "blanket_043",
+      "gender": "unspecified",
+      "background": "Lives with allergies and is cautious about dust, lint, and hard-to-clean fabrics.",
+      "ground_truth_need": "They need a bed blanket that minimizes dust and allergen buildup. The dealbreaker is easy cleaning with low lint production, followed by materials that don\u2019t trap dust mites easily. They want moderate warmth and a smooth surface that can be washed frequently at higher temperatures. Durability matters since frequent washing is expected. Target budget is $120 with a hard max of $180; they dislike fuzzy fabrics that shed and require gentle-only care.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[low lint and allergen buildup]].",
+        "I need [[frequent washing at higher temperatures]].",
+        "It should be [[smooth rather than fuzzy]].",
+        "I want [[moderate warmth for daily use]].",
+        "I need [[durability under frequent washing]].",
+        "My budget is [[around $120, max $180]].",
+        "I don\u2019t want [[delicate care requirements]]."
+      ]
+    },
+    {
+      "id": "blanket_044",
+      "gender": "male",
+      "background": "Moves frequently for work and wants household items that survive repeated relocations.",
+      "ground_truth_need": "He needs a blanket that holds up through frequent moves, packing, and unpacking. The dealbreaker is structural durability, followed by versatility for bed or couch use. He wants something that doesn\u2019t permanently wrinkle or lose shape after being compressed. Easy washing is important due to changing living situations. Target budget is $100 with a hard max of $160; he dislikes bulky items that are hard to pack and fabrics that crease badly.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[durability through frequent moves]].",
+        "I need [[something that doesn\u2019t lose shape when packed]].",
+        "It should be [[usable on bed or couch]].",
+        "I want [[compact packing friendliness]].",
+        "I need [[easy washing anywhere]].",
+        "My budget is [[around $100, max $160]].",
+        "I don\u2019t want [[fabrics that crease permanently]]."
+      ]
+    },
+    {
+      "id": "blanket_045",
+      "gender": "female",
+      "background": "Keeps multiple blankets in rotation and wants them to match without micromanaging care.",
+      "ground_truth_need": "She needs a set of matching blankets that can be washed together without special handling. The dealbreaker is consistent color and fabric behavior in the wash, followed by softness suitable for everyday use. She wants moderate warmth and good durability. Style should be cohesive but simple. Target budget is $80 per blanket with a hard max of $130 each; she dislikes color bleeding and blankets that age differently over time.",
+      "context_trail": [
+        "I\u2019m looking for blankets.",
+        "My top priority is [[consistent color and fabric behavior]].",
+        "I need [[washability together without special care]].",
+        "It should be [[soft for everyday use]].",
+        "I want [[moderate warmth]].",
+        "I need [[durability so sets age evenly]].",
+        "My budget is [[around $80 each, max $130]].",
+        "I don\u2019t want [[color bleeding or uneven fading]]."
+      ]
+    },
+    {
+      "id": "blanket_046",
+      "gender": "non-binary",
+      "background": "Lives in a tiny home and prioritizes multifunctional household items.",
+      "ground_truth_need": "They need a blanket that works for sleeping, lounging, and occasional outdoor use. The dealbreaker is versatility across contexts, followed by durability against dirt and frequent washing. They want moderate warmth and a size that adapts to multiple uses. Storage efficiency matters. Target budget is $90 with a hard max of $150; they dislike single-purpose items and overly delicate fabrics.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[multi-purpose versatility]].",
+        "I need [[durability for indoor and outdoor use]].",
+        "It should be [[easy to wash frequently]].",
+        "I want [[moderate warmth for varied uses]].",
+        "I need [[storage efficiency in a small space]].",
+        "My budget is [[around $90, max $150]].",
+        "I don\u2019t want [[overly delicate fabrics]]."
+      ]
+    },
+    {
+      "id": "blanket_047",
+      "gender": "male",
+      "background": "Sleeps with windows open year-round and wants steady warmth without drafts.",
+      "ground_truth_need": "He needs a bed blanket that blocks drafts while still allowing airflow. The dealbreaker is draft resistance, followed by breathability so he doesn\u2019t overheat. He prefers a slightly heavier feel that stays in place. Washability and durability matter for nightly use. Target budget is $140 with a hard max of $210; he dislikes flimsy blankets that shift easily and trap heat unevenly.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[blocking cold drafts]].",
+        "I need [[breathability to avoid overheating]].",
+        "It should be [[heavy enough to stay in place]].",
+        "I want [[even warmth across the surface]].",
+        "I need [[washability for frequent use]].",
+        "My budget is [[around $140, max $210]].",
+        "I don\u2019t want [[flimsy shifting blankets]]."
+      ]
+    },
+    {
+      "id": "blanket_048",
+      "gender": "female",
+      "background": "Has limited hand strength and struggles with heavy or awkward bedding.",
+      "ground_truth_need": "She needs a blanket that provides warmth without being physically hard to lift or adjust. The dealbreaker is lightweight handling, followed by adequate warmth for cool nights. She wants smooth fabric that moves easily and simple washing. Durability matters but not at the expense of manageability. Target budget is $85 with a hard max of $140; she dislikes weighted or bulky blankets that are hard to fold.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[easy handling and light weight]].",
+        "I need [[enough warmth without heaviness]].",
+        "It should be [[smooth and easy to reposition]].",
+        "I want [[simple washing and drying]].",
+        "I need [[reasonable durability]].",
+        "My budget is [[around $85, max $140]].",
+        "I don\u2019t want [[bulky or weighted blankets]]."
+      ]
+    },
+    {
+      "id": "blanket_049",
+      "gender": "unspecified",
+      "background": "Frequently naps on the floor and wants cushioning plus warmth.",
+      "ground_truth_need": "They need a blanket that provides slight cushioning as well as warmth for floor naps. The dealbreaker is padding or density that softens hard surfaces, followed by warmth. They want something durable and easy to clean since it will be used on the floor. Size should cover one adult lying down. Target budget is $75 with a hard max of $120; they dislike ultra-thin throws and fragile fabrics.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[some cushioning for floor use]].",
+        "I need [[warmth while lying down]].",
+        "It should be [[durable enough for floor contact]].",
+        "I want [[easy cleaning after use]].",
+        "I need [[a size that covers one adult]].",
+        "My budget is [[around $75, max $120]].",
+        "I don\u2019t want [[ultra-thin or fragile blankets]]."
+      ]
+    },
+    {
+      "id": "blanket_050",
+      "gender": "female",
+      "background": "Shops primarily online and relies heavily on reviews to avoid returns.",
+      "ground_truth_need": "She needs a blanket that reliably matches its description and photos. The dealbreaker is accuracy between product listing and reality, followed by consistent quality control. She wants soft feel, moderate warmth, and easy washing. Durability matters because returns are inconvenient. Target budget is $95 with a hard max of $150; she dislikes misleading photos and surprise texture differences.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[accuracy between listing and reality]].",
+        "I need [[consistent quality across units]].",
+        "It should be [[soft to the touch]].",
+        "I want [[moderate warmth]].",
+        "I need [[easy washing and care]].",
+        "My budget is [[around $95, max $150]].",
+        "I don\u2019t want [[surprise texture differences]]."
+      ]
+    },
+    {
+      "id": "blanket_051",
+      "gender": "male",
+      "background": "Uses blankets mainly for lounging during gaming sessions that last hours.",
+      "ground_truth_need": "He wants a couch blanket that stays comfortable during long gaming sessions. The dealbreaker is comfort over extended sitting, followed by breathability so he doesn\u2019t overheat. He wants durability against constant use and easy washing. Size should allow movement without slipping off. Target budget is $70 with a hard max of $120; he dislikes stiff fabrics and blankets that bunch awkwardly.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[comfort for long sitting sessions]].",
+        "I need [[breathability to avoid overheating]].",
+        "It should be [[durable for heavy use]].",
+        "I want [[a size that allows movement]].",
+        "I need [[easy washing]].",
+        "My budget is [[around $70, max $120]].",
+        "I don\u2019t want [[stiff or bunching fabric]]."
+      ]
+    },
+    {
+      "id": "blanket_052",
+      "gender": "female",
+      "background": "Lives in a shared household and wants bedding that survives mixed laundry loads.",
+      "ground_truth_need": "She needs a blanket that can be washed with mixed household laundry without damage. The dealbreaker is colorfastness and fabric stability, followed by durability under rougher washing cycles. She wants moderate warmth and a neutral style. Easy care is essential. Target budget is $90 with a hard max of $140; she dislikes items that shrink or bleed color.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[surviving mixed laundry loads]].",
+        "I need [[colorfast fabric that won\u2019t bleed]].",
+        "It should be [[durable under rough washing]].",
+        "I want [[moderate warmth]].",
+        "I need [[neutral styling]].",
+        "My budget is [[around $90, max $140]].",
+        "I don\u2019t want [[shrinkage or distortion]]."
+      ]
+    },
+    {
+      "id": "blanket_053",
+      "gender": "unspecified",
+      "background": "Keeps blankets in the car for emergencies and unexpected overnight situations.",
+      "ground_truth_need": "They need a car blanket that provides reliable warmth in emergencies. The dealbreaker is insulation performance, followed by durability against dirt and moisture. They want something compact enough to store in a trunk and easy to clean. Size should cover one adult. Target budget is $60 with a hard max of $110; they dislike flimsy travel throws.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[reliable warmth in emergencies]].",
+        "I need [[durability against dirt and moisture]].",
+        "It should be [[compact for car storage]].",
+        "I want [[easy cleaning]].",
+        "I need [[coverage for one adult]].",
+        "My budget is [[around $60, max $110]].",
+        "I don\u2019t want [[flimsy travel blankets]]."
+      ]
+    },
+    {
+      "id": "blanket_054",
+      "gender": "male",
+      "background": "Very tall sleeper frustrated by blankets that never cover his feet.",
+      "ground_truth_need": "He needs an oversized bed blanket that fully covers a tall adult without constant adjustment. The dealbreaker is extra length, followed by sufficient warmth for sleeping. He wants durability and easy washing. Thickness should be moderate. Target budget is $130 with a hard max of $200; he dislikes standard sizes marketed as oversized but still too short.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[extra length for tall sleepers]].",
+        "I need [[full coverage without constant tugging]].",
+        "It should be [[warm enough for sleeping]].",
+        "I want [[durability for nightly use]].",
+        "I need [[easy washing and care]].",
+        "My budget is [[around $130, max $200]].",
+        "I don\u2019t want [[fake oversized sizing]]."
+      ]
+    },
+    {
+      "id": "blanket_055",
+      "gender": "female",
+      "background": "Decorates seasonally and swaps blankets for different times of year.",
+      "ground_truth_need": "She wants a blanket that transitions well between seasons and decor styles. The dealbreaker is visual versatility, followed by moderate warmth suitable for spring and fall. She wants easy care and decent durability. Size should work on couch or bed. Target budget is $75 with a hard max of $130; she dislikes overly seasonal patterns that limit use.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[a versatile look across seasons]].",
+        "I need [[moderate warmth for spring and fall]].",
+        "It should be [[easy to wash]].",
+        "I want [[durability for rotation]].",
+        "I need [[flexible sizing for couch or bed]].",
+        "My budget is [[around $75, max $130]].",
+        "I don\u2019t want [[overly seasonal designs]]."
+      ]
+    },
+    {
+      "id": "blanket_056",
+      "gender": "non-binary",
+      "background": "Works in a cold studio space and keeps a personal blanket at work.",
+      "ground_truth_need": "They need a work blanket that provides warmth without looking sloppy in a professional environment. The dealbreaker is warmth efficiency, followed by a tidy appearance. They want easy washing and durability for daily use. Size should be manageable at a desk or chair. Target budget is $65 with a hard max of $110; they dislike oversized throws and casual-looking designs.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[efficient warmth at work]].",
+        "I need [[a neat, professional look]].",
+        "It should be [[durable for daily use]].",
+        "I want [[easy washing]].",
+        "I need [[manageable desk-friendly size]].",
+        "My budget is [[around $65, max $110]].",
+        "I don\u2019t want [[sloppy or oversized styles]]."
+      ]
+    },
+    {
+      "id": "blanket_057",
+      "gender": "male",
+      "background": "Prefers firm, structured textiles and dislikes overly soft or floppy blankets.",
+      "ground_truth_need": "He wants a blanket with structure and body rather than a floppy drape. The dealbreaker is firmness and shape retention, followed by warmth. He wants durability and straightforward washing. Size should be suitable for bed use. Target budget is $140 with a hard max of $220; he dislikes ultra-soft blankets that collapse and lose form.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[a firm, structured feel]].",
+        "I need [[good warmth]].",
+        "It should be [[durable and hold its shape]].",
+        "I want [[bed-appropriate sizing]].",
+        "I need [[simple washing instructions]].",
+        "My budget is [[around $140, max $220]].",
+        "I don\u2019t want [[floppy, collapsing fabric]]."
+      ]
+    },
+    {
+      "id": "blanket_058",
+      "gender": "female",
+      "background": "Often cold during long flights and wants a personal travel blanket.",
+      "ground_truth_need": "She needs a compact travel blanket that provides real warmth on airplanes. The dealbreaker is warmth-to-size ratio, followed by portability that fits in carry-on luggage. She wants soft fabric and easy cleaning. Durability matters with frequent travel. Target budget is $50 with a hard max of $90; she dislikes ultra-thin airline blankets.",
+      "context_trail": [
+        "I\u2019m looking for a travel blanket.",
+        "My main priority is [[strong warmth in a small size]].",
+        "I need [[carry-on friendly portability]].",
+        "It should be [[soft and comfortable]].",
+        "I want [[durability for frequent flights]].",
+        "I need [[easy washing]].",
+        "My budget is [[around $50, max $90]].",
+        "I don\u2019t want [[paper-thin travel throws]]."
+      ]
+    },
+    {
+      "id": "blanket_059",
+      "gender": "unspecified",
+      "background": "Shares a small bed and wants a blanket that doesn\u2019t hog space.",
+      "ground_truth_need": "They need a bed blanket that provides warmth without excessive bulk that crowds the bed. The dealbreaker is slim profile, followed by adequate warmth. They want smooth movement and easy washing. Durability matters. Target budget is $110 with a hard max of $170; they dislike thick blankets that dominate limited bed space.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[a low-bulk profile]].",
+        "I need [[enough warmth without thickness]].",
+        "It should be [[easy to move and adjust]].",
+        "I want [[durability for nightly use]].",
+        "I need [[easy washing]].",
+        "My budget is [[around $110, max $170]].",
+        "I don\u2019t want [[overly thick bedding]]."
+      ]
+    },
+    {
+      "id": "blanket_060",
+      "gender": "female",
+      "background": "Upgrading from cheap throws that lost softness within months.",
+      "ground_truth_need": "She wants a throw blanket that maintains softness long-term. The dealbreaker is softness retention over time, followed by durability through repeated washing. She wants moderate warmth and easy care. Style should be simple and cozy. Target budget is $85 with a hard max of $140; she dislikes throws that feel great initially but degrade quickly.",
+      "context_trail": [
+        "I\u2019m looking for a throw blanket.",
+        "My main priority is [[long-term softness retention]].",
+        "I need [[durability through repeated washing]].",
+        "It should be [[moderately warm]].",
+        "I want [[easy care instructions]].",
+        "I prefer [[simple, cozy styling]].",
+        "My budget is [[around $85, max $140]].",
+        "I don\u2019t want [[quickly degrading fabrics]]."
+      ]
+    },
+    {
+      "id": "blanket_061",
+      "gender": "male",
+      "background": "Lives with roommates and wants a personal blanket that won\u2019t get mixed up or ruined in shared spaces.",
+      "ground_truth_need": "He needs a durable, easy-care blanket for daily couch use in a shared apartment. The dealbreaker is wash-and-wear toughness, followed by a distinctive but not loud look so it\u2019s easy to identify. He wants decent warmth and a comfortable feel, but durability comes first. It must survive frequent laundry and occasional spills. Target budget is $60 with a hard max of $110; he dislikes delicate fabrics and anything that becomes limp after washing.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[tough wash-and-wear durability]].",
+        "I need [[a distinctive look so it doesn\u2019t get mixed up]].",
+        "It should be [[comfortable for couch use]].",
+        "I want [[decent warmth for lounging]].",
+        "I need [[spill-friendly easy care]].",
+        "My budget is [[around $60, max $110]].",
+        "I don\u2019t want [[delicate fabrics that go limp]]."
+      ]
+    },
+    {
+      "id": "blanket_062",
+      "gender": "female",
+      "background": "Lives in a modern high-rise with strong AC and keeps a throw at every seating spot.",
+      "ground_truth_need": "She wants a soft throw blanket that\u2019s comfortable against bare arms in chilly air-conditioned rooms. The dealbreaker is softness on skin, followed by lightweight warmth that doesn\u2019t feel heavy. She prefers a clean, modern look and easy washing. Durability matters because she uses throws daily. Target budget is $75 with a hard max of $130; she dislikes scratchy textures and throws that look messy after a few washes.",
+      "context_trail": [
+        "I\u2019m looking for a throw blanket.",
+        "My main priority is [[very soft feel against skin]].",
+        "I need [[lightweight warmth for strong AC]].",
+        "It should have [[a clean modern look]].",
+        "I want [[easy machine washing]].",
+        "I need [[durability for daily use]].",
+        "My budget is [[around $75, max $130]].",
+        "I don\u2019t want [[textures that turn scratchy]]."
+      ]
+    },
+    {
+      "id": "blanket_063",
+      "gender": "non-binary",
+      "background": "Cares about sleep hygiene and washes bedding frequently to keep everything fresh and consistent.",
+      "ground_truth_need": "They need a bed blanket that can be washed often without losing shape, color, or hand-feel. The dealbreaker is fabric stability under frequent laundering, followed by breathability for comfortable sleep. They prefer a smooth, mid-weight blanket that layers easily. Durability is important, but comfort must remain consistent. Target budget is $130 with a hard max of $190; they dislike blankets that shrink, twist, or get rough over time.",
+      "context_trail": [
+        "I\u2019m looking for a bed blanket.",
+        "My top priority is [[staying consistent through frequent washing]].",
+        "I need [[breathability for comfortable sleep]].",
+        "It should be [[mid-weight and easy to layer]].",
+        "I want [[smooth texture, not fuzzy]].",
+        "I need [[durability without shrinking or twisting]].",
+        "My budget is [[around $130, max $190]].",
+        "I don\u2019t want [[fabric that gets rough over time]]."
+      ]
+    },
+    {
+      "id": "blanket_064",
+      "gender": "unspecified",
+      "background": "Owns a small dog that burrows under blankets and gets anxious without a cozy spot.",
+      "ground_truth_need": "They want a couch blanket that\u2019s comfortable for humans but also tough enough for a burrowing pet. The dealbreaker is snag resistance, followed by softness that feels cozy for the pet. It should wash easily and not hold odors. Medium warmth is fine. Target budget is $55 with a hard max of $95; they dislike loose knit throws and fabrics that trap pet hair and smells.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[resisting snags from a burrowing pet]].",
+        "I need [[softness that still feels cozy]].",
+        "It should be [[easy to wash often]].",
+        "I want [[material that doesn\u2019t hold odors]].",
+        "I need [[a medium warmth level]].",
+        "My budget is [[around $55, max $95]].",
+        "I don\u2019t want [[loose knits that trap hair]]."
+      ]
+    },
+    {
+      "id": "blanket_065",
+      "gender": "male",
+      "background": "Keeps an emergency kit for winter storms and wants reliable gear that won\u2019t fail when needed.",
+      "ground_truth_need": "He needs a dependable emergency blanket for cold-weather power outages. The dealbreaker is warmth in truly cold conditions, followed by durability and resistance to moisture. It should store compactly and be easy to clean after use. Size should cover one adult fully. Target budget is $80 with a hard max of $140; he dislikes flimsy materials and anything that\u2019s too small to matter.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[serious warmth for emergency cold]].",
+        "I need [[durability and moisture resistance]].",
+        "It should be [[compact for emergency storage]].",
+        "I want [[coverage for one adult fully]].",
+        "I need [[easy cleaning after use]].",
+        "My budget is [[around $80, max $140]].",
+        "I don\u2019t want [[tiny or flimsy materials]]."
+      ]
+    },
+    {
+      "id": "blanket_066",
+      "gender": "female",
+      "background": "Stays cold at night but gets irritated by stiff cords and bulky controllers on heated bedding.",
+      "ground_truth_need": "She wants an electric blanket for nightly use that feels like a normal blanket, not a gadget. The dealbreaker is comfort and flexibility without stiff wiring, followed by safe overnight features like auto shutoff and stable temperature control. She wants even heating and simple controls. Washability is important. Target budget is $110 with a hard max of $190; she dislikes bulky controllers, noisy clicks, and harsh textures.",
+      "context_trail": [
+        "I\u2019m looking for an electric blanket.",
+        "My main priority is [[flexible comfort without stiff wiring]].",
+        "I need [[safe overnight features like auto shutoff]].",
+        "It should have [[even heating across the blanket]].",
+        "I want [[simple, intuitive controls]].",
+        "I need [[washable construction]].",
+        "My budget is [[around $110, max $190]].",
+        "I don\u2019t want [[bulky controllers or harsh textures]]."
+      ]
+    },
+    {
+      "id": "blanket_067",
+      "gender": "non-binary",
+      "background": "Prefers natural textures and wants a blanket that feels breathable during long reading sessions.",
+      "ground_truth_need": "They want a breathable throw blanket with a natural feel for couch reading and napping. The dealbreaker is airflow and reduced heat buildup, followed by a tactile texture that feels natural rather than synthetic. They want moderate warmth, easy washing, and decent durability. Target budget is $95 with a hard max of $150; they dislike slick microfiber feel and blankets that get clammy.",
+      "context_trail": [
+        "I\u2019m looking for a throw blanket.",
+        "My top priority is [[breathability with low heat buildup]].",
+        "I need [[a natural-feeling texture, not synthetic]].",
+        "It should be [[moderately warm]].",
+        "I want [[easy washing]].",
+        "I need [[durability for regular couch use]].",
+        "My budget is [[around $95, max $150]].",
+        "I don\u2019t want [[a clammy microfiber feel]]."
+      ]
+    },
+    {
+      "id": "blanket_068",
+      "gender": "female",
+      "background": "Lives in a household with kids and wants a blanket that won\u2019t show stains or wear quickly.",
+      "ground_truth_need": "She needs a family-room blanket that hides minor stains and stays presentable. The dealbreaker is stain forgiveness (color/texture that doesn\u2019t show everything), followed by durability through rough use and washing. She wants soft-enough comfort and moderate warmth. Easy care is essential. Target budget is $70 with a hard max of $120; she dislikes pale colors that show every mark and fabrics that pill heavily.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[not showing stains easily]].",
+        "I need [[durability through rough family use]].",
+        "It should be [[easy to wash frequently]].",
+        "I want [[soft comfort for lounging]].",
+        "I need [[moderate warmth]].",
+        "My budget is [[around $70, max $120]].",
+        "I don\u2019t want [[heavy pilling over time]]."
+      ]
+    },
+    {
+      "id": "blanket_069",
+      "gender": "male",
+      "background": "Minimal sleeper who dislikes extra layers but needs something for occasional cold snaps.",
+      "ground_truth_need": "He wants a lightweight blanket that can be added quickly during colder nights without feeling like a heavy layer. The dealbreaker is low bulk, followed by decent warmth for occasional use. He wants easy care and simple, understated styling. Durability matters but not as much as packability. Target budget is $75 with a hard max of $120; he dislikes thick bedding and overly plush textures.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[very low bulk]].",
+        "I need [[enough warmth for cold snaps]].",
+        "It should be [[easy to wash and dry]].",
+        "I want [[simple understated styling]].",
+        "I prefer [[non-plush texture]].",
+        "My budget is [[around $75, max $120]].",
+        "I don\u2019t want [[thick, heavy bedding]]."
+      ]
+    },
+    {
+      "id": "blanket_070",
+      "gender": "unspecified",
+      "background": "Runs a short-term rental and needs blankets that withstand frequent turnovers and varied guest behavior.",
+      "ground_truth_need": "They need bed blankets for a rental that handle frequent laundering and unpredictable use. The dealbreaker is commercial-style durability, followed by easy, fast laundering without special handling. Appearance should be neutral and broadly appealing. Warmth should suit most guests year-round. Target budget is $60 per blanket with a hard max of $110 each; they dislike delicate fabrics that shrink, pill, or take too long to dry.",
+      "context_trail": [
+        "I\u2019m looking for blankets.",
+        "My main priority is [[commercial-level durability]].",
+        "I need [[fast, easy laundering between guests]].",
+        "It should be [[neutral and broadly appealing]].",
+        "I want [[year-round warmth for most guests]].",
+        "I need [[quick drying]].",
+        "My budget is [[around $60 each, max $110]].",
+        "I don\u2019t want [[shrinkage or heavy pilling]]."
+      ]
+    },
+    {
+      "id": "blanket_071",
+      "gender": "female",
+      "background": "Gets migraines triggered by overheating and needs bedding that stays temperature-neutral.",
+      "ground_truth_need": "She needs a bed blanket that stays temperature-neutral and prevents overheating. The dealbreaker is cooling performance, followed by breathability and moisture management. She wants a smooth, non-irritating feel and easy washing. Warmth is secondary; she\u2019d rather add layers when needed. Target budget is $160 with a hard max of $240; she dislikes heat-trapping plush and fabrics that feel damp against skin.",
+      "context_trail": [
+        "I\u2019m looking for a bed blanket.",
+        "My top priority is [[preventing overheating]].",
+        "I need [[breathability and moisture management]].",
+        "It should be [[smooth and non-irritating]].",
+        "I want [[easy washing]].",
+        "I\u2019m fine with [[less warmth if it stays cool]].",
+        "My budget is [[around $160, max $240]].",
+        "I don\u2019t want [[plush heat-trapping materials]]."
+      ]
+    },
+    {
+      "id": "blanket_072",
+      "gender": "male",
+      "background": "Likes heavy, cozy bedding and wants the classic 'hotel blanket' feel at home.",
+      "ground_truth_need": "He wants a bed blanket that feels substantial and cozy like hotel bedding. The dealbreaker is weighty comfort, followed by a smooth, neat appearance on the bed. He wants durable construction and easy care. Warmth should be moderate to high. Target budget is $140 with a hard max of $220; he dislikes flimsy blankets that don\u2019t feel substantial.",
+      "context_trail": [
+        "I\u2019m looking for a bed blanket.",
+        "My main priority is [[a substantial, hotel-like feel]].",
+        "I need [[a smooth, neat look on the bed]].",
+        "It should be [[durable construction]].",
+        "I want [[easy washing and care]].",
+        "I need [[moderate-to-high warmth]].",
+        "My budget is [[around $140, max $220]].",
+        "I don\u2019t want [[flimsy lightweight blankets]]."
+      ]
+    },
+    {
+      "id": "blanket_073",
+      "gender": "non-binary",
+      "background": "Has a very small washer and dryer and struggles with bulky bedding that doesn\u2019t fit.",
+      "ground_truth_need": "They need a blanket that can be washed in a compact washer and dryer without becoming a tangled mess. The dealbreaker is laundry-machine compatibility for small capacity machines, followed by decent warmth for everyday use. They want a material that dries reasonably fast and resists pilling. Target budget is $100 with a hard max of $160; they dislike oversized heavy blankets that can\u2019t be washed at home.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[fitting in a small washer and dryer]].",
+        "I need [[reasonable drying time]].",
+        "It should be [[warm enough for daily use]].",
+        "I want [[pilling resistance]].",
+        "I prefer [[material that won\u2019t tangle badly]].",
+        "My budget is [[around $100, max $160]].",
+        "I don\u2019t want [[bulky bedding that needs a laundromat]]."
+      ]
+    },
+    {
+      "id": "blanket_074",
+      "gender": "female",
+      "background": "Enjoys minimalist luxury and is willing to pay more for a blanket that feels premium and lasts.",
+      "ground_truth_need": "She wants a premium bed blanket that feels luxurious and holds up for years. The dealbreaker is high-end hand-feel and finish, followed by proven durability and craftsmanship. She prefers breathable materials and a refined, understated look. Washability is preferred but she will accept careful care if longevity is clear. Target budget is $280 with a hard max of $450; she dislikes mass-market fluff and wants real material quality.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[a truly premium, luxurious feel]].",
+        "I need [[craftsmanship and long-term durability]].",
+        "It should be [[breathable, not heat-trapping]].",
+        "I want [[an understated refined look]].",
+        "I\u2019m okay with [[careful maintenance if it lasts]].",
+        "My budget is [[around $280, max $450]].",
+        "I don\u2019t want [[mass-market fluff quality]]."
+      ]
+    },
+    {
+      "id": "blanket_075",
+      "gender": "male",
+      "background": "Wants a blanket for post-gym recovery and uses it on the couch while stretching.",
+      "ground_truth_need": "He needs a blanket that feels comfortable against skin after workouts and is easy to clean. The dealbreaker is easy washing after sweaty use, followed by softness that feels good during recovery. He wants moderate warmth and durable fabric. Size should work on a couch and for floor stretching. Target budget is $60 with a hard max of $100; he dislikes delicate fabrics and anything that holds odors.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[easy washing after workouts]].",
+        "I need [[soft comfort for recovery]].",
+        "It should be [[durable fabric]].",
+        "I want [[moderate warmth]].",
+        "I need [[a size that works for stretching]].",
+        "My budget is [[around $60, max $100]].",
+        "I don\u2019t want [[materials that hold odors]]."
+      ]
+    },
+    {
+      "id": "blanket_076",
+      "gender": "female",
+      "background": "Often hosts outdoor dinners and wants an attractive blanket basket for guests on chilly evenings.",
+      "ground_truth_need": "She needs several throws that look attractive in a basket and keep guests warm outdoors. The dealbreaker is outdoor-appropriate warmth, followed by a stylish appearance that complements patio decor. She wants easy cleaning since they may pick up dirt or spills. Durability matters. Target budget is $70 per blanket with a hard max of $130 each; she dislikes blankets that snag easily and anything that looks cheap.",
+      "context_trail": [
+        "I\u2019m looking for throw blankets.",
+        "My main priority is [[keeping guests warm outdoors]].",
+        "I need [[a stylish look for patio decor]].",
+        "It should be [[easy to clean after spills]].",
+        "I want [[durability for repeated hosting]].",
+        "I need [[snag resistance]].",
+        "My budget is [[around $70 each, max $130]].",
+        "I don\u2019t want [[cheap-looking materials]]."
+      ]
+    },
+    {
+      "id": "blanket_077",
+      "gender": "non-binary",
+      "background": "Has chronic pain and uses blankets for gentle warmth without heavy pressure.",
+      "ground_truth_need": "They need a blanket that provides gentle warmth without heaviness or restrictive pressure. The dealbreaker is lightweight comfort, followed by soft texture that doesn\u2019t irritate sensitive areas. They want breathable warmth and easy washing. Durability matters but comfort is paramount. Target budget is $120 with a hard max of $180; they dislike weighted blankets and rough fabrics.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[gentle warmth without heaviness]].",
+        "I need [[a very soft, non-irritating texture]].",
+        "It should be [[breathable warmth]].",
+        "I want [[easy washing]].",
+        "I need [[comfort that doesn\u2019t feel restrictive]].",
+        "My budget is [[around $120, max $180]].",
+        "I don\u2019t want [[weighted or rough materials]]."
+      ]
+    },
+    {
+      "id": "blanket_078",
+      "gender": "male",
+      "background": "Works outdoors and wants a blanket that can serve as a rugged ground cover when needed.",
+      "ground_truth_need": "He needs a rugged blanket that can handle being placed on the ground without tearing. The dealbreaker is abrasion resistance, followed by easy cleaning after dirt and mud. He wants decent warmth and a size that\u2019s useful for breaks or emergencies. Target budget is $90 with a hard max of $160; he dislikes delicate weaves and blankets that soak up moisture quickly.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[abrasion resistance for ground use]].",
+        "I need [[easy cleaning after dirt and mud]].",
+        "It should be [[warm enough for outdoor breaks]].",
+        "I want [[a useful, practical size]].",
+        "I need [[material that doesn\u2019t soak up moisture fast]].",
+        "My budget is [[around $90, max $160]].",
+        "I don\u2019t want [[delicate weaves]]."
+      ]
+    },
+    {
+      "id": "blanket_079",
+      "gender": "female",
+      "background": "Lives in a bright apartment and wants bedding that looks crisp and tidy even when casually styled.",
+      "ground_truth_need": "She wants a bed blanket that looks crisp and polished without constant fussing. The dealbreaker is a tidy, structured appearance, followed by moderate warmth for everyday use. She wants easy care and durability. She prefers solid or subtle patterns. Target budget is $150 with a hard max of $230; she dislikes blankets that look wrinkled or sloppy immediately after making the bed.",
+      "context_trail": [
+        "I\u2019m looking for a bed blanket.",
+        "My main priority is [[a crisp, tidy look on the bed]].",
+        "I need [[moderate everyday warmth]].",
+        "It should be [[easy to care for]].",
+        "I want [[durability over time]].",
+        "I prefer [[solid or subtle patterns]].",
+        "My budget is [[around $150, max $230]].",
+        "I don\u2019t want [[a wrinkly, sloppy drape]]."
+      ]
+    },
+    {
+      "id": "blanket_080",
+      "gender": "unspecified",
+      "background": "Has a tight budget after a recent move and needs basic bedding quickly.",
+      "ground_truth_need": "They need an affordable bed blanket that\u2019s good enough for daily use while they rebuild their household. The dealbreaker is staying within a strict budget, followed by basic durability so it doesn\u2019t fall apart immediately. They want simple washing and decent warmth. Appearance is secondary. Target budget is $35 with a hard max of $55; they dislike anything that requires special care or feels extremely thin.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[staying under a strict budget]].",
+        "I need [[basic durability for daily use]].",
+        "It should be [[easy to wash and dry]].",
+        "I want [[decent warmth]].",
+        "I don\u2019t care much about [[fancy appearance]].",
+        "My budget is [[target $35, max $55]].",
+        "I don\u2019t want [[something extremely thin]]."
+      ]
+    },
+    {
+      "id": "blanket_081",
+      "gender": "female",
+      "background": "Lives in a drafty historic home and prefers traditional comforts without modern gimmicks.",
+      "ground_truth_need": "She needs a classic bed blanket that provides dependable warmth in a cold, older house. The dealbreaker is consistent insulation without electronics, followed by durability that lasts many winters. She wants a soft-enough feel for skin contact and simple care. Appearance should be traditional and understated. Target budget is $140 with a hard max of $220; she dislikes novelty features and thin decorative throws that don\u2019t insulate well.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[reliable warmth without electronics]].",
+        "I need [[durability for many winters]].",
+        "It should be [[comfortable against skin]].",
+        "I want [[simple, traditional styling]].",
+        "I need [[easy care at home]].",
+        "My budget is [[around $140, max $220]].",
+        "I don\u2019t want [[thin decorative blankets]]."
+      ]
+    },
+    {
+      "id": "blanket_082",
+      "gender": "male",
+      "background": "Sleeps lightly and wakes up if bedding shifts or bunches during the night.",
+      "ground_truth_need": "He needs a bed blanket that stays in place and maintains an even surface while sleeping. The dealbreaker is stability with minimal shifting, followed by moderate warmth that doesn\u2019t cause overheating. He prefers a smooth fabric and quiet movement. Washability and durability matter for nightly use. Target budget is $120 with a hard max of $180; he dislikes slippery fabrics and uneven hems.",
+      "context_trail": [
+        "I\u2019m looking for a bed blanket.",
+        "My main priority is [[staying in place without shifting]].",
+        "I need [[moderate warmth for sleep]].",
+        "It should be [[smooth and quiet when moving]].",
+        "I want [[even edges and consistent drape]].",
+        "I need [[washability for frequent use]].",
+        "My budget is [[around $120, max $180]].",
+        "I don\u2019t want [[slippery fabrics]]."
+      ]
+    },
+    {
+      "id": "blanket_083",
+      "gender": "non-binary",
+      "background": "Frequently hosts friends overnight and wants flexible bedding that adapts to different sleepers.",
+      "ground_truth_need": "They need a versatile blanket that works for guests with different temperature preferences. The dealbreaker is adaptability through layering, followed by neutral comfort that most people like. They want easy washing and durability for frequent turnover. Size should work on couch or bed. Target budget is $95 with a hard max of $150; they dislike polarizing textures and difficult care.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[easy layering for different sleepers]].",
+        "I need [[broadly comfortable texture]].",
+        "It should be [[easy to wash often]].",
+        "I want [[durability for guest use]].",
+        "I need [[flexible couch-or-bed sizing]].",
+        "My budget is [[around $95, max $150]].",
+        "I don\u2019t want [[polarizing materials]]."
+      ]
+    },
+    {
+      "id": "blanket_084",
+      "gender": "female",
+      "background": "Works long hours and wants a comforting end-of-day routine centered around the couch.",
+      "ground_truth_need": "She wants a couch blanket that feels comforting and relaxing after work. The dealbreaker is immediate coziness, followed by softness that feels indulgent. She still wants decent warmth and easy care. Durability matters with daily use. Target budget is $85 with a hard max of $140; she dislikes scratchy textures and blankets that lose softness quickly.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[immediate cozy comfort]].",
+        "I need [[very soft texture]].",
+        "It should be [[warm enough for evenings]].",
+        "I want [[easy washing at home]].",
+        "I need [[durability for daily use]].",
+        "My budget is [[around $85, max $140]].",
+        "I don\u2019t want [[softness that fades fast]]."
+      ]
+    },
+    {
+      "id": "blanket_085",
+      "gender": "male",
+      "background": "Prefers simple gear and wants a blanket that feels utilitarian rather than decorative.",
+      "ground_truth_need": "He needs a no-nonsense blanket that prioritizes function over looks. The dealbreaker is durability, followed by warmth sufficient for sleeping or lounging. He wants easy care and a straightforward design. Size should be practical. Target budget is $70 with a hard max of $120; he dislikes decorative trims and overly styled patterns.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[rugged, no-nonsense durability]].",
+        "I need [[reliable warmth]].",
+        "It should be [[easy to wash and dry]].",
+        "I want [[simple, utilitarian design]].",
+        "I need [[practical sizing]].",
+        "My budget is [[around $70, max $120]].",
+        "I don\u2019t want [[decorative extras]]."
+      ]
+    },
+    {
+      "id": "blanket_086",
+      "gender": "unspecified",
+      "background": "Lives in a coastal area and deals with salty air and faster fabric wear.",
+      "ground_truth_need": "They need a blanket that resists wear and odor in a salty, humid environment. The dealbreaker is resistance to odor and moisture effects, followed by durability. They want moderate warmth and easy washing. Size should suit couch or bed. Target budget is $110 with a hard max of $170; they dislike fabrics that get stiff or smelly quickly.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[resisting moisture and odor]].",
+        "I need [[durability in a coastal environment]].",
+        "It should be [[easy to wash often]].",
+        "I want [[moderate warmth]].",
+        "I need [[flexible sizing]].",
+        "My budget is [[around $110, max $170]].",
+        "I don\u2019t want [[fabric that stiffens quickly]]."
+      ]
+    },
+    {
+      "id": "blanket_087",
+      "gender": "female",
+      "background": "Has aesthetic sensitivity and wants a blanket that photographs well for social media.",
+      "ground_truth_need": "She wants a throw blanket that looks good in photos while still being usable. The dealbreaker is visual texture and color that photograph well, followed by softness for real use. She wants moderate warmth and manageable care. Durability matters but aesthetics lead. Target budget is $100 with a hard max of $160; she dislikes shiny synthetics and colors that fade unevenly.",
+      "context_trail": [
+        "I\u2019m looking for a throw blanket.",
+        "My top priority is [[a photogenic look and texture]].",
+        "I need [[softness for actual use]].",
+        "It should be [[moderately warm]].",
+        "I want [[care that\u2019s not complicated]].",
+        "I need [[durability so it stays presentable]].",
+        "My budget is [[around $100, max $160]].",
+        "I don\u2019t want [[uneven fading or shine]]."
+      ]
+    },
+    {
+      "id": "blanket_088",
+      "gender": "male",
+      "background": "Sleeps with a partner who moves a lot and needs bedding that adapts without tangling.",
+      "ground_truth_need": "He needs a bed blanket that accommodates movement without twisting or bunching. The dealbreaker is flexibility without tangling, followed by even warmth. He wants smooth fabric and easy washing. Durability matters for nightly use. Target budget is $130 with a hard max of $200; he dislikes heavy blankets that restrict movement.",
+      "context_trail": [
+        "I\u2019m looking for a bed blanket.",
+        "My main priority is [[not tangling when we move]].",
+        "I need [[even warmth across the bed]].",
+        "It should be [[smooth and flexible]].",
+        "I want [[easy washing]].",
+        "I need [[durability for nightly use]].",
+        "My budget is [[around $130, max $200]].",
+        "I don\u2019t want [[restrictive heavy blankets]]."
+      ]
+    },
+    {
+      "id": "blanket_089",
+      "gender": "non-binary",
+      "background": "Spends evenings reading in bed and wants warmth without losing mobility.",
+      "ground_truth_need": "They need a bed blanket that keeps them warm while allowing arm movement for reading. The dealbreaker is flexibility and drape, followed by moderate warmth. They want a soft, breathable feel and easy washing. Durability is important. Target budget is $90 with a hard max of $150; they dislike stiff blankets that limit movement.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[easy movement while staying warm]].",
+        "I need [[moderate warmth for reading]].",
+        "It should be [[soft and breathable]].",
+        "I want [[easy washing]].",
+        "I need [[durability for daily use]].",
+        "My budget is [[around $90, max $150]].",
+        "I don\u2019t want [[stiff, restrictive fabric]]."
+      ]
+    },
+    {
+      "id": "blanket_090",
+      "gender": "female",
+      "background": "Lives in a rental with strict laundry rules and limited drying options.",
+      "ground_truth_need": "She needs a blanket that dries quickly and doesn\u2019t require special laundry settings. The dealbreaker is fast drying time, followed by moderate warmth. She wants easy care and decent durability. Appearance is secondary. Target budget is $75 with a hard max of $120; she dislikes heavy blankets that take hours to dry.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[fast drying after washing]].",
+        "I need [[moderate everyday warmth]].",
+        "It should be [[easy care with simple settings]].",
+        "I want [[durability for regular use]].",
+        "I don\u2019t care much about [[decorative appearance]].",
+        "My budget is [[around $75, max $120]].",
+        "I don\u2019t want [[heavy slow-drying fabric]]."
+      ]
+    },
+    {
+      "id": "blanket_091",
+      "gender": "male",
+      "background": "Prefers cool bedrooms and only needs light warmth as a finishing layer.",
+      "ground_truth_need": "He wants a light blanket that adds just enough warmth in a cool room. The dealbreaker is minimal insulation, followed by breathability. He wants easy washing and a smooth feel. Durability matters but weight is key. Target budget is $85 with a hard max of $130; he dislikes thick blankets that trap heat.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[very light insulation]].",
+        "I need [[high breathability]].",
+        "It should be [[smooth and comfortable]].",
+        "I want [[easy washing]].",
+        "I need [[reasonable durability]].",
+        "My budget is [[around $85, max $130]].",
+        "I don\u2019t want [[heat-trapping thickness]]."
+      ]
+    },
+    {
+      "id": "blanket_092",
+      "gender": "female",
+      "background": "Uses blankets for afternoon naps and wants something easy to grab and fold.",
+      "ground_truth_need": "She needs a nap blanket that\u2019s easy to handle and store. The dealbreaker is lightweight handling, followed by comfort for short rests. She wants moderate warmth and easy washing. Durability matters with frequent folding. Target budget is $55 with a hard max of $95; she dislikes bulky blankets that are awkward to fold.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[lightweight and easy to fold]].",
+        "I need [[comfortable feel for naps]].",
+        "It should be [[moderately warm]].",
+        "I want [[easy washing]].",
+        "I need [[durability for frequent folding]].",
+        "My budget is [[around $55, max $95]].",
+        "I don\u2019t want [[bulky awkward blankets]]."
+      ]
+    },
+    {
+      "id": "blanket_093",
+      "gender": "unspecified",
+      "background": "Cares for an elderly relative and wants gentle, manageable bedding.",
+      "ground_truth_need": "They need a blanket that\u2019s warm but easy to adjust for an older adult. The dealbreaker is manageable weight, followed by softness that doesn\u2019t irritate sensitive skin. They want easy washing and decent durability. Target budget is $100 with a hard max of $160; they dislike heavy or stiff blankets.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[manageable weight for easy adjustment]].",
+        "I need [[softness for sensitive skin]].",
+        "It should be [[warm without heaviness]].",
+        "I want [[easy washing]].",
+        "I need [[durability for daily care]].",
+        "My budget is [[around $100, max $160]].",
+        "I don\u2019t want [[stiff or heavy fabric]]."
+      ]
+    },
+    {
+      "id": "blanket_094",
+      "gender": "male",
+      "background": "Keeps a minimalist camping kit and wants a blanket that doubles for home and travel.",
+      "ground_truth_need": "He needs a blanket that works both at home and for occasional camping. The dealbreaker is versatility across indoor and outdoor use, followed by durability. He wants decent warmth and easy cleaning. Packability matters. Target budget is $110 with a hard max of $180; he dislikes single-use items.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[indoor and outdoor versatility]].",
+        "I need [[durability for camping use]].",
+        "It should be [[warm enough for cool nights]].",
+        "I want [[easy cleaning]].",
+        "I need [[good packability]].",
+        "My budget is [[around $110, max $180]].",
+        "I don\u2019t want [[single-purpose gear]]."
+      ]
+    },
+    {
+      "id": "blanket_095",
+      "gender": "female",
+      "background": "Likes layering textures on the bed and wants a blanket that complements other bedding.",
+      "ground_truth_need": "She wants a bed blanket that layers well visually and physically with other bedding. The dealbreaker is compatible texture and thickness, followed by moderate warmth. She wants easy care and good durability. Style matters but must be versatile. Target budget is $120 with a hard max of $190; she dislikes overly bulky layers.",
+      "context_trail": [
+        "I\u2019m looking for a bed blanket.",
+        "My top priority is [[layering well with other bedding]].",
+        "I need [[moderate warmth]].",
+        "It should be [[not too thick or bulky]].",
+        "I want [[easy washing]].",
+        "I need [[durability for daily use]].",
+        "My budget is [[around $120, max $190]].",
+        "I don\u2019t want [[awkward bulky layers]]."
+      ]
+    },
+    {
+      "id": "blanket_096",
+      "gender": "non-binary",
+      "background": "Works late nights and wants a blanket that doesn\u2019t feel oppressive or overly warm.",
+      "ground_truth_need": "They need a blanket that provides comfort without heaviness during late-night work breaks. The dealbreaker is low pressure and breathability, followed by light warmth. They want easy washing and durability. Size should suit couch use. Target budget is $80 with a hard max of $130; they dislike heavy or insulating blankets.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[comfort without pressure]].",
+        "I need [[breathable, light warmth]].",
+        "It should be [[easy to wash]].",
+        "I want [[durability for regular use]].",
+        "I need [[couch-friendly sizing]].",
+        "My budget is [[around $80, max $130]].",
+        "I don\u2019t want [[heavy insulating blankets]]."
+      ]
+    },
+    {
+      "id": "blanket_097",
+      "gender": "male",
+      "background": "Enjoys weekend naps outdoors on the porch during cooler months.",
+      "ground_truth_need": "He needs a blanket that\u2019s comfortable outdoors for porch naps. The dealbreaker is warmth in cool air, followed by durability against outdoor exposure. He wants easy cleaning and a size suitable for lounging. Target budget is $90 with a hard max of $150; he dislikes delicate fabrics.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[warmth in outdoor air]].",
+        "I need [[durability for porch use]].",
+        "It should be [[easy to clean]].",
+        "I want [[lounging-friendly size]].",
+        "I need [[moderate weight]].",
+        "My budget is [[around $90, max $150]].",
+        "I don\u2019t want [[delicate fabrics]]."
+      ]
+    },
+    {
+      "id": "blanket_098",
+      "gender": "female",
+      "background": "Recently downsized and wants fewer but better-quality household items.",
+      "ground_truth_need": "She wants one high-quality blanket that replaces several mediocre ones. The dealbreaker is overall quality and longevity, followed by versatile comfort. She wants easy care and a neutral style. Budget is higher for the right item. Target budget is $180 with a hard max of $280; she dislikes cheap-feeling fabrics.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[high overall quality]].",
+        "I need [[long-term durability]].",
+        "It should be [[comfortable in many situations]].",
+        "I want [[easy care]].",
+        "I need [[neutral styling]].",
+        "My budget is [[around $180, max $280]].",
+        "I don\u2019t want [[cheap-feeling materials]]."
+      ]
+    },
+    {
+      "id": "blanket_099",
+      "gender": "unspecified",
+      "background": "Has a sensory aversion to static and dislikes blankets that cling or crackle.",
+      "ground_truth_need": "They need a blanket that minimizes static buildup. The dealbreaker is low static behavior, followed by comfortable warmth. They want smooth texture and easy washing. Durability matters. Target budget is $95 with a hard max of $150; they dislike synthetic fabrics that cling.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My top priority is [[minimal static buildup]].",
+        "I need [[comfortable warmth]].",
+        "It should be [[smooth texture]].",
+        "I want [[easy washing]].",
+        "I need [[durability for regular use]].",
+        "My budget is [[around $95, max $150]].",
+        "I don\u2019t want [[clingy synthetic fabric]]."
+      ]
+    },
+    {
+      "id": "blanket_100",
+      "gender": "male",
+      "background": "Setting up his first apartment and wants one dependable blanket to start with.",
+      "ground_truth_need": "He needs a reliable all-purpose blanket for sleeping and lounging as he sets up his first place. The dealbreaker is versatility, followed by durability so it lasts a few years. He wants easy care, decent warmth, and a simple look. Target budget is $70 with a hard max of $120; he dislikes anything fussy or fragile.",
+      "context_trail": [
+        "I\u2019m looking for a blanket.",
+        "My main priority is [[versatility for bed and couch]].",
+        "I need [[durability for everyday use]].",
+        "It should be [[easy to wash and dry]].",
+        "I want [[decent warmth]].",
+        "I need [[simple styling]].",
+        "My budget is [[around $70, max $120]].",
+        "I don\u2019t want [[fussy or fragile items]]."
+      ]
+    }
+  ]
+}

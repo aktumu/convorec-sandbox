@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "wallet_001",
+      "gender": "male",
+      "background": "Commutes by bike and grabs coffee daily, carrying essentials in a front pocket and hating bulky gear. ",
+      "ground_truth_need": "He wants a front-pocket minimalist wallet that stays genuinely slim while securely holding 6\u20138 cards and 2\u20135 folded bills. The top priority is card retention: stretched slots that let IDs slide out are a dealbreaker. Next is thinness and comfort when sitting; he will sacrifice extra compartments to avoid bulk. He prefers full-grain leather with tight stitching and no exterior pockets. RFID blocking is nice-to-have, not required. He dislikes loud logos and metal edges that scratch phones. Budget target is $60, with a hard max of $90 if durability is clearly better.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "My main priority is [[card slots that won\u2019t stretch out and drop my ID]].",
+        "I also need it [[to stay slim enough for a front pocket]].",
+        "I strongly prefer [[full-grain leather with tight stitching]].",
+        "Please avoid [[any exterior card pockets]].",
+        "I\u2019d like it [[to hold about 6\u20138 cards comfortably]].",
+        "I\u2019m aiming for [[around $60, hard max $90]].",
+        "If possible, add [[RFID blocking as a bonus, not a must]]."
+      ]
+    },
+    {
+      "id": "wallet_002",
+      "gender": "female",
+      "background": "Works in hospitality in a coin-heavy city and needs something neat for tips, transit cards, and quick payments.",
+      "ground_truth_need": "She needs a compact wallet that prioritizes coin storage without turning into a pouch that explodes in her bag. A secure coin compartment (zip or snap that won\u2019t pop open) is the dealbreaker because she carries lots of loose change from tips. Next is durability: she\u2019s replacing a fabric coin purse whose seams and lining wore out quickly. She wants enough room for 4\u20136 cards and a few bills, but coins matter most. She prefers leather or tough nylon, in a bright color to spot easily. Budget target is $45 with a firm max of $80; she\u2019ll pay more only for hardware that won\u2019t fail.",
+      "context_trail": [
+        "I need a new wallet.",
+        "The most important thing is [[a secure coin compartment that won\u2019t spill]].",
+        "I need [[hardware like zippers/snaps that won\u2019t break quickly]].",
+        "I\u2019d like it [[small enough to fit in a small crossbody]].",
+        "It should still [[hold 4\u20136 cards without bending them]].",
+        "I prefer [[leather or heavy-duty nylon]].",
+        "My budget is [[around $45, hard max $80]].",
+        "A bright option would help, like [[a color that\u2019s easy to spot]]."
+      ]
+    },
+    {
+      "id": "wallet_003",
+      "gender": "male",
+      "background": "Frequent business traveler who carries multiple IDs and boarding passes, and wants one organizer that stays tidy on flights.",
+      "ground_truth_need": "He wants a travel document wallet that holds two passports, an international driver\u2019s permit, 8\u201312 cards, and mixed currencies, plus space for tickets/receipts. The primary driver is organization: dedicated slots so documents don\u2019t slide around, and it must close securely. Next is durability for constant travel\u2014stitching and lining that won\u2019t tear. He\u2019s fine with leather or heavy nylon but prefers a premium feel without paying only for branding. Size can be larger than pocketable, but it must fit a carry-on outer pocket. Budget target is $120 with a hard max of $200 if it clearly improves longevity and layout.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "I need [[a travel organizer that fits two passports and tickets]].",
+        "It must have [[a secure closure so documents can\u2019t fall out]].",
+        "I want [[durable lining and stitching for heavy travel]].",
+        "It should [[hold 8\u201312 cards plus mixed currency]].",
+        "I prefer [[quality materials over paying for a brand name]].",
+        "My budget is [[target $120, hard max $200]].",
+        "Ideally it [[fits in an outer carry-on pocket without being floppy]]."
+      ]
+    },
+    {
+      "id": "wallet_004",
+      "gender": "unspecified",
+      "background": "Minimalist dresser who hates back-pocket bulk and wants something professional-looking for office days and dinners out.",
+      "ground_truth_need": "They want a slim bifold or card case that looks understated and professional, prioritizing thinness and clean lines. The dealbreaker is bulk: it cannot feel like sitting on a brick, and it must fit comfortably in a front pocket. Next is durability\u2014no peeling \u201cgenuine leather\u201d coatings and no torn interior fabric within a year. Capacity needs are moderate: 6\u20137 cards and 3\u20138 bills, with no coin pocket required. They prefer black or dark brown leather, minimal branding, and smooth edges. Budget target is $75 with a hard max of $130 if build quality is meaningfully better.",
+      "context_trail": [
+        "I want to buy a wallet.",
+        "My top priority is [[keeping it very slim for front-pocket carry]].",
+        "I also need [[materials that won\u2019t peel or rip inside over time]].",
+        "It should [[look professional with minimal branding]].",
+        "I only need [[room for about 6\u20137 cards]].",
+        "I usually carry [[a few bills, not a lot of cash]].",
+        "I\u2019m budgeting [[around $75, hard max $130]].",
+        "I\u2019d prefer [[black or dark brown leather]]."
+      ]
+    },
+    {
+      "id": "wallet_005",
+      "gender": "male",
+      "background": "Lives in the UK, uses cash occasionally, and wants something tough that\u2019s easy to buy locally without importing hassle.",
+      "ground_truth_need": "He needs a small, tough wallet available in the UK with minimal shipping friction, ideally from common online retailers. The dealbreaker is affordability and access: he wants something under \u00a330 and doesn\u2019t want to hunt obscure US-only brands. Next is durability\u2014his current compact wallet is breaking down at the seams. He carries 2\u20134 cards, an ID, and UK notes, and he\u2019s open to a money-clip style if it stays compact. Materials can be leather, metal-and-leather, or robust fabric, but it must feel sturdy. He dislikes oversized bifolds and anything that prints heavily in slim trousers.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The key thing is [[I need it available in the UK without hassle]].",
+        "I\u2019m trying to keep it [[under \u00a330]].",
+        "It has to be [[tough enough to not fall apart at the seams]].",
+        "I want [[a small size that doesn\u2019t print in my pocket]].",
+        "It only needs [[space for 2\u20134 cards and an ID]].",
+        "It should handle [[UK notes without sticking out]].",
+        "I\u2019m open to [[a money-clip style if it stays compact]]."
+      ]
+    },
+    {
+      "id": "wallet_006",
+      "gender": "female",
+      "background": "Buying an anniversary gift and wants something nicer than a department-store wallet, with personalization and long-term wear.",
+      "ground_truth_need": "She wants a gift-worthy leather wallet that can be personalized with initials, prioritizing craftsmanship and longevity over trendy branding. The dealbreaker is gift quality: it must feel premium in hand, with clean stitching and leather that develops patina instead of cracking. Next is functional capacity for business travel: it should hold credit cards, business cards, cash, and receipts without becoming sloppy. A classic bifold is preferred, but any pocket-sized format is fine if it stays organized. She prefers darker colors and subtle design. Budget target is $90 with a hard max of $150; she\u2019ll stretch only if personalization and build quality are strong.",
+      "context_trail": [
+        "I need a wallet.",
+        "This is a gift, so [[it has to feel premium and well-made]].",
+        "I want [[initials embossing or personalization]].",
+        "It should [[hold cards, business cards, and receipts neatly]].",
+        "I prefer [[real leather that will patina over time]].",
+        "A classic shape is best, like [[a pocket-sized bifold]].",
+        "My budget is [[around $90, hard max $150]].",
+        "I\u2019d like [[a dark, understated look with minimal logos]]."
+      ]
+    },
+    {
+      "id": "wallet_007",
+      "gender": "male",
+      "background": "Carries multiple permits and IDs for work and is tired of leather wallets wearing out in the same weak spots.",
+      "ground_truth_need": "He wants a card-focused wallet that protects cards and lasts, ideally in metal (or metal-leather hybrid) because leather corners and interiors have worn out for him. The dealbreaker is structural durability: it must not crack, peel, or loosen under daily use, and it should protect cards from bending. Next is capacity: he carries 8\u201310 cards including multiple IDs and permits, plus occasional cash. He prefers a secure closure or retention mechanism that won\u2019t spring open unexpectedly. He dislikes bulky \u201ctactical\u201d styling and sharp edges. Budget target is $70 with a hard max of $140 if the build is notably better.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "My biggest need is [[a durable metal or metal-leather build that won\u2019t wear out]].",
+        "It must [[securely retain cards without popping open]].",
+        "I need [[space for 8\u201310 cards including permits]].",
+        "It should [[protect cards from bending or damage]].",
+        "I prefer [[smooth edges that won\u2019t scratch my phone]].",
+        "Budget-wise I\u2019m at [[about $70, max $140]].",
+        "I want [[a clean look, not overly tactical]]."
+      ]
+    },
+    {
+      "id": "wallet_008",
+      "gender": "female",
+      "background": "Runs errands on foot and wants a zipper wallet that\u2019s colorful, secure, and easy to find in a tote.",
+      "ground_truth_need": "She needs a zip-around wallet that closes fully so nothing slips out in transit. The dealbreaker is closure security: she\u2019s replacing an open wallet that let cards migrate and occasionally fall out. Next is color\u2014she wants something bright or distinctive for quick visibility. It should hold 6\u201310 cards and some folded cash; coins are optional but a small coin section is a plus. She prefers leather for feel, but will accept coated canvas if it\u2019s durable and the zipper is high-quality. She dislikes overly pricey designer markups. Budget target is $80 with a hard max of $140.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The must-have is [[a full zipper closure so nothing can slip out]].",
+        "I really want [[a bright or distinctive color]].",
+        "It should [[hold 6\u201310 cards without getting misshapen]].",
+        "I\u2019d prefer [[leather, but durable canvas is okay]].",
+        "The zipper needs [[smooth hardware that won\u2019t snag]].",
+        "I\u2019m looking to spend [[around $80, hard max $140]].",
+        "A small section for change would be nice, like [[a tiny coin pocket]]."
+      ]
+    },
+    {
+      "id": "wallet_009",
+      "gender": "male",
+      "background": "Uses cash frequently and prefers traditional layouts, but keeps ruining wallets by overstuffing them with cards and receipts.",
+      "ground_truth_need": "He wants a traditional leather bifold that handles cash well and doesn\u2019t make bills hard to remove or insert. The dealbreaker is cash usability: the bill compartment must be easy to access and sized for US notes without awkward folding. Next is durability because his interiors tear and stitching loosens after 1\u20132 years. He needs generous card storage (8\u201312) and some space for receipts, but he wants to avoid extreme thickness if possible. An ID window is preferred. He prefers brown leather that shows patina and minimal branding. Budget target is $100 with a hard max of $175.",
+      "context_trail": [
+        "I need a new wallet.",
+        "My main priority is [[easy access to cash without fighting the bill pocket]].",
+        "I need [[a build that won\u2019t rip inside after a year or two]].",
+        "It should [[hold 8\u201312 cards plus some receipts]].",
+        "I prefer [[a traditional leather bifold layout]].",
+        "An extra feature I like is [[a clear ID window]].",
+        "My budget is [[around $100, hard max $175]].",
+        "I\u2019d like [[brown leather that develops a nice patina]]."
+      ]
+    },
+    {
+      "id": "wallet_010",
+      "gender": "unspecified",
+      "background": "Moves between Japan and the US for work and needs a wallet that handles taller banknotes without looking messy.",
+      "ground_truth_need": "They need a slim leather wallet compatible with taller Japanese bills so notes don\u2019t stick out. The dealbreaker is currency fit: if the bills protrude, it\u2019s unacceptable. Next is slimness for everyday carry, but it must still accommodate a cash-heavy lifestyle (more cash than cards). They are open to bifold or a slim cash-friendly design, as long as it doesn\u2019t get overly thick. They want durable leather and stitching with secure card retention for 4\u20136 cards. RFID is optional. Budget target is $85 with a hard max of $150 to get the right dimensions and longevity.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The dealbreaker is [[it must fit taller Japanese bills without sticking out]].",
+        "I also want [[a slim profile for daily carry]].",
+        "Since I use cash a lot, it needs [[a cash-friendly layout]].",
+        "I\u2019d like [[durable leather and stitching]].",
+        "It should still [[securely hold about 4\u20136 cards]].",
+        "My budget is [[around $85, hard max $150]].",
+        "I\u2019m open on style, but [[bifold is fine if it stays neat]]."
+      ]
+    },
+    {
+      "id": "wallet_011",
+      "gender": "male",
+      "background": "Keeps two wallets\u2014one stays at home\u2014and wants a tiny \u201cgoing out\u201d wallet for ID, one card, and some cash.",
+      "ground_truth_need": "He wants a very slim secondary wallet for nights out, holding an ID, one primary card (maybe two), and a small amount of cash. The dealbreaker is minimal size and comfort: it must disappear in a front pocket and not feel cumbersome. Next is a secure money clip or retention method that won\u2019t spring open. He\u2019s okay with leather or a metal clip design if it\u2019s not sharp. He dislikes bulky bifolds for this use-case and doesn\u2019t need many slots. Budget target is $35 with a hard max of $70 since it\u2019s a simple carry piece, but he expects it to outlast cheap options.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "For this one, [[it needs to be extremely slim for going out]].",
+        "I only need [[space for an ID and one or two cards]].",
+        "I want [[a money clip that won\u2019t pop open on its own]].",
+        "It should also [[hold a little cash without bulk]].",
+        "I\u2019m fine with materials, but [[no sharp metal edges]].",
+        "My budget is [[around $35, hard max $70]].",
+        "I prefer [[a simple design with no big logos]]."
+      ]
+    },
+    {
+      "id": "wallet_012",
+      "gender": "female",
+      "background": "Works in an office and likes classic accessories but wants a women\u2019s wallet that isn\u2019t overly feminine or flashy.",
+      "ground_truth_need": "She wants a well-built, attractive wallet that feels neutral and refined rather than overtly feminine. The dealbreaker is build quality: she\u2019s replacing wallets that fray, peel, or split at edges. Next is everyday organization: enough slots for 8\u201310 cards, plus a bill area and a place for occasional receipts. She prefers leather in black, tan, or deep colors, with minimal hardware noise. She\u2019s open to a bifold or zip style if it stays sleek. Budget target is $95 with a hard max of $160; she\u2019ll pay for durability and a timeless look.",
+      "context_trail": [
+        "I need a wallet.",
+        "My top priority is [[strong construction that won\u2019t peel or split]].",
+        "I want [[a neutral, understated look rather than super feminine]].",
+        "It should [[hold 8\u201310 cards comfortably]].",
+        "I\u2019d like [[leather with clean stitching]].",
+        "It needs [[space for bills and occasional receipts]].",
+        "Budget-wise I\u2019m at [[about $95, hard max $160]].",
+        "I prefer [[minimal logos and not-too-shiny hardware]]."
+      ]
+    },
+    {
+      "id": "wallet_013",
+      "gender": "male",
+      "background": "Rides a motorcycle on weekends and wants a secure setup that won\u2019t fly out, while still looking decent off the bike.",
+      "ground_truth_need": "He needs a biker-style wallet with a chain attachment option that keeps the wallet secure during rides. The dealbreaker is retention: he cannot risk losing it on the road, so a sturdy chain connection and durable anchor points are essential. Next is durability of materials\u2014full-grain leather and strong stitching that withstands vibration and weather. He carries 6\u20138 cards, cash, and sometimes a few coins. He wants a rugged look but not something that appears cheap or flimsy. Bulk is acceptable within reason since it\u2019s often in a jacket pocket. Budget target is $110 with a hard max of $200 for genuinely robust hardware.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The dealbreaker is [[a secure chain attachment for motorcycle riding]].",
+        "I need [[reinforced anchor points that won\u2019t tear out]].",
+        "It should be [[full-grain leather with tough stitching]].",
+        "I want [[space for 6\u20138 cards and cash]].",
+        "A small feature I like is [[a spot for a few coins]].",
+        "My budget is [[around $110, hard max $200]].",
+        "I want [[a rugged look that still seems well-made]]."
+      ]
+    },
+    {
+      "id": "wallet_014",
+      "gender": "unspecified",
+      "background": "Carries a lot of loyalty cards and hates when plastic sleeves or inserts tear away from the wallet body.",
+      "ground_truth_need": "They need a card-storage wallet that can handle many cards without relying on flimsy plastic sleeves that detach or rip. The dealbreaker is interior durability: sleeves or liners that break within months are unacceptable, so they want stitched-in pockets or a robust construction. Next is capacity\u2014around 10\u201314 cards, with room for a few bills. They are fine with leather or other durable materials, but want something that won\u2019t become sloppy and stretched. They prefer practical styling and don\u2019t care about brand prestige. Budget target is $65 with a hard max of $120 if it demonstrably avoids the common interior-failure problems.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "My biggest concern is [[no flimsy plastic sleeves that tear off inside]].",
+        "I need [[high capacity for roughly 10\u201314 cards]].",
+        "It should [[stay secure even if pockets loosen over time]].",
+        "I\u2019d prefer [[stitched-in pockets rather than glued inserts]].",
+        "It should also [[fit a few bills without crumpling them]].",
+        "My budget is [[around $65, hard max $120]].",
+        "Style-wise I want [[practical and low-key]]."
+      ]
+    },
+    {
+      "id": "wallet_015",
+      "gender": "male",
+      "background": "Lost a wallet once on a road trip and now wants something that supports a slim tracker without becoming bulky.",
+      "ground_truth_need": "He wants a wallet setup that can accommodate a thin, card-shaped tracker (or dedicated tracker pocket) without turning the wallet into a brick. The dealbreaker is trackability: he wants a reliable way to locate the wallet via phone app or web if it\u2019s misplaced. Next is thickness\u2014he won\u2019t use it if it becomes uncomfortably bulky in a pocket. He prefers a simple bifold in durable leather with 6\u20139 card capacity and some cash room. RFID is optional. He is flexible on price because avoiding a repeat disaster matters, targeting $120 with a hard max of $250 for a wallet-plus-tracker-compatible solution that works.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[space for a slim, card-style tracking device]].",
+        "I also need [[tracking that works through a phone app or web]].",
+        "It can\u2019t become [[too thick to carry comfortably]].",
+        "I prefer [[a simple bifold layout]].",
+        "It should hold [[about 6\u20139 cards and some cash]].",
+        "Budget isn\u2019t huge, but I\u2019m thinking [[around $120, hard max $250]].",
+        "I\u2019d like [[durable leather construction]]."
+      ]
+    },
+    {
+      "id": "wallet_016",
+      "gender": "female",
+      "background": "Keeps receipts for reimbursements and returns, and wants a physical organizer instead of scanning everything into apps.",
+      "ground_truth_need": "She wants a wallet/organizer designed for holding lots of receipts in a tidy, accessible way. The dealbreaker is receipt management: she needs a dedicated section that can expand without tearing or becoming a crumpled mess. Next is durability of the interior material, since thin linings rip quickly with paper edges. She still needs room for 6\u20138 cards and cash, and prefers a zip or secure closure so papers don\u2019t spill in a bag. Leather is preferred but durable fabric is acceptable. Budget target is $70 with a hard max of $130 given the specialized need.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "My main need is [[a wallet that can organize lots of physical receipts]].",
+        "It must have [[an interior that won\u2019t rip from paper edges]].",
+        "I prefer [[a secure closure so papers don\u2019t spill]].",
+        "It should still [[hold 6\u20138 cards plus cash]].",
+        "I\u2019d like [[a section that expands without getting messy]].",
+        "My budget is [[around $70, hard max $130]].",
+        "Material-wise I prefer [[leather, but durable fabric is okay]]."
+      ]
+    },
+    {
+      "id": "wallet_017",
+      "gender": "male",
+      "background": "Prefers classic men\u2019s wallets and wants a coin pocket, because he uses coins daily and dislikes loose change in pockets.",
+      "ground_truth_need": "He wants a high-quality leather men\u2019s wallet with an integrated coin pocket, ideally in a traditional bifold format. The dealbreaker is the coin pocket itself: he won\u2019t buy a wallet without a secure, usable coin compartment. Next is long-term durability\u2014he\u2019s tired of wallets that break down in 1\u20132 years, especially around the pocket edges and interior folds. He needs room for 6\u201310 cards and a reasonable amount of cash. He prefers dark brown or black leather, minimal branding, and reliable stitching. Budget target is $90 with a hard max of $160 for a wallet that truly holds up.",
+      "context_trail": [
+        "I need a wallet.",
+        "The must-have is [[a real coin pocket built into the wallet]].",
+        "I want [[high durability so it lasts for years]].",
+        "I prefer [[a traditional leather bifold]].",
+        "It should [[hold 6\u201310 cards comfortably]].",
+        "I want [[secure stitching around the fold and edges]].",
+        "My budget is [[around $90, hard max $160]].",
+        "Color-wise I\u2019d like [[dark brown or black leather]]."
+      ]
+    },
+    {
+      "id": "wallet_018",
+      "gender": "unspecified",
+      "background": "Uses a front-pocket multi-card wallet and is annoyed by money clips that spring open unless rubber-banded.",
+      "ground_truth_need": "They want a front-pocket wallet that can hold around 10\u201312 cards and 5\u20136 bills while remaining secure. The dealbreaker is a reliable money-clip mechanism: they are replacing a wallet whose clip springs open, forcing them to use a rubber band. Next is card organization and retention\u2014cards must not slide out as pockets loosen. They prefer a slim profile suitable for front-pocket carry, and are open to leather or hybrid materials if durable. They dislike excessive thickness and fussy closures that slow access. Budget target is $80 with a hard max of $140 for a clip that truly stays shut.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main issue I need solved is [[a money clip that won\u2019t spring open]].",
+        "I need [[capacity for about 10\u201312 cards]].",
+        "It should still [[work for front-pocket carry]].",
+        "I want [[card retention that doesn\u2019t loosen too fast]].",
+        "It should also [[hold 5\u20136 bills without getting bulky]].",
+        "My budget is [[around $80, hard max $140]].",
+        "Material-wise I\u2019m open, but [[durability matters more than brand]]."
+      ]
+    },
+    {
+      "id": "wallet_019",
+      "gender": "male",
+      "background": "New to buying quality accessories and wants a first \u201creal\u201d wallet that survives daily abuse and holds many random cards.",
+      "ground_truth_need": "He wants a durable everyday wallet as his first long-lasting purchase, prioritizing toughness over fashion. The dealbreaker is durability: he does not want a wallet that falls apart within a year, especially at seams and inside lining. Next is storage for many miscellaneous cards\u2014he carries a lot of loyalty cards and IDs and tends to overstuff. He prefers leather but will accept other hard-wearing materials if they last. A bifold is preferred, but he\u2019s open to other styles if capacity is better. He wants it to look reasonably classy. Budget target is $50 with a hard max of $100.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "My biggest priority is [[durability so it doesn\u2019t fall apart quickly]].",
+        "I need [[lots of space for miscellaneous cards]].",
+        "I\u2019d prefer [[a bifold style, but I\u2019m flexible]].",
+        "I like [[leather, as long as it\u2019s actually tough]].",
+        "I want it to [[look simple and classy]].",
+        "My budget is [[around $50, hard max $100]].",
+        "I\u2019d like [[stitching and edges that won\u2019t fray]]."
+      ]
+    },
+    {
+      "id": "wallet_020",
+      "gender": "female",
+      "background": "Shopping for a slim cardholder and wants something that feels luxurious without paying solely for a logo.",
+      "ground_truth_need": "She wants a front-pocket cardholder that stays slim while carrying 6\u20137 cards comfortably. The dealbreaker is long-term slot integrity: she\u2019s replacing a cardholder that stretched because pockets were overloaded, and she wants a design that resists stretching and keeps cards secure. Next is material durability\u2014leather or sturdy canvas is fine if it holds shape. She wants a refined look appropriate for work, with minimal logos and clean finishing. She is willing to pay more for quality but not for pure designer markup. Budget target is $140 with a hard max of $250 if the craftsmanship and durability are clearly superior.",
+      "context_trail": [
+        "I need a wallet.",
+        "My top concern is [[card slots that resist stretching and stay secure]].",
+        "I want [[a slim cardholder that fits in my front pocket]].",
+        "I\u2019m open on materials, but [[it must keep its shape over time]].",
+        "I prefer [[a refined look with minimal logos]].",
+        "It should carry [[about 6\u20137 cards comfortably]].",
+        "My budget is [[target $140, hard max $250]].",
+        "I\u2019d like [[clean edges and high-quality finishing]]."
+      ]
+    },
+    {
+      "id": "wallet_021",
+      "gender": "male",
+      "background": "Daily office commuter who keeps wallet in back pocket and has recurring lower-back discomfort from bulky accessories.",
+      "ground_truth_need": "He wants an ultra-thin wallet that minimizes back-pocket pressure while sitting for long periods at work and during commuting. The top priority is thinness and even weight distribution; anything bulky or uneven is a dealbreaker. Next is durability, since thin wallets often fall apart at stress points. He carries 5\u20136 cards and a few bills, with no need for coins. He prefers leather with reinforced stitching and rounded edges to avoid wear. Flashy designs are disliked. Budget target is $70, with a hard maximum of $120 if the wallet demonstrably reduces bulk and lasts longer.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The most important thing is [[keeping it extremely thin for back-pocket comfort]].",
+        "I also need [[durability so thinness doesn\u2019t mean fragility]].",
+        "It should [[hold about 5\u20136 cards and a few bills]].",
+        "I prefer [[leather with reinforced stitching]].",
+        "I don\u2019t want [[any coin pocket adding bulk]].",
+        "My budget is [[around $70, hard max $120]].",
+        "I\u2019d like [[rounded edges that won\u2019t wear through pants]]."
+      ]
+    },
+    {
+      "id": "wallet_022",
+      "gender": "female",
+      "background": "Graduate student juggling classes and part-time work, carrying only essentials and closely tracking expenses.",
+      "ground_truth_need": "She needs a simple, functional wallet that keeps costs low without feeling disposable. The primary driver is price; anything above her limit is off the table regardless of features. Next is basic durability\u2014she wants it to last at least through her program without tearing. She carries 3\u20135 cards, an ID, and minimal cash. Style is secondary, but she prefers something neutral and compact for a small backpack. Leather alternatives are fine if they reduce cost. Budget target is $25 with a firm hard max of $45.",
+      "context_trail": [
+        "I need a wallet.",
+        "My main concern is [[keeping the price very low]].",
+        "It still needs [[to last without ripping quickly]].",
+        "I only need [[space for 3\u20135 cards and an ID]].",
+        "I want [[a compact size for a small backpack]].",
+        "Material isn\u2019t critical, but [[neutral colors are best]].",
+        "My budget is [[around $25, hard max $45]].",
+        "I don\u2019t care about brands, just [[basic reliability]]."
+      ]
+    },
+    {
+      "id": "wallet_023",
+      "gender": "male",
+      "background": "Outdoor enthusiast who hikes and camps often and wants gear that can handle dirt, moisture, and rough handling.",
+      "ground_truth_need": "He wants a rugged wallet suitable for outdoor use, prioritizing resistance to water, dirt, and abrasion. The dealbreaker is environmental durability; leather that stains easily or fabric that absorbs moisture is unacceptable. Next is secure retention so cards and cash don\u2019t fall out during activity. He carries 6\u20138 cards, some cash, and occasionally a key. He\u2019s fine with synthetic or technical materials and prefers a utilitarian look. Bulk should be moderate to fit pockets. Budget target is $60 with a hard max of $110 for proven outdoor durability.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The most important thing is [[durability against water, dirt, and abrasion]].",
+        "I need [[secure retention so nothing falls out while hiking]].",
+        "It should [[hold 6\u20138 cards and some cash]].",
+        "I\u2019m fine with [[synthetic or technical materials]].",
+        "I prefer [[a rugged, utilitarian look]].",
+        "My budget is [[around $60, hard max $110]].",
+        "It should [[fit comfortably in a pocket during movement]]."
+      ]
+    },
+    {
+      "id": "wallet_024",
+      "gender": "unspecified",
+      "background": "Works in finance and wants a polished wallet that matches formal attire without drawing attention.",
+      "ground_truth_need": "They want a professional-looking wallet that complements suits and formal settings. The dealbreaker is appearance; anything casual, sporty, or overly thick is unacceptable. Next is material quality\u2014leather must look refined and age well, not crease poorly. Capacity needs are moderate at 6\u20138 cards and some bills, with no coin pocket required. They prefer slim bifolds or card wallets with subtle branding. Durability matters, but aesthetics come first. Budget target is $110 with a hard max of $180 for a wallet that consistently looks sharp.",
+      "context_trail": [
+        "I need a wallet.",
+        "My top priority is [[a polished, professional appearance]].",
+        "I want [[high-quality leather that ages well]].",
+        "It should [[stay slim under formal clothing]].",
+        "I only need [[space for 6\u20138 cards and some bills]].",
+        "I prefer [[very subtle or no branding]].",
+        "My budget is [[around $110, hard max $180]].",
+        "I don\u2019t need [[any casual or sporty features]]."
+      ]
+    },
+    {
+      "id": "wallet_025",
+      "gender": "female",
+      "background": "Frequently switches between bags and wants a wallet that\u2019s easy to move without reorganizing contents.",
+      "ground_truth_need": "She wants a versatile wallet that transfers easily between different bags without items shifting or getting lost. The dealbreaker is internal organization; loose compartments that dump cards or cash when moved are unacceptable. Next is moderate capacity for 7\u20139 cards, bills, and a few receipts. She prefers a zip or snap closure for security and a mid-size profile that\u2019s not bulky. Material can be leather or coated canvas if durable. Style is flexible but should be neat. Budget target is $85 with a hard max of $140.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The most important thing is [[secure organization when switching bags]].",
+        "I need [[a closure that keeps everything in place]].",
+        "It should [[hold around 7\u20139 cards plus cash]].",
+        "I want [[a mid-size profile that\u2019s not bulky]].",
+        "Material is flexible, but [[it needs to be durable]].",
+        "My budget is [[around $85, hard max $140]].",
+        "I prefer [[a neat, clean overall look]]."
+      ]
+    },
+    {
+      "id": "wallet_026",
+      "gender": "male",
+      "background": "Technology consultant who travels light and dislikes carrying anything beyond absolute essentials.",
+      "ground_truth_need": "He wants an extremely minimal cardholder for travel, prioritizing lightness and simplicity. The dealbreaker is excess features; anything beyond card and cash storage is unwanted. Next is reliable card grip so cards don\u2019t slide out when moving quickly through airports. He carries 3\u20134 cards and a couple of folded bills. He prefers modern materials or slim leather and dislikes traditional bulky designs. Durability is important but secondary to minimalism. Budget target is $55 with a hard max of $100.",
+      "context_trail": [
+        "I need a wallet.",
+        "My main priority is [[extreme minimalism with no extra features]].",
+        "I need [[secure card grip for travel]].",
+        "It should [[carry only 3\u20134 cards and a bit of cash]].",
+        "I prefer [[a very lightweight design]].",
+        "I\u2019m open to materials, but [[bulky styles are a no]].",
+        "My budget is [[around $55, hard max $100]].",
+        "Durability matters, but [[simplicity comes first]]."
+      ]
+    },
+    {
+      "id": "wallet_027",
+      "gender": "female",
+      "background": "Parent managing family errands and cards, wanting one wallet that can handle everyday chaos.",
+      "ground_truth_need": "She needs a practical wallet that can handle daily errands, multiple cards, and frequent handling. The dealbreaker is capacity combined with organization; she needs many card slots that don\u2019t turn into a mess. Next is durability, as her wallet is constantly handled and tossed into bags. She carries 10\u201312 cards, cash, and receipts, and prefers a secure closure. A slightly larger wallet is acceptable. She wants something functional rather than fashionable. Budget target is $75 with a hard max of $130.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main thing I need is [[organized space for lots of cards]].",
+        "It also has to be [[durable for everyday heavy use]].",
+        "I need [[room for about 10\u201312 cards plus cash]].",
+        "A closure is important, like [[a zip or snap]].",
+        "Size can be bigger, but [[it shouldn\u2019t feel sloppy]].",
+        "My budget is [[around $75, hard max $130]].",
+        "I care more about [[function than fashion]]."
+      ]
+    },
+    {
+      "id": "wallet_028",
+      "gender": "male",
+      "background": "Artist who values distinctive textures and materials and wants accessories that feel unique.",
+      "ground_truth_need": "He wants a wallet made from distinctive materials or textures that feel unique without sacrificing function. The dealbreaker is blandness; he doesn\u2019t want a generic-looking wallet. Next is durability because experimental materials still need to last. He carries 5\u20137 cards and some cash and prefers a slim profile. He\u2019s open to leather alternatives, recycled materials, or unusual finishes if well-made. Branding should be subtle. Budget target is $90 with a hard max of $160 for something genuinely distinctive.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The most important thing is [[a distinctive material or texture]].",
+        "It still needs [[solid durability for daily use]].",
+        "I want [[a slim profile for easy carry]].",
+        "It should [[hold 5\u20137 cards and some cash]].",
+        "I\u2019m open to [[non-traditional or recycled materials]].",
+        "My budget is [[around $90, hard max $160]].",
+        "I prefer [[subtle branding that doesn\u2019t dominate]]."
+      ]
+    },
+    {
+      "id": "wallet_029",
+      "gender": "unspecified",
+      "background": "Security-conscious individual who worries about digital theft and wants extra protection for cards.",
+      "ground_truth_need": "They want a wallet that prioritizes protection against unauthorized scans and loss. The dealbreaker is security features; lack of RFID protection is unacceptable. Next is secure closure so cards don\u2019t fall out. They carry 6\u20138 cards and some cash and prefer a straightforward design. Material choice is flexible as long as it supports protection features. They dislike gimmicky designs and want something understated. Budget target is $85 with a hard max of $150 for reliable security.",
+      "context_trail": [
+        "I need a wallet.",
+        "The top priority is [[strong RFID protection for cards]].",
+        "I also need [[secure retention so nothing slips out]].",
+        "It should [[hold 6\u20138 cards and some cash]].",
+        "I want [[a simple, understated design]].",
+        "Material doesn\u2019t matter as long as [[security features work]].",
+        "My budget is [[around $85, hard max $150]].",
+        "I don\u2019t want [[any flashy or gimmicky elements]]."
+      ]
+    },
+    {
+      "id": "wallet_030",
+      "gender": "male",
+      "background": "Replacing a decade-old wallet and wants something equally long-lasting rather than trendy.",
+      "ground_truth_need": "He wants a replacement wallet built to last many years, prioritizing longevity over style trends. The dealbreaker is short lifespan; wallets that degrade in a few years are unacceptable. Next is classic design that won\u2019t feel dated. He carries 7\u20139 cards and cash and prefers leather with strong stitching. He\u2019s fine with slightly more bulk if it means durability. He dislikes experimental features. Budget target is $100 with a hard max of $180 for proven long-term quality.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "My main goal is [[long-term durability over trendy design]].",
+        "I want [[a classic style that won\u2019t feel dated]].",
+        "It should [[hold around 7\u20139 cards plus cash]].",
+        "I prefer [[leather with strong stitching]].",
+        "A bit of bulk is fine if [[it increases lifespan]].",
+        "My budget is [[around $100, hard max $180]].",
+        "I\u2019m not interested in [[experimental or flashy features]]."
+      ]
+    },
+    {
+      "id": "wallet_031",
+      "gender": "female",
+      "background": "Uses only digital payments but still needs a wallet for ID and emergencies.",
+      "ground_truth_need": "She wants a minimal wallet primarily for ID and one backup card, since most payments are digital. The dealbreaker is unnecessary size; anything larger than needed is unwanted. Next is ease of access for quick ID retrieval. She prefers slim, modern designs that fit tiny bags or pockets. Material can be leather or synthetic if thin and durable. Style matters slightly, leaning modern. Budget target is $40 with a hard max of $75.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[very small size since I rarely use it]].",
+        "I need [[quick access to my ID]].",
+        "It should [[hold just one card and an ID]].",
+        "I like [[modern, slim designs]].",
+        "Material doesn\u2019t matter much, but [[it must be durable]].",
+        "My budget is [[around $40, hard max $75]].",
+        "I don\u2019t want [[anything bulky or traditional]]."
+      ]
+    },
+    {
+      "id": "wallet_032",
+      "gender": "male",
+      "background": "Enjoys premium accessories and sees a wallet as part of personal style rather than just utility.",
+      "ground_truth_need": "He wants a premium wallet that signals quality and personal style. The dealbreaker is craftsmanship; visible flaws or cheap materials are unacceptable. Next is design appeal\u2014he wants something visually striking but tasteful. He carries 6\u20138 cards and cash and expects smooth functionality. Leather quality and finishing details matter a lot. He\u2019s willing to pay more for something that feels special and long-lasting. Budget target is $150 with a hard max of $300 for exceptional craftsmanship.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The biggest priority is [[top-tier craftsmanship and build quality]].",
+        "I also want [[a design that feels stylish, not generic]].",
+        "It should [[hold 6\u20138 cards and some cash]].",
+        "I care a lot about [[high-quality leather and finishing]].",
+        "Function should be smooth, but [[aesthetic matters more]].",
+        "My budget is [[around $150, hard max $300]].",
+        "I expect [[something that feels special, not mass-market]]."
+      ]
+    },
+    {
+      "id": "wallet_033",
+      "gender": "unspecified",
+      "background": "Lives in a humid climate and has had multiple wallets ruined by moisture and mold.",
+      "ground_truth_need": "They want a wallet that performs well in humid conditions without developing odor, mold, or material breakdown. The dealbreaker is moisture resistance; untreated leather that absorbs humidity is unacceptable. Next is durability of stitching and lining under damp conditions. They carry 5\u20137 cards and cash and prefer a compact design. They are open to treated leather or synthetic materials if effective. Style is secondary. Budget target is $70 with a hard max of $130.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The most important thing is [[resistance to humidity and moisture]].",
+        "I need [[materials that won\u2019t grow mold or odor]].",
+        "It should [[hold 5\u20137 cards and some cash]].",
+        "I\u2019m open to materials, but [[untreated leather worries me]].",
+        "I prefer [[a compact design for daily carry]].",
+        "My budget is [[around $70, hard max $130]].",
+        "Style matters less than [[performance in humid weather]]."
+      ]
+    },
+    {
+      "id": "wallet_034",
+      "gender": "male",
+      "background": "Keeps wallet in a tight jeans pocket and has issues with corners wearing through fabric.",
+      "ground_truth_need": "He wants a wallet designed to reduce pocket wear, especially at corners. The dealbreaker is sharp edges; wallets that damage pants are unacceptable. Next is durability of the exterior, since friction is constant. He carries 6\u20138 cards and cash and prefers a slim form. Material should be smooth and well-finished. He doesn\u2019t need many features. Budget target is $65 with a hard max of $120.",
+      "context_trail": [
+        "I need a wallet.",
+        "The main thing is [[no sharp edges that wear through pockets]].",
+        "I need [[a smooth, durable exterior finish]].",
+        "It should [[carry 6\u20138 cards and some cash]].",
+        "I want [[a slim shape for tight jeans]].",
+        "Extra features aren\u2019t needed, just [[good construction]].",
+        "My budget is [[around $65, hard max $120]].",
+        "I prefer [[simple, understated styling]]."
+      ]
+    },
+    {
+      "id": "wallet_035",
+      "gender": "female",
+      "background": "Environmentally conscious shopper trying to reduce waste and avoid animal leather when possible.",
+      "ground_truth_need": "She wants an eco-conscious wallet that minimizes environmental impact. The dealbreaker is sustainability; she does not want traditional animal leather unless responsibly sourced. Next is durability, since replacing items frequently defeats the purpose. She carries 5\u20137 cards and cash and prefers a slim, practical design. She\u2019s open to recycled, plant-based, or innovative materials if they perform well. Style should be modern and simple. Budget target is $80 with a hard max of $150 for genuinely sustainable options.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "My top priority is [[sustainable or eco-friendly materials]].",
+        "It still needs [[strong durability to avoid frequent replacement]].",
+        "I want [[a slim design for everyday carry]].",
+        "It should [[hold 5\u20137 cards and cash]].",
+        "I prefer [[modern, simple styling]].",
+        "My budget is [[around $80, hard max $150]].",
+        "I want to avoid [[traditional animal leather if possible]]."
+      ]
+    },
+    {
+      "id": "wallet_036",
+      "gender": "male",
+      "background": "Uses public transit daily and wants quick access to a transit card without opening the wallet fully.",
+      "ground_truth_need": "He wants a wallet optimized for transit use, prioritizing quick tap-and-go access. The dealbreaker is ease of access; if he has to open the wallet fully, it\u2019s frustrating. Next is reliable card retention so the transit card doesn\u2019t fall out. He carries 5\u20136 cards and some cash and prefers a slim profile. RFID is acceptable as long as transit cards still work where needed. Style is secondary. Budget target is $75 with a hard max of $130.",
+      "context_trail": [
+        "I need a wallet.",
+        "The main priority is [[easy access to a transit card without opening it]].",
+        "I also need [[secure retention so that card doesn\u2019t slip out]].",
+        "It should [[hold 5\u20136 cards and some cash]].",
+        "I want [[a slim profile for daily commuting]].",
+        "RFID is okay, but [[transit functionality must still work]].",
+        "My budget is [[around $75, hard max $130]].",
+        "Style isn\u2019t key, just [[practical design]]."
+      ]
+    },
+    {
+      "id": "wallet_037",
+      "gender": "unspecified",
+      "background": "Often misplaces small items and wants a wallet that\u2019s visually easy to notice and remember.",
+      "ground_truth_need": "They want a wallet that\u2019s easy to spot and remember, reducing the chance of misplacement. The dealbreaker is visibility; dark, indistinguishable wallets are a problem. Next is basic organization so contents stay put. They carry 4\u20136 cards and some cash and prefer a compact size. Material durability matters, but color and visibility matter more. They dislike loud logos but like distinctive colors or patterns. Budget target is $60 with a hard max of $110.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The most important thing is [[high visibility so it\u2019s easy to notice]].",
+        "I need [[a distinctive color or pattern]].",
+        "It should [[hold 4\u20136 cards and some cash]].",
+        "I want [[basic organization so things don\u2019t shift]].",
+        "Material should be durable, but [[visibility matters more]].",
+        "My budget is [[around $60, hard max $110]].",
+        "I don\u2019t want [[big logos, just something memorable]]."
+      ]
+    },
+    {
+      "id": "wallet_038",
+      "gender": "male",
+      "background": "Frequently attends formal events and wants a wallet that fits inner suit pockets cleanly.",
+      "ground_truth_need": "He wants a wallet specifically suited for inner suit pockets, prioritizing thinness and clean lines. The dealbreaker is bulk; anything that creates a visible outline under a jacket is unacceptable. Next is refined material quality, since it\u2019s often handled in professional settings. He carries 5\u20137 cards and a few bills. He prefers slim leather designs with minimal compartments. Durability is important but subordinate to form. Budget target is $120 with a hard max of $200.",
+      "context_trail": [
+        "I need a wallet.",
+        "My top priority is [[a very thin profile for suit pockets]].",
+        "I want [[refined materials suitable for formal settings]].",
+        "It should [[hold 5\u20137 cards and a few bills]].",
+        "I prefer [[minimal compartments and clean lines]].",
+        "Durability matters, but [[appearance comes first]].",
+        "My budget is [[around $120, hard max $200]].",
+        "I want [[no visible branding or embellishments]]."
+      ]
+    },
+    {
+      "id": "wallet_039",
+      "gender": "female",
+      "background": "Carries wallet mostly in a gym bag and wants something that survives rough handling.",
+      "ground_truth_need": "She wants a wallet that can survive being tossed into gym bags and lockers daily. The dealbreaker is toughness; delicate finishes or weak closures won\u2019t last. Next is secure closure so items don\u2019t spill during movement. She carries 6\u20138 cards and some cash. Material should be abrasion-resistant and easy to clean. Style is low priority. Budget target is $55 with a hard max of $100.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main requirement is [[toughness for rough daily handling]].",
+        "I need [[a secure closure to keep things contained]].",
+        "It should [[hold 6\u20138 cards and some cash]].",
+        "I want [[materials that are easy to clean]].",
+        "Style doesn\u2019t matter much, just [[solid construction]].",
+        "My budget is [[around $55, hard max $100]].",
+        "It should [[handle being tossed in bags daily]]."
+      ]
+    },
+    {
+      "id": "wallet_040",
+      "gender": "male",
+      "background": "Collector of everyday-carry gear who likes testing functional designs and swapping items often.",
+      "ground_truth_need": "He wants a functional, well-engineered wallet that offers an interesting take on everyday carry. The dealbreaker is poor design logic; features must genuinely improve usability. Next is modularity or clever layout that makes daily use smoother. He carries 6\u20139 cards and cash and likes trying different configurations. Durability should be solid but doesn\u2019t need to be indestructible. He enjoys thoughtful design details. Budget target is $90 with a hard max of $160.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The most important thing is [[smart, functional design that improves daily use]].",
+        "I like [[clever layouts or modular features]].",
+        "It should [[hold 6\u20139 cards and cash]].",
+        "Durability matters, but [[design innovation matters more]].",
+        "I enjoy [[well-thought-out everyday-carry details]].",
+        "My budget is [[around $90, hard max $160]].",
+        "I want [[something interesting enough to rotate in my EDC]]."
+      ]
+    },
+    {
+      "id": "wallet_041",
+      "gender": "female",
+      "background": "Urban professional who walks a lot and prefers lightweight accessories that don\u2019t weigh down a small shoulder bag.",
+      "ground_truth_need": "She wants a lightweight everyday wallet that minimizes bag weight while staying functional. The dealbreaker is heaviness; metal-heavy or overbuilt wallets are unacceptable. Next is organization for daily use, with space for 5\u20137 cards, cash, and an ID. She prefers slim profiles and materials that feel light but durable, such as thin leather or coated fabric. A clean, modern look matters more than luxury branding. Budget target is $65 with a hard max of $120 if weight savings and build quality are clear.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "My top priority is [[keeping it very lightweight]].",
+        "I still need [[good organization for everyday use]].",
+        "It should [[hold about 5\u20137 cards and some cash]].",
+        "I prefer [[a slim profile that fits small bags]].",
+        "Materials should feel light but [[still be durable]].",
+        "My budget is [[around $65, hard max $120]].",
+        "I like [[a clean, modern look without logos]]."
+      ]
+    },
+    {
+      "id": "wallet_042",
+      "gender": "male",
+      "background": "Works long shifts standing and wants quick access to essentials without fumbling.",
+      "ground_truth_need": "He wants a wallet optimized for quick, one-handed access during work. The dealbreaker is slow access; wallets that require unfolding multiple layers are frustrating. Next is secure retention so cards don\u2019t slip out during movement. He carries 4\u20136 cards and minimal cash. A slim, front-pocket-friendly design is preferred. Durability matters because it\u2019s used constantly. Style is secondary to speed and function. Budget target is $55 with a hard max of $100.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[fast, one-handed access]].",
+        "I also need [[secure card retention while moving]].",
+        "It should [[hold 4\u20136 cards and a little cash]].",
+        "I want [[a slim design for front-pocket carry]].",
+        "Durability matters because [[it\u2019s used constantly]].",
+        "My budget is [[around $55, hard max $100]].",
+        "I don\u2019t care much about style, just [[practicality]]."
+      ]
+    },
+    {
+      "id": "wallet_043",
+      "gender": "unspecified",
+      "background": "Travels internationally and wants one wallet that adapts to different currencies and documents.",
+      "ground_truth_need": "They want a flexible wallet that works across multiple countries and currencies. The dealbreaker is poor currency compatibility; bills that stick out or don\u2019t fit properly are unacceptable. Next is adaptable organization for different card types and documents. They carry 6\u201310 cards, passports occasionally, and mixed cash. A secure closure is preferred. Size can be slightly larger if adaptable. Materials should be durable. Budget target is $95 with a hard max of $170.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main requirement is [[compatibility with different currency sizes]].",
+        "I also need [[flexible organization for cards and documents]].",
+        "It should [[hold 6\u201310 cards and mixed cash]].",
+        "I prefer [[a secure closure for travel]].",
+        "Size can be larger if [[it improves versatility]].",
+        "My budget is [[around $95, hard max $170]].",
+        "Materials should be [[durable for frequent trips]]."
+      ]
+    },
+    {
+      "id": "wallet_044",
+      "gender": "male",
+      "background": "Minimalist who dislikes clutter and wants only what\u2019s strictly necessary in daily carry.",
+      "ground_truth_need": "He wants a no-frills wallet that enforces minimal carry. The dealbreaker is excess capacity; wallets that encourage overstuffing are unwanted. Next is slimness for comfort and simplicity. He carries 3\u20135 cards and rarely uses cash. Materials should be durable but understated. Design should be simple and distraction-free. Budget target is $45 with a hard max of $85.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[a design that prevents overstuffing]].",
+        "I want [[a very slim profile]].",
+        "It should [[hold only 3\u20135 cards]].",
+        "Cash use is rare, but [[a little space is fine]].",
+        "I prefer [[simple, understated materials]].",
+        "My budget is [[around $45, hard max $85]].",
+        "I don\u2019t want [[any unnecessary features]]."
+      ]
+    },
+    {
+      "id": "wallet_045",
+      "gender": "female",
+      "background": "Works in retail and wants a wallet that survives constant handling and drawer storage.",
+      "ground_truth_need": "She wants a durable wallet that withstands constant opening, closing, and storage in drawers. The dealbreaker is weak construction; failing seams or zippers are unacceptable. Next is ease of access for cards and cash during busy shifts. She carries 6\u20138 cards, cash, and receipts. A zip or snap closure is preferred. Style is less important than reliability. Budget target is $60 with a hard max of $110.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "My top priority is [[strong construction that won\u2019t fail]].",
+        "I need [[easy access during busy shifts]].",
+        "It should [[hold 6\u20138 cards, cash, and receipts]].",
+        "I prefer [[a zip or snap closure]].",
+        "Style matters less than [[reliability]].",
+        "My budget is [[around $60, hard max $110]].",
+        "It needs to [[handle constant opening and closing]]."
+      ]
+    },
+    {
+      "id": "wallet_046",
+      "gender": "male",
+      "background": "Keeps wallet in a jacket pocket and dislikes wallets that flop or bend awkwardly.",
+      "ground_truth_need": "He wants a structured wallet that holds its shape in a jacket pocket. The dealbreaker is floppiness; unstructured wallets that bend or collapse are unacceptable. Next is moderate capacity for 6\u20138 cards and cash. He prefers leather with some rigidity but not excessive thickness. Style should be classic and understated. Budget target is $85 with a hard max of $150.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[a structured shape that holds its form]].",
+        "I need [[space for 6\u20138 cards and cash]].",
+        "I prefer [[leather with some rigidity]].",
+        "It shouldn\u2019t be [[too thick despite the structure]].",
+        "I like [[classic, understated styling]].",
+        "My budget is [[around $85, hard max $150]].",
+        "It should [[sit neatly in a jacket pocket]]."
+      ]
+    },
+    {
+      "id": "wallet_047",
+      "gender": "unspecified",
+      "background": "Frequently attends concerts and crowded events and wants peace of mind against pickpocketing.",
+      "ground_truth_need": "They want a wallet designed to reduce pickpocket risk in crowded environments. The dealbreaker is security; open-top wallets that allow easy removal are unacceptable. Next is slimness so it can be carried discreetly. They carry 4\u20136 cards and minimal cash. A zipper, snap, or other secure closure is preferred. Style should be low-key. Budget target is $70 with a hard max of $130.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The biggest concern is [[security against pickpocketing]].",
+        "I want [[a secure closure that blocks easy access]].",
+        "It should [[hold 4\u20136 cards and minimal cash]].",
+        "I want [[a slim, discreet profile]].",
+        "Style should be [[low-key and unobtrusive]].",
+        "My budget is [[around $70, hard max $130]].",
+        "I want [[peace of mind in crowded places]]."
+      ]
+    },
+    {
+      "id": "wallet_048",
+      "gender": "male",
+      "background": "Prefers carrying wallet and phone together and wants something that won\u2019t scratch devices.",
+      "ground_truth_need": "He wants a wallet that can be carried alongside a phone without causing scratches or damage. The dealbreaker is abrasive materials or sharp edges. Next is slimness so both items fit comfortably in one pocket. He carries 5\u20137 cards and some cash. Materials should be smooth and well-finished. Style is secondary. Budget target is $60 with a hard max of $120.",
+      "context_trail": [
+        "I need a wallet.",
+        "My top priority is [[smooth materials that won\u2019t scratch my phone]].",
+        "I also want [[a slim profile for shared pocket carry]].",
+        "It should [[hold 5\u20137 cards and some cash]].",
+        "Edges need to be [[well-finished and rounded]].",
+        "Style isn\u2019t critical, just [[clean design]].",
+        "My budget is [[around $60, hard max $120]].",
+        "I want [[comfort when carrying phone and wallet together]]."
+      ]
+    },
+    {
+      "id": "wallet_049",
+      "gender": "female",
+      "background": "Often lends cards to family members and wants clear visibility of what\u2019s inside.",
+      "ground_truth_need": "She wants a wallet that makes it easy to see and manage contents at a glance. The dealbreaker is poor visibility; deep, hidden slots make it hard to track cards. Next is organization so items go back to the same place. She carries 8\u201310 cards and cash. A slightly larger wallet is acceptable. She prefers light interior colors. Budget target is $80 with a hard max of $140.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main thing is [[clear visibility of cards and contents]].",
+        "I need [[organized slots so things stay consistent]].",
+        "It should [[hold 8\u201310 cards and cash]].",
+        "I\u2019m okay with [[a slightly larger size]].",
+        "I like [[lighter interior colors for visibility]].",
+        "My budget is [[around $80, hard max $140]].",
+        "I want [[easy tracking of what\u2019s inside]]."
+      ]
+    },
+    {
+      "id": "wallet_050",
+      "gender": "male",
+      "background": "Works outdoors seasonally and switches between gloves and bare hands throughout the day.",
+      "ground_truth_need": "He wants a wallet that\u2019s easy to handle with cold or gloved hands. The dealbreaker is fiddly closures that are hard to open when dexterity is limited. Next is durability in outdoor conditions. He carries 4\u20136 cards and some cash. A simple, robust closure or open design is preferred. Bulk should be moderate. Budget target is $55 with a hard max of $100.",
+      "context_trail": [
+        "I need a wallet.",
+        "The biggest need is [[easy handling with gloved hands]].",
+        "I also need [[durability for outdoor conditions]].",
+        "It should [[hold 4\u20136 cards and some cash]].",
+        "I prefer [[simple closures or open access]].",
+        "Bulk should be [[moderate, not oversized]].",
+        "My budget is [[around $55, hard max $100]].",
+        "I want [[reliable use in cold weather]]."
+      ]
+    },
+    {
+      "id": "wallet_051",
+      "gender": "unspecified",
+      "background": "Keeps wallet in a desk drawer and wants it to lie flat without curling.",
+      "ground_truth_need": "They want a wallet that lies flat and doesn\u2019t curl when stored. The dealbreaker is warping; wallets that curl or bend annoyingly are unacceptable. Next is material stability and construction. They carry 6\u20138 cards and cash and prefer a clean, simple layout. Style is secondary to neatness. Budget target is $65 with a hard max of $120.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main priority is [[a wallet that lies flat without curling]].",
+        "I need [[materials that keep their shape]].",
+        "It should [[hold 6\u20138 cards and cash]].",
+        "I prefer [[a simple, tidy layout]].",
+        "Style isn\u2019t key, just [[neat construction]].",
+        "My budget is [[around $65, hard max $120]].",
+        "I want [[consistent shape over time]]."
+      ]
+    },
+    {
+      "id": "wallet_052",
+      "gender": "male",
+      "background": "Carries wallet in shorts pockets during summer and wants something comfortable when seated outdoors.",
+      "ground_truth_need": "He wants a wallet that stays comfortable when seated in lightweight clothing. The dealbreaker is discomfort from stiff or bulky wallets pressing against the leg. Next is slimness and flexibility. He carries 5\u20137 cards and some cash. Materials should be soft-edged and lightweight. Durability matters but comfort comes first. Budget target is $50 with a hard max of $90.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[comfort when sitting in shorts]].",
+        "I want [[a slim, flexible design]].",
+        "It should [[hold 5\u20137 cards and some cash]].",
+        "I prefer [[soft-edged materials]].",
+        "Weight should be [[kept low]].",
+        "My budget is [[around $50, hard max $90]].",
+        "Durability matters, but [[comfort comes first]]."
+      ]
+    },
+    {
+      "id": "wallet_053",
+      "gender": "female",
+      "background": "Keeps wallet in a work apron and wants something secure that won\u2019t fall out when bending.",
+      "ground_truth_need": "She wants a wallet that stays secure when bending and moving at work. The dealbreaker is slippage; wallets that slide out of apron pockets are unacceptable. Next is secure closure to keep contents contained. She carries 4\u20136 cards and some cash. A compact size is preferred. Material should be durable. Budget target is $45 with a hard max of $85.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The biggest concern is [[staying secure when bending or moving]].",
+        "I need [[a closure that keeps everything inside]].",
+        "It should [[hold 4\u20136 cards and some cash]].",
+        "I want [[a compact size for apron pockets]].",
+        "Material should be [[durable for work use]].",
+        "My budget is [[around $45, hard max $85]].",
+        "I want [[confidence it won\u2019t fall out]]."
+      ]
+    },
+    {
+      "id": "wallet_054",
+      "gender": "male",
+      "background": "Enjoys handmade goods and prefers small-batch craftsmanship over mass-produced items.",
+      "ground_truth_need": "He wants a wallet made with visible craftsmanship and care. The dealbreaker is mass-produced feel; sloppy stitching or generic construction is unacceptable. Next is material quality, especially leather that feels substantial. He carries 6\u20138 cards and cash and prefers classic designs. Durability and repairability matter. Budget target is $100 with a hard max of $180 for genuine craftsmanship.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[handcrafted quality and attention to detail]].",
+        "I want [[high-quality materials, especially leather]].",
+        "It should [[hold 6\u20138 cards and cash]].",
+        "I prefer [[classic, timeless designs]].",
+        "Durability and [[repairability matter to me]].",
+        "My budget is [[around $100, hard max $180]].",
+        "I want [[something that doesn\u2019t feel mass-produced]]."
+      ]
+    },
+    {
+      "id": "wallet_055",
+      "gender": "unspecified",
+      "background": "Keeps wallet in a backpack and wants easy retrieval without digging.",
+      "ground_truth_need": "They want a wallet that\u2019s easy to retrieve from a backpack quickly. The dealbreaker is small, hard-to-grab designs that disappear into pockets. Next is visibility or texture that makes it easy to find by touch. They carry 5\u20137 cards and cash. A medium size is preferred. Durability matters. Budget target is $60 with a hard max of $110.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main thing is [[easy retrieval from a backpack]].",
+        "I need [[a shape or texture that\u2019s easy to grab]].",
+        "It should [[hold 5\u20137 cards and cash]].",
+        "Size should be [[medium, not tiny]].",
+        "Durability is important for [[daily backpack carry]].",
+        "My budget is [[around $60, hard max $110]].",
+        "I want [[less digging to find it]]."
+      ]
+    },
+    {
+      "id": "wallet_056",
+      "gender": "male",
+      "background": "Often alternates between cash-heavy and card-heavy days depending on activities.",
+      "ground_truth_need": "He wants a flexible wallet that adapts to varying cash and card loads. The dealbreaker is rigidity; wallets that only work well when half-full are frustrating. Next is balanced organization so neither cash nor cards dominate. He carries 6\u201310 cards and varying cash amounts. He prefers leather with some flexibility. Style is neutral. Budget target is $75 with a hard max of $130.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[flexibility for both cash-heavy and card-heavy days]].",
+        "I need [[balanced organization so nothing feels awkward]].",
+        "It should [[handle 6\u201310 cards and variable cash]].",
+        "I prefer [[leather with some give]].",
+        "Style should be [[neutral and practical]].",
+        "My budget is [[around $75, hard max $130]].",
+        "I want [[consistent usability across days]]."
+      ]
+    },
+    {
+      "id": "wallet_057",
+      "gender": "female",
+      "background": "Has small hands and dislikes bulky wallets that are awkward to hold.",
+      "ground_truth_need": "She wants a wallet that\u2019s easy to hold and handle with small hands. The dealbreaker is excessive width or stiffness that makes handling awkward. Next is slimness without sacrificing basic organization. She carries 5\u20137 cards and cash. Materials should be lightweight and flexible. Style can be feminine or neutral. Budget target is $55 with a hard max of $100.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "My biggest concern is [[easy handling with small hands]].",
+        "I want [[a slim, narrow design]].",
+        "It should [[hold 5\u20137 cards and cash]].",
+        "I prefer [[lightweight, flexible materials]].",
+        "Style can vary, but [[comfort matters most]].",
+        "My budget is [[around $55, hard max $100]].",
+        "I don\u2019t want [[anything bulky or stiff]]."
+      ]
+    },
+    {
+      "id": "wallet_058",
+      "gender": "male",
+      "background": "Keeps wallet in car console most of the time and wants it to withstand heat exposure.",
+      "ground_truth_need": "He wants a wallet that tolerates heat from being left in a car. The dealbreaker is warping or damage from heat exposure. Next is material stability and stitching integrity. He carries 6\u20138 cards and cash. Style is secondary. Materials should resist cracking. Budget target is $60 with a hard max of $120.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[resistance to heat damage]].",
+        "I need [[materials that won\u2019t warp or crack]].",
+        "It should [[hold 6\u20138 cards and cash]].",
+        "Style isn\u2019t critical, just [[stable construction]].",
+        "Stitching needs to [[hold up under heat]].",
+        "My budget is [[around $60, hard max $120]].",
+        "I want [[reliable use when left in a car]]."
+      ]
+    },
+    {
+      "id": "wallet_059",
+      "gender": "unspecified",
+      "background": "Prefers tech-forward accessories and likes subtle innovation in everyday items.",
+      "ground_truth_need": "They want a wallet with subtle tech-forward features without feeling gimmicky. The dealbreaker is useless tech; features must add real value. Next is slimness so innovation doesn\u2019t add bulk. They carry 5\u20137 cards and some cash. Materials can be modern composites or leather hybrids. Style should be sleek. Budget target is $90 with a hard max of $160.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The key thing is [[useful tech-forward features]].",
+        "I don\u2019t want [[tech that adds bulk without benefit]].",
+        "It should [[hold 5\u20137 cards and some cash]].",
+        "I like [[sleek, modern materials]].",
+        "Innovation should feel [[subtle and practical]].",
+        "My budget is [[around $90, hard max $160]].",
+        "I want [[function-first design, not gimmicks]]."
+      ]
+    },
+    {
+      "id": "wallet_060",
+      "gender": "female",
+      "background": "Keeps wallet in coat pockets during winter and wants easy access without removing gloves.",
+      "ground_truth_need": "She wants a wallet that\u2019s easy to access in winter clothing. The dealbreaker is difficult access with gloves on. Next is compactness so it fits coat pockets comfortably. She carries 4\u20136 cards and some cash. Materials should be smooth and flexible. Style is secondary to winter usability. Budget target is $50 with a hard max of $95.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[easy access while wearing gloves]].",
+        "I want [[a compact size for coat pockets]].",
+        "It should [[hold 4\u20136 cards and some cash]].",
+        "Materials should be [[smooth and flexible]].",
+        "Style matters less than [[winter usability]].",
+        "My budget is [[around $50, hard max $95]].",
+        "I want [[less fumbling in cold weather]]."
+      ]
+    },
+    {
+      "id": "wallet_061",
+      "gender": "male",
+      "background": "Office worker who frequently switches between casual and business outfits and wants one wallet that fits both.",
+      "ground_truth_need": "He wants a versatile everyday wallet that looks appropriate with both casual clothes and business attire. The dealbreaker is mismatched style; anything too sporty or too flashy is unacceptable. Next is moderate slimness so it fits comfortably in pockets without printing. He carries 6\u20138 cards and some cash. Leather is preferred for versatility, with subtle design details. Durability matters for daily use. Budget target is $80 with a hard max of $140 for a balanced, do-it-all option.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "My top priority is [[a versatile style that works for casual and business]].",
+        "I also need [[a slim profile that doesn\u2019t print in pockets]].",
+        "It should [[hold 6\u20138 cards and some cash]].",
+        "I prefer [[leather for a more adaptable look]].",
+        "Durability matters for [[everyday use]].",
+        "My budget is [[around $80, hard max $140]].",
+        "I want [[subtle design without flashy branding]]."
+      ]
+    },
+    {
+      "id": "wallet_062",
+      "gender": "female",
+      "background": "Often carries only a wallet and phone and dislikes juggling multiple items while walking.",
+      "ground_truth_need": "She wants a wallet that can be comfortably carried alone with a phone, minimizing juggling. The dealbreaker is awkward handling; wallets that feel slippery or hard to grip are frustrating. Next is slimness so both items fit comfortably together. She carries 5\u20137 cards and some cash. Materials should provide grip without bulk. Style should be clean. Budget target is $70 with a hard max of $120.",
+      "context_trail": [
+        "I need a wallet.",
+        "The biggest need is [[comfortable grip when carrying just a phone and wallet]].",
+        "I want [[a slim shape for carrying both together]].",
+        "It should [[hold 5\u20137 cards and some cash]].",
+        "Materials should [[not be slippery]].",
+        "I prefer [[a clean, simple look]].",
+        "My budget is [[around $70, hard max $120]].",
+        "I want [[easy handling while walking]]."
+      ]
+    },
+    {
+      "id": "wallet_063",
+      "gender": "unspecified",
+      "background": "Works in logistics and handles wallets with dirty hands throughout the day.",
+      "ground_truth_need": "They want a wallet that tolerates dirty hands and frequent wiping. The dealbreaker is materials that stain easily or are hard to clean. Next is durability under constant handling. They carry 4\u20136 cards and some cash. A simple layout is preferred for quick use. Style is not important. Budget target is $55 with a hard max of $100.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The most important thing is [[easy-to-clean materials]].",
+        "I also need [[durability for constant handling]].",
+        "It should [[hold 4\u20136 cards and some cash]].",
+        "I want [[a simple, no-fuss layout]].",
+        "Style isn\u2019t important, just [[functionality]].",
+        "My budget is [[around $55, hard max $100]].",
+        "I need [[something that doesn\u2019t stain easily]]."
+      ]
+    },
+    {
+      "id": "wallet_064",
+      "gender": "male",
+      "background": "Prefers carrying wallet in shirt pocket and dislikes heavy or thick designs.",
+      "ground_truth_need": "He wants a lightweight, flat wallet suitable for a shirt pocket. The dealbreaker is weight; heavy wallets pull or distort shirt pockets. Next is flatness so it doesn\u2019t bulge. He carries 4\u20135 cards and minimal cash. Materials should be light yet durable. Style should be understated. Budget target is $50 with a hard max of $90.",
+      "context_trail": [
+        "I need a wallet.",
+        "The main priority is [[light weight for shirt-pocket carry]].",
+        "I want [[a very flat profile]].",
+        "It should [[hold 4\u20135 cards and minimal cash]].",
+        "Materials need to be [[light but durable]].",
+        "I prefer [[understated styling]].",
+        "My budget is [[around $50, hard max $90]].",
+        "I want [[no pulling on shirt fabric]]."
+      ]
+    },
+    {
+      "id": "wallet_065",
+      "gender": "female",
+      "background": "Keeps wallet in a baby bag and wants something that withstands spills and messes.",
+      "ground_truth_need": "She wants a wallet that can handle spills, leaks, and general messes inside a baby bag. The dealbreaker is absorbent materials that stain or smell. Next is secure closure so contents don\u2019t scatter. She carries 6\u20138 cards, cash, and receipts. Easy cleaning is important. Style is secondary. Budget target is $65 with a hard max of $120.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The biggest concern is [[resistance to spills and stains]].",
+        "I need [[materials that are easy to wipe clean]].",
+        "It should [[hold 6\u20138 cards, cash, and receipts]].",
+        "I want [[a secure closure]].",
+        "Style matters less than [[practical durability]].",
+        "My budget is [[around $65, hard max $120]].",
+        "I want [[something that survives daily messes]]."
+      ]
+    },
+    {
+      "id": "wallet_066",
+      "gender": "male",
+      "background": "Uses wallet daily in customer-facing role and wants it to look neat even after heavy use.",
+      "ground_truth_need": "He wants a wallet that maintains a neat appearance despite frequent handling in a customer-facing role. The dealbreaker is rapid visual wear; wallets that look shabby quickly are unacceptable. Next is durability of edges and corners. He carries 5\u20137 cards and some cash. Leather is preferred if it ages gracefully. Style should be clean. Budget target is $85 with a hard max of $150.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[staying neat-looking after heavy use]].",
+        "I need [[edges and corners that resist wear]].",
+        "It should [[hold 5\u20137 cards and some cash]].",
+        "I prefer [[leather that ages well]].",
+        "Design should be [[clean and professional]].",
+        "My budget is [[around $85, hard max $150]].",
+        "I want [[a tidy appearance in front of customers]]."
+      ]
+    },
+    {
+      "id": "wallet_067",
+      "gender": "unspecified",
+      "background": "Often alternates between front and back pocket carry depending on activity.",
+      "ground_truth_need": "They want a wallet that works comfortably in both front and back pockets. The dealbreaker is discomfort in either position; it must adapt well. Next is moderate thickness and flexibility. They carry 6\u20138 cards and some cash. Materials should be forgiving yet durable. Style is neutral. Budget target is $70 with a hard max of $130.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main priority is [[comfort in both front and back pockets]].",
+        "I need [[moderate thickness and flexibility]].",
+        "It should [[hold 6\u20138 cards and some cash]].",
+        "Materials should be [[durable but forgiving]].",
+        "Style should be [[neutral]].",
+        "My budget is [[around $70, hard max $130]].",
+        "I want [[no pressure points when sitting]]."
+      ]
+    },
+    {
+      "id": "wallet_068",
+      "gender": "male",
+      "background": "Prefers premium feel but has had bad experiences with overdesigned wallets.",
+      "ground_truth_need": "He wants a wallet that feels premium without unnecessary complexity. The dealbreaker is overdesign; extra flaps or gimmicks are unwelcome. Next is material quality that conveys durability and refinement. He carries 5\u20137 cards and some cash. Slimness is preferred. Style should be understated. Budget target is $95 with a hard max of $170.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[a premium feel without overdesign]].",
+        "I want [[high-quality materials]].",
+        "It should [[hold 5\u20137 cards and some cash]].",
+        "I prefer [[a slim, straightforward layout]].",
+        "Style should be [[understated and refined]].",
+        "My budget is [[around $95, hard max $170]].",
+        "I want [[no unnecessary flaps or gimmicks]]."
+      ]
+    },
+    {
+      "id": "wallet_069",
+      "gender": "female",
+      "background": "Commutes by bike and wants a wallet that stays secure in pockets while riding.",
+      "ground_truth_need": "She wants a wallet that stays secure during cycling commutes. The dealbreaker is slippage; wallets that creep out of pockets are unacceptable. Next is a secure closure or retention method. She carries 4\u20136 cards and some cash. A compact, snug design is preferred. Materials should handle sweat and movement. Budget target is $60 with a hard max of $110.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The biggest issue is [[staying secure while cycling]].",
+        "I need [[a closure or design that prevents slipping]].",
+        "It should [[hold 4\u20136 cards and some cash]].",
+        "I prefer [[a compact, snug fit]].",
+        "Materials should handle [[sweat and movement]].",
+        "My budget is [[around $60, hard max $110]].",
+        "I want [[confidence it won\u2019t slide out]]."
+      ]
+    },
+    {
+      "id": "wallet_070",
+      "gender": "male",
+      "background": "Keeps wallet in a coat pocket and wants it easy to locate by feel alone.",
+      "ground_truth_need": "He wants a wallet that\u2019s easy to identify by touch inside a coat pocket. The dealbreaker is smooth, indistinct surfaces that are hard to locate. Next is durability for daily use. He carries 6\u20138 cards and cash. Texture or structure that\u2019s tactile is preferred. Style is secondary. Budget target is $65 with a hard max of $120.",
+      "context_trail": [
+        "I need a wallet.",
+        "The main priority is [[easy identification by touch]].",
+        "I want [[a tactile texture or structure]].",
+        "It should [[hold 6\u20138 cards and cash]].",
+        "Durability matters for [[daily use]].",
+        "Style isn\u2019t critical, just [[practical feel]].",
+        "My budget is [[around $65, hard max $120]].",
+        "I want [[less fumbling in pockets]]."
+      ]
+    },
+    {
+      "id": "wallet_071",
+      "gender": "unspecified",
+      "background": "Shares wallet occasionally with partner and wants straightforward organization.",
+      "ground_truth_need": "They want a wallet that\u2019s easy for two people to understand and use. The dealbreaker is confusing layouts; unclear slot purposes cause mistakes. Next is balanced capacity for shared use. They carry 6\u201310 cards and cash. A clear, logical layout is essential. Style is neutral. Budget target is $75 with a hard max of $130.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The biggest priority is [[a clear, intuitive layout]].",
+        "I need [[easy sharing without confusion]].",
+        "It should [[hold 6\u201310 cards and cash]].",
+        "I want [[logical slot placement]].",
+        "Style should be [[neutral and simple]].",
+        "My budget is [[around $75, hard max $130]].",
+        "I want [[less mix-ups when sharing]]."
+      ]
+    },
+    {
+      "id": "wallet_072",
+      "gender": "male",
+      "background": "Keeps wallet in a gym locker and wants something that doesn\u2019t scream expensive.",
+      "ground_truth_need": "He wants a wallet suitable for gym environments that doesn\u2019t attract attention. The dealbreaker is flashy or luxury branding. Next is durability to survive lockers and bags. He carries 4\u20136 cards and some cash. Style should be plain and understated. Budget target is $45 with a hard max of $90.",
+      "context_trail": [
+        "I need a wallet.",
+        "The main thing is [[a low-profile, non-flashy look]].",
+        "I need [[durability for gym use]].",
+        "It should [[hold 4\u20136 cards and some cash]].",
+        "Style should be [[plain and understated]].",
+        "I don\u2019t want [[anything that looks expensive]].",
+        "My budget is [[around $45, hard max $90]].",
+        "I want [[peace of mind in lockers]]."
+      ]
+    },
+    {
+      "id": "wallet_073",
+      "gender": "female",
+      "background": "Prefers structured handbags and wants a wallet that maintains shape inside.",
+      "ground_truth_need": "She wants a wallet that keeps its shape inside structured handbags. The dealbreaker is collapsing or floppy wallets. Next is clean edges and defined form. She carries 6\u20138 cards, cash, and receipts. Materials should be firm but not heavy. Style should complement structured bags. Budget target is $85 with a hard max of $150.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The most important thing is [[maintaining a structured shape]].",
+        "I want [[clean edges and defined form]].",
+        "It should [[hold 6\u20138 cards, cash, and receipts]].",
+        "Materials should be [[firm but not heavy]].",
+        "Style should [[match structured handbags]].",
+        "My budget is [[around $85, hard max $150]].",
+        "I want [[a polished look inside my bag]]."
+      ]
+    },
+    {
+      "id": "wallet_074",
+      "gender": "male",
+      "background": "Often travels for conferences and wants a wallet that stays organized in hotel safes.",
+      "ground_truth_need": "He wants a wallet that stays organized and compact in hotel safes. The dealbreaker is disorganization; items that spill when opening are unacceptable. Next is compactness for limited safe space. He carries 6\u20138 cards, cash, and room keys. Secure closure is preferred. Budget target is $80 with a hard max of $140.",
+      "context_trail": [
+        "I need a wallet.",
+        "The main priority is [[keeping everything organized in hotel safes]].",
+        "I need [[a compact size for limited space]].",
+        "It should [[hold 6\u20138 cards, cash, and keys]].",
+        "I prefer [[a secure closure]].",
+        "Style is secondary to [[travel organization]].",
+        "My budget is [[around $80, hard max $140]].",
+        "I want [[no spilling when opening]]."
+      ]
+    },
+    {
+      "id": "wallet_075",
+      "gender": "unspecified",
+      "background": "Keeps wallet on a desk and wants it to look neat alongside other accessories.",
+      "ground_truth_need": "They want a wallet that looks tidy when left on a desk. The dealbreaker is messy appearance; bulging or misshapen wallets are unacceptable. Next is consistent shape and clean lines. They carry 5\u20137 cards and cash. Style matters moderately. Budget target is $75 with a hard max of $130.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The biggest priority is [[a neat appearance when sitting on a desk]].",
+        "I want [[clean lines and consistent shape]].",
+        "It should [[hold 5\u20137 cards and cash]].",
+        "Style matters, but [[not overly flashy]].",
+        "I prefer [[a tidy, minimal design]].",
+        "My budget is [[around $75, hard max $130]].",
+        "I want [[it to look organized at rest]]."
+      ]
+    },
+    {
+      "id": "wallet_076",
+      "gender": "male",
+      "background": "Prefers wallets that feel broken-in quickly and dislikes stiff leather.",
+      "ground_truth_need": "He wants a wallet that feels comfortable quickly without a long break-in period. The dealbreaker is stiff leather that stays rigid for months. Next is durability so softness doesn\u2019t mean fragility. He carries 6\u20138 cards and some cash. Materials should be supple yet strong. Style is casual. Budget target is $70 with a hard max of $130.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[soft, broken-in feel from the start]].",
+        "I still need [[good durability despite softness]].",
+        "It should [[hold 6\u20138 cards and some cash]].",
+        "Materials should be [[supple but strong]].",
+        "Style can be [[more casual]].",
+        "My budget is [[around $70, hard max $130]].",
+        "I want [[no long break-in period]]."
+      ]
+    },
+    {
+      "id": "wallet_077",
+      "gender": "female",
+      "background": "Uses wallet while traveling with kids and wants fast access during stressful moments.",
+      "ground_truth_need": "She wants a wallet that allows quick, stress-free access when traveling with kids. The dealbreaker is slow or confusing access. Next is secure organization so nothing falls out when rushed. She carries 6\u20138 cards and cash. A clear layout is preferred. Budget target is $70 with a hard max of $130.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main priority is [[quick access in stressful situations]].",
+        "I need [[secure organization so nothing spills]].",
+        "It should [[hold 6\u20138 cards and cash]].",
+        "I want [[a clear, easy-to-understand layout]].",
+        "Style matters less than [[speed and clarity]].",
+        "My budget is [[around $70, hard max $130]].",
+        "I want [[less fumbling when rushed]]."
+      ]
+    },
+    {
+      "id": "wallet_078",
+      "gender": "male",
+      "background": "Keeps wallet in a suit pocket during long events and wants minimal distraction.",
+      "ground_truth_need": "He wants a wallet that stays unobtrusive during long formal events. The dealbreaker is discomfort or awareness of the wallet while seated. Next is slimness and lightness. He carries 5\u20137 cards and minimal cash. Materials should be refined. Budget target is $100 with a hard max of $180.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[not feeling it during long formal events]].",
+        "I want [[a very slim and light design]].",
+        "It should [[hold 5\u20137 cards and minimal cash]].",
+        "Materials should be [[refined and smooth]].",
+        "Style should be [[appropriate for formal wear]].",
+        "My budget is [[around $100, hard max $180]].",
+        "I want [[zero distraction while seated]]."
+      ]
+    },
+    {
+      "id": "wallet_079",
+      "gender": "unspecified",
+      "background": "Keeps wallet in a shared household drawer and wants clear separation of contents.",
+      "ground_truth_need": "They want a wallet that clearly separates different types of contents. The dealbreaker is mixing; cards and cash getting jumbled together is frustrating. Next is organization clarity. They carry 6\u20138 cards and cash. A clear internal structure is important. Budget target is $65 with a hard max of $120.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main priority is [[clear separation of cards and cash]].",
+        "I need [[well-defined internal sections]].",
+        "It should [[hold 6\u20138 cards and cash]].",
+        "I prefer [[simple, logical organization]].",
+        "Style is less important than [[clarity]].",
+        "My budget is [[around $65, hard max $120]].",
+        "I want [[less mixing of contents]]."
+      ]
+    },
+    {
+      "id": "wallet_080",
+      "gender": "male",
+      "background": "Uses wallet during long drives and wants something comfortable against the seat.",
+      "ground_truth_need": "He wants a wallet that remains comfortable during long drives. The dealbreaker is pressure or discomfort against the seat or back. Next is slimness and even thickness. He carries 6\u20138 cards and some cash. Materials should be smooth. Budget target is $70 with a hard max of $130.",
+      "context_trail": [
+        "I need a wallet.",
+        "The biggest priority is [[comfort during long drives]].",
+        "I want [[even thickness without pressure points]].",
+        "It should [[hold 6\u20138 cards and some cash]].",
+        "Materials should be [[smooth and forgiving]].",
+        "Style doesn\u2019t matter much, just [[comfort]].",
+        "My budget is [[around $70, hard max $130]].",
+        "I want [[less awareness while sitting]]."
+      ]
+    },
+    {
+      "id": "wallet_081",
+      "gender": "female",
+      "background": "Frequently switches between purses and wants a wallet that doesn\u2019t snag or catch on linings.",
+      "ground_truth_need": "She wants a wallet that slides smoothly in and out of different purses without catching. The dealbreaker is rough edges or exposed hardware that snag fabric. Next is a slim-to-medium profile that fits many bag sizes. She carries 6\u20138 cards, cash, and receipts. Materials should be smooth and well-finished. Style is clean and neutral. Budget target is $75 with a hard max of $130.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The most important thing is [[smooth edges that won\u2019t snag purse linings]].",
+        "I need [[a profile that fits different bag sizes]].",
+        "It should [[hold 6\u20138 cards, cash, and receipts]].",
+        "Materials should be [[well-finished and smooth]].",
+        "Style should be [[clean and neutral]].",
+        "My budget is [[around $75, hard max $130]].",
+        "I want [[easy in-and-out from bags]]."
+      ]
+    },
+    {
+      "id": "wallet_082",
+      "gender": "male",
+      "background": "Works night shifts and prefers gear that\u2019s simple and predictable to use when tired.",
+      "ground_truth_need": "He wants a straightforward wallet that\u2019s easy to use even when fatigued. The dealbreaker is complicated layouts that require thinking. Next is durability since it\u2019s handled daily. He carries 5\u20137 cards and some cash. A simple bifold or card wallet is preferred. Style is low priority. Budget target is $60 with a hard max of $110.",
+      "context_trail": [
+        "I need a wallet.",
+        "The main priority is [[a simple, no-thinking-required layout]].",
+        "I need [[durability for everyday handling]].",
+        "It should [[hold 5\u20137 cards and some cash]].",
+        "I prefer [[a basic bifold or card wallet]].",
+        "Style isn\u2019t important, just [[ease of use]].",
+        "My budget is [[around $60, hard max $110]].",
+        "I want [[predictable, consistent access]]."
+      ]
+    },
+    {
+      "id": "wallet_083",
+      "gender": "unspecified",
+      "background": "Lives in a rainy city and often gets caught outside without an umbrella.",
+      "ground_truth_need": "They want a wallet that tolerates occasional rain exposure. The dealbreaker is water damage; wallets that stain or warp after getting wet are unacceptable. Next is secure closure so wet bills don\u2019t slip out. They carry 6\u20138 cards and cash. Materials should resist moisture or dry quickly. Style is secondary. Budget target is $70 with a hard max of $130.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The most important thing is [[resistance to rain and moisture]].",
+        "I need [[materials that won\u2019t stain or warp when wet]].",
+        "It should [[hold 6\u20138 cards and cash]].",
+        "I want [[a secure closure for wet conditions]].",
+        "Style matters less than [[weather performance]].",
+        "My budget is [[around $70, hard max $130]].",
+        "I want [[confidence in bad weather]]."
+      ]
+    },
+    {
+      "id": "wallet_084",
+      "gender": "male",
+      "background": "Prefers minimalist aesthetics and wants accessories that visually disappear.",
+      "ground_truth_need": "He wants a wallet that visually fades into the background. The dealbreaker is visual noise like logos, contrast stitching, or bright colors. Next is slimness so it doesn\u2019t stand out in pockets. He carries 4\u20136 cards and minimal cash. Materials should be matte and understated. Budget target is $65 with a hard max of $120.",
+      "context_trail": [
+        "I need a wallet.",
+        "The top priority is [[a visually invisible, minimalist look]].",
+        "I also need [[a slim profile that doesn\u2019t stand out]].",
+        "It should [[hold 4\u20136 cards and minimal cash]].",
+        "I prefer [[matte, understated materials]].",
+        "I want [[no logos or contrast stitching]].",
+        "My budget is [[around $65, hard max $120]].",
+        "I want [[nothing visually distracting]]."
+      ]
+    },
+    {
+      "id": "wallet_085",
+      "gender": "female",
+      "background": "Often shops in crowded markets and wants to keep valuables close and secure.",
+      "ground_truth_need": "She wants a wallet that feels secure in crowded environments. The dealbreaker is easy access for others; open wallets make her uneasy. Next is a compact size that stays close to the body. She carries 4\u20136 cards and some cash. A secure closure is important. Style should be discreet. Budget target is $60 with a hard max of $110.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The biggest concern is [[security in crowded places]].",
+        "I need [[a secure closure that limits access]].",
+        "It should [[hold 4\u20136 cards and some cash]].",
+        "I want [[a compact size that stays close]].",
+        "Style should be [[discreet and low-key]].",
+        "My budget is [[around $60, hard max $110]].",
+        "I want [[peace of mind while shopping]]."
+      ]
+    },
+    {
+      "id": "wallet_086",
+      "gender": "male",
+      "background": "Keeps wallet in work trousers and wants it to last despite frequent washing accidents.",
+      "ground_truth_need": "He wants a wallet that survives accidental trips through the washing machine. The dealbreaker is material breakdown after washing. Next is durability of stitching and structure. He carries 5\u20137 cards and some cash. Synthetic or treated materials are preferred. Style is not important. Budget target is $50 with a hard max of $95.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[surviving accidental washing]].",
+        "I need [[materials that won\u2019t fall apart after getting wet]].",
+        "It should [[hold 5\u20137 cards and some cash]].",
+        "I\u2019m fine with [[synthetic or treated materials]].",
+        "Style isn\u2019t important, just [[ruggedness]].",
+        "My budget is [[around $50, hard max $95]].",
+        "I want [[less worry about laundry mistakes]]."
+      ]
+    },
+    {
+      "id": "wallet_087",
+      "gender": "unspecified",
+      "background": "Keeps wallet mostly at home and uses it only for errands and short trips.",
+      "ground_truth_need": "They want a simple, reliable wallet for occasional use. The dealbreaker is fragility; even with light use it shouldn\u2019t fall apart. Next is basic organization for cards and cash. They carry 4\u20136 cards and some cash. Style is neutral. Budget target is $40 with a hard max of $75.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main priority is [[basic durability even with light use]].",
+        "I need [[simple organization for cards and cash]].",
+        "It should [[hold 4\u20136 cards and some cash]].",
+        "Style should be [[neutral and simple]].",
+        "I don\u2019t need extras, just [[reliability]].",
+        "My budget is [[around $40, hard max $75]].",
+        "I want [[something that just works]]."
+      ]
+    },
+    {
+      "id": "wallet_088",
+      "gender": "male",
+      "background": "Frequently pays in cash and wants smooth, quick access at counters.",
+      "ground_truth_need": "He wants a wallet that makes cash transactions quick and smooth. The dealbreaker is awkward bill access; fumbling slows him down. Next is durability of the bill compartment. He carries 6\u20138 cards and cash. A traditional layout is preferred. Budget target is $75 with a hard max of $130.",
+      "context_trail": [
+        "I need a wallet.",
+        "The top priority is [[easy, fast access to cash]].",
+        "I need [[a bill compartment that doesn\u2019t catch or fold bills]].",
+        "It should [[hold 6\u20138 cards as well]].",
+        "I prefer [[a traditional wallet layout]].",
+        "Durability matters for [[frequent transactions]].",
+        "My budget is [[around $75, hard max $130]].",
+        "I want [[less fumbling at counters]]."
+      ]
+    },
+    {
+      "id": "wallet_089",
+      "gender": "female",
+      "background": "Uses wallet during travel days and wants to keep boarding passes flat and readable.",
+      "ground_truth_need": "She wants a wallet that can temporarily hold boarding passes without creasing them. The dealbreaker is folding or crumpling tickets. Next is organization for travel documents. She carries 6\u20138 cards, cash, and papers. A slightly larger wallet is acceptable. Budget target is $85 with a hard max of $150.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The most important thing is [[keeping boarding passes flat]].",
+        "I need [[space for travel documents]].",
+        "It should [[hold 6\u20138 cards and cash]].",
+        "I\u2019m okay with [[a slightly larger size for travel]].",
+        "Organization matters more than [[compactness]].",
+        "My budget is [[around $85, hard max $150]].",
+        "I want [[easy document access while traveling]]."
+      ]
+    },
+    {
+      "id": "wallet_090",
+      "gender": "male",
+      "background": "Prefers wallets that age visibly and develop character over time.",
+      "ground_truth_need": "He wants a wallet that develops visible patina with use. The dealbreaker is materials that look the same forever or degrade poorly. Next is durability so aging doesn\u2019t mean failure. He carries 6\u20138 cards and cash. Leather is strongly preferred. Budget target is $95 with a hard max of $170.",
+      "context_trail": [
+        "I need a wallet.",
+        "The top priority is [[leather that develops a nice patina]].",
+        "I also need [[durability as it ages]].",
+        "It should [[hold 6\u20138 cards and cash]].",
+        "I prefer [[natural leather finishes]].",
+        "Style should be [[classic and timeless]].",
+        "My budget is [[around $95, hard max $170]].",
+        "I want [[character that improves over time]]."
+      ]
+    },
+    {
+      "id": "wallet_091",
+      "gender": "unspecified",
+      "background": "Works in hospitality and needs a wallet that opens wide for quick access.",
+      "ground_truth_need": "They want a wallet that opens wide so contents are visible instantly. The dealbreaker is tight openings that slow access. Next is secure retention once closed. They carry 5\u20137 cards and cash. A hinge or zip that opens fully is preferred. Budget target is $70 with a hard max of $130.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main priority is [[a wide opening for quick visibility]].",
+        "I need [[secure retention when it\u2019s closed]].",
+        "It should [[hold 5\u20137 cards and cash]].",
+        "I prefer [[designs that open fully]].",
+        "Style is secondary to [[speed of access]].",
+        "My budget is [[around $70, hard max $130]].",
+        "I want [[faster transactions]]."
+      ]
+    },
+    {
+      "id": "wallet_092",
+      "gender": "male",
+      "background": "Keeps wallet in pocket while running errands and wants minimal bounce or movement.",
+      "ground_truth_need": "He wants a wallet that stays put during movement. The dealbreaker is bouncing or shifting in pockets. Next is slimness so it fits snugly. He carries 4\u20136 cards and some cash. Materials should grip fabric slightly. Budget target is $55 with a hard max of $100.",
+      "context_trail": [
+        "I need a wallet.",
+        "The biggest concern is [[staying put without bouncing]].",
+        "I want [[a snug, slim fit in pockets]].",
+        "It should [[hold 4\u20136 cards and some cash]].",
+        "Materials should [[grip fabric slightly]].",
+        "Style isn\u2019t important, just [[stability]].",
+        "My budget is [[around $55, hard max $100]].",
+        "I want [[less movement when walking]]."
+      ]
+    },
+    {
+      "id": "wallet_093",
+      "gender": "female",
+      "background": "Uses wallet in professional meetings and wants it to open quietly.",
+      "ground_truth_need": "She wants a wallet that operates quietly in meetings. The dealbreaker is noisy hardware like loud snaps or zippers. Next is refined appearance. She carries 5\u20137 cards and some cash. Soft closures or silent designs are preferred. Budget target is $80 with a hard max of $140.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main priority is [[quiet operation without noisy hardware]].",
+        "I also want [[a refined, professional look]].",
+        "It should [[hold 5\u20137 cards and some cash]].",
+        "I prefer [[soft or silent closures]].",
+        "Style should be [[meeting-appropriate]].",
+        "My budget is [[around $80, hard max $140]].",
+        "I want [[no attention when opening it]]."
+      ]
+    },
+    {
+      "id": "wallet_094",
+      "gender": "male",
+      "background": "Prefers a single wallet for years and dislikes replacing accessories often.",
+      "ground_truth_need": "He wants a wallet built for very long-term ownership. The dealbreaker is planned obsolescence or weak materials. Next is repairable construction. He carries 6\u20138 cards and cash. Leather is preferred. Style should be timeless. Budget target is $110 with a hard max of $200.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[very long-term durability]].",
+        "I want [[repairable, robust construction]].",
+        "It should [[hold 6\u20138 cards and cash]].",
+        "I prefer [[leather for longevity]].",
+        "Style should be [[timeless]].",
+        "My budget is [[around $110, hard max $200]].",
+        "I want [[something I won\u2019t replace often]]."
+      ]
+    },
+    {
+      "id": "wallet_095",
+      "gender": "unspecified",
+      "background": "Uses wallet mainly at cafes and wants fast, intuitive tap-and-pay flow.",
+      "ground_truth_need": "They want a wallet optimized for quick card access for contactless payments. The dealbreaker is slow access to the primary card. Next is reliable retention so cards don\u2019t fall out. They carry 4\u20136 cards and minimal cash. Slimness is important. Budget target is $60 with a hard max of $110.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The top priority is [[instant access to a main card for tap-to-pay]].",
+        "I need [[secure retention for other cards]].",
+        "It should [[hold 4\u20136 cards and minimal cash]].",
+        "I want [[a slim, quick-access layout]].",
+        "Style isn\u2019t key, just [[speed]].",
+        "My budget is [[around $60, hard max $110]].",
+        "I want [[smooth daily transactions]]."
+      ]
+    },
+    {
+      "id": "wallet_096",
+      "gender": "male",
+      "background": "Keeps wallet in backpack side pocket and wants it to stay upright and organized.",
+      "ground_truth_need": "He wants a wallet that stays upright and organized in a backpack pocket. The dealbreaker is collapsing wallets that dump contents sideways. Next is structured design. He carries 6\u20138 cards and cash. A defined shape is preferred. Budget target is $70 with a hard max of $130.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[maintaining structure in a backpack pocket]].",
+        "I need [[contents to stay upright and organized]].",
+        "It should [[hold 6\u20138 cards and cash]].",
+        "I prefer [[a defined, structured shape]].",
+        "Style is secondary to [[organization]].",
+        "My budget is [[around $70, hard max $130]].",
+        "I want [[less shifting inside bags]]."
+      ]
+    },
+    {
+      "id": "wallet_097",
+      "gender": "female",
+      "background": "Uses wallet while standing at counters and wants it to open flat on surfaces.",
+      "ground_truth_need": "She wants a wallet that opens flat when placed on a counter. The dealbreaker is wallets that snap shut or tilt closed. Next is stability when open. She carries 6\u20138 cards and cash. A flat-opening design is preferred. Budget target is $75 with a hard max of $140.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main priority is [[opening flat on counters]].",
+        "I need [[stability when it\u2019s open]].",
+        "It should [[hold 6\u20138 cards and cash]].",
+        "I prefer [[designs that stay open]].",
+        "Style is less important than [[usability]].",
+        "My budget is [[around $75, hard max $140]].",
+        "I want [[easier counter use]]."
+      ]
+    },
+    {
+      "id": "wallet_098",
+      "gender": "male",
+      "background": "Keeps wallet in back pocket and wants to avoid visible wear on trousers.",
+      "ground_truth_need": "He wants a wallet that minimizes wear on back pockets. The dealbreaker is abrasive materials that damage fabric. Next is smooth edges and even thickness. He carries 6\u20138 cards and cash. Materials should be gentle on clothing. Budget target is $65 with a hard max of $120.",
+      "context_trail": [
+        "I need a wallet.",
+        "The top priority is [[not damaging back-pocket fabric]].",
+        "I need [[smooth edges and even thickness]].",
+        "It should [[hold 6\u20138 cards and cash]].",
+        "Materials should be [[gentle on clothing]].",
+        "Style isn\u2019t critical, just [[comfort]].",
+        "My budget is [[around $65, hard max $120]].",
+        "I want [[less wear on trousers]]."
+      ]
+    },
+    {
+      "id": "wallet_099",
+      "gender": "unspecified",
+      "background": "Uses wallet while traveling by train and wants quick, predictable access.",
+      "ground_truth_need": "They want a wallet that provides predictable access during transit. The dealbreaker is fumbling or unexpected closures. Next is slimness for easy pocket carry. They carry 4\u20136 cards and some cash. A consistent layout is important. Budget target is $55 with a hard max of $100.",
+      "context_trail": [
+        "I\u2019m looking for a wallet.",
+        "The main priority is [[predictable access during transit]].",
+        "I need [[a consistent, familiar layout]].",
+        "It should [[hold 4\u20136 cards and some cash]].",
+        "I want [[a slim pocket-friendly design]].",
+        "Style matters less than [[reliability]].",
+        "My budget is [[around $55, hard max $100]].",
+        "I want [[less fumbling on trains]]."
+      ]
+    },
+    {
+      "id": "wallet_100",
+      "gender": "male",
+      "background": "Wants a single wallet that covers workdays, weekends, and occasional travel without thinking about it.",
+      "ground_truth_need": "He wants a true all-around wallet that works in most situations. The dealbreaker is specialization; wallets that only work well in one context are frustrating. Next is balanced capacity and comfort. He carries 6\u20138 cards, cash, and occasional receipts. Leather or durable hybrid materials are fine. Style should be adaptable. Budget target is $85 with a hard max of $150.",
+      "context_trail": [
+        "I need a wallet.",
+        "The most important thing is [[versatility across daily life and travel]].",
+        "I need [[balanced capacity and comfort]].",
+        "It should [[hold 6\u20138 cards, cash, and receipts]].",
+        "Materials should be [[durable for mixed use]].",
+        "Style should be [[adaptable to many settings]].",
+        "My budget is [[around $85, hard max $150]].",
+        "I want [[one wallet that just works everywhere]]."
+      ]
+    }
+  ]
+}

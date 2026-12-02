@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "boot_001",
+      "gender": "female",
+      "background": "Commutes by public transit in a rainy city and prefers outfits that can go from office to casual evenings. ",
+      "ground_truth_need": "She needs a pair of women\u2019s waterproof leather boots for frequent wet sidewalks and occasional puddles, prioritizing leak-proof construction above all else. She strongly prefers a dress-leaning silhouette (Chelsea or simple cap-toe) that still looks appropriate in a business-casual office. Comfort matters, but only after staying dry; she dislikes stiff boots that pinch at the instep. She wants a pair that can survive at least two rainy seasons with light care (conditioning). Target spend is $120, with a hard max of $160 if the waterproofing is proven and the outsole has decent grip.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "My top priority is [[waterproofing]].",
+        "Second, I want [[a simple dress-leaning style]].",
+        "After that, I need [[all-day comfort for commuting]].",
+        "I also care about [[traction on wet pavement]].",
+        "I\u2019d prefer [[real leather rather than synthetic]].",
+        "I\u2019m aiming for [[about $120]].",
+        "My absolute ceiling is [[$160 max]]."
+      ]
+    },
+    {
+      "id": "boot_002",
+      "gender": "male",
+      "background": "Works long shifts on his feet in a warehouse and walks across hot asphalt during breaks and loading. ",
+      "ground_truth_need": "He needs steel-toe work boots for moving heavy freight, with safety certification and reliable toe protection as the non-negotiable requirement. Next is cushioning and comfort for standing and intermittent walking across concrete, followed by heat-friendly breathability because he works in a very hot climate. Slip resistance is preferred but not at the expense of comfort. He dislikes overly heavy boots that tire him out by midday, and he prefers a medium height for ankle stability without chafing. Target budget is $140, with a hard max of $170 if durability and comfort are notably better.",
+      "context_trail": [
+        "I need work boots.",
+        "The dealbreaker is [[a steel toe]].",
+        "Next I need [[serious cushioning for concrete]].",
+        "It\u2019s also important that they\u2019re [[comfortable in extreme heat]].",
+        "I\u2019d like [[slip resistance]] if possible.",
+        "I prefer [[a lighter-weight boot]] over a bulky one.",
+        "I\u2019m trying to stay around [[$140]].",
+        "I can stretch to [[$170 max]] if it clearly lasts longer."
+      ]
+    },
+    {
+      "id": "boot_003",
+      "gender": "female",
+      "background": "Delivers food by bicycle year-round and needs footwear that handles weather while staying flexible for pedaling. ",
+      "ground_truth_need": "She needs durable boots for bike delivery that will not crack at the toe flex point; preventing premature splitting is the primary driver. They must also keep her feet dry in rain and slush, and provide enough warmth for winter nights without becoming too rigid to pedal comfortably. She prefers a sole that grips wet crosswalk paint and metal grates. She dislikes tall, stiff shafts that rub her ankles during repetitive motion. Target budget is $180, with a hard max of $240 if the boot is known for flex durability and waterproof performance.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The most important thing is [[flex durability at the toe]].",
+        "I also need [[waterproof protection]].",
+        "After that, I want [[enough warmth for winter rides]].",
+        "I care about [[pedal-friendly flexibility]].",
+        "I\u2019d like [[good grip on wet surfaces]].",
+        "My target is [[around $180]].",
+        "My hard limit is [[$240 max]]."
+      ]
+    },
+    {
+      "id": "boot_004",
+      "gender": "male",
+      "background": "Works on film sets where footwear gets scuffed, soaked, and worn for long hours while moving equipment. ",
+      "ground_truth_need": "He needs men\u2019s boots that can survive heavy daily abuse without falling apart, making durability and construction quality the top priority. He wants a smooth, understated look that can pass in a semi-professional environment, but he\u2019s willing to sacrifice fashion details for longevity. Comfort for long standing days is important, and he dislikes boots that feel heavy or clunky when he\u2019s constantly walking between locations. He prefers resolable construction to extend lifespan and avoid repeated replacements. Target budget is $250, with a hard max of $350 if the boot is truly long-lasting and repairable.",
+      "context_trail": [
+        "I need a pair of boots.",
+        "My main priority is [[long-term durability]].",
+        "Next I want [[a clean, smooth-looking style]].",
+        "I also need [[comfort for long shifts]].",
+        "I\u2019d strongly prefer [[resolable construction]].",
+        "I\u2019d like [[not-too-heavy weight]].",
+        "I\u2019m aiming to spend [[around $250]].",
+        "My absolute maximum is [[$350 max]]."
+      ]
+    },
+    {
+      "id": "boot_005",
+      "gender": "female",
+      "background": "Lives in a snowy college town and walks across campus daily while juggling classes, part-time work, and errands. ",
+      "ground_truth_need": "She needs women\u2019s winter boots that keep her feet warm and dry during snow, slush, and freezing rain, with insulation and waterproofing as the core requirements. She walks a lot, so comfort and low fatigue matter; she dislikes boots that are heavy or awkward on stairs. She prefers a simple look that can go with jeans and casual outfits and wants decent traction on ice. She\u2019s budget-conscious and would rather not exceed what feels like a reasonable student purchase, but she still wants at least a few seasons of use. Target budget is $140, with a hard max of $175.",
+      "context_trail": [
+        "I\u2019m looking for winter boots.",
+        "The biggest thing is [[warmth in real winter]].",
+        "I also need [[waterproofing for slush]].",
+        "Next, I want [[comfort for lots of walking]].",
+        "I care about [[traction on icy sidewalks]].",
+        "I\u2019d prefer [[a lighter boot]] than a bulky snow style.",
+        "I\u2019m trying to stay near [[$140]].",
+        "I can\u2019t go over [[$175 max]]."
+      ]
+    },
+    {
+      "id": "boot_006",
+      "gender": "female",
+      "background": "Works outdoors with animals near water and often stands on wet surfaces in changing weather. ",
+      "ground_truth_need": "She needs tall waterproof rubber boots that will not leak over years of frequent use, with waterproof integrity and grip as dealbreakers. She also requires a wide-calf fit so the shaft isn\u2019t painfully tight; she dislikes boots that only fit if she sizes up excessively. She prefers at least ankle-plus height, ideally mid-calf, and wants a stable sole for slick decking. Comfort matters, but only after fit and waterproofing. She\u2019s willing to spend more if that avoids annual replacements. Target budget is $110, with a hard max of $180 if wide-calf options are limited.",
+      "context_trail": [
+        "I need waterproof boots.",
+        "The non-negotiable is [[they cannot leak]].",
+        "Next I need [[a wide-calf fit]].",
+        "I also want [[serious traction on wet surfaces]].",
+        "I prefer [[mid-calf or taller height]].",
+        "I\u2019d like [[reasonable comfort for long wear]].",
+        "I\u2019m hoping to spend [[around $110]].",
+        "If I have to, I can go up to [[$180 max]]."
+      ]
+    },
+    {
+      "id": "boot_007",
+      "gender": "non-binary",
+      "background": "Splits time between casual office work and weekend outdoor activities like light hikes and DIY projects at home. ",
+      "ground_truth_need": "They need versatile boots that can handle daily wear, occasional hikes, and home improvement tasks, with comfort and durability as the primary priorities. They want supportive underfoot feel for walking on pavement but enough tread to manage dirt trails. They dislike overly tactical styling and prefer a low-key look that pairs with jeans. Water resistance is a bonus for unexpected weather, but not at the expense of breathability. They prefer a mid-height boot for light ankle support. Target budget is $200, with a hard max of $280 if the boot is resolable and clearly built to last.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "My main priority is [[everyday comfort]].",
+        "Next, I want [[strong durability for mixed use]].",
+        "I also need [[enough tread for light hiking]].",
+        "I prefer [[a low-key, not-too-tactical look]].",
+        "I\u2019d like [[some water resistance]].",
+        "I\u2019m aiming for [[about $200]].",
+        "My hard cap is [[$280 max]]."
+      ]
+    },
+    {
+      "id": "boot_008",
+      "gender": "male",
+      "background": "Rides a motorcycle to a business-casual office and wants one pair that covers commuting and desk time. ",
+      "ground_truth_need": "He needs boots that provide meaningful foot and ankle protection for daily motorcycle riding, making protective structure and coverage the top requirement. They must still look office-appropriate with jeans and occasionally dress slacks, so styling should be refined rather than sporty. Comfort for all-day wear matters, and he dislikes stiff boots that feel like dedicated track gear. He prefers durable materials and construction, ideally with replaceable soles. He\u2019s flexible on price if the boot truly lasts multiple years. Target budget is $250, with a hard max of $400 for the right balance of protection and office style.",
+      "context_trail": [
+        "I need a pair of boots.",
+        "The most important thing is [[ankle protection for riding]].",
+        "Next, they must be [[office-appropriate in look]].",
+        "I also need [[all-day comfort]].",
+        "I\u2019d prefer [[durable construction]] over trendy details.",
+        "I\u2019d like [[a sole that can be replaced]].",
+        "My target spend is [[around $250]].",
+        "My maximum is [[$400 max]]."
+      ]
+    },
+    {
+      "id": "boot_009",
+      "gender": "female",
+      "background": "Enjoys gardening and outdoor play with a young child, often stepping into mud, wet grass, and light rain. ",
+      "ground_truth_need": "She needs rubber boots she can slip on quickly for garden trips and muddy outings, with leak-proof performance and easy-on convenience as the priorities. She wants a comfortable footbed for short bursts of walking and standing, and she dislikes boots that feel like unpadded plastic. Traction matters for wet soil, and she prefers a shaft height that keeps splash out without being cumbersome. She wants something that holds up more than a single season of weekend use. Target budget is $90, with a hard max of $140 for noticeably better materials and longevity.",
+      "context_trail": [
+        "I\u2019m looking for rain boots.",
+        "The biggest thing is [[they must not leak]].",
+        "Next, I want [[easy slip-on/off]].",
+        "I also need [[comfortable padding underfoot]].",
+        "I care about [[traction in mud]].",
+        "I prefer [[a practical mid-height shaft]].",
+        "I\u2019m trying to stay around [[$90]].",
+        "My hard max is [[$140 max]]."
+      ]
+    },
+    {
+      "id": "boot_010",
+      "gender": "male",
+      "background": "Works maintenance shifts in a casino and occasionally moves heavy equipment, with strict dress-code rules on footwear color. ",
+      "ground_truth_need": "He needs all-black work boots with steel-toe protection, making safety and strict color compliance the non-negotiables. He spends most of the day on carpet, but occasionally handles heavy loads, so he wants a comfortable boot that doesn\u2019t feel overbuilt. Electrical resistance is a strong preference, and he dislikes boots with contrasting soles or logos that risk dress-code violations. He prefers reputable build quality and would like a boot that can last at least two years with steady use. Target budget is $180, with a hard max of $260 if it clearly meets the code and safety needs.",
+      "context_trail": [
+        "I need work boots.",
+        "The dealbreaker is [[steel-toe protection]].",
+        "Next, they must be [[all black with no contrast]].",
+        "I also want [[comfort for long shifts]].",
+        "I\u2019d like [[electrical resistance]] if available.",
+        "I prefer [[a not-too-bulky build]].",
+        "I\u2019m targeting [[around $180]].",
+        "I won\u2019t go over [[$260 max]]."
+      ]
+    },
+    {
+      "id": "boot_011",
+      "gender": "female",
+      "background": "Likes the look of lace-up black boots and wears them for concerts, errands, and daily walking around town. ",
+      "ground_truth_need": "She needs women\u2019s black lace-up boots with a classic chunky profile, but she wants them to be truly durable rather than just fashionable. Longevity and solid construction are her top priorities because past pairs degraded quickly. Comfort for daily wear matters, especially avoiding harsh break-in and blistering; she dislikes rigid uppers that chew up her heels. She prefers a grippy outsole for wet sidewalks and wants hardware and laces that don\u2019t fail early. She\u2019s willing to pay more than fast-fashion prices to avoid replacing them every year. Target budget is $180, with a hard max of $260.",
+      "context_trail": [
+        "I\u2019m looking for black lace-up boots.",
+        "My top priority is [[durability over fashion]].",
+        "Next, I need [[comfortable daily wear]].",
+        "I\u2019d prefer [[a classic chunky silhouette]].",
+        "I also want [[good traction]] for wet days.",
+        "I care about [[laces and hardware that don\u2019t fail]].",
+        "I\u2019m aiming for [[around $180]].",
+        "My max is [[$260 max]]."
+      ]
+    },
+    {
+      "id": "boot_012",
+      "gender": "male",
+      "background": "Lives in a very cold home office space and sits for long stretches where the floor chills his feet. ",
+      "ground_truth_need": "He needs an indoor boot or heavy-duty slipper that keeps the bottoms of his feet warm on a cold floor, making insulation underfoot the key requirement. He prefers a thick sole that blocks cold conduction without feeling like a full snow boot. Comfort and ease are important\u2014he wants something he can wear for hours while working at a desk. He dislikes flimsy soles that compress quickly. A quiet sole is preferred, and he\u2019d like a design that can handle occasional trips to the mailbox. Target budget is $90, with a hard max of $150 for noticeably better warmth and longevity.",
+      "context_trail": [
+        "I\u2019m looking for indoor boots.",
+        "The main thing I need is [[a very warm, thick sole]].",
+        "Next, I want [[comfort for hours at a desk]].",
+        "I\u2019d prefer [[not-too-bulky weight]].",
+        "I also need [[durability so the sole won\u2019t flatten fast]].",
+        "I\u2019d like [[a sole that\u2019s okay for quick outdoor steps]].",
+        "I\u2019m hoping to spend [[around $90]].",
+        "My hard limit is [[$150 max]]."
+      ]
+    },
+    {
+      "id": "boot_013",
+      "gender": "female",
+      "background": "Starting a small homestead in a dry, rocky area and sometimes rides a bike into town for supplies. ",
+      "ground_truth_need": "She needs boots that can handle dusty, rocky terrain and occasional sudden rain, with rugged durability as the top priority. She wants reliable traction on loose gravel and uneven ground and prefers a stable, supportive sole for long outdoor days. She also cares about the boots looking presentable enough for errands in town and to pair with casual dresses, but aesthetics are secondary to function. She dislikes overly heavy work boots that feel clumsy while biking. Target budget is $220, with a hard max of $300 if the pair is proven to last and has strong grip.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "My main priority is [[rugged durability on rocky ground]].",
+        "Next, I need [[traction on loose gravel]].",
+        "I also want [[a supportive sole for long days]].",
+        "I\u2019d prefer [[something that looks okay in town]].",
+        "I\u2019d like [[not-too-heavy weight]] since I bike often.",
+        "I\u2019m aiming for [[around $220]].",
+        "My maximum is [[$300 max]]."
+      ]
+    },
+    {
+      "id": "boot_014",
+      "gender": "male",
+      "background": "On his feet for long hours in a kitchen setting and deals with wet floors, grease, and constant moving. ",
+      "ground_truth_need": "He needs work boots or shoes suitable for a kitchen, with slip resistance on wet, greasy floors as the non-negotiable requirement. Comfort comes next because he works full shifts standing and walking, and he dislikes shoes that create foot fatigue by mid-service. He wants materials that clean easily and won\u2019t absorb odors, preferring darker colors that hide scuffs. Durability matters, but he expects heavy wear and just wants the best cost-per-month. He prefers a moderate heel-to-toe drop for stability. Target budget is $110, with a hard max of $180.",
+      "context_trail": [
+        "I need work boots.",
+        "The must-have is [[non-slip traction for greasy floors]].",
+        "Next, I need [[comfort for full shifts]].",
+        "I also want [[materials that wipe clean easily]].",
+        "I prefer [[dark colors that hide scuffs]].",
+        "I care about [[durability under heavy daily wear]].",
+        "I\u2019m targeting [[around $110]].",
+        "My max is [[$180 max]]."
+      ]
+    },
+    {
+      "id": "boot_015",
+      "gender": "male",
+      "background": "Walks several miles a day on pavement for exercise and errands and prefers supportive footwear over sneakers. ",
+      "ground_truth_need": "He needs walking/tactical-style boots that can handle high mileage on concrete, making outsole longevity and cushioning the primary requirements. He wants a boot that stays comfortable for repeated daily walks without causing shin or heel pain. Slip resistance is a meaningful preference, especially for rainy sidewalks, but not at the expense of comfort. He dislikes overly stiff boots that restrict stride and wants a fit that supports without rubbing. He expects to get at least 18 months of use. Target budget is $250, with a hard max of $300 if it truly meets the longevity goal.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main requirement is [[lasting 18+ months of heavy walking]].",
+        "Next, I need [[cushioning for concrete]].",
+        "I\u2019d like [[a flexible feel for a natural stride]].",
+        "I prefer [[slip resistance]] when it\u2019s wet out.",
+        "I want [[a supportive fit without ankle rubbing]].",
+        "I\u2019m aiming for [[around $250]].",
+        "My hard cap is [[$300 max]]."
+      ]
+    },
+    {
+      "id": "boot_016",
+      "gender": "female",
+      "background": "Works in an office but spends weekends hiking and attending outdoor festivals where conditions can get muddy. ",
+      "ground_truth_need": "She needs women\u2019s boots that can transition from casual office wear to outdoor use, with durability across mud, slush, and uneven terrain as the top priority. She wants a look that doesn\u2019t read overly industrial and can pair with jeans or tights, but style comes after performance. Waterproofing matters because she frequently encounters wet streets and muddy paths. She prefers a comfortable footbed for lots of walking and wants a tread that won\u2019t be slippery on wet ground. Target budget is $200, with a hard max of $280 for a boot that truly does both city and trail.",
+      "context_trail": [
+        "I\u2019m looking for women\u2019s boots.",
+        "My top priority is [[durability for rough outdoor use]].",
+        "Next, I need [[a not-too-industrial look]].",
+        "I also want [[waterproofing for slush and mud]].",
+        "Comfort matters, especially [[for long walks]].",
+        "I\u2019d like [[grippy tread on wet ground]].",
+        "I\u2019m aiming for [[around $200]].",
+        "My max is [[$280 max]]."
+      ]
+    },
+    {
+      "id": "boot_017",
+      "gender": "male",
+      "background": "Does roofing and crawl-space work where toes get scraped and boots take constant abrasion in awkward positions. ",
+      "ground_truth_need": "He needs tough field work boots where toe durability is the key failure point, so a protective toe cap or abrasion guard is the top dealbreaker. He wants overall construction comparable to premium work boots but doesn\u2019t care about looking stylish\u2014function and survivability matter most. He prefers a stable outsole for ladders and uneven surfaces, and he wants materials that tolerate repeated scuffing and grime. Comfort matters for 40-hour weeks, but only after protection and durability. Target budget is $260, with a hard max of $380 if the toe protection is truly robust and replaceable.",
+      "context_trail": [
+        "I need work boots.",
+        "The dealbreaker is [[a durable toe cap/guard]].",
+        "Next, I need [[heavy-duty overall construction]].",
+        "I also want [[a stable sole for ladders]].",
+        "I prefer [[a technical, not-stylish look]].",
+        "I need [[comfort for 40-hour weeks]].",
+        "I\u2019m aiming for [[around $260]].",
+        "My max is [[$380 max]]."
+      ]
+    },
+    {
+      "id": "boot_018",
+      "gender": "male",
+      "background": "Wants a classic boot for winter that still looks normal in social settings and doesn\u2019t feel like heavy survival gear. ",
+      "ground_truth_need": "He needs winter boots that balance weather protection and everyday wearability, with water resistance and durability as the primary needs. He wants a boot that can handle salted sidewalks and occasional snow without soaking through, while staying reasonably lightweight and flexible. He dislikes overly aggressive, apocalyptic styling and wants something that looks casual with jeans. Traction matters in icy conditions, but he\u2019s willing to trade extreme tread for comfort. Target budget is $180, with a hard max of $240 if it stays light while offering real weather performance.",
+      "context_trail": [
+        "I\u2019m looking for winter boots.",
+        "My main priority is [[water resistance for bad weather]].",
+        "Next, I need [[durability for winter abuse]].",
+        "I also want [[a lightweight, flexible feel]].",
+        "I prefer [[a normal casual look]].",
+        "I\u2019d like [[traction for icy sidewalks]].",
+        "I\u2019m aiming for [[around $180]].",
+        "My max is [[$240 max]]."
+      ]
+    },
+    {
+      "id": "boot_019",
+      "gender": "female",
+      "background": "Prefers a brogue-inspired style for everyday outfits and wants something that feels more premium than fast-fashion boots. ",
+      "ground_truth_need": "She needs women\u2019s brogue-style or wingtip-inspired boots that prioritize build quality and longevity, with durable materials and construction as the key requirement. She wants the decorative styling but dislikes flimsy soles or cheap uppers that crease badly. Comfort for day-to-day wear matters, especially arch support, but she can tolerate a moderate break-in if it leads to long-term fit. She prefers leather uppers and a sole that can be repaired rather than tossed. Target budget is $220, with a hard max of $320 for a well-made pair that holds its shape.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "My top priority is [[high build quality that lasts]].",
+        "Next, I want [[a brogue/wingtip-inspired style]].",
+        "I also need [[comfort for regular daily wear]].",
+        "I\u2019d prefer [[leather uppers]].",
+        "I\u2019d like [[a sole that can be repaired]].",
+        "I\u2019m aiming for [[around $220]].",
+        "My maximum is [[$320 max]]."
+      ]
+    },
+    {
+      "id": "boot_020",
+      "gender": "male",
+      "background": "Lives in Canada and wants a long-term pair of cowboy boots now that his foot size is stable. ",
+      "ground_truth_need": "He needs high-quality cowboy boots with strong craftsmanship and long-term durability as the primary goal, preferring boots that can be resoled and maintained over many years. He wants comfortable fit for all-day casual wear, with a stable heel and a shaft that doesn\u2019t chafe. He prefers classic styling rather than flashy inlays and wants materials that hold up in a range of seasons (excluding deep winter). Availability in Canada matters, as he wants straightforward purchasing and support. Target budget is $400, with a hard max of $500 if quality and repairability are clearly superior.",
+      "context_trail": [
+        "I\u2019m looking for cowboy boots.",
+        "The most important thing is [[top-tier craftsmanship and durability]].",
+        "Next, I want [[a comfortable all-day fit]].",
+        "I\u2019d strongly prefer [[resolable construction]].",
+        "I want [[classic, not-flashy styling]].",
+        "It matters that they\u2019re [[easy to buy in Canada]].",
+        "I\u2019m aiming around [[$400]].",
+        "My hard limit is [[$500 max]]."
+      ]
+    },
+    {
+      "id": "boot_021",
+      "gender": "female",
+      "background": "Lives in a coastal town and walks her dog daily along wet sidewalks and sandy paths.",
+      "ground_truth_need": "She needs everyday boots that can handle frequent moisture and salt air, with water resistance as the top priority. The boots must stay comfortable for daily walks of one to two miles and avoid rubbing at the heel. She prefers a casual, unfussy look that pairs with jeans and layers, and dislikes overly sporty designs. Traction on wet pavement matters, though extreme tread is unnecessary. She wants something that won\u2019t crack or peel after one season. Target budget is $130, with a hard max of $180 if materials and waterproofing are clearly better.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The most important thing is [[water resistance for daily wet walks]].",
+        "Next, I need [[comfort for one to two miles a day]].",
+        "I prefer [[a simple casual look]].",
+        "I also care about [[traction on wet pavement]].",
+        "I want [[materials that won\u2019t peel or crack]].",
+        "I\u2019m aiming for [[around $130]].",
+        "My hard limit is [[$180 max]]."
+      ]
+    },
+    {
+      "id": "boot_022",
+      "gender": "male",
+      "background": "Commutes by foot and subway in a dense city and wears the same shoes most weekdays.",
+      "ground_truth_need": "He needs city boots that prioritize comfort and support for long days of walking and standing, making cushioning and fit the primary requirement. He wants something that looks polished enough for casual offices but not dressy. Durability matters because he wears his boots almost every weekday and dislikes pairs that lose support quickly. Light water resistance is preferred for rain, though full waterproofing is not essential. He dislikes narrow toe boxes and stiff soles. Target budget is $200, with a hard max of $260 if comfort is noticeably superior.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "My top priority is [[all-day walking comfort]].",
+        "Next, I want [[a fit that doesn\u2019t feel narrow]].",
+        "I need [[durability for near-daily wear]].",
+        "I prefer [[a clean, city-appropriate style]].",
+        "Some [[water resistance]] would be helpful.",
+        "I\u2019m targeting [[around $200]].",
+        "My max is [[$260 max]]."
+      ]
+    },
+    {
+      "id": "boot_023",
+      "gender": "female",
+      "background": "Spends weekends volunteering at a community garden and helps with planting and cleanup.",
+      "ground_truth_need": "She needs sturdy boots that can handle dirt, mud, and repeated kneeling, with durability and abrasion resistance as the top requirement. She wants a supportive sole that stays comfortable during several hours of outdoor work. Waterproofing is important but secondary to toughness, as she mostly works in damp soil rather than standing water. She prefers boots that clean easily and don\u2019t trap odors. Appearance is not a concern. Target budget is $150, with a hard max of $220 if the boots are known to last multiple seasons.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main thing is [[durability for dirty outdoor work]].",
+        "Next, I need [[support for hours on my feet]].",
+        "I also want [[some waterproofing for damp soil]].",
+        "I\u2019d like [[materials that clean easily]].",
+        "I don\u2019t care much about [[how they look]].",
+        "I\u2019m aiming for [[around $150]].",
+        "My hard cap is [[$220 max]]."
+      ]
+    },
+    {
+      "id": "boot_024",
+      "gender": "male",
+      "background": "Works in event setup and teardown, often carrying equipment across parking lots and grass.",
+      "ground_truth_need": "He needs work boots that prioritize stability and foot protection while carrying heavy loads, making a supportive sole and firm structure the top priority. He wants good traction on mixed surfaces like grass, asphalt, and ramps. Comfort matters for long days, but he accepts some weight if stability is better. He dislikes boots that break down at the midsole after a few months. A neutral, work-appropriate look is preferred. Target budget is $190, with a hard max of $270 if the boots are clearly more supportive and durable.",
+      "context_trail": [
+        "I need work boots.",
+        "The biggest priority is [[stability when carrying heavy loads]].",
+        "Next, I want [[traction on mixed surfaces]].",
+        "I also need [[comfort for long event days]].",
+        "I\u2019m okay with [[some extra weight]] if it helps support.",
+        "I need [[a midsole that won\u2019t collapse quickly]].",
+        "I\u2019m targeting [[around $190]].",
+        "My max is [[$270 max]]."
+      ]
+    },
+    {
+      "id": "boot_025",
+      "gender": "female",
+      "background": "Enjoys minimalist fashion and prefers owning fewer, better-quality items.",
+      "ground_truth_need": "She needs a versatile pair of minimalist boots that can be worn most days, with quality materials and longevity as the primary goal. She wants a clean silhouette with minimal branding and hardware. Comfort matters for walking and standing, but she is willing to tolerate a break-in period if the leather molds over time. She dislikes synthetic materials and prefers natural finishes that age well. Weather resistance is a bonus, not a requirement. Target budget is $260, with a hard max of $350 for exceptional craftsmanship.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "My main priority is [[high-quality materials that last]].",
+        "Next, I want [[a minimalist, clean design]].",
+        "I also need [[comfortable everyday wear]].",
+        "I\u2019m okay with [[a break-in period]].",
+        "I prefer [[natural materials over synthetics]].",
+        "I\u2019m aiming for [[around $260]].",
+        "My hard limit is [[$350 max]]."
+      ]
+    },
+    {
+      "id": "boot_026",
+      "gender": "male",
+      "background": "Recently started working security shifts that involve a lot of standing and short patrol walks.",
+      "ground_truth_need": "He needs black duty boots that prioritize comfort during long periods of standing, making cushioning and foot support the top requirement. He also needs a professional, uniform-compatible look with minimal logos. Slip resistance is important for polished floors, and he prefers boots that don\u2019t squeak. Durability matters, but he expects to replace them eventually due to job wear. He dislikes overly tall shafts that restrict movement. Target budget is $160, with a hard max of $220.",
+      "context_trail": [
+        "I\u2019m looking for duty boots.",
+        "The most important thing is [[comfort for long standing shifts]].",
+        "Next, they need [[a uniform-compatible black look]].",
+        "I also want [[slip resistance on polished floors]].",
+        "I prefer [[a quieter sole that doesn\u2019t squeak]].",
+        "I don\u2019t want [[an overly tall shaft]].",
+        "I\u2019m aiming for [[around $160]].",
+        "My max is [[$220 max]]."
+      ]
+    },
+    {
+      "id": "boot_027",
+      "gender": "female",
+      "background": "Frequently travels for short trips and wants footwear that packs easily and works in multiple settings.",
+      "ground_truth_need": "She needs lightweight boots suitable for travel, with versatility across walking, dining, and light sightseeing as the top priority. She wants them comfortable enough for full days on her feet and easy to slip on and off at airports. She prefers a neutral style that works with different outfits. Durability matters, but extreme ruggedness is unnecessary. She dislikes heavy soles that add weight to luggage. Target budget is $170, with a hard max of $230.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "My top priority is [[versatility for travel]].",
+        "Next, I need [[all-day walking comfort]].",
+        "I want [[a lightweight build for packing]].",
+        "I prefer [[easy slip-on/off]].",
+        "I\u2019d like [[a neutral style]].",
+        "I\u2019m targeting [[around $170]].",
+        "My hard cap is [[$230 max]]."
+      ]
+    },
+    {
+      "id": "boot_028",
+      "gender": "male",
+      "background": "Spends weekends woodworking in a garage and occasionally helps friends with renovation projects.",
+      "ground_truth_need": "He needs sturdy boots for workshop and renovation use, with toe protection from dropped tools as the top requirement. He wants decent underfoot comfort for standing on concrete floors. Slip resistance is important when sawdust accumulates. He doesn\u2019t care about style and prefers something straightforward. Durability matters, but he\u2019s not wearing them daily. Target budget is $140, with a hard max of $200 if protection and comfort are better.",
+      "context_trail": [
+        "I\u2019m looking for work boots.",
+        "The most important thing is [[toe protection from tools]].",
+        "Next, I want [[comfort on concrete floors]].",
+        "I also need [[traction with sawdust around]].",
+        "I don\u2019t care much about [[how they look]].",
+        "I want [[solid durability for weekend use]].",
+        "I\u2019m aiming for [[around $140]].",
+        "My max is [[$200 max]]."
+      ]
+    },
+    {
+      "id": "boot_029",
+      "gender": "female",
+      "background": "Walks to work daily in a city with unpredictable weather and values reliable footwear.",
+      "ground_truth_need": "She needs dependable everyday boots with comfort and weather tolerance as the primary goals. She wants something that handles rain and occasional snow without soaking through. Comfort for walking several miles a day is critical, especially cushioning and arch support. She prefers a practical style that doesn\u2019t look dated quickly. Durability matters because she wears them most days of the week. Target budget is $180, with a hard max of $240.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The top priority is [[comfort for daily walking]].",
+        "Next, I need [[weather tolerance for rain and snow]].",
+        "I also want [[good arch support]].",
+        "I prefer [[a timeless, practical style]].",
+        "I need [[durability for frequent wear]].",
+        "I\u2019m aiming for [[around $180]].",
+        "My hard limit is [[$240 max]]."
+      ]
+    },
+    {
+      "id": "boot_030",
+      "gender": "male",
+      "background": "Lives in a rural area and does daily chores involving gravel driveways and uneven ground.",
+      "ground_truth_need": "He needs rugged daily-use boots that prioritize stability and outsole grip on uneven terrain. Comfort matters for extended wear, but he values a secure feel over softness. He prefers boots that resist abrasion and hold up to dust and dirt. Waterproofing is useful but secondary, as he avoids deep mud. He dislikes boots that feel flimsy or overly flexible. Target budget is $210, with a hard max of $280.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "My main priority is [[stability on uneven ground]].",
+        "Next, I need [[strong outsole grip]].",
+        "I also want [[comfort for long wear]].",
+        "I prefer [[abrasion-resistant materials]].",
+        "I don\u2019t need [[extreme waterproofing]].",
+        "I\u2019m targeting [[around $210]].",
+        "My max is [[$280 max]]."
+      ]
+    },
+    {
+      "id": "boot_031",
+      "gender": "female",
+      "background": "Enjoys casual city cycling and wants footwear that works on and off the bike.",
+      "ground_truth_need": "She needs boots that flex well for pedaling while still being comfortable for walking around town, making flexibility the top priority. She wants decent traction on pedals and pavement. Water resistance is helpful for light rain, but breathability matters more. She prefers a slim, understated style. Durability matters because she bikes several times a week. Target budget is $160, with a hard max of $220.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The most important thing is [[flexibility for cycling]].",
+        "Next, I want [[comfort for walking off the bike]].",
+        "I also need [[traction on pedals and pavement]].",
+        "I prefer [[breathability over heavy waterproofing]].",
+        "I like [[a slim, understated look]].",
+        "I\u2019m aiming for [[around $160]].",
+        "My hard cap is [[$220 max]]."
+      ]
+    },
+    {
+      "id": "boot_032",
+      "gender": "male",
+      "background": "Works outdoors in mild climates and needs reliable footwear for everyday job tasks.",
+      "ground_truth_need": "He needs general-purpose work boots with comfort and durability as equal priorities. He spends a lot of time walking and standing, so cushioning and fit matter. He wants materials that handle dirt and occasional moisture without degrading quickly. He dislikes overly stiff boots and wants something that feels broken-in fairly fast. Style is not important. Target budget is $170, with a hard max of $240.",
+      "context_trail": [
+        "I need work boots.",
+        "The top priority is [[comfort for daily work]].",
+        "Next, I want [[durability that holds up outdoors]].",
+        "I also need [[materials that handle dirt and moisture]].",
+        "I prefer [[a quicker break-in]].",
+        "I don\u2019t care about [[appearance]].",
+        "I\u2019m aiming for [[around $170]].",
+        "My max is [[$240 max]]."
+      ]
+    },
+    {
+      "id": "boot_033",
+      "gender": "female",
+      "background": "Likes walking trails near her home but wants footwear that doesn\u2019t look like hiking gear.",
+      "ground_truth_need": "She needs boots suitable for light trails and everyday wear, with comfort on uneven paths as the top requirement. She wants enough grip to feel secure on dirt and roots. Style matters because she wears them casually, and she dislikes bulky outdoor designs. Water resistance is useful but not critical. She prefers boots that feel supportive without being stiff. Target budget is $190, with a hard max of $260.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main thing is [[comfort on uneven trails]].",
+        "Next, I want [[good grip on dirt paths]].",
+        "I also need [[a casual, non-hiking look]].",
+        "I prefer [[support without stiffness]].",
+        "Some [[water resistance]] would help.",
+        "I\u2019m targeting [[around $190]].",
+        "My max is [[$260 max]]."
+      ]
+    },
+    {
+      "id": "boot_034",
+      "gender": "male",
+      "background": "Works in retail and stands on hard floors while needing footwear that fits dress guidelines.",
+      "ground_truth_need": "He needs boots that meet a neat, professional appearance standard while prioritizing comfort for standing all day. Cushioning and foot support are the main drivers. He wants a boot that doesn\u2019t look like a sneaker but still feels forgiving underfoot. Durability matters due to daily wear. Slip resistance is helpful but secondary. Target budget is $180, with a hard max of $240.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The top priority is [[comfort for standing all day]].",
+        "Next, they need [[a professional retail look]].",
+        "I also want [[good cushioning]].",
+        "I need [[durability for daily wear]].",
+        "Some [[slip resistance]] would be nice.",
+        "I\u2019m aiming for [[around $180]].",
+        "My hard limit is [[$240 max]]."
+      ]
+    },
+    {
+      "id": "boot_035",
+      "gender": "female",
+      "background": "Lives in a wet climate and is replacing boots that cracked and leaked after one season.",
+      "ground_truth_need": "She needs boots that solve repeated leaking issues, with waterproof integrity as the absolute dealbreaker. She wants something that can handle frequent rain without seams failing. Comfort matters for daily wear, but she prioritizes staying dry above all. She prefers a straightforward style and doesn\u2019t care about brand names. Durability over multiple seasons is important given past failures. Target budget is $170, with a hard max of $240.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The dealbreaker is [[boots that truly don\u2019t leak]].",
+        "Next, I need [[reliable construction that won\u2019t crack]].",
+        "I also want [[comfort for everyday wear]].",
+        "I prefer [[a simple, no-frills style]].",
+        "I need [[multi-season durability]].",
+        "I\u2019m aiming for [[around $170]].",
+        "My max is [[$240 max]]."
+      ]
+    },
+    {
+      "id": "boot_036",
+      "gender": "male",
+      "background": "Enjoys casual weekend wear and wants boots mainly for style with reasonable comfort.",
+      "ground_truth_need": "He needs casual boots where appearance is the primary driver, favoring a stylish silhouette that works with jeans and jackets. Comfort matters but only to the extent that they\u2019re fine for short walks and social outings. He prefers materials that look good over time and dislikes obvious synthetic shine. Durability matters less than style, as he won\u2019t wear them daily. Target budget is $150, with a hard max of $210.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "My top priority is [[a stylish casual look]].",
+        "Next, I want [[reasonable comfort for short walks]].",
+        "I prefer [[materials that age well]].",
+        "I don\u2019t want [[cheap-looking synthetics]].",
+        "I\u2019m fine with [[moderate durability]].",
+        "I\u2019m targeting [[around $150]].",
+        "My hard cap is [[$210 max]]."
+      ]
+    },
+    {
+      "id": "boot_037",
+      "gender": "female",
+      "background": "Works at a plant nursery and is frequently on wet soil and concrete pathways.",
+      "ground_truth_need": "She needs work boots with strong traction and water resistance as the top priorities. She wants to feel secure on wet concrete and muddy ground. Comfort matters for long shifts, especially cushioning and fit. She prefers boots that clean easily and don\u2019t retain moisture or odors. Style is irrelevant. Target budget is $160, with a hard max of $220.",
+      "context_trail": [
+        "I\u2019m looking for work boots.",
+        "The most important thing is [[traction on wet surfaces]].",
+        "Next, I need [[water resistance for muddy work]].",
+        "I also want [[comfort for long shifts]].",
+        "I prefer [[materials that clean easily]].",
+        "I don\u2019t care about [[appearance]].",
+        "I\u2019m aiming for [[around $160]].",
+        "My max is [[$220 max]]."
+      ]
+    },
+    {
+      "id": "boot_038",
+      "gender": "male",
+      "background": "Recently moved to a colder region and is adjusting to snowy winters.",
+      "ground_truth_need": "He needs winter boots that keep his feet warm and dry in snow, with insulation as the primary requirement. He wants waterproofing for slush and melting snow. Comfort matters for walking around town, and he dislikes boots that feel clumsy indoors. He prefers a versatile style that doesn\u2019t scream snow gear. Target budget is $190, with a hard max of $260.",
+      "context_trail": [
+        "I\u2019m looking for winter boots.",
+        "The main priority is [[warmth in cold weather]].",
+        "Next, I need [[waterproofing for snow and slush]].",
+        "I also want [[comfort for walking around town]].",
+        "I prefer [[a not-too-bulky feel]].",
+        "I\u2019d like [[a versatile everyday style]].",
+        "I\u2019m aiming for [[around $190]].",
+        "My hard limit is [[$260 max]]."
+      ]
+    },
+    {
+      "id": "boot_039",
+      "gender": "female",
+      "background": "Values ethical consumption and tries to buy fewer, longer-lasting products.",
+      "ground_truth_need": "She needs boots that emphasize durability and repairability, with long-term use as the top priority. She prefers high-quality construction and materials that can be maintained rather than discarded. Comfort matters for everyday wear, but she prioritizes longevity. She likes understated styles that don\u2019t go out of fashion quickly. She is willing to pay more upfront to avoid repeat purchases. Target budget is $280, with a hard max of $380.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "My main priority is [[long-term durability and repairability]].",
+        "Next, I want [[high-quality construction]].",
+        "I also need [[comfort for regular wear]].",
+        "I prefer [[timeless, understated styling]].",
+        "I\u2019m okay with [[higher upfront cost]].",
+        "I\u2019m aiming for [[around $280]].",
+        "My max is [[$380 max]]."
+      ]
+    },
+    {
+      "id": "boot_040",
+      "gender": "male",
+      "background": "Does light construction tasks and wants a dependable boot without overspending.",
+      "ground_truth_need": "He needs practical work boots that cover basic protection and comfort, with value for money as the top priority. He wants something that feels solid and safe without paying for premium extras he won\u2019t use. Comfort matters for moderate daily wear, and durability should be good enough for a year or two. He dislikes flashy designs and wants something straightforward. Target budget is $120, with a hard max of $180.",
+      "context_trail": [
+        "I\u2019m looking for work boots.",
+        "The most important thing is [[good value for the price]].",
+        "Next, I need [[basic protection and comfort]].",
+        "I want [[solid, no-frills construction]].",
+        "Durability should be [[good enough for a year or two]].",
+        "I prefer [[simple, straightforward styling]].",
+        "I\u2019m aiming for [[around $120]].",
+        "My hard limit is [[$180 max]]."
+      ]
+    },
+    {
+      "id": "boot_041",
+      "gender": "female",
+      "background": "Lives in a walkable city and prefers practical footwear that works across errands, commuting, and casual social plans.",
+      "ground_truth_need": "She needs everyday boots that prioritize comfort for frequent walking, making cushioning and fit the most important factors. She wants something that won\u2019t cause foot pain after several miles on pavement. Durability matters because she wears the same boots multiple times a week. She prefers a neutral, versatile style that pairs easily with most outfits. Light weather resistance is useful for rain, but she avoids deep snow. Target budget is $170, with a hard max of $230 if comfort is clearly better.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The most important thing is [[comfort for lots of walking]].",
+        "Next, I need [[a good fit that won\u2019t cause pain]].",
+        "I also want [[durability for frequent use]].",
+        "I prefer [[a neutral, versatile style]].",
+        "Some [[water resistance]] would be helpful.",
+        "I\u2019m aiming for [[around $170]].",
+        "My hard cap is [[$230 max]]."
+      ]
+    },
+    {
+      "id": "boot_042",
+      "gender": "male",
+      "background": "Works outdoors intermittently and needs footwear that handles weather changes and uneven terrain.",
+      "ground_truth_need": "He needs boots that can handle mixed outdoor conditions, with traction and stability as the top priorities. He often walks on dirt, grass, and gravel, so grip matters more than looks. Comfort is important for long days outside, but he accepts a firmer feel for stability. Waterproofing is useful for sudden rain, though he rarely stands in water. He wants boots that don\u2019t feel flimsy. Target budget is $200, with a hard max of $270.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "My main priority is [[strong traction on uneven ground]].",
+        "Next, I need [[stability for outdoor work]].",
+        "I also want [[comfort for long days]].",
+        "I\u2019d like [[some waterproofing]].",
+        "I don\u2019t want [[a flimsy feel]].",
+        "I\u2019m targeting [[around $200]].",
+        "My max is [[$270 max]]."
+      ]
+    },
+    {
+      "id": "boot_043",
+      "gender": "female",
+      "background": "Enjoys fall and winter fashion and wants boots that elevate outfits without sacrificing wearability.",
+      "ground_truth_need": "She needs stylish boots that still feel comfortable enough for everyday use, with appearance as the primary driver. She wants a silhouette that looks polished with coats and layered outfits. Comfort matters for short walks and daily activities, but she is not doing heavy mileage. She prefers quality materials that hold their shape and dislikes cheap finishes. Weather resistance is a bonus but not essential. Target budget is $190, with a hard max of $260.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The top priority is [[a polished, stylish look]].",
+        "Next, I want [[comfort for everyday wear]].",
+        "I prefer [[materials that keep their shape]].",
+        "I don\u2019t like [[cheap-looking finishes]].",
+        "Some [[weather resistance]] would be nice.",
+        "I\u2019m aiming for [[around $190]].",
+        "My hard limit is [[$260 max]]."
+      ]
+    },
+    {
+      "id": "boot_044",
+      "gender": "male",
+      "background": "Stands and walks during warehouse shifts and wants footwear that reduces fatigue.",
+      "ground_truth_need": "He needs work boots that reduce foot and leg fatigue, making cushioning and shock absorption the top priority. He stands on concrete floors for most of his shift. Durability matters because his boots see daily wear, but comfort outweighs longevity. He prefers boots that aren\u2019t excessively heavy. Slip resistance is useful but secondary. Target budget is $160, with a hard max of $220.",
+      "context_trail": [
+        "I need work boots.",
+        "The most important thing is [[cushioning to reduce fatigue]].",
+        "Next, I want [[comfort on concrete floors]].",
+        "I also need [[durability for daily use]].",
+        "I prefer [[not-too-heavy weight]].",
+        "Some [[slip resistance]] would help.",
+        "I\u2019m aiming for [[around $160]].",
+        "My max is [[$220 max]]."
+      ]
+    },
+    {
+      "id": "boot_045",
+      "gender": "female",
+      "background": "Lives in a rainy region and walks her kids to school most mornings.",
+      "ground_truth_need": "She needs practical boots that reliably handle rain, with waterproofing as the dealbreaker. She wants something comfortable for short daily walks and standing at school pickup. She prefers a simple, low-maintenance style that pairs easily with casual clothes. Durability matters because she wears them often in wet conditions. She dislikes boots that take a long time to dry. Target budget is $150, with a hard max of $210.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The dealbreaker is [[reliable waterproofing]].",
+        "Next, I need [[comfort for daily short walks]].",
+        "I prefer [[a simple, low-maintenance style]].",
+        "I need [[durability in constant rain]].",
+        "I want [[quick-drying materials]].",
+        "I\u2019m aiming for [[around $150]].",
+        "My hard cap is [[$210 max]]."
+      ]
+    },
+    {
+      "id": "boot_046",
+      "gender": "male",
+      "background": "Enjoys weekend hikes but also wants boots suitable for casual wear around town.",
+      "ground_truth_need": "He needs boots that balance outdoor capability and casual style, with comfort on uneven terrain as the top priority. He wants enough traction for light hikes but not an aggressive hiking look. Durability matters because he uses them on trails and pavement. Water resistance is helpful but not critical. He prefers boots that don\u2019t feel overly stiff. Target budget is $210, with a hard max of $280.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "My main priority is [[comfort on uneven terrain]].",
+        "Next, I need [[traction for light hiking]].",
+        "I also want [[a casual, town-friendly look]].",
+        "I prefer [[not-too-stiff construction]].",
+        "Some [[water resistance]] would help.",
+        "I\u2019m targeting [[around $210]].",
+        "My max is [[$280 max]]."
+      ]
+    },
+    {
+      "id": "boot_047",
+      "gender": "female",
+      "background": "Works long shifts at a hospital and changes shoes at work but needs boots for commuting.",
+      "ground_truth_need": "She needs commuting boots that prioritize comfort and easy on/off, making convenience the primary requirement. She wants something quick to put on for early mornings and late nights. Comfort matters for walking to and from transit, but she doesn\u2019t need all-day wear. Weather resistance is helpful for rain and cold mornings. She prefers a simple look. Target budget is $140, with a hard max of $200.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The top priority is [[easy on and off]].",
+        "Next, I need [[comfort for commuting walks]].",
+        "I\u2019d like [[weather resistance for rain]].",
+        "I prefer [[a simple, practical style]].",
+        "I don\u2019t need [[heavy-duty durability]].",
+        "I\u2019m aiming for [[around $140]].",
+        "My max is [[$200 max]]."
+      ]
+    },
+    {
+      "id": "boot_048",
+      "gender": "male",
+      "background": "Does property maintenance tasks including yard work, repairs, and occasional snow shoveling.",
+      "ground_truth_need": "He needs all-purpose work boots with durability and traction as the primary requirements. He wants boots that can handle dirt, grass, and light snow without slipping. Comfort matters for several hours of work, but he prioritizes a tough build. Waterproofing is useful for snow and wet grass. He dislikes boots that feel flimsy. Target budget is $190, with a hard max of $260.",
+      "context_trail": [
+        "I need work boots.",
+        "The most important thing is [[durability for varied tasks]].",
+        "Next, I need [[traction on grass and dirt]].",
+        "I also want [[comfort for hours of work]].",
+        "I\u2019d like [[some waterproofing]].",
+        "I don\u2019t want [[a flimsy build]].",
+        "I\u2019m targeting [[around $190]].",
+        "My hard limit is [[$260 max]]."
+      ]
+    },
+    {
+      "id": "boot_049",
+      "gender": "female",
+      "background": "Prefers casual outfits and wants boots that replace sneakers in cooler months.",
+      "ground_truth_need": "She needs casual boots that feel almost as comfortable as sneakers, with cushioning and flexibility as the top priorities. She wants something easy to wear for errands and social plans. Style matters, but she prefers understated designs. Durability is important because she wears them often. Weather resistance is helpful but not essential. Target budget is $160, with a hard max of $220.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "My main priority is [[sneaker-like comfort]].",
+        "Next, I want [[flexibility for easy movement]].",
+        "I prefer [[a casual, understated style]].",
+        "I need [[durability for frequent wear]].",
+        "Some [[weather resistance]] would help.",
+        "I\u2019m aiming for [[around $160]].",
+        "My max is [[$220 max]]."
+      ]
+    },
+    {
+      "id": "boot_050",
+      "gender": "male",
+      "background": "Works in light industrial settings and values dependable footwear without premium branding.",
+      "ground_truth_need": "He needs straightforward work boots that prioritize reliability and comfort, with value as the primary driver. He wants something that feels solid and supportive without unnecessary features. Comfort matters for daily wear, and durability should be good enough to avoid frequent replacement. He dislikes flashy logos and branding. Target budget is $150, with a hard max of $210.",
+      "context_trail": [
+        "I\u2019m looking for work boots.",
+        "The most important thing is [[reliable performance for the price]].",
+        "Next, I need [[comfort for daily work]].",
+        "I want [[a solid, supportive feel]].",
+        "I prefer [[minimal branding]].",
+        "Durability should be [[good enough for regular use]].",
+        "I\u2019m targeting [[around $150]].",
+        "My hard cap is [[$210 max]]."
+      ]
+    },
+    {
+      "id": "boot_051",
+      "gender": "female",
+      "background": "Walks dogs as a side job and spends time outdoors in mixed weather conditions.",
+      "ground_truth_need": "She needs dependable outdoor boots with traction and comfort as the top priorities. She walks multiple dogs at once, so stability and grip matter. Comfort is important for long walks, and she prefers boots that don\u2019t cause hot spots. Waterproofing is useful but not required to be fully submersible. Durability matters with frequent use. Target budget is $180, with a hard max of $250.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main priority is [[traction and stability]].",
+        "Next, I need [[comfort for long walks]].",
+        "I also want [[a secure, supportive fit]].",
+        "Some [[water resistance]] would help.",
+        "I need [[durability for frequent use]].",
+        "I\u2019m aiming for [[around $180]].",
+        "My max is [[$250 max]]."
+      ]
+    },
+    {
+      "id": "boot_052",
+      "gender": "male",
+      "background": "Prefers classic menswear and wants boots that align with tailored casual outfits.",
+      "ground_truth_need": "He needs boots that prioritize refined appearance, with classic styling as the primary driver. He wants something that works with tailored trousers and coats. Comfort matters for daily wear, but he is not walking long distances. He prefers quality materials and dislikes obvious casual or sporty elements. Durability matters to maintain appearance over time. Target budget is $260, with a hard max of $340.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The top priority is [[classic, refined styling]].",
+        "Next, I want [[quality materials]].",
+        "I also need [[comfort for everyday wear]].",
+        "I don\u2019t want [[sporty design elements]].",
+        "I care about [[maintaining appearance over time]].",
+        "I\u2019m aiming for [[around $260]].",
+        "My hard limit is [[$340 max]]."
+      ]
+    },
+    {
+      "id": "boot_053",
+      "gender": "female",
+      "background": "Lives in a snowy suburb and drives most places but still walks outdoors daily.",
+      "ground_truth_need": "She needs winter-ready boots that prioritize warmth and comfort, with insulation as the top requirement. She wants something easy to wear for short outdoor walks and errands. Waterproofing is important for snow and slush, but extreme cold ratings are unnecessary. She prefers a practical style that doesn\u2019t feel bulky. Target budget is $170, with a hard max of $230.",
+      "context_trail": [
+        "I\u2019m looking for winter boots.",
+        "The most important thing is [[warmth for cold days]].",
+        "Next, I need [[waterproofing for snow]].",
+        "I also want [[comfort for short walks]].",
+        "I prefer [[a not-too-bulky feel]].",
+        "I don\u2019t need [[extreme cold ratings]].",
+        "I\u2019m aiming for [[around $170]].",
+        "My max is [[$230 max]]."
+      ]
+    },
+    {
+      "id": "boot_054",
+      "gender": "male",
+      "background": "Does seasonal outdoor work and needs footwear that lasts through demanding months.",
+      "ground_truth_need": "He needs tough work boots with durability as the primary concern. He wants boots that hold up through long, demanding seasons without falling apart. Comfort matters, but he prioritizes structural integrity. Traction is important for varied outdoor surfaces. Waterproofing is helpful but secondary. Target budget is $220, with a hard max of $300.",
+      "context_trail": [
+        "I need work boots.",
+        "The top priority is [[long-lasting durability]].",
+        "Next, I want [[strong overall construction]].",
+        "I also need [[traction for outdoor surfaces]].",
+        "Comfort matters, especially [[for long days]].",
+        "Some [[waterproofing]] would help.",
+        "I\u2019m targeting [[around $220]].",
+        "My hard cap is [[$300 max]]."
+      ]
+    },
+    {
+      "id": "boot_055",
+      "gender": "female",
+      "background": "Enjoys casual social outings and wants boots that feel comfortable without looking utilitarian.",
+      "ground_truth_need": "She needs everyday boots where comfort is the primary requirement, but style still matters. She wants something that feels easy to wear for dinners and short walks. She dislikes bulky, work-boot aesthetics. Durability is important for repeated use, but she doesn\u2019t need extreme toughness. Weather resistance is optional. Target budget is $160, with a hard max of $220.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main priority is [[comfortable everyday wear]].",
+        "Next, I want [[a non-utilitarian look]].",
+        "I also need [[easy movement and flexibility]].",
+        "I care about [[durability for regular use]].",
+        "Some [[weather resistance]] is fine.",
+        "I\u2019m aiming for [[around $160]].",
+        "My max is [[$220 max]]."
+      ]
+    },
+    {
+      "id": "boot_056",
+      "gender": "male",
+      "background": "Commutes in colder months and wants boots that replace dress shoes during winter.",
+      "ground_truth_need": "He needs winter-capable boots that still look appropriate for office wear, with weather protection as the primary driver. He wants something that handles snow and rain while maintaining a professional appearance. Comfort matters for commuting, but he doesn\u2019t need hiking-level support. He prefers boots that aren\u2019t overly insulated indoors. Target budget is $230, with a hard max of $310.",
+      "context_trail": [
+        "I\u2019m looking for winter boots.",
+        "The top priority is [[weather protection for commuting]].",
+        "Next, I need [[a professional office look]].",
+        "I also want [[comfort for commuting walks]].",
+        "I prefer [[moderate insulation]].",
+        "I don\u2019t want [[bulky winter styling]].",
+        "I\u2019m targeting [[around $230]].",
+        "My max is [[$310 max]]."
+      ]
+    },
+    {
+      "id": "boot_057",
+      "gender": "female",
+      "background": "Works at a winery and often stands or walks on wet stone and gravel surfaces.",
+      "ground_truth_need": "She needs work boots with excellent traction as the top priority to prevent slipping on wet stone. Comfort matters for long shifts, and she wants a secure fit that doesn\u2019t slide inside the boot. Water resistance is helpful for spills and damp ground. She prefers boots that clean easily. Style is not important. Target budget is $170, with a hard max of $230.",
+      "context_trail": [
+        "I\u2019m looking for work boots.",
+        "The dealbreaker is [[traction on wet stone]].",
+        "Next, I need [[comfort for long shifts]].",
+        "I also want [[a secure, stable fit]].",
+        "Some [[water resistance]] would help.",
+        "I prefer [[easy-to-clean materials]].",
+        "I\u2019m aiming for [[around $170]].",
+        "My max is [[$230 max]]."
+      ]
+    },
+    {
+      "id": "boot_058",
+      "gender": "male",
+      "background": "Values simplicity and wants one dependable pair of boots for most non-work activities.",
+      "ground_truth_need": "He needs versatile boots that cover most casual needs, with comfort and reliability as the top priorities. He wants something he can wear for errands, walks, and casual outings without thinking about it. Durability matters because he prefers owning fewer items. Style should be simple and timeless. Weather resistance is useful but not critical. Target budget is $200, with a hard max of $260.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main priority is [[comfort for everyday use]].",
+        "Next, I want [[reliable durability]].",
+        "I prefer [[a simple, timeless style]].",
+        "I want [[versatility for many situations]].",
+        "Some [[weather resistance]] would help.",
+        "I\u2019m aiming for [[around $200]].",
+        "My hard cap is [[$260 max]]."
+      ]
+    },
+    {
+      "id": "boot_059",
+      "gender": "female",
+      "background": "Does frequent city walking and is sensitive to foot pain from unsupportive shoes.",
+      "ground_truth_need": "She needs boots that prioritize foot support and comfort, with proper arch support as the top requirement. She walks several miles a day and wants to avoid pain. Cushioning and fit matter more than style. She prefers boots that feel supportive without being stiff. Durability is important because she wears them often. Target budget is $180, with a hard max of $240.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The most important thing is [[strong arch support]].",
+        "Next, I need [[comfort for long walks]].",
+        "I also want [[good cushioning]].",
+        "I prefer [[support without stiffness]].",
+        "I need [[durability for frequent wear]].",
+        "I\u2019m aiming for [[around $180]].",
+        "My max is [[$240 max]]."
+      ]
+    },
+    {
+      "id": "boot_060",
+      "gender": "male",
+      "background": "Works in logistics and wants boots that meet basic safety needs without overpaying.",
+      "ground_truth_need": "He needs practical work boots with basic protection and comfort, with budget-conscious value as the primary driver. He wants something safe and dependable without premium features. Comfort matters for daily wear, and durability should be sufficient for regular use. He prefers a straightforward, no-frills design. Target budget is $130, with a hard max of $180.",
+      "context_trail": [
+        "I\u2019m looking for work boots.",
+        "The top priority is [[keeping costs reasonable]].",
+        "Next, I need [[basic safety and comfort]].",
+        "I want [[dependable construction]].",
+        "I prefer [[no-frills design]].",
+        "Durability should be [[adequate for regular use]].",
+        "I\u2019m aiming for [[around $130]].",
+        "My hard limit is [[$180 max]]."
+      ]
+    },
+    {
+      "id": "boot_061",
+      "gender": "female",
+      "background": "Works in hospitality and walks between indoor and outdoor areas, often on wet surfaces and steps.",
+      "ground_truth_need": "She needs work-appropriate boots that prioritize slip resistance as the top requirement, because she regularly encounters wet tile and slick entryways. Comfort for long shifts is the next priority, especially cushioning that prevents fatigue. She prefers a professional, understated look and wants materials that wipe clean easily. Durability matters, but she mainly needs reliable grip and comfort. She dislikes heavy boots that feel clunky. Target budget is $140, with a hard max of $200 if traction is notably better.",
+      "context_trail": [
+        "I\u2019m looking for work boots.",
+        "The dealbreaker is [[strong slip resistance]].",
+        "Next, I need [[comfort for long shifts]].",
+        "I also want [[a professional, understated look]].",
+        "I\u2019d like [[materials that wipe clean easily]].",
+        "I prefer [[not-too-heavy weight]].",
+        "I\u2019m aiming for [[around $140]].",
+        "My max is [[$200 max]]."
+      ]
+    },
+    {
+      "id": "boot_062",
+      "gender": "male",
+      "background": "Commutes in a rainy city and wants one pair of boots for workdays and weekends.",
+      "ground_truth_need": "He needs versatile boots that reliably handle rain, making waterproofing the top priority. He wants a style that works with jeans and casual office outfits, leaning simple rather than rugged. Comfort matters for commuting walks and standing at work. Durability is important because he prefers not to replace boots often. He dislikes narrow toe boxes and wants a flexible enough sole for normal stride. Target budget is $190, with a hard max of $250.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The most important thing is [[reliable waterproofing]].",
+        "Next, I want [[a versatile style for work and weekends]].",
+        "I also need [[comfort for commuting]].",
+        "I need [[durability for frequent wear]].",
+        "I don\u2019t want [[a narrow toe box]].",
+        "I\u2019m targeting [[around $190]].",
+        "My hard cap is [[$250 max]]."
+      ]
+    },
+    {
+      "id": "boot_063",
+      "gender": "female",
+      "background": "Lives in a snowy region and regularly walks a short distance to public transit in winter.",
+      "ground_truth_need": "She needs winter boots where warmth is the primary requirement, because waiting outdoors in cold wind is uncomfortable. Waterproofing comes next for slush and melting snow. She also wants traction that feels secure on icy sidewalks. Comfort matters for walking and commuting, but she prefers boots that aren\u2019t overly bulky indoors. She dislikes boots that feel heavy and slow. Target budget is $160, with a hard max of $230 if insulation and grip are clearly better.",
+      "context_trail": [
+        "I\u2019m looking for winter boots.",
+        "The main priority is [[warmth while waiting outdoors]].",
+        "Next, I need [[waterproofing for slush]].",
+        "I also want [[traction on icy sidewalks]].",
+        "I need [[comfort for commuting walks]].",
+        "I prefer [[a not-too-bulky feel indoors]].",
+        "I\u2019m aiming for [[around $160]].",
+        "My max is [[$230 max]]."
+      ]
+    },
+    {
+      "id": "boot_064",
+      "gender": "male",
+      "background": "Does farm chores early mornings and walks through dew, mud patches, and uneven ground.",
+      "ground_truth_need": "He needs practical chore boots with waterproof performance as the top priority, since wet grass and mud are common. Durability is next because he wears them repeatedly and expects them to take abuse. He wants traction on muddy soil and a supportive feel for uneven ground. Comfort matters, but he values ruggedness more than softness. He prefers easy on/off for quick trips outside. Target budget is $120, with a hard max of $190 if the boots last noticeably longer.",
+      "context_trail": [
+        "I\u2019m looking for chore boots.",
+        "The dealbreaker is [[staying dry in wet grass and mud]].",
+        "Next, I need [[durability for repeated abuse]].",
+        "I also want [[traction in muddy soil]].",
+        "I need [[support on uneven ground]].",
+        "I prefer [[easy on and off]].",
+        "I\u2019m aiming for [[around $120]].",
+        "My hard limit is [[$190 max]]."
+      ]
+    },
+    {
+      "id": "boot_065",
+      "gender": "non-binary",
+      "background": "Works in a creative studio and wants boots that balance style, comfort, and frequent walking between meetings.",
+      "ground_truth_need": "They need boots that prioritize comfort for frequent walking and standing, making cushioning and fit the main driver. They want a modern, fashion-forward look that still feels wearable daily. Durability matters because they wear boots multiple times per week. They dislike stiff break-in periods and prefer softer uppers. Some water resistance is helpful for light rain. Target budget is $220, with a hard max of $300 for a pair that looks great and stays comfortable.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The top priority is [[all-day comfort]].",
+        "Next, I want [[a modern, fashion-forward look]].",
+        "I also need [[durability for frequent wear]].",
+        "I prefer [[minimal break-in time]].",
+        "Some [[water resistance]] would help.",
+        "I\u2019m aiming for [[around $220]].",
+        "My max is [[$300 max]]."
+      ]
+    },
+    {
+      "id": "boot_066",
+      "gender": "male",
+      "background": "Spends weekends doing home projects and wants boots that protect his feet without feeling like heavy work gear.",
+      "ground_truth_need": "He needs protective boots for DIY projects, with toe protection as the top requirement to prevent injuries from dropped items. Comfort comes next because he stands on hard floors while working. He prefers a lighter, less bulky feel than traditional work boots. Traction matters on sawdust and garage floors. Durability is important but he won\u2019t wear them daily. Target budget is $150, with a hard max of $220.",
+      "context_trail": [
+        "I\u2019m looking for work boots.",
+        "The dealbreaker is [[toe protection]].",
+        "Next, I need [[comfort for standing while working]].",
+        "I prefer [[a lighter, less bulky build]].",
+        "I also want [[traction on dusty floors]].",
+        "I need [[decent durability for weekend use]].",
+        "I\u2019m aiming for [[around $150]].",
+        "My max is [[$220 max]]."
+      ]
+    },
+    {
+      "id": "boot_067",
+      "gender": "female",
+      "background": "Frequently attends outdoor markets and festivals where weather can shift from dry to muddy quickly.",
+      "ground_truth_need": "She needs boots that prioritize traction and stability as the top requirement, because festival grounds can get slick and uneven. Comfort is next for hours of standing and walking. She wants a style that looks cute with casual outfits, but she won\u2019t trade safety for fashion. Some water resistance is helpful for mud and light rain. She dislikes boots that feel heavy by the end of the day. Target budget is $160, with a hard max of $230.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The most important thing is [[traction on uneven, muddy ground]].",
+        "Next, I need [[comfort for hours of walking]].",
+        "I also want [[a cute casual style]].",
+        "Some [[water resistance]] would help.",
+        "I prefer [[not-too-heavy weight]].",
+        "I\u2019m aiming for [[around $160]].",
+        "My hard cap is [[$230 max]]."
+      ]
+    },
+    {
+      "id": "boot_068",
+      "gender": "male",
+      "background": "Works in an office but is on construction sites occasionally and needs footwear that can handle both settings.",
+      "ground_truth_need": "He needs boots that can handle occasional site visits, with durability and rugged construction as the top priorities. They must still look presentable enough for office wear, so he wants a refined, simple style. Comfort matters for days that involve walking around sites. He prefers traction that works on gravel and wet surfaces. He dislikes overly bulky safety-boot looks. Target budget is $240, with a hard max of $320.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main priority is [[durability for occasional site work]].",
+        "Next, I need [[a presentable office look]].",
+        "I also want [[comfort for walking around sites]].",
+        "I need [[traction on gravel and wet ground]].",
+        "I prefer [[not-too-bulky styling]].",
+        "I\u2019m aiming for [[around $240]].",
+        "My max is [[$320 max]]."
+      ]
+    },
+    {
+      "id": "boot_069",
+      "gender": "female",
+      "background": "Lives in a dry climate but deals with dust and wants boots that don\u2019t look worn out quickly.",
+      "ground_truth_need": "She needs boots that prioritize material quality and appearance retention, with uppers that don\u2019t scuff or look dusty and tired as the main requirement. She wants a casual style that works daily. Comfort matters for walking around town. Durability matters because she wears them often, but she\u2019s especially sensitive to how they look over time. She dislikes overly textured materials that trap dust. Target budget is $180, with a hard max of $260.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The top priority is [[uppers that stay looking clean and sharp]].",
+        "Next, I need [[a casual everyday style]].",
+        "I also want [[comfort for walking]].",
+        "I care about [[durability for frequent wear]].",
+        "I prefer [[materials that don\u2019t trap dust]].",
+        "I\u2019m aiming for [[around $180]].",
+        "My hard limit is [[$260 max]]."
+      ]
+    },
+    {
+      "id": "boot_070",
+      "gender": "male",
+      "background": "Lives in a cold apartment and wants indoor footwear that keeps him warm without making his feet sweat.",
+      "ground_truth_need": "He needs indoor boots or boot-slippers with warmth as the top priority, especially insulation underfoot for cold floors. Breathability is next because he doesn\u2019t want sweaty feet during long wear. Comfort for hours of lounging and working at home matters. He prefers a sole that can handle brief outdoor steps. Durability matters so the cushioning doesn\u2019t flatten quickly. Target budget is $90, with a hard max of $140.",
+      "context_trail": [
+        "I\u2019m looking for indoor boots.",
+        "The main priority is [[warmth for cold floors]].",
+        "Next, I need [[breathability so my feet don\u2019t sweat]].",
+        "I also want [[comfort for hours at home]].",
+        "I\u2019d like [[a sole for quick outdoor steps]].",
+        "I need [[cushioning that won\u2019t flatten fast]].",
+        "I\u2019m aiming for [[around $90]].",
+        "My max is [[$140 max]]."
+      ]
+    },
+    {
+      "id": "boot_071",
+      "gender": "female",
+      "background": "Has wide feet and struggles with boots that pinch, especially around the forefoot and instep.",
+      "ground_truth_need": "She needs boots that accommodate wide feet comfortably, with a roomy toe box and wide sizing as the dealbreaker. Comfort is next, including avoiding pressure at the instep. She wants an everyday style suitable for casual outfits. Durability matters because she wears boots often in cooler months. Water resistance is helpful but not the priority. Target budget is $170, with a hard max of $240 to get the right fit.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The dealbreaker is [[wide sizing and a roomy toe box]].",
+        "Next, I need [[no painful instep pressure]].",
+        "I also want [[comfortable everyday wear]].",
+        "I prefer [[a casual, versatile style]].",
+        "I need [[durability for frequent use]].",
+        "I\u2019m aiming for [[around $170]].",
+        "My max is [[$240 max]]."
+      ]
+    },
+    {
+      "id": "boot_072",
+      "gender": "male",
+      "background": "Likes minimalist wardrobes and wants one boot that can handle most situations without standing out.",
+      "ground_truth_need": "He needs a single versatile boot with comfort as the top priority, since he wears the same footwear repeatedly. He wants a simple, low-logo design that works across casual settings. Durability matters because he\u2019s minimizing replacements. He prefers a moderate sole that doesn\u2019t feel chunky. Light water resistance is useful but not mandatory. Target budget is $210, with a hard max of $280.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main priority is [[comfortable daily wear]].",
+        "Next, I want [[a simple, low-logo design]].",
+        "I also need [[durability for repeated use]].",
+        "I prefer [[a not-too-chunky sole]].",
+        "Some [[water resistance]] would help.",
+        "I\u2019m targeting [[around $210]].",
+        "My hard cap is [[$280 max]]."
+      ]
+    },
+    {
+      "id": "boot_073",
+      "gender": "female",
+      "background": "Works in a school and walks hallways all day, then runs errands afterward without changing shoes.",
+      "ground_truth_need": "She needs boots that prioritize all-day comfort for constant walking and standing, making cushioning and support the top requirement. She wants a style that looks neat and appropriate in a school setting. Durability matters due to frequent wear. She prefers a lighter boot that doesn\u2019t feel exhausting. Some slip resistance is helpful on polished floors. Target budget is $160, with a hard max of $220.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The top priority is [[all-day comfort and support]].",
+        "Next, I need [[a neat, school-appropriate look]].",
+        "I also want [[durability for frequent wear]].",
+        "I prefer [[a lighter-weight boot]].",
+        "Some [[slip resistance]] would help.",
+        "I\u2019m aiming for [[around $160]].",
+        "My max is [[$220 max]]."
+      ]
+    },
+    {
+      "id": "boot_074",
+      "gender": "male",
+      "background": "Does winter commuting by foot and wants boots that won\u2019t slip on icy sidewalks.",
+      "ground_truth_need": "He needs winter boots where traction is the top priority, because slipping on ice is his biggest concern. Warmth is next for cold commutes, followed by waterproofing for slush. Comfort matters for walking to transit. He prefers boots that aren\u2019t overly bulky indoors. Target budget is $200, with a hard max of $280 if traction is demonstrably strong.",
+      "context_trail": [
+        "I\u2019m looking for winter boots.",
+        "The dealbreaker is [[serious traction on ice]].",
+        "Next, I need [[warmth for cold commutes]].",
+        "I also want [[waterproofing for slush]].",
+        "I need [[comfort for walking to transit]].",
+        "I prefer [[not-too-bulky indoor wear]].",
+        "I\u2019m aiming for [[around $200]].",
+        "My max is [[$280 max]]."
+      ]
+    },
+    {
+      "id": "boot_075",
+      "gender": "female",
+      "background": "Likes wearing skirts and wants boots that look sleek without sacrificing stability while walking on city streets.",
+      "ground_truth_need": "She needs sleek-looking boots with style as the primary driver, favoring a streamlined silhouette that pairs with skirts and tights. Stability and comfort matter for walking on pavement, and she dislikes wobbly heels. She prefers a manageable heel height and a secure fit. Durability matters for seasonal wear. She wants materials that don\u2019t scuff easily. Target budget is $200, with a hard max of $280.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The top priority is [[a sleek silhouette]].",
+        "Next, I need [[stability while walking]].",
+        "I also want [[a manageable heel height]].",
+        "I need [[comfort on pavement]].",
+        "I prefer [[materials that resist scuffs]].",
+        "I\u2019m aiming for [[around $200]].",
+        "My hard limit is [[$280 max]]."
+      ]
+    },
+    {
+      "id": "boot_076",
+      "gender": "male",
+      "background": "Works in a workshop where floors get slippery and wants boots that are safe without feeling stiff.",
+      "ground_truth_need": "He needs work boots with slip resistance as the top requirement for safety on slick shop floors. Comfort is next because he stands and moves around for hours. He wants a flexible enough feel so the boots don\u2019t restrict movement. Durability matters, but he\u2019s mainly focused on preventing slips. He prefers simple styling and minimal branding. Target budget is $170, with a hard max of $240.",
+      "context_trail": [
+        "I need work boots.",
+        "The dealbreaker is [[non-slip traction]].",
+        "Next, I need [[comfort for hours in the shop]].",
+        "I also want [[a flexible feel]].",
+        "I need [[durability for regular use]].",
+        "I prefer [[minimal branding]].",
+        "I\u2019m aiming for [[around $170]].",
+        "My max is [[$240 max]]."
+      ]
+    },
+    {
+      "id": "boot_077",
+      "gender": "female",
+      "background": "Hikes occasionally but mainly wants boots for rainy days that don\u2019t look like hiking boots.",
+      "ground_truth_need": "She needs boots for wet weather with waterproofing as the top priority. She also wants a casual style that doesn\u2019t look outdoorsy, since she wears them around town. Comfort matters for everyday walking. Traction is important in rain, though not for technical trails. She prefers a lighter, less bulky boot. Target budget is $180, with a hard max of $250.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main priority is [[waterproofing for rainy days]].",
+        "Next, I want [[a casual non-hiking look]].",
+        "I also need [[comfort for daily walking]].",
+        "I care about [[traction on wet pavement]].",
+        "I prefer [[a lighter, less bulky boot]].",
+        "I\u2019m aiming for [[around $180]].",
+        "My hard limit is [[$250 max]]."
+      ]
+    },
+    {
+      "id": "boot_078",
+      "gender": "male",
+      "background": "Prefers buying premium items and wants boots that can be repaired rather than replaced.",
+      "ground_truth_need": "He needs long-lasting boots with repairability as the top requirement, specifically wanting construction that can be resoled. Durability and materials quality are next, because he expects multi-year use. Comfort matters for regular wear, but he accepts some break-in. He prefers a classic style that ages well. Budget is flexible within reason for quality. Target budget is $320, with a hard max of $450.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The dealbreaker is [[resolable, repairable construction]].",
+        "Next, I need [[multi-year durability]].",
+        "I also want [[high-quality materials]].",
+        "Comfort matters, including [[a manageable break-in]].",
+        "I prefer [[a classic style that ages well]].",
+        "I\u2019m aiming for [[around $320]].",
+        "My hard cap is [[$450 max]]."
+      ]
+    },
+    {
+      "id": "boot_079",
+      "gender": "female",
+      "background": "Is budget-conscious and needs boots for a short upcoming season without expecting them to last forever.",
+      "ground_truth_need": "She needs affordable boots with price as the top priority, because she\u2019s only aiming to get through one season. She still wants basic comfort for errands and short walks. She prefers a simple style that works with casual outfits. Durability is a secondary concern; she mainly wants them not to fall apart immediately. Light water resistance is helpful, but not essential. Target budget is $70, with a hard max of $110.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main priority is [[keeping the price low]].",
+        "Next, I need [[basic comfort for errands]].",
+        "I prefer [[a simple casual style]].",
+        "I want [[decent quality for one season]].",
+        "Some [[water resistance]] would be nice.",
+        "I\u2019m aiming for [[around $70]].",
+        "My max is [[$110 max]]."
+      ]
+    },
+    {
+      "id": "boot_080",
+      "gender": "male",
+      "background": "Walks a lot for errands and wants boots that don\u2019t aggravate heel discomfort.",
+      "ground_truth_need": "He needs boots that prioritize heel comfort, making cushioning and shock absorption the top requirement due to recurring heel soreness. A supportive fit is next, especially stability through the midfoot. He prefers boots that are comfortable for daily errands and moderate walking. Durability matters because he wears them often. He dislikes hard, flat soles. Target budget is $190, with a hard max of $260.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The most important thing is [[heel-friendly cushioning]].",
+        "Next, I need [[supportive midfoot stability]].",
+        "I also want [[comfort for regular errands]].",
+        "I need [[durability for frequent wear]].",
+        "I don\u2019t want [[hard, flat soles]].",
+        "I\u2019m aiming for [[around $190]].",
+        "My max is [[$260 max]]."
+      ]
+    },
+    {
+      "id": "boot_081",
+      "gender": "female",
+      "background": "Commutes by train and walks several blocks daily in a city with frequent rain.",
+      "ground_truth_need": "She needs dependable commuting boots where waterproofing is the top priority, because arriving with wet feet is unacceptable. Comfort for daily walking comes next, especially cushioning that doesn\u2019t cause fatigue. She prefers a clean, understated look suitable for an office environment. Durability matters since she wears them most weekdays. She dislikes boots that feel stiff or require long break-in periods. Target budget is $180, with a hard max of $240 if waterproofing and comfort are clearly better.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The dealbreaker is [[reliable waterproofing]].",
+        "Next, I need [[comfort for daily commuting walks]].",
+        "I also want [[a clean, office-appropriate look]].",
+        "I need [[durability for weekday wear]].",
+        "I prefer [[minimal break-in time]].",
+        "I\u2019m aiming for [[around $180]].",
+        "My hard cap is [[$240 max]]."
+      ]
+    },
+    {
+      "id": "boot_082",
+      "gender": "male",
+      "background": "Spends weekends outdoors fishing and doing light trail walks near rivers.",
+      "ground_truth_need": "He needs boots with strong traction and water resistance as the primary requirements, since he often walks on wet rocks and muddy banks. Stability matters to avoid slipping, followed by comfort for several hours outside. Durability is important because abrasive surfaces wear footwear quickly. He prefers a practical, rugged look and doesn\u2019t care about fashion. He wants boots that dry reasonably fast. Target budget is $200, with a hard max of $280.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The most important thing is [[traction on wet, slippery ground]].",
+        "Next, I need [[water resistance for riverbanks]].",
+        "I also want [[stability on uneven surfaces]].",
+        "I need [[comfort for hours outdoors]].",
+        "I want [[durable materials that handle abrasion]].",
+        "I\u2019m aiming for [[around $200]].",
+        "My max is [[$280 max]]."
+      ]
+    },
+    {
+      "id": "boot_083",
+      "gender": "female",
+      "background": "Enjoys city walking tours and sightseeing when traveling to new places.",
+      "ground_truth_need": "She needs travel-friendly boots where walking comfort is the top priority, as she spends entire days on her feet. Lightweight construction comes next to reduce fatigue and make packing easier. She wants a versatile style that works with casual outfits and photos well. Durability matters for repeated trips, but extreme ruggedness is unnecessary. Some water resistance is helpful for unexpected rain. Target budget is $190, with a hard max of $260.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main priority is [[all-day walking comfort]].",
+        "Next, I want [[a lightweight build for travel]].",
+        "I also need [[a versatile casual style]].",
+        "I want [[durability for repeated trips]].",
+        "Some [[water resistance]] would help.",
+        "I\u2019m aiming for [[around $190]].",
+        "My hard limit is [[$260 max]]."
+      ]
+    },
+    {
+      "id": "boot_084",
+      "gender": "male",
+      "background": "Works in landscaping and spends full days walking, bending, and lifting outdoors.",
+      "ground_truth_need": "He needs work boots that prioritize durability and foot protection, with rugged construction as the top requirement. Comfort is next because he\u2019s on his feet all day, especially cushioning that reduces fatigue. Traction matters on dirt, grass, and slopes. Waterproofing is useful but secondary. He prefers boots that don\u2019t feel overly rigid. Target budget is $230, with a hard max of $320.",
+      "context_trail": [
+        "I need work boots.",
+        "The top priority is [[rugged durability for landscaping work]].",
+        "Next, I need [[comfort for full outdoor days]].",
+        "I also want [[traction on dirt and slopes]].",
+        "Some [[water resistance]] would help.",
+        "I prefer [[not-too-rigid construction]].",
+        "I\u2019m aiming for [[around $230]].",
+        "My max is [[$320 max]]."
+      ]
+    },
+    {
+      "id": "boot_085",
+      "gender": "female",
+      "background": "Prefers clean, modern outfits and wants boots that match a polished everyday aesthetic.",
+      "ground_truth_need": "She needs everyday boots with appearance as the primary driver, favoring a sleek, modern silhouette. Comfort matters for walking around town, but she isn\u2019t doing long-distance walking. She prefers quality materials that hold shape and resist creasing. Durability matters to keep them looking good across seasons. Weather resistance is a bonus, not essential. Target budget is $210, with a hard max of $290.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The top priority is [[a sleek, modern look]].",
+        "Next, I need [[comfort for everyday wear]].",
+        "I want [[materials that hold their shape]].",
+        "I care about [[durability for multiple seasons]].",
+        "Some [[weather resistance]] is fine.",
+        "I\u2019m aiming for [[around $210]].",
+        "My max is [[$290 max]]."
+      ]
+    },
+    {
+      "id": "boot_086",
+      "gender": "male",
+      "background": "Does warehouse inventory work and frequently climbs ladders and steps.",
+      "ground_truth_need": "He needs work boots that prioritize stability and safety, with a secure sole and ankle support as the top requirement. Comfort matters for long shifts, but he prefers firmness over softness. Durability is important because ladders and edges wear boots quickly. Slip resistance is helpful on concrete floors. He prefers straightforward styling. Target budget is $180, with a hard max of $250.",
+      "context_trail": [
+        "I\u2019m looking for work boots.",
+        "The dealbreaker is [[stability on ladders]].",
+        "Next, I need [[ankle support for safety]].",
+        "I also want [[comfort for long shifts]].",
+        "I need [[durability against edge wear]].",
+        "Some [[slip resistance]] would help.",
+        "I\u2019m aiming for [[around $180]].",
+        "My hard limit is [[$250 max]]."
+      ]
+    },
+    {
+      "id": "boot_087",
+      "gender": "female",
+      "background": "Walks her dog early mornings year-round and deals with dew, frost, and light snow.",
+      "ground_truth_need": "She needs practical boots with traction as the top priority to stay stable on wet grass and icy patches. Waterproofing comes next to keep her feet dry. Comfort matters for daily walks, but she prefers a lighter feel over heavy insulation. Durability is important because she wears them every day. She wants an easy slip-on style. Target budget is $160, with a hard max of $220.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The most important thing is [[traction on wet and icy ground]].",
+        "Next, I need [[waterproofing for morning dew]].",
+        "I also want [[comfort for daily dog walks]].",
+        "I prefer [[a lighter-weight feel]].",
+        "I want [[easy slip-on wear]].",
+        "I\u2019m aiming for [[around $160]].",
+        "My max is [[$220 max]]."
+      ]
+    },
+    {
+      "id": "boot_088",
+      "gender": "male",
+      "background": "Likes casual streetwear and wants boots that feel relaxed rather than stiff or formal.",
+      "ground_truth_need": "He needs casual boots with comfort as the top priority, preferring a relaxed, broken-in feel from the start. Style matters, leaning streetwear-friendly rather than dressy. Durability matters for regular wear, but he\u2019s not using them for work. He dislikes heavy soles and stiff leather. Some water resistance is helpful for light rain. Target budget is $170, with a hard max of $230.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main priority is [[immediate comfort]].",
+        "Next, I want [[a casual streetwear style]].",
+        "I also need [[a flexible, not-stiff feel]].",
+        "I care about [[durability for regular wear]].",
+        "Some [[water resistance]] would help.",
+        "I\u2019m aiming for [[around $170]].",
+        "My hard cap is [[$230 max]]."
+      ]
+    },
+    {
+      "id": "boot_089",
+      "gender": "female",
+      "background": "Works in retail and walks and stands all day on hard floors.",
+      "ground_truth_need": "She needs boots that prioritize cushioning and comfort, with fatigue reduction as the top requirement. She wants something supportive enough for long shifts without causing soreness. Durability matters because she wears them frequently. She prefers a neat, professional appearance suitable for retail. Slip resistance is helpful but secondary. Target budget is $150, with a hard max of $210.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The top priority is [[fatigue-reducing comfort]].",
+        "Next, I need [[support for standing all day]].",
+        "I also want [[durability for frequent wear]].",
+        "I prefer [[a neat, professional look]].",
+        "Some [[slip resistance]] would help.",
+        "I\u2019m aiming for [[around $150]].",
+        "My max is [[$210 max]]."
+      ]
+    },
+    {
+      "id": "boot_090",
+      "gender": "male",
+      "background": "Lives in a rural area and needs boots mainly for chores and quick trips outside.",
+      "ground_truth_need": "He needs simple chore boots with easy on/off as the top priority, since he frequently steps outside for short tasks. Waterproofing matters for wet grass and mud. Durability is important, but comfort is secondary for brief wear. He prefers a sturdy sole for uneven ground. Style is irrelevant. Target budget is $110, with a hard max of $170.",
+      "context_trail": [
+        "I\u2019m looking for chore boots.",
+        "The main priority is [[easy on and off]].",
+        "Next, I need [[waterproofing for wet ground]].",
+        "I also want [[durability for regular chores]].",
+        "I need [[a sturdy sole for uneven areas]].",
+        "Comfort is [[less important for short wear]].",
+        "I\u2019m aiming for [[around $110]].",
+        "My hard limit is [[$170 max]]."
+      ]
+    },
+    {
+      "id": "boot_091",
+      "gender": "female",
+      "background": "Prefers ethical brands and wants to reduce waste by buying fewer, better items.",
+      "ground_truth_need": "She needs boots that prioritize longevity and repairability, with construction quality as the top requirement. She wants materials that can be maintained rather than thrown away. Comfort matters for everyday wear, but she accepts some break-in. She prefers a timeless style that won\u2019t go out of fashion quickly. Budget is flexible for the right pair. Target budget is $300, with a hard max of $420.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The dealbreaker is [[long-term durability and repairability]].",
+        "Next, I need [[high-quality construction]].",
+        "I also want [[comfort for regular wear]].",
+        "I prefer [[timeless styling]].",
+        "I\u2019m okay with [[a break-in period]].",
+        "I\u2019m aiming for [[around $300]].",
+        "My max is [[$420 max]]."
+      ]
+    },
+    {
+      "id": "boot_092",
+      "gender": "male",
+      "background": "Has flat feet and needs footwear that doesn\u2019t cause pain after walking.",
+      "ground_truth_need": "He needs boots that prioritize support for flat feet, with proper arch and midfoot support as the top requirement. Comfort for walking and standing is next, especially cushioning that reduces strain. Durability matters because he wears boots often. He prefers a casual style and dislikes overly stiff soles. Weather resistance is helpful but secondary. Target budget is $190, with a hard max of $260.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The most important thing is [[support for flat feet]].",
+        "Next, I need [[comfortable cushioning]].",
+        "I also want [[midfoot stability]].",
+        "I prefer [[a casual everyday style]].",
+        "I need [[durability for frequent wear]].",
+        "I\u2019m aiming for [[around $190]].",
+        "My max is [[$260 max]]."
+      ]
+    },
+    {
+      "id": "boot_093",
+      "gender": "female",
+      "background": "Likes outdoor caf\u00e9s and city strolling and wants boots that feel easy and stylish.",
+      "ground_truth_need": "She needs everyday boots with comfort as the top priority, especially for casual walking and standing. Style matters because she wears them socially and wants a relaxed, fashionable look. Durability matters for repeated wear, but extreme ruggedness isn\u2019t needed. She prefers boots that don\u2019t feel heavy. Some water resistance is useful for light rain. Target budget is $170, with a hard max of $230.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main priority is [[easy everyday comfort]].",
+        "Next, I want [[a relaxed, stylish look]].",
+        "I also need [[durability for regular use]].",
+        "I prefer [[a lightweight feel]].",
+        "Some [[water resistance]] would help.",
+        "I\u2019m aiming for [[around $170]].",
+        "My max is [[$230 max]]."
+      ]
+    },
+    {
+      "id": "boot_094",
+      "gender": "male",
+      "background": "Works in maintenance and moves between indoor hallways and outdoor service areas.",
+      "ground_truth_need": "He needs work boots that prioritize slip resistance, because he encounters wet floors and outdoor surfaces. Comfort matters for long shifts, followed by durability for daily wear. He prefers a boot that feels stable rather than soft. Waterproofing is helpful but not the main concern. He wants straightforward styling. Target budget is $170, with a hard max of $240.",
+      "context_trail": [
+        "I need work boots.",
+        "The dealbreaker is [[slip resistance on wet floors]].",
+        "Next, I need [[comfort for long shifts]].",
+        "I also want [[durability for daily use]].",
+        "I prefer [[a stable, firm feel]].",
+        "Some [[water resistance]] would help.",
+        "I\u2019m aiming for [[around $170]].",
+        "My hard cap is [[$240 max]]."
+      ]
+    },
+    {
+      "id": "boot_095",
+      "gender": "female",
+      "background": "Has narrow feet and struggles with boots that feel loose or sloppy.",
+      "ground_truth_need": "She needs boots that fit narrow feet properly, with secure fit as the top requirement. Comfort matters next, especially avoiding heel slip. She wants a versatile everyday style. Durability matters because she wears boots often. Water resistance is helpful but not essential. She\u2019s willing to pay more to avoid poor fit. Target budget is $180, with a hard max of $260.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The dealbreaker is [[a secure fit for narrow feet]].",
+        "Next, I need [[no heel slippage]].",
+        "I also want [[comfortable everyday wear]].",
+        "I prefer [[a versatile casual style]].",
+        "I need [[durability for frequent use]].",
+        "I\u2019m aiming for [[around $180]].",
+        "My max is [[$260 max]]."
+      ]
+    },
+    {
+      "id": "boot_096",
+      "gender": "male",
+      "background": "Enjoys city photography and walks long distances exploring neighborhoods.",
+      "ground_truth_need": "He needs boots that prioritize walking comfort, with cushioning and fit as the top requirement. Durability matters for frequent long walks on pavement. He prefers a casual, understated style that doesn\u2019t draw attention. He dislikes boots that feel heavy by the end of the day. Some water resistance is useful for light rain. Target budget is $200, with a hard max of $270.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main priority is [[comfort for long city walks]].",
+        "Next, I need [[durability for frequent use]].",
+        "I also want [[a lightweight feel]].",
+        "I prefer [[a subtle, understated style]].",
+        "Some [[water resistance]] would help.",
+        "I\u2019m aiming for [[around $200]].",
+        "My max is [[$270 max]]."
+      ]
+    },
+    {
+      "id": "boot_097",
+      "gender": "female",
+      "background": "Works outdoors seasonally and wants boots that can adapt to changing conditions.",
+      "ground_truth_need": "She needs adaptable boots with durability as the top priority, because she works across different weather and terrain. Comfort matters for long days, especially cushioning that reduces fatigue. Traction is important on mixed surfaces. Waterproofing is useful but secondary. She prefers boots that aren\u2019t overly bulky. Target budget is $210, with a hard max of $290.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The top priority is [[durability across changing conditions]].",
+        "Next, I need [[comfort for long workdays]].",
+        "I also want [[traction on mixed surfaces]].",
+        "Some [[water resistance]] would help.",
+        "I prefer [[not-too-bulky construction]].",
+        "I\u2019m aiming for [[around $210]].",
+        "My hard cap is [[$290 max]]."
+      ]
+    },
+    {
+      "id": "boot_098",
+      "gender": "male",
+      "background": "Prefers warm, cozy footwear at home during colder months.",
+      "ground_truth_need": "He needs indoor boots or boot-slippers with warmth as the top requirement, especially insulation underfoot. Comfort for lounging and working at home is next. Breathability matters to avoid overheating. He prefers a sole that allows quick trips outside. Durability matters so they last more than one winter. Target budget is $100, with a hard max of $160.",
+      "context_trail": [
+        "I\u2019m looking for indoor boots.",
+        "The main priority is [[warmth underfoot]].",
+        "Next, I need [[comfort for lounging]].",
+        "I also want [[breathability]].",
+        "I\u2019d like [[a sole for quick outdoor steps]].",
+        "I need [[durability beyond one winter]].",
+        "I\u2019m aiming for [[around $100]].",
+        "My max is [[$160 max]]."
+      ]
+    },
+    {
+      "id": "boot_099",
+      "gender": "female",
+      "background": "Lives in a fashionable neighborhood and wants boots that feel current but not trendy.",
+      "ground_truth_need": "She needs stylish everyday boots with appearance as the primary driver, preferring a current but timeless look. Comfort matters for city walking, but she isn\u2019t walking extreme distances. Durability matters to keep them looking good over time. She prefers quality materials and clean lines. Weather resistance is helpful but not critical. Target budget is $220, with a hard max of $300.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The top priority is [[a current but timeless style]].",
+        "Next, I want [[comfort for city walking]].",
+        "I also need [[materials that age well]].",
+        "I care about [[durability over seasons]].",
+        "Some [[weather resistance]] would help.",
+        "I\u2019m aiming for [[around $220]].",
+        "My max is [[$300 max]]."
+      ]
+    },
+    {
+      "id": "boot_100",
+      "gender": "male",
+      "background": "Needs a single dependable pair of boots for daily life and occasional outdoor tasks.",
+      "ground_truth_need": "He needs versatile boots with comfort as the top priority, since he wears them for most daily activities. Durability is next because he wants one pair that lasts. Traction matters for occasional outdoor chores. He prefers a simple, understated design. Waterproofing is useful but not a dealbreaker. Target budget is $190, with a hard max of $260.",
+      "context_trail": [
+        "I\u2019m looking for boots.",
+        "The main priority is [[comfortable everyday wear]].",
+        "Next, I need [[durability for long-term use]].",
+        "I also want [[traction for occasional outdoor tasks]].",
+        "I prefer [[a simple, understated design]].",
+        "Some [[water resistance]] would help.",
+        "I\u2019m aiming for [[around $190]].",
+        "My hard limit is [[$260 max]]."
+      ]
+    }
+  ]
+}

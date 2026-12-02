@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "humidifier_001",
+      "gender": "female",
+      "background": "Lives in a cold-climate apartment and wakes up with a sore throat, prioritizing sleep-friendly fixes over gadgets. ",
+      "ground_truth_need": "Needs a bedroom humidifier for nightly winter use in a medium room, with the top priority being a genuinely non-annoying sound profile (no buzzing/whine). A top-fill design is required to avoid spills, and it must be easy to clean with wide access to the tank to prevent slime and mineral buildup from moderately hard tap water. Cool mist is preferred for safety and to avoid overheating the room; a directional nozzle is a plus but not mandatory. Target budget is $70, with a hard max of $120 if it clearly lasts multiple winters and doesn\u2019t require frequent filter purchases.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My main priority is [[no buzzing or whining noise at night]].",
+        "I really need [[a top-fill design]].",
+        "I can\u2019t deal with fussy upkeep, so [[it has to be easy to clean]].",
+        "I\u2019d rather avoid ongoing costs, so [[no required filters]].",
+        "For safety and comfort I prefer [[cool mist]].",
+        "I\u2019d like it to last, so [[reliable for multiple winters]].",
+        "I\u2019m aiming for [[$70 target, $120 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_002",
+      "gender": "male",
+      "background": "Shares a small dorm room and wants relief from congestion without bothering a roommate or taking up much space.",
+      "ground_truth_need": "Needs a compact bedside humidifier for a dorm-sized room used nightly during winter to reduce congestion and dry nose. The top priority is very quiet operation suitable for a shared room. It must be small-footprint for a desk or nightstand and have simple refilling that won\u2019t splash around tight spaces. Easy cleaning matters because it will be used with tap water and can get film quickly. Cool mist is preferred for safety. Target budget is $35, hard max $60, and they strongly dislike recurring filter costs unless the filters are cheap and easy to source.",
+      "context_trail": [
+        "I need a humidifier.",
+        "It has to be [[very quiet for a shared room]].",
+        "I need [[a compact size for a nightstand]].",
+        "I\u2019d rather not make a mess, so [[easy refill is important]].",
+        "Upkeep matters, so [[easy to clean is a must]].",
+        "I prefer [[cool mist for safety]].",
+        "I want to avoid subscriptions, so [[no pricey replacement filters]].",
+        "My limit is [[$35 target, $60 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_003",
+      "gender": "female",
+      "background": "Has a nursery and a master bedroom, dealing with hard water and trying to stop buying new humidifiers every season.",
+      "ground_truth_need": "Needs two humidifiers: one for a nursery and one for a bedroom, both used most nights in winter. Primary driver is safety around kids, so cool mist is required with stable placement and no hot surfaces. Hard water is a major issue, so it must handle minerals without coating the room in white dust, ideally via evaporative design or effective mineral control. Cleaning access must be simple to prevent pink slime. Target budget is $60 each, hard max $90 each, and ongoing filter cost is acceptable only if filters are cheap and not needed monthly.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "For my kid\u2019s room, [[cool mist only]] is non-negotiable.",
+        "Our water is hard, so [[I need something that won\u2019t create mineral dust issues]].",
+        "I\u2019m tired of gunk, so [[it must be easy to clean]].",
+        "I want a stable unit, so [[a tip-resistant design matters]].",
+        "Since I\u2019m buying two, [[low ongoing cost matters]].",
+        "I need it to work overnight, so [[good run time is important]].",
+        "I\u2019m trying to keep it around [[$60 each, $90 max each]]."
+      ]
+    },
+    {
+      "id": "humidifier_004",
+      "gender": "male",
+      "background": "Lives in a dry desert rental with mineral-heavy tap water and is fed up with short-lived, crusty, hard-to-clean units.",
+      "ground_truth_need": "Needs a room humidifier for a rental in a very dry climate, used daily during illness and throughout winter, with the main priority being long lifespan and durable construction. Must be top-fill (no flipping tanks), and it should be designed for straightforward descaling and cleaning to handle heavy mineral buildup and biofilm. Prefers cool mist for household safety but would accept warm mist if cleaning is simpler and the unit is robust. Strong preference to avoid filter replacements; willing to pay more upfront. Target budget $120, hard max $200 if it demonstrably lasts years.",
+      "context_trail": [
+        "I want to buy a humidifier.",
+        "I\u2019m replacing junk constantly, so [[long-term durability is the top priority]].",
+        "I refuse to flip tanks, so [[top-fill is required]].",
+        "Our water is brutal, so [[it needs to be easy to descale and clean]].",
+        "I don\u2019t want subscriptions, so [[no recurring filter purchases]].",
+        "For household safety I prefer [[cool mist]].",
+        "I need steady performance, so [[consistent output for a full room matters]].",
+        "I can stretch to [[$120 target, $200 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_005",
+      "gender": "female",
+      "background": "Works from home in a large bedroom and wants predictable humidity without constantly fiddling with settings.",
+      "ground_truth_need": "Needs a humidifier for a large bedroom used day and night during winter dryness, with the key requirement being an accurate built-in humidistat that maintains a set humidity level automatically. Must have sufficient coverage for a larger room without needing to run at maximum constantly. Quiet operation is preferred during calls but not obsessive; stability and consistent control matter more. Top-fill is strongly preferred for convenience. Cleaning should be straightforward with minimal crevices. Target budget $90, hard max $160, and they are okay with filters only if replacement intervals are long and cost is reasonable.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The big thing I want is [[automatic humidity sensing and control]].",
+        "It needs [[enough capacity for a large bedroom]].",
+        "I\u2019d like [[quiet operation during work calls]].",
+        "Convenience matters, so [[top-fill is strongly preferred]].",
+        "I don\u2019t want gross buildup, so [[easy cleaning is important]].",
+        "I can tolerate consumables only if [[filters are infrequent and affordable]].",
+        "I\u2019m budgeting [[$90 target, $160 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_006",
+      "gender": "male",
+      "background": "Heats with a wood stove in a large house and wants a serious standalone solution instead of improvised water pots.",
+      "ground_truth_need": "Needs a high-capacity humidifier to improve comfort in a large multi-room home during winter heating, with primary emphasis on output and coverage that can meaningfully raise humidity in open areas. Reliability and build quality are crucial since it will run many hours daily. A large tank with straightforward refilling is required, and the unit should be easy to maintain to prevent microbial growth. Noise is acceptable given the space, but it should not be rattly. Target budget $250, hard max $450 if it truly performs for large spaces and lasts multiple seasons.",
+      "context_trail": [
+        "I need a humidifier.",
+        "I\u2019m trying to treat a big space, so [[high output and wide coverage]] matters most.",
+        "I need it to hold up, so [[reliability is critical]].",
+        "Refilling can\u2019t be constant, so [[a large tank/capacity is important]].",
+        "Maintenance must be manageable, so [[easy cleaning is required]].",
+        "I can accept some sound, but [[no rattling or grinding noises]].",
+        "I want simple use, so [[straightforward refilling is preferred]].",
+        "I\u2019m prepared for [[$250 target, $450 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_007",
+      "gender": "unspecified",
+      "background": "Lives in an older house with winter dryness and wants an overnight unit that doesn\u2019t run out before morning.",
+      "ground_truth_need": "Needs a small-to-medium humidifier for a bedroom, mainly used overnight in winter, with the top requirement being at least 12 hours of runtime on a single fill. Must fit on a nightstand rather than being a tall floor tower. Cleaning ease is important to avoid odors and slime, and the tank opening should be wide enough for scrubbing. Noise is not a concern. Prefers cool mist for comfort. Target budget is $80, with a hard max of $150 if the unit is sturdy and the runtime claim holds in real use.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The most important thing is [[at least 12 hours of overnight runtime]].",
+        "I need [[a small footprint that fits on a table]].",
+        "I don\u2019t want a gross tank, so [[easy cleaning is important]].",
+        "I want practical access, so [[a wide opening for scrubbing matters]].",
+        "I prefer [[cool mist]].",
+        "I\u2019m willing to pay more if [[it\u2019s sturdy and not flimsy]].",
+        "I\u2019d like to stay around [[$80, with $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_008",
+      "gender": "female",
+      "background": "Prone to sinus issues year-round and uses tap water, trying to choose between warm mist and cool mist without getting sick.",
+      "ground_truth_need": "Needs a humidifier for a small bedroom used across seasons, with the most important requirement being hygiene: minimizing germ spread and stale water smell. Because tap water quality is questionable, she prefers a design that reduces microbial risk and is easy to thoroughly disinfect. She can accept warm mist if it improves hygiene, but she worries about heat and wants stable placement away from edges. Ongoing filter costs should be low. Target budget is \u20ac45, hard max \u20ac70, and she\u2019s willing to trade aesthetics and smart features for safe, clean operation.",
+      "context_trail": [
+        "I want a humidifier.",
+        "My biggest concern is [[keeping it hygienic with tap water]].",
+        "I\u2019m okay with tradeoffs if [[it reduces germ spread]].",
+        "I need [[a design that\u2019s easy to disinfect thoroughly]].",
+        "If it\u2019s warm mist, then [[safe placement and stability matter]].",
+        "I\u2019d like to avoid ongoing costs, so [[low filter/consumable expense is important]].",
+        "I can skip extras, so [[no need for smart features]].",
+        "My budget is tight at [[\u20ac45 target, \u20ac70 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_009",
+      "gender": "male",
+      "background": "Sleeps with a ceiling fan and AC on, and wants moisture directed toward his face without disturbing others.",
+      "ground_truth_need": "Needs a small bedside humidifier primarily for nighttime comfort, with the top requirement being a directional mist outlet that can be aimed toward the bed so the airflow from fan/AC doesn\u2019t immediately disperse it. Very quiet operation is required due to a shared room. Cool mist is preferred, and he wants minimal light output at night. Cleaning should be simple because it will be used frequently, and the tank should be easy to refill without moving the whole unit. Target budget $50, hard max $110 if it solves the directionality problem reliably.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "I specifically need [[a directional nozzle that can aim mist toward the bed]].",
+        "It also needs to be [[very quiet in a shared room]].",
+        "I want it to be [[cool mist]].",
+        "I don\u2019t want it glowing, so [[minimal or no night lights]].",
+        "Daily use means [[easy cleaning is important]].",
+        "Convenience matters, so [[simple refilling without moving it]].",
+        "I\u2019m thinking [[$50 target, $110 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_010",
+      "gender": "female",
+      "background": "Lives in a small city apartment and wants a single device that can meaningfully humidify a big living room area.",
+      "ground_truth_need": "Needs a humidifier for a large living room in an apartment, with the main requirement being enough output and airflow to affect an open area rather than only the corner near the unit. She prefers an evaporative approach to avoid mineral dust from hard-ish water, and she wants a unit that won\u2019t leave damp spots or create wall mold. Refilling should be easy and not require lifting a heavy tank overhead. Noise is acceptable at low-to-medium levels. Target budget $140, hard max $250 if coverage is genuinely apartment-scale and maintenance is manageable.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The key thing is [[strong coverage for a large living room]].",
+        "I\u2019d rather avoid dust, so [[mineral/white-dust control is important]].",
+        "I\u2019m worried about mess, so [[it shouldn\u2019t cause damp spots or mold]].",
+        "I don\u2019t want to wrestle with it, so [[easy refilling without heavy lifting]].",
+        "I can accept some sound, but [[not an annoying loud fan]].",
+        "Ongoing upkeep matters, so [[maintenance should be straightforward]].",
+        "I can spend [[$140 target, $250 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_011",
+      "gender": "male",
+      "background": "Has bought cheap humidifiers repeatedly and wants to stop replacing broken units every winter.",
+      "ground_truth_need": "Needs a bedroom humidifier used nightly in winter, with the top priority being reliability over multiple seasons\u2014no early failures like leaks or dead transducers. Prefers a design that\u2019s mechanically simple and easy to service/clean so buildup doesn\u2019t ruin it. Noise is not important. Cool mist is fine, but he mainly wants consistent output without dribbling water onto furniture. He\u2019s open to evaporative models even with filters if total cost over time is sensible. Target budget $90, hard max $160, justified if it lasts at least five winters.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "I\u2019m done replacing them, so [[it must be reliable for multiple winters]].",
+        "I really need [[no leaking onto furniture]].",
+        "I want easier upkeep, so [[a simple design that\u2019s easy to clean]].",
+        "I\u2019m flexible on type, but [[consistent output matters]].",
+        "I can tolerate filters if [[the long-term cost is reasonable]].",
+        "I don\u2019t care about sound, so [[noise isn\u2019t a priority]].",
+        "My range is [[$90 target, $160 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_012",
+      "gender": "female",
+      "background": "Has a large bedroom and prefers warm mist comfort, but wants a machine that feels like serious equipment rather than a toy.",
+      "ground_truth_need": "Needs a warm mist humidifier for a large bedroom, with the primary goal being effective humidity control and noticeable output that can keep the room comfortable. Must include a dependable humidistat or at least consistent performance without constant refilling. Because warm mist is involved, safety features and stable placement matter, and she wants a sturdy unit that doesn\u2019t feel flimsy. Cleaning access is important to prevent scale and odor, especially around heating elements. Target budget $130, hard max $220, prioritizing performance and build quality above compactness or smart features.",
+      "context_trail": [
+        "I want to buy a humidifier.",
+        "My top need is [[warm mist with strong output for a large bedroom]].",
+        "I want it controlled, so [[reliable humidity regulation matters]].",
+        "With warm mist, [[safety and stability are important]].",
+        "I\u2019m tired of cheap plastics, so [[sturdy build quality matters]].",
+        "I don\u2019t want nasty scale, so [[easy cleaning around the heater]].",
+        "I can skip extras, so [[no need for smart/app features]].",
+        "I\u2019m looking at [[$130 target, $220 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_013",
+      "gender": "non-binary",
+      "background": "Sensitive to clutter and wants a minimalist device that doesn\u2019t look medical, while still helping with winter dryness.",
+      "ground_truth_need": "Needs a humidifier for a small-to-medium bedroom used mainly at night, with the top priority being aesthetics and footprint: it must look clean and blend with decor, not bulky or toy-like. Quiet operation is important but secondary to appearance. Top-fill is preferred to avoid awkward handling. Must be easy to clean to prevent smells and visible residue. Cool mist is preferred. Target budget $75, hard max $140, and they\u2019re willing to pay a bit more for a better-looking unit as long as it\u2019s not fragile.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The most important thing is [[a minimalist look that fits my decor]].",
+        "I also need [[a small footprint]].",
+        "I\u2019d prefer [[quiet operation at night]].",
+        "Convenience matters, so [[top-fill is preferred]].",
+        "I don\u2019t want odors, so [[easy cleaning is important]].",
+        "I\u2019d rather keep it safe and comfy, so [[cool mist is preferred]].",
+        "I\u2019m aiming for [[$75 target, $140 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_014",
+      "gender": "female",
+      "background": "Cares for kids during cold season and wants occasional soothing scent capability without turning the room into a wet mess.",
+      "ground_truth_need": "Needs a humidifier for a family bedroom used during colds and dry winter nights, with the top requirement being child-safe operation\u2014no burn risk and stable placement. She wants cool mist primarily, but would like the option to add a gentle scent/therapy feature in a safe way (not greasy residue or harsh oils). Cleaning must be straightforward to prevent slime, and it must not create visible dampness on walls or nearby surfaces. Target budget $55, hard max $100, prioritizing safety and cleanliness over maximum output.",
+      "context_trail": [
+        "I need a humidifier.",
+        "My non-negotiable is [[child-safe operation with no burn risk]].",
+        "I prefer [[cool mist]].",
+        "I\u2019d like [[a safe way to add mild scent therapy sometimes]].",
+        "I don\u2019t want damage, so [[no damp walls or wet surfaces]].",
+        "Upkeep matters, so [[easy cleaning is important]].",
+        "I\u2019m okay with moderate performance, so [[output doesn\u2019t need to be extreme]].",
+        "I want to stay around [[$55 target, $100 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_015",
+      "gender": "male",
+      "background": "Lives in a very dry winter region and wants a straightforward bedside unit that won\u2019t need constant attention.",
+      "ground_truth_need": "Needs a bedside humidifier for a small bedroom used every night in winter, with the primary requirement being effortless refills\u2014true top-fill with a large opening so he can add water quickly without spills. He also wants filter-free operation to avoid recurring purchases, accepting that he\u2019ll clean it regularly. The unit must be easy to disassemble and scrub, with minimal corners where slime forms. Quiet operation is preferred but not critical. Target budget $45, hard max $90, and he values simple, durable design over fancy features.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The biggest thing for me is [[true top-fill refilling with a big opening]].",
+        "I don\u2019t want consumables, so [[filter-free is important]].",
+        "I\u2019m fine cleaning, but [[it must be easy to scrub thoroughly]].",
+        "I hate crevices, so [[minimal small corners inside]].",
+        "I\u2019d like it not to disturb sleep, so [[reasonably quiet operation]].",
+        "I prefer simple tools, so [[no complicated smart features]].",
+        "I\u2019m keeping it to [[$45 target, $90 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_016",
+      "gender": "unspecified",
+      "background": "Gets dry mouth and sinus irritation and wants a set-and-forget option that doesn\u2019t over-humidify the room.",
+      "ground_truth_need": "Needs a bedroom humidifier for nightly use, with the main requirement being precise humidity control to avoid waking up to clammy air or condensation. A built-in humidistat that can hold around a chosen range is ideal. They prefer cool mist and want moderate quietness. Cleaning needs to be manageable because it will be used frequently, and they want a design that doesn\u2019t trap residue. Target budget $85, hard max $150. They are willing to accept replacement wicks/filters only if it improves humidity stability and doesn\u2019t become a frequent expense.",
+      "context_trail": [
+        "I want a humidifier.",
+        "I really need [[automatic control so it doesn\u2019t over-humidify]].",
+        "I prefer [[a built-in humidistat I can set]].",
+        "I\u2019m using it nightly, so [[manageable cleaning is important]].",
+        "I\u2019d like [[cool mist]].",
+        "I want it sleep-friendly, so [[moderately quiet operation]].",
+        "I\u2019ll accept consumables only if [[filters/wicks are infrequent]].",
+        "I\u2019m aiming for [[$85 target, $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_017",
+      "gender": "female",
+      "background": "Moves between rooms in a rental and wants one portable unit that\u2019s easy to maintain and doesn\u2019t spread grime.",
+      "ground_truth_need": "Needs a portable humidifier that can move between bedroom and home office, with the top priority being easy cleaning and hygiene\u2014she has had issues with slimy buildup before and wants simple surfaces and wide access. Must be lightweight and have a handle or easy grip points. Prefers cool mist and wants it to avoid white dust, so mineral management matters with tap water. Quiet operation is moderately important for calls. Target budget $70, hard max $130, and she prefers a filter-free approach unless filters dramatically reduce cleaning burden.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My top priority is [[easy cleaning with simple internal surfaces]].",
+        "I need [[portable and easy to carry between rooms]].",
+        "I\u2019d like [[cool mist]].",
+        "Tap water is an issue, so [[it should minimize white dust/mineral mess]].",
+        "For work, [[moderate quietness matters]].",
+        "I prefer no subscriptions, so [[filter-free if possible]].",
+        "My budget is [[$70 target, $130 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_018",
+      "gender": "male",
+      "background": "Lives in a bedroom where a previous humidifier caused wall mold, and now wants a safer setup without moisture damage.",
+      "ground_truth_need": "Needs a bedroom humidifier for winter nights, with the main requirement being moisture control that avoids creating condensation or mold on walls. He wants a unit that disperses evenly and can be set to a moderate humidity rather than blasting mist at a single spot. A humidistat or reliable medium setting is preferred, and he wants stable placement and no leaks. Cleaning should be easy to reduce biofilm. Target budget $65, hard max $120, prioritizing mold avoidance and controlled output over ultra-high mist volume.",
+      "context_trail": [
+        "I need a humidifier.",
+        "I\u2019m trying to prevent damage, so [[it must avoid causing wall mold/condensation]].",
+        "I need [[even dispersion rather than a single wet spot]].",
+        "I want control, so [[a humidistat or reliable moderate setting]].",
+        "I really don\u2019t want accidents, so [[no leaks]].",
+        "I\u2019ll be using it often, so [[easy cleaning is important]].",
+        "I don\u2019t need extreme output, so [[moderate mist is fine]].",
+        "I\u2019m keeping it around [[$65 target, $120 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_019",
+      "gender": "female",
+      "background": "Wants a quiet ultrasonic unit but dislikes the way some models barely push mist beyond the device itself.",
+      "ground_truth_need": "Needs an ultrasonic humidifier for a bedroom, with the top requirement being quiet operation with a pleasant sound profile\u2014no high-pitched hum. However, she also requires better mist distribution so the humidity benefit reaches across the room rather than staying localized. Top-fill is strongly preferred. She is okay using distilled water occasionally, but wants a tank and base that are easy to wipe down to prevent residue and odors. Target budget $90, hard max $170 if it solves both noise quality and dispersion issues.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The biggest thing is [[quiet operation without an annoying hum]].",
+        "I also need [[mist to disperse across the room]].",
+        "I really want [[top-fill for easy refills]].",
+        "I don\u2019t want funk, so [[easy wipe-down cleaning is important]].",
+        "I\u2019m okay with some water management, so [[distilled water use is acceptable]].",
+        "I prefer this style, so [[ultrasonic is preferred]].",
+        "I\u2019m thinking [[$90 target, $170 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_020",
+      "gender": "unspecified",
+      "background": "Trying to get comfortable through a long winter in a small bedroom and wants the best value without hidden ongoing costs.",
+      "ground_truth_need": "Needs a bedroom humidifier for winter use, with the primary driver being total cost of ownership: they want the best long-term value rather than the cheapest sticker price. They\u2019re open to either evaporative or ultrasonic, but they want to avoid expensive filter cycles or constant distilled water purchases. It must run through the night, be easy to clean, and ideally be top-fill for convenience. Noise is a secondary consideration. Target budget $50, hard max $95, and they will prioritize predictable maintenance costs over premium aesthetics or app controls.",
+      "context_trail": [
+        "I want a humidifier.",
+        "What matters most is [[best long-term value, not just cheapest upfront]].",
+        "I want to avoid surprises, so [[no expensive ongoing filters]].",
+        "I don\u2019t want extra errands, so [[not requiring constant distilled water]].",
+        "It needs to last overnight, so [[good runtime matters]].",
+        "I\u2019ll clean it regularly, but [[easy cleaning is important]].",
+        "I\u2019d like convenient refills, so [[top-fill is preferred]].",
+        "I\u2019m trying to keep it to [[$50 target, $95 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_021",
+      "gender": "male",
+      "background": "Works night shifts and sleeps during the day, needing consistent humidity without disruptive noise or bright indicators.",
+      "ground_truth_need": "Needs a bedroom humidifier used daily year-round, with the top priority being extremely quiet operation and no sudden clicks or hum changes that would disturb daytime sleep. Light pollution matters, so LEDs must be dimmable or fully off. The unit should provide steady, moderate output without over-humidifying. Easy cleaning is important due to frequent use, and top-fill is preferred for convenience. Cool mist is favored for comfort. Target budget is $80, with a hard max of $150 if the sleep-related features are genuinely effective.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My top priority is [[ultra-quiet operation with no sudden noises]].",
+        "I also need [[all indicator lights to be dim or off]].",
+        "I want [[steady output without over-humidifying]].",
+        "Since I use it daily, [[easy cleaning is important]].",
+        "For convenience, [[top-fill is preferred]].",
+        "I\u2019m more comfortable with [[cool mist]].",
+        "My budget is [[$80 target, $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_022",
+      "gender": "female",
+      "background": "Has allergies and pets at home, aiming to improve air comfort without adding maintenance headaches.",
+      "ground_truth_need": "Needs a humidifier for a medium living space used most evenings, with the main requirement being improved comfort for allergies without introducing mold or excessive dust. She wants even dispersion and controlled humidity, ideally with a humidistat. Cleaning access must be straightforward to prevent pet hair and residue buildup. Noise should be low but not silent. Cool mist is preferred, and she wants a design that doesn\u2019t tip easily around pets. Target budget is $100, hard max $180, prioritizing health and stability over compact size.",
+      "context_trail": [
+        "I need a humidifier.",
+        "My main concern is [[helping allergies without creating mold issues]].",
+        "I want [[even humidity throughout the room]].",
+        "I\u2019d like [[a humidistat or good humidity control]].",
+        "With pets around, [[a stable, tip-resistant design matters]].",
+        "I\u2019ll be cleaning it often, so [[easy access for cleaning]].",
+        "I prefer [[cool mist]].",
+        "I\u2019m aiming for [[$100 target, $180 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_023",
+      "gender": "unspecified",
+      "background": "Lives in a studio apartment and wants one simple device to cover sleeping and working hours.",
+      "ground_truth_need": "Needs a humidifier for a small studio apartment, with the top priority being balanced performance that works all day without constant adjustment. It should have a medium-to-large tank for longer runtime and simple controls rather than apps. Noise should be unobtrusive for calls and sleep. Cleaning should be manageable, and the unit should avoid white dust from tap water. Cool mist is preferred. Target budget is $75, hard max $140, valuing simplicity and reliability over advanced features.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The most important thing is [[all-day balanced performance without fiddling]].",
+        "I need [[longer runtime from a bigger tank]].",
+        "I want [[simple, physical controls]].",
+        "It should be [[quiet enough for work and sleep]].",
+        "Tap water is my norm, so [[minimal white dust matters]].",
+        "I prefer [[cool mist]].",
+        "My budget is [[$75 target, $140 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_024",
+      "gender": "male",
+      "background": "Frequently travels and wants a compact humidifier he can pack and use in hotel rooms.",
+      "ground_truth_need": "Needs a very compact, portable humidifier primarily for hotel rooms, with the top requirement being easy packability and spill resistance. It should be lightweight, durable, and quick to set up without complicated parts. Quiet operation is important in unfamiliar sleeping environments. Cleaning must be simple since it may be stored damp between trips. Cool mist is preferred for safety. Target budget is $40, hard max $80, prioritizing portability over coverage.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The biggest thing is [[compact and easy to pack]].",
+        "I want [[spill-resistant design for travel]].",
+        "It needs to be [[quick to set up and use]].",
+        "In hotels, [[quiet operation matters]].",
+        "I don\u2019t want odors, so [[easy cleaning after trips]].",
+        "I\u2019m more comfortable with [[cool mist]].",
+        "I\u2019m keeping it to [[$40 target, $80 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_025",
+      "gender": "female",
+      "background": "Has dry skin in winter and wants something reliable for nightly bedside use without extra fuss.",
+      "ground_truth_need": "Needs a bedside humidifier used nightly during winter, with the top priority being noticeable improvement in skin comfort without over-saturating the room. It should provide consistent output through the night and be quiet enough for sleep. Top-fill is preferred, and cleaning should be straightforward to prevent residue. Cool mist is fine. Target budget is $60, hard max $110, and she prefers proven reliability over trendy features.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "What matters most is [[actually improving dry skin comfort]].",
+        "It needs [[consistent overnight output]].",
+        "I want [[quiet operation for sleep]].",
+        "Refilling should be easy, so [[top-fill is preferred]].",
+        "I don\u2019t want buildup, so [[easy cleaning matters]].",
+        "I\u2019m fine with basics, so [[no need for smart features]].",
+        "I\u2019m aiming for [[$60 target, $110 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_026",
+      "gender": "male",
+      "background": "Lives in a cold region and uses a humidifier mainly when sick, wanting fast relief without hassle.",
+      "ground_truth_need": "Needs a humidifier primarily for short-term use during colds and flu, with the top requirement being fast, noticeable moisture output to ease congestion. Setup and cleanup must be quick since it won\u2019t be used daily. He\u2019s open to warm mist if it helps relief, but safety features are important. Cleaning should be simple to do occasionally. Target budget is $55, hard max $100, prioritizing effectiveness during illness over long-term automation.",
+      "context_trail": [
+        "I need a humidifier.",
+        "My main goal is [[fast moisture output for congestion relief]].",
+        "I want [[quick setup and cleanup]].",
+        "I\u2019m open to [[warm mist if it helps symptoms]].",
+        "If it\u2019s warm, [[safety features matter]].",
+        "Since use is occasional, [[simple cleaning is enough]].",
+        "I don\u2019t need extras, so [[basic controls are fine]].",
+        "I\u2019m keeping it around [[$55 target, $100 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_027",
+      "gender": "female",
+      "background": "Works in a home office and wants comfortable air without distracting sounds during meetings.",
+      "ground_truth_need": "Needs a humidifier for a home office used during work hours, with the top priority being low, unobtrusive noise that won\u2019t be picked up on calls. It should provide moderate humidity improvement without visible mist clouds. Easy refilling and cleaning are important for daily use. Cool mist is preferred, and a compact footprint is ideal. Target budget is $85, hard max $150, valuing work compatibility over maximum coverage.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The most important thing is [[noise that won\u2019t interfere with calls]].",
+        "I want [[subtle output without big mist clouds]].",
+        "Since it\u2019s daily use, [[easy refilling is important]].",
+        "I also need [[easy cleaning]].",
+        "I prefer [[cool mist]].",
+        "Desk space is limited, so [[a compact footprint matters]].",
+        "I\u2019m budgeting [[$85 target, $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_028",
+      "gender": "unspecified",
+      "background": "Lives with roommates and wants a shared-space humidifier that doesn\u2019t cause disagreements.",
+      "ground_truth_need": "Needs a humidifier for a shared living space, with the top priority being balanced humidity that won\u2019t feel clammy or bothersome to others. It should be quiet and have neutral aesthetics. Easy maintenance is important since responsibility may rotate among roommates. Cool mist is preferred for safety. Target budget is $70, hard max $120, prioritizing harmony and simplicity over personal customization.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The main thing is [[balanced humidity that won\u2019t annoy roommates]].",
+        "I want [[quiet operation in shared spaces]].",
+        "Looks matter a bit, so [[neutral design is preferred]].",
+        "Maintenance should be simple, so [[easy cleaning is important]].",
+        "For safety, [[cool mist is preferred]].",
+        "I don\u2019t need personalization, so [[simple controls are fine]].",
+        "I\u2019m thinking [[$70 target, $120 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_029",
+      "gender": "male",
+      "background": "Has asthma and wants controlled humidity without triggering symptoms or maintenance neglect.",
+      "ground_truth_need": "Needs a bedroom humidifier for nightly use, with the top priority being controlled, moderate humidity that supports breathing without becoming stuffy. A reliable humidistat or stable medium setting is essential. The unit must be easy to keep clean to avoid mold or microbial growth that could trigger asthma. Quiet operation is preferred. Cool mist is favored. Target budget is $95, hard max $170, prioritizing health safety over price.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My biggest concern is [[safe humidity levels for asthma]].",
+        "I need [[reliable humidity control]].",
+        "To avoid triggers, [[easy and thorough cleaning is essential]].",
+        "I\u2019d like [[quiet operation at night]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need flashy features, so [[simple operation is fine]].",
+        "My range is [[$95 target, $170 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_030",
+      "gender": "female",
+      "background": "Lives in a very small bedroom and wants something effective without taking over the space.",
+      "ground_truth_need": "Needs a humidifier for a very small bedroom, with the top priority being right-sized output that improves comfort without making the room feel damp. The unit must be compact and fit on a small surface. Quiet operation is important for sleep. Easy cleaning is needed to avoid smells. Cool mist is preferred. Target budget is $50, hard max $95, focusing on appropriate scale rather than power.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The most important thing is [[right-sized output for a tiny room]].",
+        "I need [[a very compact size]].",
+        "It has to be [[quiet for sleeping]].",
+        "I don\u2019t want odors, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need extras, so [[basic features are fine]].",
+        "I\u2019m aiming for [[$50 target, $95 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_031",
+      "gender": "male",
+      "background": "Interested in smart home tech and wants humidity integrated with existing routines.",
+      "ground_truth_need": "Needs a humidifier for a bedroom that can integrate into a smart home setup, with the top priority being app or voice control to manage humidity automatically. It should provide reliable performance and clear feedback on humidity levels. Cleaning should be manageable, and the unit should not be overly noisy. Cool mist is preferred. Target budget is $120, hard max $220, valuing integration and control over minimal cost.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The main thing I want is [[smart control via app or voice]].",
+        "I need [[clear humidity feedback and monitoring]].",
+        "It should have [[reliable, consistent output]].",
+        "I don\u2019t want a chore, so [[manageable cleaning is important]].",
+        "I\u2019d like [[moderate noise levels]].",
+        "I prefer [[cool mist]].",
+        "I\u2019m budgeting [[$120 target, $220 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_032",
+      "gender": "female",
+      "background": "Has a baby monitor and wants a humidifier that won\u2019t interfere or add background noise.",
+      "ground_truth_need": "Needs a nursery humidifier used overnight, with the top requirement being compatibility with a quiet sleep environment\u2014no interference with baby monitors and no sudden noise changes. Cool mist is required for safety. Cleaning must be easy to ensure hygiene. A stable base is important to prevent tipping. Target budget is $70, hard max $130, prioritizing safety and quiet reliability.",
+      "context_trail": [
+        "I need a humidifier.",
+        "My top priority is [[no interference with baby monitors]].",
+        "For safety, [[cool mist is required]].",
+        "I want [[very consistent, quiet operation]].",
+        "Hygiene matters, so [[easy cleaning is important]].",
+        "I need peace of mind, so [[a stable, tip-resistant base]].",
+        "I don\u2019t need extras, so [[simple controls are fine]].",
+        "I\u2019m aiming for [[$70 target, $130 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_033",
+      "gender": "unspecified",
+      "background": "Experiences frequent nosebleeds in winter and wants dependable humidity without daily adjustments.",
+      "ground_truth_need": "Needs a bedroom humidifier used nightly in winter, with the top priority being consistent humidity levels that prevent dryness-related nosebleeds. Automatic regulation or very stable performance is important. The unit should run all night without refilling and be easy to clean weekly. Noise should be minimal. Cool mist is preferred. Target budget is $90, hard max $160, prioritizing health outcomes over compactness.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The most important thing is [[consistent humidity to prevent nosebleeds]].",
+        "I want [[automatic or very stable regulation]].",
+        "It needs [[overnight runtime without refills]].",
+        "Weekly upkeep means [[easy cleaning matters]].",
+        "I want it sleep-friendly, so [[low noise is important]].",
+        "I prefer [[cool mist]].",
+        "My budget is [[$90 target, $160 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_034",
+      "gender": "male",
+      "background": "Lives in an older building with drafty windows and wants extra moisture without increasing heating costs.",
+      "ground_truth_need": "Needs a humidifier for a bedroom in an older building, with the top priority being efficient moisture output that improves comfort without excessive power use. He wants a unit that can run long hours affordably. Easy cleaning is important due to mineral buildup. Noise is secondary. Cool mist is preferred. Target budget is $75, hard max $140, prioritizing efficiency and operating cost.",
+      "context_trail": [
+        "I need a humidifier.",
+        "My main concern is [[efficient humidity without high power use]].",
+        "I want [[long daily runtime]].",
+        "Our water causes scale, so [[easy cleaning is important]].",
+        "I don\u2019t mind some sound, so [[noise isn\u2019t critical]].",
+        "I prefer [[cool mist]].",
+        "I want straightforward use, so [[simple controls are fine]].",
+        "I\u2019m thinking [[$75 target, $140 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_035",
+      "gender": "female",
+      "background": "Cares about sustainability and wants a humidifier that doesn\u2019t feel wasteful or disposable.",
+      "ground_truth_need": "Needs a humidifier for winter use, with the top priority being sustainability and reduced waste\u2014she wants durable construction and minimal consumables. Filter-free or long-life filters are preferred. The unit should be easy to repair or at least clean thoroughly. Performance should be adequate for a medium room. Cool mist is preferred. Target budget is $100, hard max $180, valuing longevity over initial cost.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The most important thing is [[durability and low waste over time]].",
+        "I want [[minimal or long-life consumables]].",
+        "I care about upkeep, so [[easy, thorough cleaning]].",
+        "It should work for [[a medium-sized room]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need flashy extras, so [[basic functionality is fine]].",
+        "I\u2019m budgeting [[$100 target, $180 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_036",
+      "gender": "male",
+      "background": "Has a history of cheap humidifiers failing and now wants something that feels solid and dependable.",
+      "ground_truth_need": "Needs a bedroom humidifier with the top priority being build quality and dependable components that won\u2019t fail after one season. He wants a stable base, solid materials, and no flimsy lids. Cleaning should be straightforward to protect the internals. Noise is not a big issue. Cool mist is acceptable. Target budget is $110, hard max $200, prioritizing sturdiness over compact design.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The biggest thing for me is [[solid build quality that won\u2019t break]].",
+        "I want [[a stable, sturdy base]].",
+        "To keep it running, [[easy internal cleaning matters]].",
+        "I don\u2019t care much about sound, so [[noise isn\u2019t a priority]].",
+        "I\u2019m fine with [[cool mist]].",
+        "I don\u2019t need smart stuff, so [[simple operation is fine]].",
+        "I\u2019m looking at [[$110 target, $200 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_037",
+      "gender": "female",
+      "background": "Shares a bedroom and wants a compromise unit that suits two different comfort preferences.",
+      "ground_truth_need": "Needs a bedroom humidifier shared by two people, with the top priority being adjustable settings that allow compromise humidity levels. It should be quiet enough for both sleepers and have easy refilling. Cleaning must be simple to avoid disagreements. Cool mist is preferred. Target budget is $80, hard max $140, prioritizing flexibility and harmony.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The main thing is [[adjustable settings to compromise on humidity]].",
+        "It needs to be [[quiet for two sleepers]].",
+        "Refills should be easy, so [[simple refilling matters]].",
+        "To keep things fair, [[easy cleaning is important]].",
+        "We prefer [[cool mist]].",
+        "We don\u2019t need fancy stuff, so [[basic controls are fine]].",
+        "We\u2019re aiming for [[$80 target, $140 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_038",
+      "gender": "unspecified",
+      "background": "Uses essential oils occasionally but is cautious about residue and device damage.",
+      "ground_truth_need": "Needs a humidifier for occasional nighttime use, with the top priority being safe compatibility with essential oils without clogging or damaging the unit. It should have a separate, optional aroma feature rather than mixing oils directly into the tank. Cleaning should be easy to remove residue. Cool mist is preferred. Target budget is $65, hard max $120, prioritizing safe design over maximum output.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The most important thing is [[safe essential oil compatibility]].",
+        "I want [[a separate aroma feature, not oil in the tank]].",
+        "Residue worries me, so [[easy cleaning is important]].",
+        "I prefer [[cool mist]].",
+        "I\u2019ll use it at night, so [[quiet operation matters]].",
+        "I don\u2019t need high power, so [[moderate output is fine]].",
+        "I\u2019m budgeting [[$65 target, $120 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_039",
+      "gender": "male",
+      "background": "Lives in a loft with high ceilings and wants humidity to actually reach living height.",
+      "ground_truth_need": "Needs a humidifier for a loft with high ceilings, with the top priority being strong airflow and mist dispersion that doesn\u2019t just rise uselessly upward. He wants noticeable improvement at seating and sleeping height. Reliability and capacity matter since the space is large. Noise is acceptable. Cool mist is preferred. Target budget is $180, hard max $320, prioritizing effective coverage for tall spaces.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The main thing is [[effective dispersion in a high-ceiling space]].",
+        "I need [[strong airflow that reaches living height]].",
+        "The area is big, so [[large capacity matters]].",
+        "I want it dependable, so [[reliable performance is important]].",
+        "I don\u2019t mind sound, so [[noise isn\u2019t critical]].",
+        "I prefer [[cool mist]].",
+        "I\u2019m looking at [[$180 target, $320 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_040",
+      "gender": "female",
+      "background": "Is very budget-conscious and wants the simplest functional humidifier that won\u2019t create extra costs.",
+      "ground_truth_need": "Needs a basic humidifier for winter use in a small bedroom, with the top priority being low upfront and ongoing cost. She wants something simple that works without requiring frequent replacement parts or special water. Cleaning should be straightforward. Performance just needs to be adequate for a small space. Cool mist is preferred. Target budget is $35, hard max $70, prioritizing affordability and simplicity over durability beyond a few seasons.",
+      "context_trail": [
+        "I want a humidifier.",
+        "My biggest priority is [[keeping the total cost as low as possible]].",
+        "I want [[no expensive replacement parts]].",
+        "I\u2019ll use tap water, so [[no special water requirements]].",
+        "I still need [[easy cleaning]].",
+        "It only needs to handle [[a small bedroom]].",
+        "I prefer [[cool mist]].",
+        "My limit is [[$35 target, $70 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_041",
+      "gender": "female",
+      "background": "Lives in a rental with old pipes and inconsistent water quality, aiming to reduce dry air without extra hassles.",
+      "ground_truth_need": "Needs a bedroom humidifier used nightly in winter, with the top priority being tolerance to variable tap water without quickly clogging or producing strong odors. She wants consistent output through the night and easy cleaning access to manage residue. Cool mist is preferred for safety and comfort. Noise should be low but doesn\u2019t need to be silent. Target budget is $70, hard max $130, prioritizing reliability with imperfect water over advanced features or aesthetics.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My main concern is [[handling inconsistent tap water without issues]].",
+        "I need [[steady overnight output]].",
+        "To deal with buildup, [[easy cleaning access is important]].",
+        "I prefer [[cool mist]].",
+        "It should be [[reasonably quiet at night]].",
+        "I don\u2019t need extras, so [[basic controls are fine]].",
+        "My budget is [[$70 target, $130 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_042",
+      "gender": "male",
+      "background": "Sleeps lightly and has been annoyed by past humidifiers making sloshing or gurgling sounds.",
+      "ground_truth_need": "Needs a bedside humidifier for winter use, with the top priority being a calm sound profile\u2014no gurgling, dripping, or sudden changes during operation. It should run consistently all night without requiring refills. Easy cleaning matters to avoid smells. Cool mist is preferred. Size should fit comfortably on a nightstand. Target budget is $85, hard max $150, prioritizing sleep quality over maximum output.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The most important thing is [[no gurgling or sloshing noises]].",
+        "I want [[consistent overnight runtime]].",
+        "I don\u2019t want smells, so [[easy cleaning matters]].",
+        "It needs to fit, so [[nightstand-sized footprint]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t care about extras, so [[simple features are fine]].",
+        "I\u2019m aiming for [[$85 target, $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_043",
+      "gender": "unspecified",
+      "background": "Has sensitive electronics nearby and worries about moisture settling on desks and screens.",
+      "ground_truth_need": "Needs a humidifier for a home office/bedroom combo, with the top priority being controlled, diffuse output that raises humidity without directing wet mist toward electronics. Even dispersion and moderate output matter more than sheer power. Easy positioning and directional control are preferred. Cleaning should be straightforward. Cool mist is favored. Target budget is $90, hard max $160, prioritizing safety around electronics over portability.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My biggest concern is [[not spraying moisture onto electronics]].",
+        "I want [[even, diffuse humidity rather than a wet stream]].",
+        "Placement flexibility matters, so [[adjustable direction is helpful]].",
+        "I\u2019ll be using it often, so [[easy cleaning is important]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need huge output, so [[moderate performance is fine]].",
+        "My budget is [[$90 target, $160 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_044",
+      "gender": "female",
+      "background": "Uses a humidifier mainly overnight but hates waking up to empty tanks before morning.",
+      "ground_truth_need": "Needs a bedroom humidifier for winter nights, with the top priority being reliable all-night runtime without refilling. The tank should be sized appropriately for low-to-medium output through sleep hours. Quiet operation is important. Cleaning should be easy to avoid buildup. Cool mist is preferred. Target budget is $75, hard max $140, prioritizing runtime reliability over compact size.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The main thing is [[lasting all night without refilling]].",
+        "I want [[quiet operation for sleep]].",
+        "I don\u2019t want grime, so [[easy cleaning matters]].",
+        "It should fit my space, so [[bedroom-appropriate size]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need extras, so [[simple controls are fine]].",
+        "I\u2019m aiming for [[$75 target, $140 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_045",
+      "gender": "male",
+      "background": "Gets dry throat when gaming late and wants humidity without distracting visuals or sounds.",
+      "ground_truth_need": "Needs a humidifier for a bedroom/gaming setup used mostly at night, with the top priority being minimal distraction\u2014no bright lights and no fluctuating noises. It should provide enough moisture to ease throat dryness during long sessions. Easy refilling and cleaning matter for frequent use. Cool mist is preferred. Target budget is $60, hard max $110, prioritizing comfort and low distraction over high-end features.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My top priority is [[no bright lights or distracting visuals]].",
+        "I also need [[steady, non-distracting sound]].",
+        "It should [[relieve throat dryness during long sessions]].",
+        "I\u2019ll use it often, so [[easy refilling matters]].",
+        "Cleaning should be simple, so [[easy cleaning is important]].",
+        "I prefer [[cool mist]].",
+        "I\u2019m thinking [[$60 target, $110 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_046",
+      "gender": "female",
+      "background": "Has a minimalist lifestyle and wants fewer objects but still needs winter humidity support.",
+      "ground_truth_need": "Needs a humidifier for a small apartment, with the top priority being a clean, unobtrusive design that doesn\u2019t feel like clutter. Performance should be sufficient for a bedroom-sized space. Quiet operation is preferred. Easy cleaning is important to avoid lingering smells. Cool mist is favored. Target budget is $85, hard max $150, willing to pay more for design simplicity and quality feel.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The most important thing is [[a clean, unobtrusive design]].",
+        "It needs [[adequate performance for a bedroom]].",
+        "I prefer [[quiet operation]].",
+        "I don\u2019t want odors, so [[easy cleaning matters]].",
+        "I\u2019m more comfortable with [[cool mist]].",
+        "I don\u2019t need extras, so [[simple features are fine]].",
+        "My budget is [[$85 target, $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_047",
+      "gender": "male",
+      "background": "Has had issues with humidifiers leaking and damaging wooden furniture.",
+      "ground_truth_need": "Needs a bedroom humidifier with the top priority being leak prevention and safe operation around furniture. The tank and base must seal reliably, and the unit should shut off properly when empty. Cleaning access matters to maintain seals and prevent buildup. Cool mist is preferred. Noise is secondary. Target budget is $95, hard max $170, prioritizing furniture protection over aesthetics.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My biggest concern is [[absolutely no leaking]].",
+        "I want [[reliable auto shut-off when empty]].",
+        "To keep it safe, [[easy maintenance of seals matters]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t mind some sound, so [[noise isn\u2019t critical]].",
+        "I don\u2019t need smart features, so [[simple operation is fine]].",
+        "I\u2019m aiming for [[$95 target, $170 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_048",
+      "gender": "unspecified",
+      "background": "Lives in a shared apartment and rotates cleaning duties with roommates.",
+      "ground_truth_need": "Needs a humidifier for a shared space, with the top priority being ease of cleaning so different people can maintain it without confusion. The design should be intuitive to take apart and reassemble. Quiet operation is preferred to avoid complaints. Cool mist is favored. Target budget is $65, hard max $120, prioritizing simplicity and shared usability.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The most important thing is [[very easy cleaning for multiple users]].",
+        "I want [[simple disassembly and reassembly]].",
+        "It should be [[quiet enough for shared spaces]].",
+        "For safety, [[cool mist is preferred]].",
+        "I don\u2019t need power, so [[moderate output is fine]].",
+        "Looks don\u2019t matter much, so [[basic design is okay]].",
+        "My budget is [[$65 target, $120 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_049",
+      "gender": "female",
+      "background": "Has very dry eyes in winter and wants stable humidity near her bed.",
+      "ground_truth_need": "Needs a bedside humidifier used nightly, with the top priority being stable, gentle humidity that directly improves eye dryness without blasting mist. Directional control and moderate output matter. Quiet operation is important. Easy refilling and cleaning are needed for daily use. Cool mist is preferred. Target budget is $80, hard max $150, prioritizing comfort and control over coverage.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The main thing is [[gentle, stable humidity for dry eyes]].",
+        "I want [[moderate, not aggressive mist output]].",
+        "Direction helps, so [[some directional control matters]].",
+        "I need it sleep-friendly, so [[quiet operation is important]].",
+        "I\u2019ll use it daily, so [[easy refilling matters]].",
+        "Cleaning should be simple, so [[easy cleaning is important]].",
+        "I\u2019m thinking [[$80 target, $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_050",
+      "gender": "male",
+      "background": "Lives in a cold climate and wants something that feels like a long-term household appliance.",
+      "ground_truth_need": "Needs a humidifier for winter use in a medium bedroom, with the top priority being long-term reliability and appliance-like durability rather than disposable feel. He wants sturdy materials, dependable operation, and parts that won\u2019t degrade quickly. Cleaning should be accessible to protect longevity. Noise is not critical. Cool mist is acceptable. Target budget is $120, hard max $220, prioritizing lifespan over size or features.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The most important thing is [[long-term durability like a real appliance]].",
+        "I want [[sturdy materials and construction]].",
+        "To keep it running, [[easy access for cleaning matters]].",
+        "I don\u2019t mind sound, so [[noise isn\u2019t a priority]].",
+        "I\u2019m fine with [[cool mist]].",
+        "I don\u2019t need smart features, so [[simple controls are fine]].",
+        "My range is [[$120 target, $220 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_051",
+      "gender": "female",
+      "background": "Uses a humidifier during yoga and relaxation sessions at home.",
+      "ground_truth_need": "Needs a humidifier for a small living space used during relaxation and yoga, with the top priority being a calm, quiet presence that supports breathing comfort. It should have gentle output and minimal visual distraction. Easy cleaning is important due to occasional use. Cool mist is preferred. Target budget is $70, hard max $130, prioritizing atmosphere and comfort over raw performance.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My main priority is [[very quiet, calming operation]].",
+        "I want [[gentle, subtle mist output]].",
+        "I don\u2019t want visual noise, so [[minimal lights are important]].",
+        "I\u2019ll use it occasionally, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need high power, so [[small-room performance is fine]].",
+        "I\u2019m aiming for [[$70 target, $130 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_052",
+      "gender": "male",
+      "background": "Works in IT and wants a reliable device that won\u2019t drip or cause electrical issues nearby.",
+      "ground_truth_need": "Needs a humidifier for a home office, with the top priority being safe operation near electronics\u2014no leaks, no condensation pooling, and stable humidity output. Controlled mist and auto shut-off are important. Cleaning must be straightforward to avoid biofilm. Cool mist is preferred. Target budget is $100, hard max $180, prioritizing safety and predictability.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The most important thing is [[safe use around electronics]].",
+        "I want [[controlled mist without condensation]].",
+        "I need [[reliable auto shut-off]].",
+        "Maintenance matters, so [[easy cleaning is important]].",
+        "I prefer [[cool mist]].",
+        "Noise isn\u2019t huge, so [[moderate sound is fine]].",
+        "I\u2019m looking at [[$100 target, $180 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_053",
+      "gender": "unspecified",
+      "background": "Has a cat that tends to knock things over and chew cords.",
+      "ground_truth_need": "Needs a humidifier for a bedroom with pets, with the top priority being pet-safe design\u2014stable base, protected cords, and no hot surfaces. It should be durable enough to survive minor bumps. Cleaning should be easy. Cool mist is required. Target budget is $75, hard max $140, prioritizing safety and sturdiness over aesthetics.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My top priority is [[pet-safe design with stability]].",
+        "I need [[protected or chew-resistant cords]].",
+        "I want [[durable construction]].",
+        "Cleaning should be simple, so [[easy cleaning matters]].",
+        "For safety, [[cool mist only]].",
+        "I don\u2019t need fancy features, so [[basic operation is fine]].",
+        "My budget is [[$75 target, $140 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_054",
+      "gender": "female",
+      "background": "Has chronic sinus issues and wants stable humidity without constant monitoring.",
+      "ground_truth_need": "Needs a bedroom humidifier for nightly use, with the top priority being reliable, stable humidity that reduces sinus irritation. Automatic regulation or very consistent output is preferred. The unit must be quiet and easy to clean to avoid triggering symptoms. Cool mist is favored. Target budget is $95, hard max $170, prioritizing health stability over design.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The most important thing is [[stable humidity for sinus relief]].",
+        "I want [[automatic or very consistent regulation]].",
+        "It needs to be [[quiet for sleep]].",
+        "Hygiene matters, so [[easy cleaning is important]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need extras, so [[simple features are fine]].",
+        "I\u2019m aiming for [[$95 target, $170 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_055",
+      "gender": "male",
+      "background": "Has limited counter space and wants a humidifier that fits neatly without blocking outlets.",
+      "ground_truth_need": "Needs a humidifier for a small bedroom, with the top priority being a narrow footprint that fits on a crowded surface without blocking outlets. It should still provide adequate humidity for the room. Quiet operation is preferred. Easy cleaning and refilling matter for daily use. Cool mist is preferred. Target budget is $65, hard max $120, prioritizing form factor over maximum output.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The main thing is [[a narrow footprint for tight spaces]].",
+        "It still needs [[enough output for a small bedroom]].",
+        "I want [[quiet operation]].",
+        "I\u2019ll refill it often, so [[easy refilling matters]].",
+        "Cleaning should be simple, so [[easy cleaning is important]].",
+        "I prefer [[cool mist]].",
+        "My budget is [[$65 target, $120 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_056",
+      "gender": "female",
+      "background": "Wants a humidifier that can run safely while she\u2019s out of the house.",
+      "ground_truth_need": "Needs a humidifier for a bedroom, with the top priority being safe unattended operation\u2014reliable auto shut-off, no leaks, and stable performance. She wants to run it while away during dry winter days. Cleaning must be easy to maintain safety. Cool mist is preferred. Target budget is $90, hard max $160, prioritizing peace of mind over advanced controls.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My main concern is [[safe unattended operation]].",
+        "I need [[reliable auto shut-off]].",
+        "I want [[leak-resistant design]].",
+        "To keep it safe, [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need apps, so [[simple controls are fine]].",
+        "I\u2019m thinking [[$90 target, $160 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_057",
+      "gender": "unspecified",
+      "background": "Is very sensitive to smells and has discarded humidifiers that developed musty odors.",
+      "ground_truth_need": "Needs a humidifier for bedroom use, with the top priority being odor prevention\u2014materials and design that don\u2019t trap stagnant water or develop musty smells. Easy, thorough cleaning is essential. Moderate output is fine. Quiet operation is preferred. Cool mist is favored. Target budget is $80, hard max $150, prioritizing cleanliness over features.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The biggest thing is [[preventing musty or stale odors]].",
+        "I need [[very easy, thorough cleaning]].",
+        "I don\u2019t need power, so [[moderate output is fine]].",
+        "It should be [[quiet at night]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t care about extras, so [[basic controls are fine]].",
+        "My budget is [[$80 target, $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_058",
+      "gender": "male",
+      "background": "Lives in a basement bedroom and worries about humidity tipping into dampness.",
+      "ground_truth_need": "Needs a humidifier for a basement bedroom, with the top priority being precise control so humidity doesn\u2019t become excessive or cause dampness. A humidistat or reliable low setting is important. The unit should distribute evenly and shut off properly. Cleaning must be easy. Cool mist is preferred. Target budget is $85, hard max $150, prioritizing control over output.",
+      "context_trail": [
+        "I need a humidifier.",
+        "My main priority is [[precise humidity control]].",
+        "I want [[reliable low or moderate settings]].",
+        "I need [[even distribution without damp spots]].",
+        "Safety matters, so [[proper auto shut-off]].",
+        "Maintenance should be simple, so [[easy cleaning]].",
+        "I prefer [[cool mist]].",
+        "I\u2019m aiming for [[$85 target, $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_059",
+      "gender": "female",
+      "background": "Works long hours and wants a humidifier that requires minimal attention.",
+      "ground_truth_need": "Needs a humidifier for a bedroom or office, with the top priority being low maintenance\u2014long runtime, infrequent cleaning, and no constant adjustments. Performance should be steady and predictable. Quiet operation is preferred. Cool mist is favored. Target budget is $100, hard max $180, prioritizing convenience over compactness or smart features.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The most important thing is [[low maintenance overall]].",
+        "I want [[long runtime without refilling]].",
+        "I don\u2019t want fiddling, so [[steady, predictable output]].",
+        "It should be [[quiet enough for work and sleep]].",
+        "Cleaning should be manageable, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "My budget is [[$100 target, $180 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_060",
+      "gender": "male",
+      "background": "Has previously owned smart devices that failed and now prefers dependable simplicity.",
+      "ground_truth_need": "Needs a humidifier for bedroom use, with the top priority being dependable, no-frills operation\u2014no apps, accounts, or firmware issues. It should just turn on and work consistently. Easy cleaning is important to maintain performance. Noise is secondary. Cool mist is acceptable. Target budget is $70, hard max $130, prioritizing reliability over connectivity.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The main thing is [[reliable operation without smart features]].",
+        "I want [[simple on/off controls]].",
+        "To keep it working, [[easy cleaning matters]].",
+        "I don\u2019t mind sound, so [[noise isn\u2019t critical]].",
+        "I\u2019m fine with [[cool mist]].",
+        "I don\u2019t need extras, so [[basic design is fine]].",
+        "I\u2019m keeping it to [[$70 target, $130 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_061",
+      "gender": "female",
+      "background": "Lives in a drafty townhouse and wants better sleep during winter without waking to condensation on windows.",
+      "ground_truth_need": "Needs a bedroom humidifier for nightly winter use, with the top priority being controlled humidity that improves comfort without causing window condensation. A humidistat or dependable medium setting is essential. Quiet operation matters for sleep. Cleaning should be straightforward to avoid mold. Cool mist is preferred. Target budget is $85, hard max $150, prioritizing humidity control over maximum output.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The most important thing is [[preventing condensation on windows]].",
+        "I need [[reliable humidity control]].",
+        "It should be [[quiet for sleeping]].",
+        "I want to avoid mold, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need extras, so [[simple features are fine]].",
+        "My budget is [[$85 target, $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_062",
+      "gender": "male",
+      "background": "Works out at home and wants humidity support during exercise without making the room feel stuffy.",
+      "ground_truth_need": "Needs a humidifier for a home workout room, with the top priority being moderate, breathable humidity that supports comfort during exercise without making the air heavy. Even dispersion is important. Noise is acceptable. Easy cleaning matters due to sweat and frequent use. Cool mist is preferred. Target budget is $90, hard max $160, prioritizing airflow balance over quietness.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The main thing is [[comfortable humidity without stuffy air]].",
+        "I want [[even dispersion around the room]].",
+        "Noise isn\u2019t a big deal, so [[sound isn\u2019t critical]].",
+        "I\u2019ll use it often, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need high power, so [[moderate output is fine]].",
+        "I\u2019m aiming for [[$90 target, $160 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_063",
+      "gender": "unspecified",
+      "background": "Has allergies and wants moisture support without increasing airborne irritants.",
+      "ground_truth_need": "Needs a humidifier for a bedroom, with the top priority being clean humidity that doesn\u2019t add dust or irritants to the air. Mineral control or evaporative design is preferred. Cleaning must be easy to maintain hygiene. Quiet operation is preferred. Cool mist is favored. Target budget is $95, hard max $170, prioritizing air quality over size.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My top priority is [[avoiding added dust or irritants]].",
+        "I prefer [[designs that control minerals well]].",
+        "To stay hygienic, [[easy cleaning is important]].",
+        "I want it sleep-friendly, so [[quiet operation matters]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need big coverage, so [[bedroom-sized output is fine]].",
+        "My budget is [[$95 target, $170 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_064",
+      "gender": "female",
+      "background": "Spends long evenings reading and wants comfortable air without visual distractions.",
+      "ground_truth_need": "Needs a humidifier for a bedroom or reading nook, with the top priority being subtle operation\u2014no bright lights or visible mist clouds. It should provide gentle humidity improvement. Quiet operation is important. Easy cleaning matters. Cool mist is preferred. Target budget is $70, hard max $130, prioritizing calm atmosphere over raw performance.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The most important thing is [[no bright lights or visual distraction]].",
+        "I want [[gentle, subtle humidity]].",
+        "It should be [[quiet for relaxing]].",
+        "I don\u2019t want smells, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need power, so [[small-room output is fine]].",
+        "I\u2019m aiming for [[$70 target, $130 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_065",
+      "gender": "male",
+      "background": "Has kids and pets and wants a shared humidifier that won\u2019t become a safety concern.",
+      "ground_truth_need": "Needs a humidifier for a family living space, with the top priority being overall household safety\u2014stable base, protected components, and no hot surfaces. It should be durable enough for a busy environment. Easy cleaning is important. Cool mist is required. Target budget is $100, hard max $180, prioritizing safety and durability.",
+      "context_trail": [
+        "I need a humidifier.",
+        "My top priority is [[overall household safety]].",
+        "I want [[a stable, tip-resistant base]].",
+        "It should be [[durable for a busy home]].",
+        "Cleaning should be simple, so [[easy cleaning matters]].",
+        "For safety, [[cool mist only]].",
+        "I don\u2019t need extras, so [[simple controls are fine]].",
+        "My budget is [[$100 target, $180 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_066",
+      "gender": "female",
+      "background": "Lives in a very dry climate and wants consistent comfort without refilling multiple times a day.",
+      "ground_truth_need": "Needs a humidifier for daily use in a dry climate, with the top priority being long runtime and sufficient capacity to avoid frequent refills. It should deliver steady humidity without spikes. Cleaning must be manageable. Cool mist is preferred. Target budget is $110, hard max $200, prioritizing capacity and consistency.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The most important thing is [[long runtime without constant refilling]].",
+        "I want [[steady humidity output]].",
+        "Maintenance matters, so [[easy cleaning is important]].",
+        "I prefer [[cool mist]].",
+        "Noise isn\u2019t huge, so [[moderate sound is fine]].",
+        "I don\u2019t need smart features, so [[simple controls are fine]].",
+        "I\u2019m aiming for [[$110 target, $200 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_067",
+      "gender": "unspecified",
+      "background": "Uses a humidifier mainly during winter colds and wants something simple and quick.",
+      "ground_truth_need": "Needs a humidifier for occasional illness use, with the top priority being quick effectiveness and simple operation. Setup and cleanup should be fast. Moderate noise is acceptable. Cleaning should be easy but infrequent. Cool mist is preferred. Target budget is $50, hard max $95, prioritizing convenience over durability.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The main thing is [[quick relief during colds]].",
+        "I want [[simple, fast setup]].",
+        "Cleanup should be easy, so [[easy cleaning matters]].",
+        "I don\u2019t mind some sound, so [[noise isn\u2019t critical]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need power, so [[basic output is fine]].",
+        "My budget is [[$50 target, $95 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_068",
+      "gender": "male",
+      "background": "Lives in a condo with strict noise rules and shared walls.",
+      "ground_truth_need": "Needs a humidifier for a bedroom in a condo, with the top priority being very low noise that won\u2019t disturb neighbors through shared walls. Performance should be adequate for a bedroom. Easy cleaning is important. Cool mist is preferred. Target budget is $90, hard max $160, prioritizing quietness over output.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The most important thing is [[very low noise for shared walls]].",
+        "It needs [[adequate bedroom coverage]].",
+        "I\u2019ll maintain it myself, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need extras, so [[simple features are fine]].",
+        "Size isn\u2019t critical, so [[standard footprint is okay]].",
+        "My range is [[$90 target, $160 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_069",
+      "gender": "female",
+      "background": "Has sensitive skin and wants humidity without introducing residue or smells.",
+      "ground_truth_need": "Needs a humidifier for bedroom use, with the top priority being clean moisture that doesn\u2019t leave residue or develop odors. Easy, thorough cleaning is essential. Gentle output is sufficient. Quiet operation is preferred. Cool mist is favored. Target budget is $75, hard max $140, prioritizing cleanliness over features.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The biggest thing is [[clean humidity with no residue]].",
+        "I need [[very easy cleaning]].",
+        "I don\u2019t need power, so [[gentle output is fine]].",
+        "I want it sleep-friendly, so [[quiet operation matters]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need extras, so [[basic controls are fine]].",
+        "I\u2019m aiming for [[$75 target, $140 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_070",
+      "gender": "male",
+      "background": "Works from home and wants humidity support all day without frequent attention.",
+      "ground_truth_need": "Needs a humidifier for a home office, with the top priority being all-day operation without refills or adjustments. Output should be steady and moderate. Easy cleaning matters for regular use. Noise should be low enough for calls. Cool mist is preferred. Target budget is $105, hard max $190, prioritizing convenience.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The main thing is [[all-day operation without refilling]].",
+        "I want [[steady, predictable output]].",
+        "I\u2019ll be using it daily, so [[easy cleaning matters]].",
+        "For work calls, [[low noise is important]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need apps, so [[simple controls are fine]].",
+        "My budget is [[$105 target, $190 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_071",
+      "gender": "female",
+      "background": "Lives in a shared rental and wants a neutral, inoffensive appliance everyone can tolerate.",
+      "ground_truth_need": "Needs a humidifier for a shared living area, with the top priority being neutral operation\u2014no strong sounds, lights, or smells that could bother roommates. Maintenance should be easy and obvious. Cool mist is preferred. Target budget is $70, hard max $130, prioritizing shared comfort over performance.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The most important thing is [[not bothering roommates]].",
+        "I want [[neutral sound and light levels]].",
+        "Cleaning should be simple, so [[easy maintenance matters]].",
+        "For safety, [[cool mist is preferred]].",
+        "I don\u2019t need power, so [[moderate output is fine]].",
+        "Looks aren\u2019t key, so [[plain design is okay]].",
+        "I\u2019m aiming for [[$70 target, $130 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_072",
+      "gender": "male",
+      "background": "Lives alone and wants a no-nonsense humidifier that just works through winter.",
+      "ground_truth_need": "Needs a humidifier for winter bedroom use, with the top priority being dependable, no-fuss operation. It should run nightly without issues and be easy to clean occasionally. Noise is not critical. Cool mist is fine. Target budget is $60, hard max $110, prioritizing reliability over features.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The main thing is [[reliable, no-fuss operation]].",
+        "I want [[nightly use without problems]].",
+        "Maintenance should be simple, so [[easy cleaning matters]].",
+        "I don\u2019t care about sound, so [[noise isn\u2019t critical]].",
+        "I\u2019m fine with [[cool mist]].",
+        "I don\u2019t need extras, so [[basic features are fine]].",
+        "My budget is [[$60 target, $110 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_073",
+      "gender": "unspecified",
+      "background": "Has limited storage and wants a humidifier that\u2019s easy to put away in summer.",
+      "ground_truth_need": "Needs a humidifier for seasonal winter use, with the top priority being easy storage when not in use. It should be compact or collapsible enough to store without hassle. Performance should be fine for a bedroom. Easy cleaning before storage matters. Cool mist is preferred. Target budget is $65, hard max $120, prioritizing storage convenience.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The most important thing is [[easy storage when not in use]].",
+        "I want [[a compact form factor]].",
+        "Before storing, [[easy cleaning matters]].",
+        "It should handle [[a bedroom-sized space]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need extras, so [[simple controls are fine]].",
+        "My budget is [[$65 target, $120 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_074",
+      "gender": "female",
+      "background": "Spends evenings crafting and wants comfortable air without moisture damaging materials.",
+      "ground_truth_need": "Needs a humidifier for a craft room, with the top priority being controlled humidity that improves comfort without harming paper or fabrics. Even distribution and moderate output matter. Easy cleaning is important. Cool mist is preferred. Target budget is $85, hard max $150, prioritizing control over power.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The main thing is [[controlled humidity safe for crafts]].",
+        "I want [[even distribution]].",
+        "Maintenance matters, so [[easy cleaning is important]].",
+        "I prefer [[cool mist]].",
+        "Noise isn\u2019t huge, so [[moderate sound is fine]].",
+        "I don\u2019t need smart features, so [[simple controls are fine]].",
+        "I\u2019m aiming for [[$85 target, $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_075",
+      "gender": "male",
+      "background": "Has a tight morning routine and wants a humidifier that doesn\u2019t require daily attention.",
+      "ground_truth_need": "Needs a bedroom humidifier with the top priority being minimal daily involvement\u2014long runtime and predictable behavior. It should not need daily refilling. Cleaning should be easy but infrequent. Cool mist is preferred. Target budget is $100, hard max $180, prioritizing convenience.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The most important thing is [[not needing daily refills]].",
+        "I want [[predictable, steady operation]].",
+        "Cleaning shouldn\u2019t be a chore, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "Noise isn\u2019t critical, so [[moderate sound is fine]].",
+        "I don\u2019t need extras, so [[simple features are fine]].",
+        "My budget is [[$100 target, $180 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_076",
+      "gender": "female",
+      "background": "Has a newborn and wants dependable humidity without surprises.",
+      "ground_truth_need": "Needs a nursery humidifier with the top priority being consistent, safe operation\u2014no sudden noises, leaks, or performance swings. Cool mist is required. Cleaning must be easy to maintain hygiene. Stable placement matters. Target budget is $90, hard max $160, prioritizing reliability and safety.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The most important thing is [[consistent, predictable operation]].",
+        "For safety, [[cool mist is required]].",
+        "Hygiene matters, so [[easy cleaning is important]].",
+        "I need peace of mind, so [[stable, tip-resistant design]].",
+        "It should be [[quiet for a nursery]].",
+        "I don\u2019t need extras, so [[simple controls are fine]].",
+        "I\u2019m aiming for [[$90 target, $160 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_077",
+      "gender": "unspecified",
+      "background": "Works late hours and wants humidity support without having to think about settings.",
+      "ground_truth_need": "Needs a bedroom humidifier with the top priority being automatic, worry-free operation\u2014set once and forget. A humidistat or reliable auto mode is preferred. Cleaning should be manageable. Quiet operation is preferred. Cool mist is favored. Target budget is $95, hard max $170, prioritizing automation.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The main thing is [[set-it-and-forget-it operation]].",
+        "I want [[automatic humidity regulation]].",
+        "Maintenance should be manageable, so [[easy cleaning matters]].",
+        "I want it sleep-friendly, so [[quiet operation is important]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need extras, so [[simple controls are fine]].",
+        "My budget is [[$95 target, $170 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_078",
+      "gender": "male",
+      "background": "Has limited patience for setup and wants a humidifier that\u2019s intuitive immediately.",
+      "ground_truth_need": "Needs a humidifier for bedroom use, with the top priority being intuitive, straightforward setup and operation. Controls should be obvious without reading a manual. Performance should be fine for a bedroom. Cleaning should be easy. Cool mist is preferred. Target budget is $70, hard max $130, prioritizing usability.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The most important thing is [[intuitive, no-manual-needed use]].",
+        "I want [[simple, obvious controls]].",
+        "It should work for [[a standard bedroom]].",
+        "Maintenance should be simple, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need extras, so [[basic features are fine]].",
+        "I\u2019m aiming for [[$70 target, $130 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_079",
+      "gender": "female",
+      "background": "Is sensitive to temperature changes and wants humidity without warming the room.",
+      "ground_truth_need": "Needs a bedroom humidifier with the top priority being moisture without added heat. Cool mist is required to maintain room temperature. Quiet operation is important. Easy cleaning matters. Target budget is $65, hard max $120, prioritizing temperature neutrality.",
+      "context_trail": [
+        "I need a humidifier.",
+        "My main concern is [[adding humidity without heat]].",
+        "I need [[cool mist only]].",
+        "It should be [[quiet for sleep]].",
+        "I want easy upkeep, so [[easy cleaning matters]].",
+        "I don\u2019t need high power, so [[bedroom output is fine]].",
+        "I don\u2019t need extras, so [[simple controls are fine]].",
+        "My budget is [[$65 target, $120 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_080",
+      "gender": "male",
+      "background": "Is replacing a broken unit and wants something better but still affordable.",
+      "ground_truth_need": "Needs a replacement humidifier for a bedroom, with the top priority being improved quality over a previous cheap unit while staying affordable. Reliability and ease of cleaning matter most. Performance should be adequate for nightly use. Cool mist is preferred. Target budget is $75, hard max $140, prioritizing better value.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The main thing is [[better quality than my last cheap one]].",
+        "I want [[reliable nightly performance]].",
+        "Maintenance should be simple, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "Noise isn\u2019t critical, so [[moderate sound is fine]].",
+        "I don\u2019t need extras, so [[basic features are fine]].",
+        "I\u2019m aiming for [[$75 target, $140 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_081",
+      "gender": "female",
+      "background": "Lives in a small home with radiator heat and wants humidity that doesn\u2019t leave mineral film on furniture.",
+      "ground_truth_need": "Needs a bedroom humidifier for winter nights, with the top priority being avoiding white dust and mineral residue from tap water. An evaporative approach or strong mineral control is preferred. It should run quietly overnight and be easy to clean to prevent biofilm. Cool mist is preferred. Target budget is $95, hard max $170, prioritizing clean output over aesthetics.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My biggest concern is [[no white dust or mineral film]].",
+        "I\u2019d like [[good mineral control with tap water]].",
+        "It should be [[quiet overnight]].",
+        "I don\u2019t want gunk, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need extras, so [[simple features are fine]].",
+        "My budget is [[$95 target, $170 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_082",
+      "gender": "male",
+      "background": "Has a large open-plan living area and wants one unit that can actually move the needle on humidity.",
+      "ground_truth_need": "Needs a humidifier for a large open-plan space, with the top priority being meaningful coverage and strong output that can raise humidity across an open area. Reliability and capacity matter since it will run many hours daily. Maintenance should be manageable, and he prefers designs that reduce mineral mess. Noise is acceptable. Target budget is $220, hard max $380, prioritizing performance for big spaces over compactness.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The main thing is [[strong coverage for a large open space]].",
+        "I need [[high output that actually raises humidity]].",
+        "It\u2019ll run a lot, so [[reliability is important]].",
+        "I don\u2019t want constant refills, so [[large capacity matters]].",
+        "Upkeep should be reasonable, so [[manageable maintenance matters]].",
+        "I\u2019m fine with some sound, so [[noise isn\u2019t critical]].",
+        "I\u2019m budgeting [[$220 target, $380 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_083",
+      "gender": "unspecified",
+      "background": "Lives in a tiny apartment and is very price-sensitive, trying to solve dryness as cheaply as possible.",
+      "ground_truth_need": "Needs a basic humidifier for a small bedroom, with the top priority being low price and low ongoing costs. It should work with tap water and not require expensive replacement filters. Performance just needs to be adequate for a small room. Cleaning should be simple to avoid smells. Cool mist is preferred. Target budget is $30, hard max $65, prioritizing affordability over longevity.",
+      "context_trail": [
+        "I want a humidifier.",
+        "My top priority is [[keeping it as cheap as possible]].",
+        "I want [[no expensive ongoing costs]].",
+        "I\u2019ll use tap water, so [[no special water requirements]].",
+        "It just needs to cover [[a small bedroom]].",
+        "I don\u2019t want odors, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "My budget is [[$30 target, $65 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_084",
+      "gender": "female",
+      "background": "Has a baby and wants a nursery humidifier that\u2019s safe, quiet, and easy to keep clean.",
+      "ground_truth_need": "Needs a nursery humidifier used nightly, with the top priority being safety and calm operation\u2014cool mist only, stable base, and no hot components. It must be very quiet and have minimal lights. Easy cleaning is essential for hygiene. She wants it to last at least a few winters without leaks. Target budget is $85, hard max $150, prioritizing safety and cleanliness over advanced features.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The most important thing is [[nursery-safe design]].",
+        "I need [[cool mist only]].",
+        "It should be [[very quiet]].",
+        "I don\u2019t want it glowing, so [[minimal lights are important]].",
+        "Hygiene matters, so [[easy cleaning is essential]].",
+        "I want reliability, so [[no leaks over time]].",
+        "I\u2019m aiming for [[$85 target, $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_085",
+      "gender": "male",
+      "background": "Sleeps lightly and is annoyed by devices that emit beeps, clicks, or changing fan tones at night.",
+      "ground_truth_need": "Needs a bedroom humidifier for nightly use, with the top priority being consistent, unobtrusive sound\u2014no beeps, clicks, or tone shifts. It should run through the night and be easy to clean to prevent odors. Cool mist is preferred. He also wants the ability to disable all lights. Target budget is $90, hard max $170, prioritizing sleep-friendliness over output.",
+      "context_trail": [
+        "I need a humidifier.",
+        "My top priority is [[no beeps, clicks, or changing tones]].",
+        "I want [[consistent overnight runtime]].",
+        "I need [[all lights to be off or dim]].",
+        "I don\u2019t want smells, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need smart stuff, so [[simple controls are fine]].",
+        "My budget is [[$90 target, $170 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_086",
+      "gender": "female",
+      "background": "Works from home and wants a device that can maintain a target humidity level automatically all day.",
+      "ground_truth_need": "Needs a humidifier for a home office/bedroom, with the top priority being accurate automatic humidity control to maintain a target range without constant adjustments. It should have a dependable humidistat and stable output. Cleaning should be easy due to frequent use. Noise should be low enough for calls. Cool mist is preferred. Target budget is $130, hard max $230, prioritizing control and consistency over portability.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The main thing I want is [[accurate automatic humidity control]].",
+        "I need [[a dependable built-in humidistat]].",
+        "Output should be steady, so [[consistent performance matters]].",
+        "I\u2019ll use it a lot, so [[easy cleaning is important]].",
+        "For work calls, [[low noise matters]].",
+        "I prefer [[cool mist]].",
+        "I\u2019m budgeting [[$130 target, $230 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_087",
+      "gender": "unspecified",
+      "background": "Lives with pets and wants humidity help without cords becoming a hazard or toys.",
+      "ground_truth_need": "Needs a humidifier for a bedroom with pets, with the top priority being pet-safe physical design\u2014stable base, cord management, and no easily chewed parts. Cool mist is required. Cleaning should be straightforward, and the unit should be reasonably quiet. Target budget is $80, hard max $150, prioritizing safety and sturdiness over sleekness.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The most important thing is [[pet-safe physical design]].",
+        "I need [[good cord management or protection]].",
+        "For safety, [[cool mist only]].",
+        "I don\u2019t want it gross, so [[easy cleaning matters]].",
+        "It should be [[reasonably quiet]].",
+        "I don\u2019t need smart features, so [[simple controls are fine]].",
+        "My budget is [[$80 target, $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_088",
+      "gender": "male",
+      "background": "Is trying to avoid mold problems and wants humidity only within a safe range.",
+      "ground_truth_need": "Needs a bedroom humidifier for winter dryness, with the top priority being strict control to avoid over-humidifying and encouraging mold. A humidistat or reliable auto mode is required. It should disperse evenly and shut off appropriately. Cleaning must be easy to maintain hygiene. Cool mist is preferred. Target budget is $95, hard max $170, prioritizing control and safety over output.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My biggest concern is [[not over-humidifying and causing mold]].",
+        "I need [[reliable humidity control or auto mode]].",
+        "I want [[even dispersion around the room]].",
+        "Safety matters, so [[proper auto shut-off]].",
+        "To keep it clean, [[easy cleaning is important]].",
+        "I prefer [[cool mist]].",
+        "My budget is [[$95 target, $170 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_089",
+      "gender": "female",
+      "background": "Travels often and wants a small humidifier that won\u2019t leak in luggage or smell after storage.",
+      "ground_truth_need": "Needs a travel-friendly humidifier mainly for hotel rooms, with the top priority being leak resistance and packability. It should be lightweight, quick to set up, and quiet for sleep. Easy cleaning is important to avoid odors after storing it between trips. Cool mist is preferred. Target budget is $45, hard max $85, prioritizing portability over coverage.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The main thing is [[leak-resistant for travel]].",
+        "I need [[compact packable size]].",
+        "It should be [[quick to set up]].",
+        "In hotels, [[quiet operation matters]].",
+        "I don\u2019t want it to smell, so [[easy cleaning before storage]].",
+        "I prefer [[cool mist]].",
+        "I\u2019m aiming for [[$45 target, $85 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_090",
+      "gender": "male",
+      "background": "Has a basement office and wants humidity without making the space feel damp or clammy.",
+      "ground_truth_need": "Needs a humidifier for a basement office, with the top priority being controlled humidity that improves comfort without creating dampness. A humidistat or reliable low setting is essential. Even distribution and auto shut-off matter. Cleaning should be straightforward. Cool mist is preferred. Target budget is $90, hard max $160, prioritizing control and safety.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The main thing is [[controlled humidity for a basement space]].",
+        "I need [[a reliable low setting or humidistat]].",
+        "I want [[even distribution without damp spots]].",
+        "Safety matters, so [[reliable auto shut-off]].",
+        "Maintenance should be simple, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "My budget is [[$90 target, $160 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_091",
+      "gender": "female",
+      "background": "Is fragrance-sensitive and wants a humidifier that won\u2019t emit plastic smells or allow mustiness.",
+      "ground_truth_need": "Needs a bedroom humidifier for winter use, with the top priority being no odors\u2014no plastic smell, no mustiness, and materials that stay neutral. Easy, thorough cleaning is required to keep it fresh. Moderate output is fine. Quiet operation is preferred. Cool mist is favored. Target budget is $85, hard max $150, prioritizing odor-free performance over smart features.",
+      "context_trail": [
+        "I want a humidifier.",
+        "My top priority is [[absolutely no odors]].",
+        "I need [[materials that don\u2019t smell like plastic]].",
+        "To keep it fresh, [[easy deep cleaning is essential]].",
+        "I don\u2019t need big output, so [[moderate performance is fine]].",
+        "I want it sleep-friendly, so [[quiet operation matters]].",
+        "I prefer [[cool mist]].",
+        "My budget is [[$85 target, $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_092",
+      "gender": "unspecified",
+      "background": "Lives in a small apartment with hard water and wants a humidifier that won\u2019t coat everything in dust.",
+      "ground_truth_need": "Needs a humidifier for a small apartment bedroom, with the top priority being managing hard-water minerals to avoid white dust and crusty buildup. A design that minimizes dust is crucial. Cleaning should be easy because mineral scale accumulates quickly. Quiet operation is preferred. Cool mist is favored. Target budget is $80, hard max $150, prioritizing mineral control over aesthetics.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The main thing is [[hard-water mineral control]].",
+        "I need [[no white dust around the room]].",
+        "Scale is a problem, so [[easy descaling/cleaning matters]].",
+        "I want it sleep-friendly, so [[quiet operation matters]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need extras, so [[simple controls are fine]].",
+        "My budget is [[$80 target, $150 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_093",
+      "gender": "male",
+      "background": "Has a large bedroom and wants a humidifier that can run long hours without feeling flimsy.",
+      "ground_truth_need": "Needs a humidifier for a large bedroom, with the top priority being strong, consistent performance for a bigger room. Capacity should support long runtime, and build quality should feel solid. Cleaning must be manageable. Noise is secondary. Cool mist is preferred. Target budget is $140, hard max $260, prioritizing performance and sturdiness.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The most important thing is [[strong performance for a large bedroom]].",
+        "I want [[consistent output over long hours]].",
+        "I don\u2019t want constant refills, so [[large capacity matters]].",
+        "I\u2019m tired of flimsy units, so [[solid build quality matters]].",
+        "Upkeep should be doable, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "I\u2019m aiming for [[$140 target, $260 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_094",
+      "gender": "female",
+      "background": "Is a student in shared housing and wants something affordable that won\u2019t annoy roommates at night.",
+      "ground_truth_need": "Needs a humidifier for a small bedroom in shared housing, with the top priority being affordability and staying within a tight budget. It should be quiet enough for sleep and roommates. It should work with tap water without requiring pricey consumables. Cleaning should be simple. Cool mist is preferred. Target budget is $35, hard max $75, prioritizing cost and quietness over durability.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The most important thing is [[staying on a tight budget]].",
+        "It needs to be [[quiet enough for roommates]].",
+        "I don\u2019t want ongoing costs, so [[no pricey consumables]].",
+        "I\u2019ll use tap water, so [[tap-water-friendly is important]].",
+        "I don\u2019t want it gross, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "I\u2019m aiming for [[$35 target, $75 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_095",
+      "gender": "male",
+      "background": "Prefers warm mist comfort but wants to be sure it\u2019s safe and not a burn risk in a small space.",
+      "ground_truth_need": "Needs a humidifier for a small bedroom, with the top priority being warm mist comfort that helps with winter dryness. Because of the small space, safety features are essential, including stable placement and protections against hot surfaces. It should be easy to clean around heating elements to prevent scale. Noise is not critical. Target budget is $110, hard max $200, prioritizing warm mist performance and safety over cost.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The main thing is [[warm mist comfort]].",
+        "In a small space, [[strong safety protections are essential]].",
+        "I need [[stable placement to avoid accidents]].",
+        "Scale worries me, so [[easy cleaning around the heater]].",
+        "I don\u2019t mind sound, so [[noise isn\u2019t critical]].",
+        "I don\u2019t need smart features, so [[simple controls are fine]].",
+        "My budget is [[$110 target, $200 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_096",
+      "gender": "unspecified",
+      "background": "Uses a humidifier for both sleep and daytime work, wanting one unit that adapts to both contexts.",
+      "ground_truth_need": "Needs a humidifier for a bedroom/home office, with the top priority being adaptable operation across day and night\u2014quiet mode for sleep and steadier output for daytime comfort. A humidistat or predictable settings are preferred. Easy refilling and cleaning matter with frequent use. Cool mist is favored. Target budget is $115, hard max $210, prioritizing versatility and consistency.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The main thing is [[good day/night adaptability]].",
+        "I want [[a quiet sleep mode]].",
+        "During the day I want [[steady output]].",
+        "I prefer [[predictable settings or humidity control]].",
+        "I\u2019ll use it often, so [[easy refilling matters]].",
+        "Maintenance should be simple, so [[easy cleaning matters]].",
+        "My budget is [[$115 target, $210 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_097",
+      "gender": "female",
+      "background": "Has a small child and wants to avoid anything that could spill or be easily knocked over.",
+      "ground_truth_need": "Needs a bedroom/nursery humidifier, with the top priority being spill resistance and stability around a toddler. Cool mist is required. The unit should have a secure tank and base and be hard to tip. Cleaning should be easy for hygiene. Quiet operation is preferred. Target budget is $90, hard max $160, prioritizing safety and stability.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "My top priority is [[spill-resistant stability around a toddler]].",
+        "I need [[a hard-to-tip design]].",
+        "For safety, [[cool mist only]].",
+        "Hygiene matters, so [[easy cleaning is important]].",
+        "I want it calm, so [[quiet operation matters]].",
+        "I don\u2019t need extras, so [[simple controls are fine]].",
+        "My budget is [[$90 target, $160 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_098",
+      "gender": "male",
+      "background": "Is renovating and wants a humidifier that won\u2019t create damp spots or damage fresh paint and wood.",
+      "ground_truth_need": "Needs a humidifier for a bedroom during renovation season, with the top priority being controlled, even humidity that won\u2019t create damp spots on walls or fresh finishes. A humidistat or reliable control is important. It should disperse well and avoid leaks. Cleaning should be manageable. Cool mist is preferred. Target budget is $100, hard max $190, prioritizing moisture safety for surfaces.",
+      "context_trail": [
+        "I need a humidifier.",
+        "The most important thing is [[no damp spots on walls or finishes]].",
+        "I need [[controlled humidity levels]].",
+        "I want [[even dispersion around the room]].",
+        "I really don\u2019t want accidents, so [[no leaking]].",
+        "Maintenance should be doable, so [[easy cleaning matters]].",
+        "I prefer [[cool mist]].",
+        "I\u2019m aiming for [[$100 target, $190 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_099",
+      "gender": "unspecified",
+      "background": "Lives in a very cold winter region and wants a humidifier that can keep up without constant babysitting.",
+      "ground_truth_need": "Needs a humidifier for winter daily use, with the top priority being strong, dependable performance that keeps humidity comfortable without constant intervention. Long runtime and large capacity are important. Cleaning must be manageable to prevent slime and scale. Noise is secondary. Cool mist is preferred. Target budget is $150, hard max $280, prioritizing sustained performance.",
+      "context_trail": [
+        "I\u2019m looking for a humidifier.",
+        "The main thing is [[strong, dependable performance in winter]].",
+        "I want [[long runtime without babysitting]].",
+        "I don\u2019t want constant refills, so [[large capacity matters]].",
+        "To keep it safe, [[manageable cleaning is important]].",
+        "I don\u2019t mind sound, so [[noise isn\u2019t critical]].",
+        "I prefer [[cool mist]].",
+        "My budget is [[$150 target, $280 max]]."
+      ]
+    },
+    {
+      "id": "humidifier_100",
+      "gender": "female",
+      "background": "Wants a dependable humidifier for a guest room that\u2019s used sporadically, without it becoming gross between uses.",
+      "ground_truth_need": "Needs a humidifier for a guest room used intermittently, with the top priority being cleanliness and easy drying/storage between uses so it doesn\u2019t become musty. It should be easy to empty fully and clean quickly. Performance should be adequate for a medium room when guests stay over. Cool mist is preferred. Target budget is $70, hard max $130, prioritizing hygiene and easy storage over automation.",
+      "context_trail": [
+        "I want a humidifier.",
+        "The most important thing is [[easy drying and storage between uses]].",
+        "I need [[a design that empties completely]].",
+        "I want [[quick cleaning to avoid mustiness]].",
+        "It should handle [[a medium-sized room]].",
+        "I prefer [[cool mist]].",
+        "I don\u2019t need extras, so [[simple controls are fine]].",
+        "My budget is [[$70 target, $130 max]]."
+      ]
+    }
+  ]
+}

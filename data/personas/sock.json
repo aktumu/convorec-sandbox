@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "sock_001",
+      "gender": "female",
+      "background": "Lives with an elderly parent and prioritizes comfortable indoor footwear that supports mobility during daily routines at home.",
+      "ground_truth_need": "She needs cushioned, supportive socks for indoor wear to reduce heel pain and improve stability while walking around the house. The top priority is medical-grade comfort and underfoot cushioning that relieves pressure on sensitive heels; durability matters because frequent washing wears socks down quickly. She prefers soft materials that are not restrictive around the ankle and dislikes tight elastic. A moderate price is acceptable for quality, with a target of $15 per pair and a hard maximum of $25. Aesthetic style is secondary, but neutral colors are preferred.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My main concern is [[strong cushioning and heel support]] because they\u2019re for someone with foot pain.",
+        "I really need them to be [[comfortable for indoor walking all day]] without causing irritation.",
+        "They also have to be [[durable enough to handle frequent washing]] since they\u2019ll be worn daily.",
+        "I can\u2019t deal with [[tight elastic around the ankle]] because that causes discomfort.",
+        "I\u2019m aiming to spend [[around $15 per pair, max $25]] if the quality justifies it.",
+        "Neutral looks are fine, but I slightly prefer [[simple, non-flashy colors]].",
+        "It would be nice if the material feels [[soft rather than scratchy]] on sensitive skin."
+      ]
+    },
+    {
+      "id": "sock_002",
+      "gender": "male",
+      "background": "Busy professional who does laundry infrequently and wants a simplified, practical sock drawer for everyday wear.",
+      "ground_truth_need": "He wants everyday socks sold in bulk packs that balance durability, odor control, and affordability. His biggest driver is cost efficiency because buying many individual premium pairs is not realistic for his budget or laundry habits. The socks must last a reasonable amount of time without thinning or tearing and should not become overly itchy or smelly after a single day of wear. He prefers neutral styles suitable for work and casual use. Target budget is $40 for a multi-pack, with a hard ceiling of $60.",
+      "context_trail": [
+        "I need socks.",
+        "The most important thing is [[being able to buy them in affordable multi-packs]] since I need a lot of pairs.",
+        "I want them to be [[durable enough for everyday use]] without falling apart quickly.",
+        "They should have [[reasonable odor control for all-day wear]] even if I don\u2019t wash daily.",
+        "I\u2019m not looking for luxury, just [[good value for the price]].",
+        "My budget is [[around $40 total, with $60 as a hard max]].",
+        "I prefer [[basic colors that work for work or casual wear]].",
+        "I\u2019d like them to feel [[comfortable without itching]] by the end of the day."
+      ]
+    },
+    {
+      "id": "sock_003",
+      "gender": "unspecified",
+      "background": "Values comfort-focused clothing and prefers loose-fitting garments for long days on their feet.",
+      "ground_truth_need": "They are looking for non-binding socks similar to diabetic styles that prioritize circulation and comfort over compression. The primary requirement is a loose, non-restrictive top that does not dig into the leg, as tight elastic causes irritation. Longevity matters because cheap cotton options wear out quickly. They want socks that stay up gently without sliding down. Budget is moderate, aiming for $10\u2013$15 per pair with a hard cap at $20, and they dislike stiff or overly structured designs.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "What matters most is [[a non-binding, loose fit at the top]] since tight elastic bothers me.",
+        "I need them to be [[comfortable for long periods on my feet]] without pressure points.",
+        "They should be [[more durable than cheap cotton socks]] that wear out fast.",
+        "I want them to [[stay up gently without squeezing]] my legs.",
+        "I\u2019m hoping to spend [[about $10\u2013$15 per pair, max $20]].",
+        "I don\u2019t like [[stiff or overly structured designs]] at all.",
+        "Softer materials are a plus, especially if they [[feel smooth against skin]]."
+      ]
+    },
+    {
+      "id": "sock_004",
+      "gender": "male",
+      "background": "Regularly exercises and wears low-cut shoes, needing socks that perform well during workouts.",
+      "ground_truth_need": "He needs no-show socks suitable for running and gym workouts that truly stay hidden in low-cut athletic shoes. The top priority is secure fit that prevents slipping at the heel during movement. Durability is critical because previous socks developed holes quickly. Breathability and moisture control matter to avoid sweat buildup during exercise. He is willing to pay slightly more for performance, targeting $12 per pair with a maximum of $18. Appearance is minimal, with preference for black or white.",
+      "context_trail": [
+        "I want socks.",
+        "My biggest requirement is [[a no-show fit that doesn\u2019t slip off my heel]] when I\u2019m active.",
+        "They need to be [[durable enough for running and gym workouts]].",
+        "Breathability is important so they [[handle sweat during exercise]].",
+        "I don\u2019t want [[thin socks that get holes quickly]].",
+        "I\u2019m comfortable paying [[around $12 per pair, up to $18]].",
+        "I prefer [[simple black or white colors]].",
+        "Overall, they should feel [[secure without being tight]]."
+      ]
+    },
+    {
+      "id": "sock_005",
+      "gender": "unspecified",
+      "background": "Works long hours on their feet and prioritizes clothing that lasts through heavy daily use.",
+      "ground_truth_need": "They are searching for socks that last significantly longer than typical store-bought options. The most important factor is durability, particularly resistance to thinning at the heel and toe. Comfort is important but secondary to longevity. They are open to different materials as long as the socks do not feel overly stiff. Budget is flexible for quality, with a target of $15 per pair and a hard maximum of $25, but they expect clear improvement in lifespan for the price.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "The main thing I care about is [[long-term durability]] since mine always wear out.",
+        "I want them to [[resist thinning at the heel and toe]] over time.",
+        "Comfort matters, but only if it [[doesn\u2019t sacrifice lifespan]].",
+        "I\u2019m open to materials as long as they\u2019re [[not overly stiff or rough]].",
+        "I expect to pay [[around $15 per pair, max $25]] for real quality.",
+        "I don\u2019t need anything fancy, just [[reliable everyday socks]].",
+        "They should hold up even with [[frequent wear and washing]]."
+      ]
+    },
+    {
+      "id": "sock_006",
+      "gender": "female",
+      "background": "Has a partner working in physically demanding outdoor conditions involving water exposure.",
+      "ground_truth_need": "She is buying socks for someone who works long days in wet, saltwater environments. The top priority is durability under constant moisture and friction inside boots. Breathability is critical to reduce discomfort, while thickness should remain relatively thin unless temperatures drop. Compression-style fit is preferred for feel, but not at the expense of comfort. Budget is secondary to performance, targeting $20 per pair with a hard maximum of $30. Fun colors are a bonus but not essential.",
+      "context_trail": [
+        "I need socks.",
+        "The most important thing is [[durability in wet, saltwater conditions]].",
+        "They have to be [[breathable inside boots for long workdays]].",
+        "A [[thin, compression-style feel]] is preferred over bulky socks.",
+        "They shouldn\u2019t feel heavy unless it\u2019s [[actually cold outside]].",
+        "I\u2019m willing to spend [[around $20 per pair, max $30]] for the right ones.",
+        "Fun patterns are nice, but [[performance matters more]].",
+        "Overall comfort during [[hours on feet]] is still important."
+      ]
+    },
+    {
+      "id": "sock_007",
+      "gender": "male",
+      "background": "Works in environments where shoes and socks are frequently exposed to water.",
+      "ground_truth_need": "He needs socks that perform reliably in wet working conditions, prioritizing moisture management and comfort when damp. The primary requirement is that the socks do not become abrasive or saggy when wet. Durability matters because replacements are frequent in his line of work. He prefers mid-weight socks that fit well in work boots. Budget is practical, targeting $12 per pair with a hard cap of $20. Visual style is irrelevant.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "What matters most is [[comfort and performance when they get wet]].",
+        "They need to [[avoid getting abrasive or saggy]] after moisture exposure.",
+        "Durability is key since they\u2019ll [[see heavy daily use]].",
+        "I prefer a [[mid-weight sock that works in boots]].",
+        "My budget is [[around $12 per pair, max $20]].",
+        "I don\u2019t care at all about [[appearance or style]].",
+        "A consistent fit even when damp is [[really important]]."
+      ]
+    },
+    {
+      "id": "sock_008",
+      "gender": "male",
+      "background": "Lives in a rainy climate and wears boots daily during long wet seasons.",
+      "ground_truth_need": "He is looking for knit wool socks that provide insulation in damp, cool weather without relying on synthetic blends. The top priority is warmth retention when wet, followed closely by durability at the heel. He dislikes socks that thin quickly in the wash and prefers traditional knit textures. Price is less important than material quality, with a target of $18 per pair and a hard maximum of $30. He avoids thick cotton and synthetic-heavy options.",
+      "context_trail": [
+        "I want socks.",
+        "My main priority is [[warmth in wet, cool conditions]].",
+        "I really want [[knit wool construction rather than synthetics]].",
+        "They need to [[hold up at the heel over time]].",
+        "I don\u2019t like socks that [[thin out in the wash]].",
+        "I\u2019m fine paying [[around $18 per pair, up to $30]].",
+        "I actively avoid [[thick cotton or synthetic-heavy blends]].",
+        "A traditional knit feel is [[part of the appeal for me]]."
+      ]
+    },
+    {
+      "id": "sock_009",
+      "gender": "unspecified",
+      "background": "Prefers low-cut footwear and wants minimal visibility from everyday socks.",
+      "ground_truth_need": "They need no-show socks that remain invisible in low-cut shoes while maintaining shape. The primary requirement is that the socks do not stretch out or slip during walking. Durability is important because previous inexpensive pairs developed holes quickly. Comfort is expected but secondary to fit reliability. Budget is modest, targeting $8\u2013$12 per pair with a firm maximum of $15. They prefer neutral colors and dislike excessive branding.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "The key thing is [[a true no-show fit for low-cut shoes]].",
+        "They must [[not slip or stretch out]] while walking.",
+        "I want them to be [[more durable than cheap options]].",
+        "Comfort matters, but only if [[the fit stays reliable]].",
+        "I\u2019m trying to spend [[$8\u2013$12 per pair, max $15]].",
+        "I prefer [[neutral colors without logos]].",
+        "Overall, I just want [[consistent everyday performance]]."
+      ]
+    },
+    {
+      "id": "sock_010",
+      "gender": "female",
+      "background": "Often feels cold indoors and prioritizes warmth and comfort while at home.",
+      "ground_truth_need": "She is looking for socks or sock-like options that keep her feet warm indoors, especially during colder months. The most important factor is warmth without bulk, as heavy socks feel restrictive. Comfort and softness are critical since they will be worn for long periods at home. Budget is flexible but reasonable, targeting $20 per pair with a hard maximum of $35. She dislikes stiff materials and prefers cozy, plush textures.",
+      "context_trail": [
+        "I need socks.",
+        "My top priority is [[keeping my feet warm indoors]].",
+        "I want warmth [[without heavy or bulky thickness]].",
+        "Comfort is crucial since I\u2019ll [[wear them for hours at home]].",
+        "I really want [[soft, cozy materials]] against my skin.",
+        "I\u2019m okay spending [[around $20 per pair, max $35]].",
+        "I don\u2019t like [[stiff or structured fabrics]].",
+        "Overall, they should feel [[relaxing rather than restrictive]]."
+      ]
+    },
+    {
+      "id": "sock_011",
+      "gender": "male",
+      "background": "Active outdoors enthusiast who spends long days snowboarding in winter conditions.",
+      "ground_truth_need": "He needs socks designed specifically for snowboarding that balance warmth, moisture management, and boot fit. The most important factor is maintaining warmth without causing sweat buildup. Proper height and padding for snowboard boots are essential. Durability matters due to repeated use during the season. Budget is mid-range, targeting $18 per pair with a hard cap of $30. He prefers performance-oriented designs over casual styles.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "The biggest thing for me is [[staying warm without overheating]].",
+        "They need to be [[designed to fit properly in snowboard boots]].",
+        "Moisture control is important so [[my feet don\u2019t get damp]].",
+        "They should be [[durable through a full season]].",
+        "I\u2019m budgeting [[around $18 per pair, max $30]].",
+        "I care more about [[performance than casual looks]].",
+        "Padding should be [[strategic, not bulky]]."
+      ]
+    },
+    {
+      "id": "sock_012",
+      "gender": "female",
+      "background": "Frustrated with low-quality basics and wants to upgrade everyday clothing essentials.",
+      "ground_truth_need": "She wants high-quality everyday socks that do not develop holes quickly. The top priority is durability, especially compared to fast-fashion options she has used before. Material matters, with interest in wool or wool blends that balance comfort and longevity. Price sensitivity is moderate; she wants value but not the cheapest option. Target budget is $12 per pair with a hard maximum of $20. She wants socks suitable for both casual wear and light activity.",
+      "context_trail": [
+        "I want socks.",
+        "My main frustration is [[socks that get holes too fast]].",
+        "I\u2019m looking for [[better materials like wool or blends]].",
+        "They should work for [[both casual wear and light activity]].",
+        "I want to avoid [[cheap, fast-fashion quality]].",
+        "I\u2019m aiming for [[about $12 per pair, max $20]].",
+        "Comfort matters, but only if [[durability improves]].",
+        "I\u2019d like something that [[feels like an upgrade]]."
+      ]
+    },
+    {
+      "id": "sock_013",
+      "gender": "male",
+      "background": "Prefers a consistent wardrobe and replaces basics in identical sets.",
+      "ground_truth_need": "He is searching for socks that minimize odor and irritation due to sensitivity to synthetic materials. The primary requirement is low synthetic content, ideally high natural fiber composition, to avoid skin reactions and smell buildup. He wants to buy many identical pairs for simplicity. Durability is important but secondary to material comfort. Budget is reasonable, targeting $15 per pair with a hard maximum of $25, assuming bulk purchasing is possible.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My biggest concern is [[avoiding synthetic materials]] because they irritate my skin.",
+        "I really want [[better odor control from natural fibers]].",
+        "I plan to [[buy many identical pairs]] for consistency.",
+        "Durability matters, but only after [[comfort is addressed]].",
+        "I\u2019m okay with [[around $15 per pair, max $25]].",
+        "I prefer socks that [[age well over time]].",
+        "Overall, they should feel [[clean and breathable]]."
+      ]
+    },
+    {
+      "id": "sock_014",
+      "gender": "unspecified",
+      "background": "Values low-maintenance clothing that performs reliably through regular machine washing.",
+      "ground_truth_need": "They want socks that are breathable, moisture-wicking, and maintain their size and shape after drying. The top priority is wash durability, specifically avoiding shrinkage in the dryer. Comfort and breathability are important for all-day wear. They want something versatile enough for work and casual use. Budget is moderate, targeting $10\u2013$14 per pair with a hard cap of $18. They dislike socks that require special care.",
+      "context_trail": [
+        "I need socks.",
+        "The most important thing is [[not shrinking in the dryer]].",
+        "They should be [[breathable and moisture-wicking]].",
+        "I want them to be [[comfortable for all-day wear]].",
+        "I don\u2019t want anything that [[needs special washing care]].",
+        "I\u2019m aiming for [[$10\u2013$14 per pair, max $18]].",
+        "Versatility for [[work and casual use]] matters.",
+        "Overall reliability through washing is [[a big deal for me]]."
+      ]
+    },
+    {
+      "id": "sock_015",
+      "gender": "female",
+      "background": "Interested in simplifying her wardrobe with fewer, higher-quality essentials.",
+      "ground_truth_need": "She wants a small set of premium socks that last many years rather than frequently replacing cheap ones. The most important factor is longevity, followed by moisture management to keep feet dry. She prefers wool-based materials and simple designs. Budget is higher per pair since she plans to own fewer, targeting $20 per pair with a hard maximum of $35. She dislikes trendy designs and values timeless functionality.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My main goal is [[owning fewer socks that last many years]].",
+        "I want [[good moisture control to keep feet dry]].",
+        "Wool or wool blends are [[strongly preferred]].",
+        "I don\u2019t want [[trendy or flashy designs]].",
+        "I\u2019m willing to pay [[around $20 per pair, max $35]].",
+        "I value [[timeless, practical styles]].",
+        "Overall, durability matters more than [[variety]]."
+      ]
+    },
+    {
+      "id": "sock_016",
+      "gender": "male",
+      "background": "Shopping for a gift for an active family member who is hard on clothing.",
+      "ground_truth_need": "He needs socks suitable for an active person who spends most of the day on their feet. The primary requirement is moisture-wicking performance to manage sweat, followed by durability under rough use. Comfort is expected but not the main driver. Budget is gift-conscious, targeting $12 per pair with a hard cap of $20. He wants something versatile enough for daily wear and light exercise.",
+      "context_trail": [
+        "I want socks.",
+        "The main thing is [[sweat-wicking performance]] for an active person.",
+        "They also need to be [[durable for someone rough on clothes]].",
+        "Comfort is important, but only if [[performance holds up]].",
+        "I\u2019d like them to work for [[daily wear and light exercise]].",
+        "I\u2019m budgeting [[around $12 per pair, max $20]].",
+        "I want something that [[feels like a solid gift]].",
+        "Reliability matters more than [[brand name]]."
+      ]
+    },
+    {
+      "id": "sock_017",
+      "gender": "unspecified",
+      "background": "Has niche footwear preferences and seeks specialized clothing items to match.",
+      "ground_truth_need": "They are looking for tabi-style socks with separated toes that are well-made and durable. The top priority is construction quality, as previous options felt cheaply made. Comfort and fit during walking are important, as they feel these socks improve traction. They want materials that breathe well. Budget is flexible for niche quality, targeting $18 per pair with a hard maximum of $30. They avoid mass-produced, low-quality imports.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "The most important thing is [[high-quality tabi-style construction]].",
+        "I want them to be [[comfortable for walking and daily use]].",
+        "Good breathability is important so [[my feet don\u2019t overheat]].",
+        "I want to avoid [[cheap, poorly made options]].",
+        "I\u2019m willing to pay [[around $18 per pair, max $30]].",
+        "Durability matters since [[replacements are hard to find]].",
+        "Overall, fit and build quality are [[non-negotiable]]."
+      ]
+    },
+    {
+      "id": "sock_018",
+      "gender": "male",
+      "background": "Prefers athletic-inspired basics and wears no-show socks daily.",
+      "ground_truth_need": "He needs cushioned no-show socks that maintain their shape and stay in place throughout the day. The top priority is heel stability, avoiding the stretched-out look and feel. Cushioning matters for comfort during walking. He prefers solid black or white options. Budget is moderate, targeting $10 per pair with a hard maximum of $16. He dislikes ultra-thin socks that feel flimsy.",
+      "context_trail": [
+        "I need socks.",
+        "The biggest issue for me is [[no-show socks that don\u2019t slip or sag]].",
+        "I want [[some cushioning for daily comfort]].",
+        "They should [[hold their shape over time]].",
+        "I don\u2019t like [[ultra-thin, flimsy socks]].",
+        "I\u2019m aiming for [[about $10 per pair, max $16]].",
+        "Solid colors like [[black or white]] are preferred.",
+        "Overall, consistency pair to pair is [[really important]]."
+      ]
+    },
+    {
+      "id": "sock_019",
+      "gender": "female",
+      "background": "Has sensitive skin and pays close attention to fabric choices in clothing.",
+      "ground_truth_need": "She is searching for socks that minimize odor and skin irritation due to sensitivity to synthetics. The most important factor is high natural fiber content, particularly wool, with minimal nylon. She wants to buy several identical pairs for daily rotation. Durability matters but only if comfort is preserved. Budget is flexible, targeting $15\u2013$20 per pair with a hard maximum of $30.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top concern is [[avoiding skin reactions from synthetics]].",
+        "I want [[high natural fiber content for odor control]].",
+        "I plan to [[rotate multiple identical pairs]].",
+        "Comfort comes before [[extreme durability]].",
+        "I\u2019m comfortable spending [[$15\u2013$20 per pair, max $30]].",
+        "Breathability is important so [[my feet stay dry]].",
+        "Overall, they need to feel [[gentle on skin]]."
+      ]
+    },
+    {
+      "id": "sock_020",
+      "gender": "unspecified",
+      "background": "Seeks practical, versatile clothing that works across many daily situations.",
+      "ground_truth_need": "They want socks that balance breathability, comfort, and longevity for everyday wear. The primary driver is all-around performance without obvious weaknesses. They want socks that do not shrink, lose shape, or become uncomfortable after washing. Budget awareness is moderate, targeting $12 per pair with a hard cap of $20. They value reliability and low effort over specialized features or fashion.",
+      "context_trail": [
+        "I want socks.",
+        "The most important thing is [[reliable everyday performance]].",
+        "I want them to [[stay comfortable after repeated washing]].",
+        "Breathability matters so [[they work all day]].",
+        "I don\u2019t want socks that [[lose shape or shrink]].",
+        "My budget is [[around $12 per pair, max $20]].",
+        "I prefer [[low-maintenance options]].",
+        "Overall, I just want something [[dependable]]."
+      ]
+    },
+    {
+      "id": "sock_021",
+      "gender": "male",
+      "background": "Works in a warehouse and wants a simple, repeatable daily uniform that holds up to long shifts and frequent washing.",
+      "ground_truth_need": "He needs everyday crew socks that are comfortable for standing and walking on concrete all day, with durability as the top priority because his socks thin and tear quickly at the heel and toe. Second, he wants good sweat management to prevent dampness in work shoes. He dislikes scratchy fabrics and avoids overly tight cuffs that leave marks. He prefers a medium cushion, not thick hiking socks. Budget matters but isn\u2019t the main driver: target $45 for a 6\u20138 pack, hard max $70, and he will pay more only if longevity is clearly better than big-box multipacks. :contentReference[oaicite:0]{index=0}",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[durability for heavy daily wear]].",
+        "I also need [[sweat-wicking comfort through long shifts]].",
+        "I prefer [[a medium-cushion feel]] for day-to-day use.",
+        "I can\u2019t stand [[scratchy fabric textures]].",
+        "I want to avoid [[tight cuffs that leave marks]].",
+        "I\u2019m aiming for [[about $45 for a multi-pack, max $70]].",
+        "If possible, I\u2019d like [[plain, low-key colors]]."
+      ]
+    },
+    {
+      "id": "sock_022",
+      "gender": "female",
+      "background": "Runs several times a week and cares about blister prevention during training and weekend races.",
+      "ground_truth_need": "She needs running socks that prevent blisters during high-mileage weeks, with secure fit as the main dealbreaker because heel slip causes hot spots. Second, moisture control matters to keep feet dry and reduce friction. She prefers a thin-to-midweight performance sock that fits snugly in running shoes and doesn\u2019t bunch. Durability is important but secondary to comfort while moving fast. Budget is moderate: target $14 per pair and hard max $22, and she prefers buying a small rotation rather than bulk cheap socks.",
+      "context_trail": [
+        "I need socks.",
+        "The biggest thing is [[a secure fit that prevents heel slip]].",
+        "I really need [[moisture control to reduce blisters]].",
+        "I prefer [[thin-to-midweight performance socks]].",
+        "I don\u2019t want [[bunching or extra fabric]] in my shoes.",
+        "I\u2019m planning to spend [[around $14 per pair, max $22]].",
+        "I\u2019d like them to be [[comfortable on longer runs]].",
+        "If possible, I prefer [[minimal branding]]."
+      ]
+    },
+    {
+      "id": "sock_023",
+      "gender": "unspecified",
+      "background": "Sensitive to pressure around the calves and prioritizes comfortable basics that don\u2019t leave marks after a full day.",
+      "ground_truth_need": "They want non-binding socks with a gentle top that won\u2019t constrict circulation, and that is the primary requirement because tight elastic causes discomfort. Second, they want the socks to stay up without sliding down, since sagging becomes annoying during walking. Durability matters because their current cotton pairs lose shape and wear out in about a year. They prefer soft, breathable materials and dislike stiff seams. Budget is value-focused: target $10 per pair with a hard maximum of $16, ideally available in multipacks.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My main need is [[a non-binding top that doesn\u2019t squeeze]].",
+        "I also want [[a gentle stay-up fit without sliding]].",
+        "They should be [[more durable than basic cotton socks]].",
+        "I prefer [[soft, breathable material]] for comfort.",
+        "I\u2019m trying to keep it to [[about $10 per pair, max $16]].",
+        "I\u2019d like to avoid [[bulky seams]] if possible.",
+        "Neutral style is fine, but I\u2019d rather have [[a simple everyday look]]."
+      ]
+    },
+    {
+      "id": "sock_024",
+      "gender": "male",
+      "background": "Wears low-cut casual shoes daily and gets annoyed when socks show or slip while walking around the city.",
+      "ground_truth_need": "He needs true no-show socks that stay hidden in low-cut sneakers and boat shoes, with heel grip as the top dealbreaker because slipping drives him crazy. Second, he wants the fabric to keep its shape and avoid the stretched \u201cbacon heel\u201d look over time. Durability matters because he gets holes quickly in cheap pairs. He prefers black and white basics and dislikes ultra-thin socks. Budget is practical: target $30 for a 6-pack, hard max $45.",
+      "context_trail": [
+        "I want socks.",
+        "The most important thing is [[no-show socks that don\u2019t slip off my heel]].",
+        "I also need [[them to keep their shape over time]].",
+        "They should be [[durable enough to avoid quick holes]].",
+        "I don\u2019t like [[ultra-thin material]] on no-shows.",
+        "I\u2019m looking at [[around $30 for a multi-pack, max $45]].",
+        "I prefer [[solid black and solid white]] options.",
+        "I\u2019d like them to feel [[comfortable for daily walking]]."
+      ]
+    },
+    {
+      "id": "sock_025",
+      "gender": "female",
+      "background": "Lives in a damp coastal climate and wears boots most days during the long rainy season.",
+      "ground_truth_need": "She needs warm wool socks for wet, chilly weather, with insulation as the top priority because cold feet are the main problem. Second, she wants a knit-style wool feel and tries to minimize synthetics, since she dislikes the feel of plastic-heavy blends. Third, she needs heel durability because her socks thin quickly with boot wear. She prefers mid-to-heavy warmth but not an overly bulky fit. Budget is flexible for quality: target $18 per pair, hard max $32.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My main priority is [[warmth for wet, chilly weather]].",
+        "I strongly prefer [[a knit-wool feel with minimal synthetics]].",
+        "I need [[better heel durability]] than what I\u2019ve had.",
+        "I don\u2019t want [[an overly bulky fit]] in boots.",
+        "I\u2019m okay paying [[around $18 per pair, max $32]].",
+        "I\u2019d like them to be [[comfortable for long wear]].",
+        "Simple style is fine, but I prefer [[classic, neutral tones]]."
+      ]
+    },
+    {
+      "id": "sock_026",
+      "gender": "male",
+      "background": "Works outdoors in wet conditions and spends most of the day in boots with intermittent water exposure.",
+      "ground_truth_need": "He needs work socks that remain comfortable when damp, with wet-performance as the primary requirement because soggy socks become abrasive and miserable. Second, he wants breathability to reduce sweat buildup inside boots. Third, he needs durability against friction and grit, since he destroys socks quickly. He prefers midweight socks that don\u2019t feel heavy. Budget is moderate: target $14 per pair, hard max $22, and he values function over appearance.",
+      "context_trail": [
+        "I need socks.",
+        "The biggest requirement is [[staying comfortable even when damp]].",
+        "I also want [[breathable wear in work boots]].",
+        "They need [[durability against rough daily use]].",
+        "I prefer [[a midweight feel]] rather than thick socks.",
+        "I\u2019m aiming for [[about $14 per pair, max $22]].",
+        "I don\u2019t care about looks, but I want [[consistent quality]].",
+        "Overall, I just need [[reliable workday comfort]]."
+      ]
+    },
+    {
+      "id": "sock_027",
+      "gender": "female",
+      "background": "Gets cold easily at home and likes cozy indoor routines like reading and working from the couch.",
+      "ground_truth_need": "She wants warm indoor socks that feel cozy without being overly tight, with warmth as the top priority because her feet get cold quickly indoors. Second, she wants softness and comfort for long wear around the house. Third, she wants a non-slip option or grippy sole because she walks on smooth floors and worries about slipping. She dislikes stiff materials and prefers a plush feel. Budget is mid-range: target $25 per pair, hard max $40, and she\u2019s willing to pay more for comfort and safety.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[warmth for indoor use]].",
+        "I really want [[a soft, cozy feel]] for lounging.",
+        "It would help a lot if they have [[grip to prevent slipping]].",
+        "I don\u2019t like [[tight, restrictive fits]] at home.",
+        "I\u2019m thinking [[around $25 per pair, max $40]].",
+        "I\u2019d like to avoid [[stiff materials]] if possible.",
+        "A simple look is fine, but I prefer [[a comfy, plush texture]]."
+      ]
+    },
+    {
+      "id": "sock_028",
+      "gender": "male",
+      "background": "Snowboards most weekends in winter and wants dependable gear that stays comfortable in boots for hours.",
+      "ground_truth_need": "He needs snowboarding socks that manage moisture and warmth without bunching, with moisture control as the primary need because sweaty feet get cold fast. Second, he wants the correct height and boot-friendly fit to avoid pressure points. Third, he wants targeted cushioning that protects without adding bulk. Durability matters through a full season of use. Budget is moderate: target $18 per pair, hard max $30, and he prioritizes performance over casual style.",
+      "context_trail": [
+        "I need socks.",
+        "The biggest thing is [[moisture control so my feet don\u2019t get cold]].",
+        "They need [[a boot-friendly fit for snowboarding]].",
+        "I want [[targeted cushioning without bulk]].",
+        "They should be [[durable through the season]].",
+        "I\u2019m budgeting [[around $18 per pair, max $30]].",
+        "I care more about [[performance than fashion]].",
+        "Comfort in boots for hours is [[really important]]."
+      ]
+    },
+    {
+      "id": "sock_029",
+      "gender": "unspecified",
+      "background": "Prefers to buy one \u201cperfect\u201d everyday item in multiples and hates dealing with mismatched or worn-out basics.",
+      "ground_truth_need": "They want socks that reduce odor and avoid skin irritation, with low-synthetic content as the top dealbreaker because synthetics trigger discomfort and smell issues. Second, they want strong odor resistance for all-day wear. Third, they want to buy 10+ identical pairs for simplicity and consistent feel. Durability is desired but secondary to comfort. Budget is flexible but rational: target $16 per pair, hard max $28, and they prefer natural-fiber dominant blends.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My main requirement is [[minimal synthetics to avoid irritation]].",
+        "I also want [[better odor resistance for all-day wear]].",
+        "I\u2019d like to [[buy 10+ identical pairs]] once I find the right ones.",
+        "Comfort matters more than [[extreme durability]] for me.",
+        "My budget is [[around $16 per pair, max $28]].",
+        "Breathability is important so they [[don\u2019t feel clammy]].",
+        "I prefer a [[simple, uniform style]] across all pairs."
+      ]
+    },
+    {
+      "id": "sock_030",
+      "gender": "female",
+      "background": "Office worker who walks a lot during commutes and wants reliable socks that don\u2019t need special care.",
+      "ground_truth_need": "She wants breathable everyday socks that don\u2019t shrink, with no-shrink wash performance as the top requirement because she uses a dryer and hates socks that change size. Second, she wants moisture-wicking comfort for long days that include walking and standing. Third, she wants durability so heels don\u2019t thin quickly. She prefers a standard crew height and neutral colors. Budget is moderate: target $12 per pair, hard max $18, and she doesn\u2019t want delicate hand-wash-only socks.",
+      "context_trail": [
+        "I need socks.",
+        "The main thing is [[socks that won\u2019t shrink in the dryer]].",
+        "I also want [[breathable, moisture-wicking comfort]].",
+        "They should be [[durable enough for regular wear]].",
+        "I don\u2019t want [[special-care washing instructions]].",
+        "I\u2019m aiming for [[around $12 per pair, max $18]].",
+        "I prefer [[standard crew height]] for daily use.",
+        "Neutral colors are best, especially [[simple dark tones]]."
+      ]
+    },
+    {
+      "id": "sock_031",
+      "gender": "male",
+      "background": "Student on a tight budget who still wants decent-quality basics that last through a busy schedule.",
+      "ground_truth_need": "He needs affordable everyday socks bought in bulk, with price as the primary driver because he needs many pairs for a weekly laundry routine. Second, he wants reasonable durability so socks don\u2019t develop holes quickly. Third, he wants comfort that isn\u2019t itchy by the end of the day. He prefers simple colors and doesn\u2019t care about premium branding. Budget is strict: target $25 for a 10\u201312 pack, hard max $35, and he wants the best value-per-wear.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[keeping it under $35 for a big multi-pack]].",
+        "I still need [[decent durability for everyday use]].",
+        "Comfort matters so they [[don\u2019t feel itchy later]].",
+        "I prefer [[simple, basic colors]].",
+        "I want [[good value-per-wear]] more than anything else.",
+        "I don\u2019t really care about [[brand names]].",
+        "I just want them to be [[easy to live with]]."
+      ]
+    },
+    {
+      "id": "sock_032",
+      "gender": "female",
+      "background": "Works on her feet in a service job and wants supportive, comfortable socks that reduce fatigue.",
+      "ground_truth_need": "She needs supportive socks with cushioning for long standing shifts, with underfoot cushioning as the primary requirement because it reduces foot soreness. Second, she wants a snug, stable fit that doesn\u2019t bunch in shoes. Third, she wants moisture management to keep feet drier during active work. She dislikes tight calf compression but is fine with gentle support. Budget is moderate: target $15 per pair, hard max $24, and she prefers a small set of high-performing pairs.",
+      "context_trail": [
+        "I need socks.",
+        "My main priority is [[strong underfoot cushioning for long shifts]].",
+        "I also need [[a stable fit that won\u2019t bunch up]].",
+        "Moisture control matters so they [[feel drier at work]].",
+        "I don\u2019t want [[tight compression on my calves]].",
+        "I\u2019m aiming for [[around $15 per pair, max $24]].",
+        "I\u2019d prefer [[a few great pairs]] over many cheap ones.",
+        "A simple style is fine, but I want [[consistent comfort]]."
+      ]
+    },
+    {
+      "id": "sock_033",
+      "gender": "non-binary",
+      "background": "Enjoys minimalist wardrobes and wants a small set of versatile socks that work for work, travel, and errands.",
+      "ground_truth_need": "They want premium socks to build a smaller, higher-quality drawer, with longevity as the top priority because they\u2019re tired of frequent holes. Second, they want moisture control so feet stay comfortable across long days and travel. Third, they prefer a wool-forward blend for feel and odor resistance, but not a scratchy texture. Budget is willing-to-invest: target $20 per pair, hard max $35, and they prefer classic colors that match everything.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "The main goal is [[socks that last for years]].",
+        "I also want [[moisture control for long days]].",
+        "I prefer [[a wool-forward feel]] if possible.",
+        "I really want to avoid [[scratchy textures]].",
+        "I\u2019m fine with [[around $20 per pair, max $35]].",
+        "I like [[classic colors that match everything]].",
+        "I want a [[versatile everyday sock]] more than a niche one."
+      ]
+    },
+    {
+      "id": "sock_034",
+      "gender": "male",
+      "background": "Walks daily in low-profile sneakers and wants socks that stay invisible and comfortable without constant adjustments.",
+      "ground_truth_need": "He needs no-show socks that truly disappear in low-cut shoes, with invisibility as the top requirement because visible edges ruin the look. Second, he needs strong heel retention so the sock doesn\u2019t slide down. Third, he wants durability so the toes don\u2019t wear through quickly. He prefers black and white sets and dislikes thick padding in no-shows. Budget is moderate: target $28 for a 6-pack, hard max $45.",
+      "context_trail": [
+        "I need socks.",
+        "The most important thing is [[a truly invisible no-show cut]].",
+        "They also must have [[strong heel retention]].",
+        "I want [[durability so they don\u2019t wear through]].",
+        "I don\u2019t like [[thick padding]] in no-shows.",
+        "My budget is [[around $28 for a pack, max $45]].",
+        "I prefer [[black and white basics]].",
+        "Overall they should feel [[comfortable without fussing]]."
+      ]
+    },
+    {
+      "id": "sock_035",
+      "gender": "female",
+      "background": "Outdoor commuter in a rainy region who alternates between waterproof boots and casual shoes throughout the week.",
+      "ground_truth_need": "She wants wool socks that keep feet warm and dry-feeling in damp weather, with moisture-handling comfort as the primary driver because rainy commutes leave shoes humid. Second, she wants insulation without excessive bulk so her boots still fit well. Third, she wants durability in high-wear spots to avoid fast thinning. She prefers a traditional look and avoids heavy cotton. Budget is mid-range: target $16 per pair, hard max $28.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My main priority is [[comfort in damp, rainy conditions]].",
+        "I want [[warmth without too much bulk]].",
+        "I need [[better durability in high-wear areas]].",
+        "I\u2019d rather avoid [[heavy cotton]] options.",
+        "I\u2019m aiming for [[around $16 per pair, max $28]].",
+        "I prefer [[a classic, simple style]].",
+        "Overall I want [[reliable everyday warmth]]."
+      ]
+    },
+    {
+      "id": "sock_036",
+      "gender": "male",
+      "background": "Works in a physically demanding job and often ends the day with sweaty feet, wanting fewer stink issues.",
+      "ground_truth_need": "He wants socks that reduce odor during all-day wear, with odor control as the primary requirement because he can\u2019t stand end-of-day smell. Second, he wants breathable, sweat-managing comfort to avoid clamminess. Third, he wants durability so he doesn\u2019t replace them constantly. He prefers standard crew socks and simple colors. Budget is balanced: target $14 per pair, hard max $22, and he\u2019s willing to pay more if odor control is noticeably better.",
+      "context_trail": [
+        "I need socks.",
+        "The biggest thing is [[better odor control for all-day wear]].",
+        "I also want [[breathable sweat management]].",
+        "They should be [[durable enough to last]].",
+        "I prefer [[standard crew height]] most days.",
+        "I\u2019m looking at [[around $14 per pair, max $22]].",
+        "Simple colors are best, especially [[plain dark shades]].",
+        "Overall I want them to feel [[fresh longer]]."
+      ]
+    },
+    {
+      "id": "sock_037",
+      "gender": "female",
+      "background": "Gifts practical items to family and wants something that feels premium but still makes sense financially.",
+      "ground_truth_need": "She is buying socks as a gift for someone active, with sweat-wicking performance as the top priority because the recipient asked for it explicitly. Second, she wants durability because the recipient is rough on clothing. Third, she wants comfort suitable for both daily wear and workouts. Budget matters for gifting: target $50 for a small set, hard max $80, and she prefers reputable quality over trendy packaging.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "The main thing I need is [[sweat-wicking performance]].",
+        "They also should be [[durable for someone hard on clothes]].",
+        "I want them to be [[comfortable for daily use]].",
+        "It would be great if they work for [[both gym and everyday]].",
+        "I\u2019m trying to keep it to [[about $50 total, max $80]].",
+        "I care more about [[reliable quality]] than flashy branding.",
+        "I want them to feel [[like a thoughtful upgrade]]."
+      ]
+    },
+    {
+      "id": "sock_038",
+      "gender": "non-binary",
+      "background": "Likes specialty clothing that matches unique footwear and wants products that don\u2019t feel disposable.",
+      "ground_truth_need": "They want high-quality tabi socks with separated toe design, with construction quality as the top dealbreaker because cheap versions lose shape and feel rough. Second, they want comfort during walking, since the toe split should not chafe. Third, they want good breathability for daily wear. They prefer natural-feeling fabrics and simple colors. Budget is flexible for niche goods: target $18 per pair, hard max $32, and they want a dependable source for repeat buys.",
+      "context_trail": [
+        "I need socks.",
+        "My top priority is [[well-made tabi socks with a toe split]].",
+        "I need [[comfort that won\u2019t chafe while walking]].",
+        "Breathability matters for [[daily wear]].",
+        "I prefer [[natural-feeling fabrics]] overall.",
+        "I\u2019m budgeting [[around $18 per pair, max $32]].",
+        "I\u2019d like [[simple colors]] rather than loud designs.",
+        "I want a [[reliable option I can rebuy]]."
+      ]
+    },
+    {
+      "id": "sock_039",
+      "gender": "male",
+      "background": "Commutes on foot and hates when socks slide down inside shoes, especially during long walking days.",
+      "ground_truth_need": "He needs comfortable everyday socks with strong heel hold, with no-sliding fit as the primary requirement because constant readjustment is infuriating. Second, he wants cushioning for walking comfort. Third, he wants socks that keep their shape and don\u2019t get stretched out quickly. He prefers black and white basics and dislikes flimsy thin fabric. Budget is moderate: target $12 per pair, hard max $18.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "The biggest thing is [[a fit that won\u2019t slide down in my shoes]].",
+        "I also want [[some cushioning for walking]].",
+        "They should [[keep their shape over time]].",
+        "I don\u2019t want [[flimsy thin fabric]].",
+        "I\u2019m aiming for [[around $12 per pair, max $18]].",
+        "I prefer [[black and white basics]] for daily wear.",
+        "Overall they should feel [[comfortable without adjusting]]."
+      ]
+    },
+    {
+      "id": "sock_040",
+      "gender": "unspecified",
+      "background": "Prefers simple wardrobe upgrades and wants to stop replacing worn socks every few months.",
+      "ground_truth_need": "They want high-quality socks that resist holes, with durability as the top priority because their current pairs fail quickly. Second, they want material that feels comfortable and not itchy, since discomfort makes even durable socks unusable. Third, they want breathability for all-day wear. They prefer straightforward styles and aren\u2019t picky about brands. Budget is value-aware: target $12\u2013$16 per pair, hard max $22, and they will invest if the socks noticeably outlast cheaper options.",
+      "context_trail": [
+        "I need socks.",
+        "My main goal is [[socks that don\u2019t get holes quickly]].",
+        "I also need [[comfortable material that isn\u2019t itchy]].",
+        "Breathability is important for [[all-day wear]].",
+        "I prefer [[simple, straightforward styles]].",
+        "I\u2019m looking to spend [[$12\u2013$16 per pair, max $22]].",
+        "I care more about [[longevity than brand]] overall.",
+        "I just want them to feel [[like a real upgrade]]."
+      ]
+    },
+    {
+      "id": "sock_041",
+      "gender": "female",
+      "background": "Works long retail shifts standing and walking on hard floors most days of the week.",
+      "ground_truth_need": "She needs socks that reduce foot fatigue during long standing shifts, with cushioning as the primary requirement because sore feet affect her ability to work. Second, she wants a stable fit that doesn\u2019t bunch or slide in her shoes. Third, she needs moisture control to keep feet comfortable through busy days. Durability matters but only if comfort is maintained. Budget is moderate: target $14 per pair, hard max $22, and she prefers buying a few high-quality pairs over large cheap packs.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[cushioning to reduce foot fatigue]].",
+        "I also need [[a stable fit that doesn\u2019t bunch]].",
+        "Moisture control matters for [[long work shifts]].",
+        "I don\u2019t want [[stiff or rigid fabric]].",
+        "I\u2019m aiming for [[around $14 per pair, max $22]].",
+        "I\u2019d rather have [[a few good pairs]] than many cheap ones.",
+        "Overall comfort through the day is [[most important]]."
+      ]
+    },
+    {
+      "id": "sock_042",
+      "gender": "male",
+      "background": "Spends weekends hiking and wants socks that hold up over repeated outdoor use.",
+      "ground_truth_need": "He wants hiking socks that balance durability and comfort, with blister prevention as the top priority because foot pain ruins long hikes. Second, he needs moisture management to keep feet dry on the trail. Third, he wants reinforced heels and toes for longevity. He prefers midweight socks that fit well in hiking boots. Budget is flexible: target $18 per pair, hard max $30, and he values performance over casual appearance.",
+      "context_trail": [
+        "I need socks.",
+        "The biggest thing is [[preventing blisters on long hikes]].",
+        "I also want [[good moisture management]].",
+        "Reinforced areas for [[heel and toe durability]] matter.",
+        "I prefer [[midweight socks for hiking boots]].",
+        "I\u2019m budgeting [[around $18 per pair, max $30]].",
+        "Style isn\u2019t important, but [[performance is]].",
+        "Comfort over long distances is [[non-negotiable]]."
+      ]
+    },
+    {
+      "id": "sock_043",
+      "gender": "unspecified",
+      "background": "Does laundry infrequently and wants socks that stay fresh across multiple wears.",
+      "ground_truth_need": "They need socks that manage odor well, with odor resistance as the primary requirement because frequent washing isn\u2019t always possible. Second, they want breathable fabric that reduces sweat buildup. Third, they want durability so socks don\u2019t thin prematurely. They prefer crew socks in neutral colors. Budget is moderate: target $15 per pair, hard max $24, and they are willing to pay more for noticeable odor control.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My main concern is [[strong odor resistance]].",
+        "I also want [[breathable fabric]] for daily wear.",
+        "They should be [[durable enough to last]].",
+        "I prefer [[crew-height socks]].",
+        "I\u2019m aiming for [[around $15 per pair, max $24]].",
+        "Neutral colors are best, especially [[dark shades]].",
+        "I want them to stay [[fresh-feeling longer]]."
+      ]
+    },
+    {
+      "id": "sock_044",
+      "gender": "female",
+      "background": "Enjoys wearing low-profile sneakers and wants socks that don\u2019t show or slip.",
+      "ground_truth_need": "She needs no-show socks that remain hidden and stay in place, with heel grip as the top priority because slipping ruins the experience. Second, she wants them to keep their shape after washing. Third, she wants light cushioning for comfort without bulk. Budget is practical: target $28 for a 6-pack, hard max $45, and she prefers black or nude tones.",
+      "context_trail": [
+        "I need socks.",
+        "The most important thing is [[no-show socks that don\u2019t slip]].",
+        "I also need [[shape retention after washing]].",
+        "Light cushioning for [[everyday comfort]] is important.",
+        "I don\u2019t want [[bulky padding]].",
+        "I\u2019m aiming for [[around $28 per pack, max $45]].",
+        "I prefer [[black or nude colors]].",
+        "Overall they should feel [[easy to wear]]."
+      ]
+    },
+    {
+      "id": "sock_045",
+      "gender": "male",
+      "background": "Works in construction and goes through socks quickly due to tough conditions.",
+      "ground_truth_need": "He needs extremely durable work socks, with toughness as the primary requirement because cheap socks fail fast on job sites. Second, he wants cushioning to reduce impact from standing on uneven surfaces. Third, he wants moisture control to avoid soggy feet. He prefers thicker socks that fit work boots. Budget is higher for durability: target $20 per pair, hard max $35.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[maximum durability for work]].",
+        "I also need [[cushioning for rough surfaces]].",
+        "Moisture control helps with [[long workdays]].",
+        "I prefer [[thicker socks for boots]].",
+        "I\u2019m willing to pay [[around $20 per pair, max $35]].",
+        "Style doesn\u2019t matter as long as [[they last]].",
+        "Reliability on the job is [[critical]]."
+      ]
+    },
+    {
+      "id": "sock_046",
+      "gender": "female",
+      "background": "Works from home but gets cold easily, especially during winter months.",
+      "ground_truth_need": "She wants warm indoor socks that feel soft and cozy, with warmth as the primary driver because cold feet are uncomfortable at home. Second, she wants softness for all-day lounging. Third, she wants socks that aren\u2019t too tight around the ankle. Budget is mid-range: target $22 per pair, hard max $38, and she prefers plush textures over sleek designs.",
+      "context_trail": [
+        "I need socks.",
+        "My top priority is [[warmth for indoor comfort]].",
+        "I really want [[a soft, cozy feel]].",
+        "I don\u2019t like [[tight ankle cuffs]].",
+        "I prefer [[plush textures]] over sleek ones.",
+        "I\u2019m budgeting [[around $22 per pair, max $38]].",
+        "Simple styles are fine as long as [[they\u2019re comfy]].",
+        "They should be [[nice for all-day lounging]]."
+      ]
+    },
+    {
+      "id": "sock_047",
+      "gender": "male",
+      "background": "Runs errands and commutes on foot daily in casual sneakers.",
+      "ground_truth_need": "He needs everyday socks that don\u2019t slide down during walking, with fit security as the primary requirement because constant adjustment is annoying. Second, he wants moderate cushioning for comfort. Third, he wants socks that keep their shape after repeated washes. Budget is moderate: target $12 per pair, hard max $18, and he prefers simple black socks.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "The main thing is [[a secure fit that doesn\u2019t slide]].",
+        "I also want [[moderate cushioning for comfort]].",
+        "They should [[keep their shape after washing]].",
+        "I don\u2019t want [[flimsy material]].",
+        "I\u2019m aiming for [[around $12 per pair, max $18]].",
+        "I prefer [[simple black socks]].",
+        "Daily walking comfort is [[key]]."
+      ]
+    },
+    {
+      "id": "sock_048",
+      "gender": "female",
+      "background": "Prefers buying high-quality basics and replacing them less often.",
+      "ground_truth_need": "She wants long-lasting socks that feel comfortable day to day, with longevity as the top priority because she\u2019s tired of frequent replacements. Second, she wants breathable material for all-day wear. Third, she prefers natural-feeling fabrics over synthetics. Budget is flexible: target $18 per pair, hard max $30, and she wants socks that feel like an upgrade.",
+      "context_trail": [
+        "I need socks.",
+        "My main goal is [[socks that last a long time]].",
+        "I also want [[breathable comfort for daily wear]].",
+        "I prefer [[natural-feeling fabrics]].",
+        "I don\u2019t like [[cheap, flimsy socks]].",
+        "I\u2019m willing to pay [[around $18 per pair, max $30]].",
+        "I\u2019d rather have [[quality over quantity]].",
+        "Overall they should feel [[like an upgrade]]."
+      ]
+    },
+    {
+      "id": "sock_049",
+      "gender": "male",
+      "background": "Has sensitive skin and reacts poorly to certain synthetic fabrics.",
+      "ground_truth_need": "He needs socks that minimize skin irritation, with low synthetic content as the primary requirement because synthetics cause discomfort and odor issues. Second, he wants good breathability. Third, he wants socks he can buy repeatedly in the same style. Durability matters but is secondary to comfort. Budget is moderate: target $16 per pair, hard max $28.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top concern is [[avoiding synthetic fabrics]].",
+        "I also want [[breathable material]].",
+        "I\u2019d like to [[rebuy the same style]] consistently.",
+        "Comfort matters more than [[extreme durability]].",
+        "I\u2019m aiming for [[around $16 per pair, max $28]].",
+        "Simple designs are best, especially [[plain colors]].",
+        "Overall they should feel [[gentle on my skin]]."
+      ]
+    },
+    {
+      "id": "sock_050",
+      "gender": "unspecified",
+      "background": "Balances office work with light exercise and wants socks that work for both.",
+      "ground_truth_need": "They want versatile socks suitable for work and light workouts, with all-day comfort as the primary driver. Second, they want moisture management to handle mild activity. Third, they want durability so socks don\u2019t thin quickly. They prefer crew or ankle height and neutral colors. Budget is moderate: target $14 per pair, hard max $22.",
+      "context_trail": [
+        "I need socks.",
+        "The most important thing is [[all-day comfort]].",
+        "I also want [[moisture control for light activity]].",
+        "They should be [[durable for regular use]].",
+        "I prefer [[crew or ankle height]].",
+        "I\u2019m budgeting [[around $14 per pair, max $22]].",
+        "Neutral colors are best for [[versatility]].",
+        "I want one sock that [[does it all]]."
+      ]
+    },
+    {
+      "id": "sock_051",
+      "gender": "female",
+      "background": "Lives in an older home with cold floors and spends evenings walking barefoot or in socks.",
+      "ground_truth_need": "She needs warm socks with some grip for indoor use, with warmth as the primary requirement because cold floors are uncomfortable. Second, she wants non-slip soles to reduce slipping risk. Third, she wants soft materials for long wear. Budget is mid-range: target $26 per pair, hard max $42, and she prefers cozy over sleek.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[warmth on cold floors]].",
+        "I also want [[grip to prevent slipping indoors]].",
+        "Softness matters for [[long evenings at home]].",
+        "I don\u2019t like [[tight-fitting socks]].",
+        "I\u2019m aiming for [[around $26 per pair, max $42]].",
+        "I prefer [[cozy styles]] over minimalist ones.",
+        "They should feel [[safe and comfortable]]."
+      ]
+    },
+    {
+      "id": "sock_052",
+      "gender": "male",
+      "background": "Frequently travels for work and wants socks that stay comfortable across long days.",
+      "ground_truth_need": "He wants travel-friendly socks that stay comfortable through long flights and walking days, with comfort as the primary requirement. Second, he wants odor resistance to avoid smell buildup. Third, he wants socks that pack well and keep their shape. He prefers crew height and neutral colors. Budget is moderate: target $15 per pair, hard max $25.",
+      "context_trail": [
+        "I need socks.",
+        "The main thing is [[comfort for long travel days]].",
+        "I also want [[odor resistance]].",
+        "They should [[keep their shape when packed]].",
+        "I prefer [[crew-height socks]].",
+        "I\u2019m budgeting [[around $15 per pair, max $25]].",
+        "Neutral colors are best for [[travel versatility]].",
+        "I want them to feel [[reliable on the road]]."
+      ]
+    },
+    {
+      "id": "sock_053",
+      "gender": "female",
+      "background": "Exercises casually and wants socks that don\u2019t distract during workouts.",
+      "ground_truth_need": "She wants workout socks that stay put and feel comfortable, with non-slip fit as the primary requirement because adjusting socks mid-workout is distracting. Second, she wants moisture control for sweat. Third, she wants light cushioning for comfort. Budget is modest: target $12 per pair, hard max $18.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[a fit that doesn\u2019t slip during workouts]].",
+        "I also need [[moisture control for sweat]].",
+        "Light cushioning helps with [[comfort]].",
+        "I don\u2019t want [[bulky fabric]].",
+        "I\u2019m aiming for [[around $12 per pair, max $18]].",
+        "Simple designs are best for [[gym wear]].",
+        "They should feel [[unnoticeable when moving]]."
+      ]
+    },
+    {
+      "id": "sock_054",
+      "gender": "male",
+      "background": "Works indoors but stands most of the day and wants dependable basics.",
+      "ground_truth_need": "He needs everyday socks that provide comfort and durability, with all-day comfort as the top priority because he\u2019s on his feet constantly. Second, he wants moderate cushioning. Third, he wants socks that don\u2019t lose elasticity quickly. Budget is moderate: target $13 per pair, hard max $20, and he prefers plain colors.",
+      "context_trail": [
+        "I need socks.",
+        "My main need is [[comfort for standing all day]].",
+        "I also want [[moderate cushioning]].",
+        "They should [[retain elasticity over time]].",
+        "I don\u2019t want [[loose, sagging socks]].",
+        "I\u2019m aiming for [[around $13 per pair, max $20]].",
+        "Plain colors are best for [[everyday wear]].",
+        "I want something [[dependable]]."
+      ]
+    },
+    {
+      "id": "sock_055",
+      "gender": "unspecified",
+      "background": "Lives an active lifestyle and switches between work shoes and athletic shoes daily.",
+      "ground_truth_need": "They want socks that transition well between work and activity, with versatility as the primary driver. Second, they want moisture-wicking performance. Third, they want durability to handle frequent wear. They prefer ankle or crew length and neutral colors. Budget is moderate: target $14 per pair, hard max $22.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "The main thing is [[versatility for work and activity]].",
+        "I also want [[moisture-wicking performance]].",
+        "Durability is important for [[frequent wear]].",
+        "I prefer [[ankle or crew length]].",
+        "I\u2019m budgeting [[around $14 per pair, max $22]].",
+        "Neutral colors make them [[easier to match]].",
+        "I want one pair that [[fits my whole day]]."
+      ]
+    },
+    {
+      "id": "sock_056",
+      "gender": "female",
+      "background": "Prefers cozy nights at home and wants socks that feel comforting and warm.",
+      "ground_truth_need": "She wants cozy lounge socks, with softness as the primary requirement because scratchy fabrics ruin relaxation. Second, she wants warmth without overheating. Third, she wants socks that aren\u2019t restrictive. Budget is flexible: target $24 per pair, hard max $40.",
+      "context_trail": [
+        "I need socks.",
+        "My top priority is [[softness for relaxing at home]].",
+        "I also want [[warmth without overheating]].",
+        "I don\u2019t like [[restrictive fits]].",
+        "Plush textures are more important than [[sleek looks]].",
+        "I\u2019m aiming for [[around $24 per pair, max $40]].",
+        "Simple styles are fine if [[they feel cozy]].",
+        "Comfort is [[the whole point]]."
+      ]
+    },
+    {
+      "id": "sock_057",
+      "gender": "male",
+      "background": "Spends most days in work boots and wants socks that handle friction and sweat.",
+      "ground_truth_need": "He needs boot socks that hold up to friction, with durability as the primary requirement because boots destroy thin socks. Second, he wants moisture control to reduce sweat buildup. Third, he wants cushioning in high-impact areas. Budget is moderate: target $16 per pair, hard max $26.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "The most important thing is [[durability in work boots]].",
+        "I also need [[moisture control]].",
+        "Cushioning in [[high-impact areas]] matters.",
+        "I don\u2019t want [[thin fabric]].",
+        "I\u2019m budgeting [[around $16 per pair, max $26]].",
+        "I prefer [[work-ready styles]].",
+        "I want them to last through [[hard use]]."
+      ]
+    },
+    {
+      "id": "sock_058",
+      "gender": "unspecified",
+      "background": "Minimalist shopper who wants to standardize on one sock for all situations.",
+      "ground_truth_need": "They want a single go-to sock that performs well everywhere, with reliability as the primary requirement. Second, they want comfort across long days. Third, they want durability so they can stop shopping for socks. Budget is flexible for quality: target $18 per pair, hard max $30.",
+      "context_trail": [
+        "I need socks.",
+        "My main goal is [[one reliable sock for everything]].",
+        "I also want [[comfort all day long]].",
+        "Durability matters so [[I don\u2019t replace them often]].",
+        "I prefer [[simple, neutral designs]].",
+        "I\u2019m willing to pay [[around $18 per pair, max $30]].",
+        "I want to avoid [[specialized niche socks]].",
+        "Overall they should feel [[dependable]]."
+      ]
+    },
+    {
+      "id": "sock_059",
+      "gender": "male",
+      "background": "Walks and stands a lot during travel and sightseeing.",
+      "ground_truth_need": "He needs travel socks that stay comfortable over long walking days, with cushioning as the primary requirement because foot soreness ruins trips. Second, he wants breathability. Third, he wants socks that don\u2019t sag after repeated wear. Budget is moderate: target $15 per pair, hard max $24.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[cushioning for long walking days]].",
+        "I also want [[breathable comfort]].",
+        "They should [[keep their shape]].",
+        "I don\u2019t like [[sagging socks]].",
+        "I\u2019m aiming for [[around $15 per pair, max $24]].",
+        "Neutral colors are best for [[travel]].",
+        "Comfort over hours of walking is [[key]]."
+      ]
+    },
+    {
+      "id": "sock_060",
+      "gender": "female",
+      "background": "Tired of replacing worn socks and wants something that finally holds up.",
+      "ground_truth_need": "She wants durable everyday socks, with longevity as the top priority because her socks wear out too fast. Second, she wants comfortable material that doesn\u2019t itch. Third, she wants breathability for daily use. Budget is value-conscious: target $13 per pair, hard max $20.",
+      "context_trail": [
+        "I need socks.",
+        "My main requirement is [[long-lasting durability]].",
+        "I also want [[comfortable, non-itchy fabric]].",
+        "Breathability matters for [[daily wear]].",
+        "I prefer [[simple, everyday styles]].",
+        "I\u2019m aiming for [[around $13 per pair, max $20]].",
+        "I care more about [[quality than brand]].",
+        "I want them to feel [[worth the money]]."
+      ]
+    },
+    {
+      "id": "sock_061",
+      "gender": "male",
+      "background": "Works night shifts in a hospital and walks constantly across hard floors during long hours.",
+      "ground_truth_need": "He needs socks that reduce fatigue during long walking shifts, with cushioning as the primary requirement because foot pain builds up overnight. Second, he wants moisture management to keep feet dry inside work shoes. Third, he wants socks that stay put without sliding or bunching. Durability matters but only if comfort is preserved. Budget is moderate: target $15 per pair, hard max $24, and he prefers subdued colors suitable for work.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[cushioning for long walking shifts]].",
+        "I also need [[moisture control for overnight wear]].",
+        "They should [[stay in place without bunching]].",
+        "I don\u2019t want [[stiff or rough fabric]].",
+        "I\u2019m aiming for [[around $15 per pair, max $24]].",
+        "Neutral colors are best for [[work settings]].",
+        "Comfort through the whole shift is [[critical]]."
+      ]
+    },
+    {
+      "id": "sock_062",
+      "gender": "female",
+      "background": "Enjoys long walks for exercise and runs errands on foot most days.",
+      "ground_truth_need": "She wants comfortable walking socks, with blister prevention as the primary requirement because hot spots quickly become painful. Second, she wants breathability to avoid sweaty feet. Third, she wants socks that maintain shape after many washes. She prefers ankle or crew length and neutral colors. Budget is moderate: target $14 per pair, hard max $22.",
+      "context_trail": [
+        "I need socks.",
+        "My main concern is [[preventing blisters during long walks]].",
+        "I also want [[good breathability]].",
+        "They should [[keep their shape after washing]].",
+        "I prefer [[ankle or crew height]].",
+        "I\u2019m aiming for [[around $14 per pair, max $22]].",
+        "Simple colors work best for [[everyday wear]].",
+        "Overall comfort while walking is [[most important]]."
+      ]
+    },
+    {
+      "id": "sock_063",
+      "gender": "unspecified",
+      "background": "Lives in a shared apartment and does laundry infrequently, rotating socks across many days.",
+      "ground_truth_need": "They want socks that resist odor, with odor control as the primary requirement because they don\u2019t wash socks after every wear. Second, they want breathable fabric to reduce moisture buildup. Third, they want durability so socks don\u2019t thin quickly. They prefer crew socks in neutral tones. Budget is value-oriented: target $12 per pair, hard max $18.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "The biggest thing is [[odor resistance between washes]].",
+        "I also want [[breathable material]].",
+        "They should be [[durable enough to last]].",
+        "I prefer [[crew-length socks]].",
+        "I\u2019m trying to keep it to [[around $12 per pair, max $18]].",
+        "Neutral colors are best for [[mix-and-match]].",
+        "I want them to feel [[fresh longer]]."
+      ]
+    },
+    {
+      "id": "sock_064",
+      "gender": "male",
+      "background": "Wears low-profile sneakers daily and dislikes visible socks or constant readjustment.",
+      "ground_truth_need": "He needs no-show socks that stay invisible and secure, with heel grip as the top requirement because slipping ruins comfort. Second, he wants them to retain shape and elasticity over time. Third, he wants moderate durability to avoid quick holes. He prefers thin-to-medium fabric and basic colors. Budget is practical: target $30 for a 6-pack, hard max $45.",
+      "context_trail": [
+        "I need socks.",
+        "The most important thing is [[no-show socks that stay on]].",
+        "I also need [[shape retention over time]].",
+        "They should be [[durable enough to avoid holes]].",
+        "I prefer [[thin-to-medium fabric]].",
+        "I\u2019m aiming for [[around $30 per pack, max $45]].",
+        "Basic colors work best for [[daily wear]].",
+        "I want them to feel [[secure all day]]."
+      ]
+    },
+    {
+      "id": "sock_065",
+      "gender": "female",
+      "background": "Lives in a cold climate and wears socks indoors most of the year.",
+      "ground_truth_need": "She wants warm indoor socks, with insulation as the primary requirement because cold floors are uncomfortable. Second, she wants softness for lounging. Third, she wants socks that aren\u2019t tight around the ankles. She prefers cozy textures and simple designs. Budget is flexible: target $25 per pair, hard max $40.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[warmth for indoor wear]].",
+        "I also want [[a soft, cozy feel]].",
+        "I don\u2019t like [[tight ankle cuffs]].",
+        "Plush textures matter more than [[sleek looks]].",
+        "I\u2019m budgeting [[around $25 per pair, max $40]].",
+        "Simple styles are fine if [[they\u2019re comfy]].",
+        "Comfort at home is [[the goal]]."
+      ]
+    },
+    {
+      "id": "sock_066",
+      "gender": "male",
+      "background": "Works outdoors in variable weather and spends hours in work boots.",
+      "ground_truth_need": "He needs boot socks that handle moisture and friction, with durability as the primary requirement because boots quickly destroy thin socks. Second, he wants moisture control to manage sweat. Third, he wants cushioning in high-impact areas. He prefers midweight socks. Budget is moderate: target $16 per pair, hard max $26.",
+      "context_trail": [
+        "I need socks.",
+        "The most important thing is [[durability in work boots]].",
+        "I also need [[moisture control]].",
+        "Cushioning in [[high-impact areas]] matters.",
+        "I prefer [[midweight socks]] for work.",
+        "I\u2019m aiming for [[around $16 per pair, max $26]].",
+        "Style doesn\u2019t matter as long as [[they perform]].",
+        "I want them to last through [[hard conditions]]."
+      ]
+    },
+    {
+      "id": "sock_067",
+      "gender": "female",
+      "background": "Does yoga and light workouts and wants socks that feel secure without distraction.",
+      "ground_truth_need": "She wants workout socks that stay in place, with non-slip fit as the primary requirement because adjusting socks breaks focus. Second, she wants breathable fabric for sweat. Third, she wants light cushioning for comfort. Budget is modest: target $12 per pair, hard max $18.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My main priority is [[a fit that doesn\u2019t slip during movement]].",
+        "I also want [[breathable material for sweat]].",
+        "Light cushioning helps with [[comfort]].",
+        "I don\u2019t want [[bulky fabric]].",
+        "I\u2019m aiming for [[around $12 per pair, max $18]].",
+        "Simple designs are best for [[workouts]].",
+        "They should feel [[unnoticeable]]."
+      ]
+    },
+    {
+      "id": "sock_068",
+      "gender": "male",
+      "background": "Frequently travels for leisure and wants socks that stay comfortable over long days.",
+      "ground_truth_need": "He wants travel socks with long-wear comfort, with cushioning as the primary requirement because foot soreness ruins sightseeing days. Second, he wants breathability. Third, he wants socks that keep their shape and don\u2019t sag. Budget is moderate: target $15 per pair, hard max $24.",
+      "context_trail": [
+        "I need socks.",
+        "My top priority is [[cushioning for long days on my feet]].",
+        "I also want [[breathable comfort]].",
+        "They should [[maintain their shape]].",
+        "I don\u2019t like [[sagging socks]].",
+        "I\u2019m budgeting [[around $15 per pair, max $24]].",
+        "Neutral colors work best for [[travel]].",
+        "Comfort over hours of walking is [[key]]."
+      ]
+    },
+    {
+      "id": "sock_069",
+      "gender": "unspecified",
+      "background": "Sensitive to smells and wants socks that stay fresh even after a full day.",
+      "ground_truth_need": "They want odor-resistant socks, with smell control as the primary requirement because foot odor is a major annoyance. Second, they want breathable fabric. Third, they want durability to avoid frequent replacements. They prefer crew socks and neutral tones. Budget is moderate: target $15 per pair, hard max $25.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My main concern is [[odor control]].",
+        "I also want [[breathable material]].",
+        "They should be [[durable enough to last]].",
+        "I prefer [[crew-height socks]].",
+        "I\u2019m aiming for [[around $15 per pair, max $25]].",
+        "Neutral colors are best for [[everyday use]].",
+        "I want them to feel [[fresh longer]]."
+      ]
+    },
+    {
+      "id": "sock_070",
+      "gender": "female",
+      "background": "Prefers quality basics and is gradually upgrading her wardrobe.",
+      "ground_truth_need": "She wants long-lasting everyday socks, with durability as the top priority because she\u2019s tired of replacing worn pairs. Second, she wants comfortable, non-itchy fabric. Third, she wants breathability for daily wear. Budget is value-conscious: target $14 per pair, hard max $22.",
+      "context_trail": [
+        "I need socks.",
+        "My main requirement is [[long-lasting durability]].",
+        "I also want [[comfortable, non-itchy fabric]].",
+        "Breathability matters for [[daily wear]].",
+        "I prefer [[simple, classic styles]].",
+        "I\u2019m budgeting [[around $14 per pair, max $22]].",
+        "I care more about [[quality than trends]].",
+        "I want them to feel [[worth upgrading to]]."
+      ]
+    },
+    {
+      "id": "sock_071",
+      "gender": "male",
+      "background": "Stands all day at work and wants socks that reduce leg and foot fatigue.",
+      "ground_truth_need": "He needs supportive socks, with cushioning as the primary requirement because foot soreness builds quickly. Second, he wants a snug fit that doesn\u2019t slide. Third, he wants moisture control for long days. Budget is moderate: target $16 per pair, hard max $26.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[cushioning to reduce soreness]].",
+        "I also need [[a snug fit that stays put]].",
+        "Moisture control matters for [[long shifts]].",
+        "I don\u2019t like [[loose or sagging socks]].",
+        "I\u2019m aiming for [[around $16 per pair, max $26]].",
+        "Plain colors are best for [[work]].",
+        "All-day support is [[important]]."
+      ]
+    },
+    {
+      "id": "sock_072",
+      "gender": "female",
+      "background": "Commutes daily and wants socks that stay comfortable from morning to night.",
+      "ground_truth_need": "She wants everyday socks that don\u2019t slide down, with fit security as the primary requirement because constant adjustment is annoying. Second, she wants cushioning for walking comfort. Third, she wants socks that don\u2019t lose elasticity after washing. Budget is moderate: target $13 per pair, hard max $20.",
+      "context_trail": [
+        "I need socks.",
+        "The main thing is [[a secure fit that doesn\u2019t slide]].",
+        "I also want [[cushioning for walking]].",
+        "They should [[retain elasticity after washing]].",
+        "I prefer [[everyday crew styles]].",
+        "I\u2019m aiming for [[around $13 per pair, max $20]].",
+        "Neutral tones are best for [[work outfits]].",
+        "I want them to feel [[reliable]]."
+      ]
+    },
+    {
+      "id": "sock_073",
+      "gender": "male",
+      "background": "Works out regularly and wants socks that don\u2019t become distracting mid-session.",
+      "ground_truth_need": "He wants gym socks with a secure fit, with non-slip performance as the primary requirement because bunching or sliding interrupts workouts. Second, he wants moisture control. Third, he wants light cushioning. Budget is modest: target $12 per pair, hard max $18.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[a fit that stays put during workouts]].",
+        "I also want [[moisture control]].",
+        "Light cushioning helps with [[comfort]].",
+        "I don\u2019t want [[thick or bulky fabric]].",
+        "I\u2019m budgeting [[around $12 per pair, max $18]].",
+        "Simple athletic styles work best for [[the gym]].",
+        "They should feel [[unobtrusive]]."
+      ]
+    },
+    {
+      "id": "sock_074",
+      "gender": "unspecified",
+      "background": "Prefers minimalism and wants one dependable sock for most situations.",
+      "ground_truth_need": "They want a versatile everyday sock, with reliability as the primary requirement because they don\u2019t want to think about socks again. Second, they want comfort across long days. Third, they want durability to avoid frequent replacements. Budget is flexible: target $18 per pair, hard max $30.",
+      "context_trail": [
+        "I need socks.",
+        "My main goal is [[one reliable everyday sock]].",
+        "I also want [[all-day comfort]].",
+        "Durability matters so [[they last longer]].",
+        "I prefer [[simple, neutral designs]].",
+        "I\u2019m willing to pay [[around $18 per pair, max $30]].",
+        "I want to avoid [[overly specialized features]].",
+        "Dependability is [[what I care about]]."
+      ]
+    },
+    {
+      "id": "sock_075",
+      "gender": "female",
+      "background": "Lives in an older apartment with slippery floors and cold winters.",
+      "ground_truth_need": "She wants warm socks with grip for indoor use, with warmth as the primary requirement because her floors are cold. Second, she wants non-slip soles for safety. Third, she wants softness for lounging. Budget is mid-range: target $26 per pair, hard max $42.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[warmth for cold floors]].",
+        "I also want [[grip to prevent slipping]].",
+        "Softness matters for [[comfort at home]].",
+        "I don\u2019t like [[tight-fitting socks]].",
+        "I\u2019m budgeting [[around $26 per pair, max $42]].",
+        "Cozy styles are best for [[indoor wear]].",
+        "Safety and comfort are [[both important]]."
+      ]
+    },
+    {
+      "id": "sock_076",
+      "gender": "male",
+      "background": "Stands and walks on concrete floors and wants socks that help reduce soreness.",
+      "ground_truth_need": "He needs cushioned socks for daily wear, with cushioning as the primary requirement because concrete floors are hard on feet. Second, he wants socks that stay in place. Third, he wants durability to avoid quick wear. Budget is moderate: target $15 per pair, hard max $24.",
+      "context_trail": [
+        "I need socks.",
+        "My main need is [[extra cushioning for hard floors]].",
+        "I also want [[a secure, stay-put fit]].",
+        "They should be [[durable for everyday use]].",
+        "I don\u2019t like [[thin socks]] for work.",
+        "I\u2019m aiming for [[around $15 per pair, max $24]].",
+        "Plain styles are best for [[daily wear]].",
+        "Comfort over long days is [[key]]."
+      ]
+    },
+    {
+      "id": "sock_077",
+      "gender": "female",
+      "background": "Upgrading basics and wants socks that feel noticeably better than cheap packs.",
+      "ground_truth_need": "She wants higher-quality everyday socks, with comfort as the primary requirement because cheap socks feel rough and thin. Second, she wants durability so they last longer. Third, she wants breathability for daily wear. Budget is moderate: target $14 per pair, hard max $22.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[better comfort than cheap socks]].",
+        "I also want [[improved durability]].",
+        "Breathability matters for [[all-day wear]].",
+        "I prefer [[simple everyday styles]].",
+        "I\u2019m budgeting [[around $14 per pair, max $22]].",
+        "I want something that [[feels like an upgrade]].",
+        "Overall quality is [[what I care about]]."
+      ]
+    },
+    {
+      "id": "sock_078",
+      "gender": "male",
+      "background": "On his feet most of the day and sensitive to socks that bunch or rub.",
+      "ground_truth_need": "He needs socks with a smooth fit, with non-bunching comfort as the primary requirement because rubbing causes irritation. Second, he wants moisture control. Third, he wants socks that keep their shape. Budget is moderate: target $14 per pair, hard max $22.",
+      "context_trail": [
+        "I need socks.",
+        "The main thing is [[a smooth fit that doesn\u2019t bunch]].",
+        "I also want [[moisture control]].",
+        "They should [[maintain their shape]].",
+        "I don\u2019t like [[rough seams]].",
+        "I\u2019m aiming for [[around $14 per pair, max $22]].",
+        "Neutral colors work best for [[daily use]].",
+        "Comfort without irritation is [[essential]]."
+      ]
+    },
+    {
+      "id": "sock_079",
+      "gender": "unspecified",
+      "background": "Prefers a small, consistent sock rotation and hates mismatched pairs.",
+      "ground_truth_need": "They want to buy many identical socks, with consistency as the primary requirement because mismatched socks are annoying. Second, they want durability so all pairs wear evenly. Third, they want comfort for daily wear. Budget is value-conscious: target $12 per pair, hard max $20.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My main goal is [[buying many identical pairs]].",
+        "I also want [[durability so they wear evenly]].",
+        "Comfort matters for [[everyday use]].",
+        "I prefer [[simple, uniform designs]].",
+        "I\u2019m budgeting [[around $12 per pair, max $20]].",
+        "Neutral colors make [[mixing easy]].",
+        "Consistency across pairs is [[important to me]]."
+      ]
+    },
+    {
+      "id": "sock_080",
+      "gender": "female",
+      "background": "Shops carefully and wants socks that justify paying more than bargain packs.",
+      "ground_truth_need": "She wants socks that feel worth the money, with noticeable quality improvement as the primary requirement because she\u2019s skeptical of premium pricing. Second, she wants comfort for daily wear. Third, she wants durability that exceeds cheap socks. Budget is cautious: target $15 per pair, hard max $25.",
+      "context_trail": [
+        "I need socks.",
+        "My top priority is [[noticeably better quality than cheap packs]].",
+        "I also want [[comfortable daily wear]].",
+        "Durability matters so [[they last longer]].",
+        "I prefer [[simple, classic looks]].",
+        "I\u2019m aiming for [[around $15 per pair, max $25]].",
+        "I don\u2019t want to pay extra for [[branding alone]].",
+        "They should feel [[worth the cost]]."
+      ]
+    },
+    {
+      "id": "sock_081",
+      "gender": "male",
+      "background": "Works in food service and moves constantly on hard floors during long, fast-paced shifts.",
+      "ground_truth_need": "He needs socks that stay comfortable and supportive through long standing and walking shifts, with cushioning as the primary requirement because sore feet affect job performance. Second, he wants moisture control to manage sweat in non-breathable work shoes. Third, he wants socks that stay in place without sliding or bunching. Durability matters but only if comfort remains high. Budget is moderate: target $14 per pair, hard max $22, and he prefers dark, work-appropriate colors.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[cushioning for long shifts on hard floors]].",
+        "I also need [[moisture control for sweaty workdays]].",
+        "They should [[stay put without bunching]].",
+        "I don\u2019t want [[rough or stiff fabric]].",
+        "I\u2019m aiming for [[around $14 per pair, max $22]].",
+        "Dark colors work best for [[work environments]].",
+        "All-day comfort is [[critical]]."
+      ]
+    },
+    {
+      "id": "sock_082",
+      "gender": "female",
+      "background": "Walks several miles daily for exercise and errands in a suburban neighborhood.",
+      "ground_truth_need": "She wants walking socks that prevent discomfort over distance, with blister prevention as the primary requirement because hot spots quickly turn painful. Second, she wants breathability to keep feet dry. Third, she wants socks that retain shape after repeated washing. She prefers ankle or crew length and neutral colors. Budget is moderate: target $14 per pair, hard max $22.",
+      "context_trail": [
+        "I need socks.",
+        "My main concern is [[preventing blisters on long walks]].",
+        "I also want [[good breathability]].",
+        "They should [[keep their shape after washing]].",
+        "I prefer [[ankle or crew height]].",
+        "I\u2019m aiming for [[around $14 per pair, max $22]].",
+        "Simple colors work best for [[everyday use]].",
+        "Comfort over distance is [[most important]]."
+      ]
+    },
+    {
+      "id": "sock_083",
+      "gender": "unspecified",
+      "background": "Lives in a small apartment and rotates socks across several days between washes.",
+      "ground_truth_need": "They want socks that manage odor well, with odor resistance as the primary requirement because laundry is infrequent. Second, they want breathable fabric to reduce moisture buildup. Third, they want durability so socks don\u2019t thin quickly. They prefer crew socks in neutral tones. Budget is value-oriented: target $12 per pair, hard max $18.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "The biggest thing is [[odor resistance between washes]].",
+        "I also want [[breathable material]].",
+        "They should be [[durable enough to last]].",
+        "I prefer [[crew-length socks]].",
+        "I\u2019m trying to keep it to [[around $12 per pair, max $18]].",
+        "Neutral tones are best for [[mixing pairs]].",
+        "I want them to feel [[fresh longer]]."
+      ]
+    },
+    {
+      "id": "sock_084",
+      "gender": "male",
+      "background": "Wears low-cut sneakers daily and hates visible socks or heel slippage.",
+      "ground_truth_need": "He needs no-show socks that truly stay hidden and secure, with heel grip as the primary requirement because slipping is extremely annoying. Second, he wants the socks to keep their shape and elasticity over time. Third, he wants reasonable durability to avoid holes. He prefers thin-to-medium fabric and basic colors. Budget is practical: target $30 for a 6-pack, hard max $45.",
+      "context_trail": [
+        "I need socks.",
+        "The most important thing is [[no-show socks that don\u2019t slip off]].",
+        "I also need [[shape retention over time]].",
+        "They should be [[durable enough to avoid holes]].",
+        "I prefer [[thin-to-medium fabric]].",
+        "I\u2019m aiming for [[around $30 per pack, max $45]].",
+        "Basic colors work best for [[daily wear]].",
+        "I want them to feel [[secure all day]]."
+      ]
+    },
+    {
+      "id": "sock_085",
+      "gender": "female",
+      "background": "Lives in a rainy coastal area and wears boots most days of the year.",
+      "ground_truth_need": "She wants warm wool socks for damp weather, with insulation as the primary requirement because cold, wet conditions are uncomfortable. Second, she wants a wool-forward feel with minimal synthetics. Third, she wants reinforced heels for durability in boots. She prefers midweight warmth without excessive bulk. Budget is flexible: target $18 per pair, hard max $32.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[warmth in cold, wet weather]].",
+        "I strongly prefer [[wool-forward material with fewer synthetics]].",
+        "I need [[reinforced heels for boot wear]].",
+        "I don\u2019t want [[overly bulky socks]].",
+        "I\u2019m okay paying [[around $18 per pair, max $32]].",
+        "Simple styles work best for [[everyday boots]].",
+        "Comfort in damp conditions is [[key]]."
+      ]
+    },
+    {
+      "id": "sock_086",
+      "gender": "male",
+      "background": "Works outdoors and spends hours in heavy boots under varying weather conditions.",
+      "ground_truth_need": "He needs work socks that withstand friction and moisture, with durability as the primary requirement because boots destroy thin socks quickly. Second, he wants moisture control to handle sweat. Third, he wants cushioning in high-impact areas. He prefers midweight socks. Budget is moderate: target $16 per pair, hard max $26.",
+      "context_trail": [
+        "I need socks.",
+        "The most important thing is [[durability in heavy work boots]].",
+        "I also need [[moisture control]].",
+        "Cushioning in [[high-impact zones]] matters.",
+        "I prefer [[midweight socks]] for work.",
+        "I\u2019m aiming for [[around $16 per pair, max $26]].",
+        "Style doesn\u2019t matter as long as [[they perform]].",
+        "I want them to last through [[tough conditions]]."
+      ]
+    },
+    {
+      "id": "sock_087",
+      "gender": "female",
+      "background": "Practices yoga and pilates and wants socks that don\u2019t distract during movement.",
+      "ground_truth_need": "She wants workout socks that stay in place, with non-slip fit as the primary requirement because adjusting socks interrupts flow. Second, she wants breathable fabric for sweat. Third, she wants light cushioning for comfort. Budget is modest: target $12 per pair, hard max $18.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My main priority is [[a fit that doesn\u2019t slip during movement]].",
+        "I also want [[breathable material for sweat]].",
+        "Light cushioning helps with [[comfort]].",
+        "I don\u2019t want [[bulky fabric]].",
+        "I\u2019m aiming for [[around $12 per pair, max $18]].",
+        "Simple designs are best for [[studio workouts]].",
+        "They should feel [[unnoticeable]]."
+      ]
+    },
+    {
+      "id": "sock_088",
+      "gender": "male",
+      "background": "Travels frequently and walks extensively while sightseeing in new cities.",
+      "ground_truth_need": "He wants travel socks that stay comfortable through long walking days, with cushioning as the primary requirement because sore feet ruin trips. Second, he wants breathability to manage sweat. Third, he wants socks that keep their shape and don\u2019t sag. Budget is moderate: target $15 per pair, hard max $24.",
+      "context_trail": [
+        "I need socks.",
+        "My top priority is [[cushioning for long walking days]].",
+        "I also want [[breathable comfort]].",
+        "They should [[maintain their shape]].",
+        "I don\u2019t like [[sagging socks]].",
+        "I\u2019m budgeting [[around $15 per pair, max $24]].",
+        "Neutral colors work best for [[travel]].",
+        "Comfort over hours of walking is [[essential]]."
+      ]
+    },
+    {
+      "id": "sock_089",
+      "gender": "unspecified",
+      "background": "Very sensitive to foot odor and prioritizes freshness above all else.",
+      "ground_truth_need": "They want socks that significantly reduce odor, with odor control as the primary requirement because smell is a constant annoyance. Second, they want breathable fabric to limit sweat. Third, they want durability so they don\u2019t need frequent replacements. They prefer crew socks in neutral shades. Budget is moderate: target $15 per pair, hard max $25.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My main concern is [[strong odor control]].",
+        "I also want [[breathable material]].",
+        "They should be [[durable enough to last]].",
+        "I prefer [[crew-height socks]].",
+        "I\u2019m aiming for [[around $15 per pair, max $25]].",
+        "Neutral shades work best for [[everyday wear]].",
+        "I want them to feel [[fresh all day]]."
+      ]
+    },
+    {
+      "id": "sock_090",
+      "gender": "female",
+      "background": "Gradually replacing cheap basics with higher-quality wardrobe staples.",
+      "ground_truth_need": "She wants everyday socks that last longer than bargain packs, with durability as the primary requirement because she\u2019s tired of constant replacements. Second, she wants comfortable, non-itchy fabric. Third, she wants breathability for daily wear. Budget is value-conscious: target $14 per pair, hard max $22.",
+      "context_trail": [
+        "I need socks.",
+        "My main requirement is [[long-lasting durability]].",
+        "I also want [[comfortable, non-itchy fabric]].",
+        "Breathability matters for [[daily wear]].",
+        "I prefer [[simple, classic styles]].",
+        "I\u2019m budgeting [[around $14 per pair, max $22]].",
+        "I care more about [[quality than trends]].",
+        "They should feel [[worth upgrading to]]."
+      ]
+    },
+    {
+      "id": "sock_091",
+      "gender": "male",
+      "background": "Stands most of the day at work and wants socks that reduce leg and foot fatigue.",
+      "ground_truth_need": "He needs supportive socks with cushioning, with foot comfort as the primary requirement because standing all day causes soreness. Second, he wants a snug fit that stays in place. Third, he wants moisture control for long shifts. Budget is moderate: target $16 per pair, hard max $26.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[cushioning to reduce soreness]].",
+        "I also need [[a snug fit that stays put]].",
+        "Moisture control matters for [[long shifts]].",
+        "I don\u2019t like [[loose or sagging socks]].",
+        "I\u2019m aiming for [[around $16 per pair, max $26]].",
+        "Plain colors are best for [[work]].",
+        "All-day support is [[important]]."
+      ]
+    },
+    {
+      "id": "sock_092",
+      "gender": "female",
+      "background": "Commutes daily and wants socks that stay comfortable from morning to night.",
+      "ground_truth_need": "She wants everyday socks that don\u2019t slide down, with fit security as the primary requirement because constant adjustment is irritating. Second, she wants cushioning for walking comfort. Third, she wants socks that retain elasticity after washing. Budget is moderate: target $13 per pair, hard max $20.",
+      "context_trail": [
+        "I need socks.",
+        "The main thing is [[a secure fit that doesn\u2019t slide]].",
+        "I also want [[cushioning for walking]].",
+        "They should [[retain elasticity after washing]].",
+        "I prefer [[everyday crew styles]].",
+        "I\u2019m aiming for [[around $13 per pair, max $20]].",
+        "Neutral tones are best for [[work outfits]].",
+        "I want them to feel [[reliable]]."
+      ]
+    },
+    {
+      "id": "sock_093",
+      "gender": "male",
+      "background": "Goes to the gym regularly and dislikes socks that distract during workouts.",
+      "ground_truth_need": "He wants gym socks that stay put, with non-slip performance as the primary requirement because bunching or sliding breaks focus. Second, he wants moisture control for sweat. Third, he wants light cushioning for comfort. Budget is modest: target $12 per pair, hard max $18.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[a fit that stays put during workouts]].",
+        "I also want [[moisture control]].",
+        "Light cushioning helps with [[comfort]].",
+        "I don\u2019t want [[thick or bulky fabric]].",
+        "I\u2019m budgeting [[around $12 per pair, max $18]].",
+        "Simple athletic styles work best for [[the gym]].",
+        "They should feel [[unobtrusive]]."
+      ]
+    },
+    {
+      "id": "sock_094",
+      "gender": "unspecified",
+      "background": "Minimalist shopper who wants one dependable sock for nearly all situations.",
+      "ground_truth_need": "They want a versatile everyday sock, with reliability as the primary requirement because they want to stop thinking about socks. Second, they want comfort across long days. Third, they want durability to avoid frequent replacements. Budget is flexible: target $18 per pair, hard max $30.",
+      "context_trail": [
+        "I need socks.",
+        "My main goal is [[one reliable everyday sock]].",
+        "I also want [[all-day comfort]].",
+        "Durability matters so [[they last longer]].",
+        "I prefer [[simple, neutral designs]].",
+        "I\u2019m willing to pay [[around $18 per pair, max $30]].",
+        "I want to avoid [[overly specialized features]].",
+        "Dependability is [[what I care about]]."
+      ]
+    },
+    {
+      "id": "sock_095",
+      "gender": "female",
+      "background": "Lives in an older home with cold, slippery floors during winter.",
+      "ground_truth_need": "She wants warm socks with grip for indoor use, with warmth as the primary requirement because cold floors are uncomfortable. Second, she wants non-slip soles for safety. Third, she wants softness for lounging. Budget is mid-range: target $26 per pair, hard max $42.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[warmth for cold floors]].",
+        "I also want [[grip to prevent slipping]].",
+        "Softness matters for [[comfort at home]].",
+        "I don\u2019t like [[tight-fitting socks]].",
+        "I\u2019m budgeting [[around $26 per pair, max $42]].",
+        "Cozy styles are best for [[indoor wear]].",
+        "Safety and comfort are [[both important]]."
+      ]
+    },
+    {
+      "id": "sock_096",
+      "gender": "male",
+      "background": "Works on concrete floors and wants socks that reduce daily foot soreness.",
+      "ground_truth_need": "He needs cushioned socks for everyday work wear, with cushioning as the primary requirement because hard floors strain his feet. Second, he wants a secure fit that stays put. Third, he wants durability to avoid quick wear. Budget is moderate: target $15 per pair, hard max $24.",
+      "context_trail": [
+        "I need socks.",
+        "My main need is [[extra cushioning for hard floors]].",
+        "I also want [[a secure, stay-put fit]].",
+        "They should be [[durable for everyday use]].",
+        "I don\u2019t like [[thin socks]] for work.",
+        "I\u2019m aiming for [[around $15 per pair, max $24]].",
+        "Plain styles are best for [[daily wear]].",
+        "Comfort over long days is [[key]]."
+      ]
+    },
+    {
+      "id": "sock_097",
+      "gender": "female",
+      "background": "Upgrading basics and wants socks that feel noticeably better than cheap multipacks.",
+      "ground_truth_need": "She wants higher-quality everyday socks, with comfort as the primary requirement because cheap socks feel rough and thin. Second, she wants durability so they last longer. Third, she wants breathability for daily wear. Budget is moderate: target $14 per pair, hard max $22.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My top priority is [[better comfort than cheap socks]].",
+        "I also want [[improved durability]].",
+        "Breathability matters for [[all-day wear]].",
+        "I prefer [[simple everyday styles]].",
+        "I\u2019m budgeting [[around $14 per pair, max $22]].",
+        "I want something that [[feels like an upgrade]].",
+        "Overall quality is [[what I care about]]."
+      ]
+    },
+    {
+      "id": "sock_098",
+      "gender": "male",
+      "background": "Sensitive to irritation and dislikes socks that bunch or rub during the day.",
+      "ground_truth_need": "He needs socks with a smooth, irritation-free fit, with non-bunching comfort as the primary requirement because rubbing causes skin irritation. Second, he wants moisture control. Third, he wants socks that keep their shape over time. Budget is moderate: target $14 per pair, hard max $22.",
+      "context_trail": [
+        "I need socks.",
+        "The main thing is [[a smooth fit that doesn\u2019t bunch]].",
+        "I also want [[moisture control]].",
+        "They should [[maintain their shape]].",
+        "I don\u2019t like [[rough seams]].",
+        "I\u2019m aiming for [[around $14 per pair, max $22]].",
+        "Neutral colors work best for [[daily use]].",
+        "Comfort without irritation is [[essential]]."
+      ]
+    },
+    {
+      "id": "sock_099",
+      "gender": "unspecified",
+      "background": "Prefers a consistent sock drawer and hates mismatched pairs.",
+      "ground_truth_need": "They want to buy many identical socks, with consistency as the primary requirement because mismatched socks are annoying. Second, they want durability so all pairs wear evenly. Third, they want comfort for everyday use. Budget is value-conscious: target $12 per pair, hard max $20.",
+      "context_trail": [
+        "I\u2019m looking for socks.",
+        "My main goal is [[buying many identical pairs]].",
+        "I also want [[durability so they wear evenly]].",
+        "Comfort matters for [[everyday use]].",
+        "I prefer [[simple, uniform designs]].",
+        "I\u2019m budgeting [[around $12 per pair, max $20]].",
+        "Neutral colors make [[mixing easy]].",
+        "Consistency across pairs is [[important to me]]."
+      ]
+    },
+    {
+      "id": "sock_100",
+      "gender": "female",
+      "background": "Careful shopper who wants socks that clearly justify costing more than bargain options.",
+      "ground_truth_need": "She wants socks that feel worth the price, with noticeable quality improvement as the primary requirement because she\u2019s skeptical of premium pricing. Second, she wants comfort for daily wear. Third, she wants durability that exceeds cheap socks. Budget is cautious: target $15 per pair, hard max $25.",
+      "context_trail": [
+        "I need socks.",
+        "My top priority is [[noticeably better quality than cheap socks]].",
+        "I also want [[comfortable daily wear]].",
+        "Durability matters so [[they last longer]].",
+        "I prefer [[simple, classic looks]].",
+        "I\u2019m aiming for [[around $15 per pair, max $25]].",
+        "I don\u2019t want to pay extra for [[branding alone]].",
+        "They should feel [[worth the cost]]."
+      ]
+    }
+  ]
+}

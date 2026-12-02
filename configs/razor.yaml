@@ -1,0 +1,39 @@
+category: razor
+display_name: Razor
+
+catalog_path: data/categories/razor/products.jsonl
+questions_path: data/categories/razor/questions.yaml
+index_dir: data/categories/razor/index
+
+# Initial recommendations, also added to every recommendation candidate pool.
+default_slate:
+  - B00BB5YHEI
+  - B00374F5CY
+  - B0BZDPFH45
+
+scrape:
+  seed_queries:
+    - "razor"
+    - "electric shaver"
+    - "manual razor"
+    - "razor for women"
+    - "foil shaver"
+    - "rotary shaver"
+    - "travel shaver"
+    - "electric foil shaver for sensitive skin"
+    - "wet dry electric rotary shaver"
+    - "compact rechargeable travel electric shaver"
+    - "travel electric shaver with replaceable AA batteries"
+    - "electric shaver for coarse beard"
+    - "budget cordless electric shaver"
+    - "electric face and body shaver trimmer"
+    - "women electric foil shaver legs and underarms"
+    - "women manual cartridge razor starter kit"
+    - "double edge safety razor with handle"
+    - "manual cartridge razor for sensitive skin"
+    - "disposable razors for sensitive skin"
+    - "electric beard and nose detail trimmer"
+    - "corded and cordless electric foil shaver"
+    - "quiet electric shaver"
+  target_products: 100
+  reviews_per_product: 8

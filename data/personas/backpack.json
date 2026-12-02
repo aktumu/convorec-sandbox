@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "backpack_001",
+      "gender": "female",
+      "background": "Urban college student who commutes daily by bus and walks long distances between classes and a part-time job.",
+      "ground_truth_need": "She needs a durable everyday backpack for college that comfortably carries a 15-inch laptop, textbooks, and daily essentials without straining her shoulders. Durability is the top priority because past bags failed within a year due to torn fabric and broken zippers. Comfort and weight distribution matter next since she walks and stands a lot. She prefers a professional, simple look that works in class and at work. Organization is helpful but secondary. Her target budget is around $100, with a hard maximum of $130; she is willing to pay slightly more for proven durability but not for premium branding alone.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for everyday college use.",
+        "My main concern is [[that it holds up for years without ripping or zipper failures]].",
+        "It\u2019s also important that [[it\u2019s comfortable to wear for long walks and bus commutes]].",
+        "I\u2019d really like [[a clean, professional-looking design rather than something sporty]].",
+        "I need [[a padded sleeve that fits a 15-inch laptop securely]].",
+        "I prefer [[some internal organization so books and small items don\u2019t pile together]].",
+        "Ideally, [[the price should be around $100 and not exceed $130]].",
+        "As a nice-to-have, [[I\u2019d like it to not feel bulky when it\u2019s only partially full]]."
+      ]
+    },
+    {
+      "id": "backpack_002",
+      "gender": "male",
+      "background": "Frequent international traveler who relies on carry-on luggage and stays in hostels while moving between cities.",
+      "ground_truth_need": "He is looking for a travel backpack that can function as a carry-on for EU airlines and hold clothing for 3\u20134 days along with a tablet and small electronics. Compliance with airline size limits is a dealbreaker. He dislikes heavy waist belts because he packs light and values mobility in cities. Durability matters, but weight and simplicity are more important. He wants a neutral, low-profile look that doesn\u2019t scream hiking gear. His target budget is $150, with a firm upper limit of $200 if the bag clearly meets airline requirements and packs efficiently.",
+      "context_trail": [
+        "I need a backpack for frequent travel.",
+        "The most important thing is [[that it fits EU carry-on size limits without issues]].",
+        "I really want [[a lightweight design since I\u2019ll be walking through cities all day]].",
+        "I prefer [[no bulky waist strap because I don\u2019t carry heavy loads]].",
+        "It should have [[enough space for clothes for a long weekend and small electronics]].",
+        "I care about [[a low-profile look that works in urban settings]].",
+        "My budget is [[around $150, with $200 as a hard ceiling]].",
+        "If possible, [[I\u2019d like simple compartments rather than lots of tiny pockets]]."
+      ]
+    },
+    {
+      "id": "backpack_003",
+      "gender": "unspecified",
+      "background": "Office worker who commutes by train daily and occasionally flies for short business trips.",
+      "ground_truth_need": "They want a professional-looking work backpack that reduces back and shoulder strain compared to a single-strap bag. Comfort and ergonomics are the top priority due to developing shoulder pain. It must securely carry a laptop, charger, documents, and small accessories. A sleek, professional appearance is important for office settings. Durability should be solid but not extreme. Organization is useful for chargers and papers. The budget target is $180, with a hard cap at $220, justified by daily use and health considerations.",
+      "context_trail": [
+        "I\u2019m looking for a work backpack.",
+        "My biggest priority is [[good ergonomics to reduce back and shoulder strain]].",
+        "It needs [[a well-padded laptop compartment for daily commuting]].",
+        "I want [[a professional appearance suitable for an office]].",
+        "I also need [[enough organization for chargers, documents, and small items]].",
+        "Durability matters, but [[it doesn\u2019t need to be ultra-rugged]].",
+        "I\u2019m aiming for [[a budget around $180, maxing out at $220]].",
+        "As a bonus, [[I\u2019d like it to stand upright when set on the floor]]."
+      ]
+    },
+    {
+      "id": "backpack_004",
+      "gender": "male",
+      "background": "Engineering student who carries heavy textbooks and a large laptop across campus every day.",
+      "ground_truth_need": "He needs a backpack that can reliably carry heavy loads, including multiple textbooks and a 17-inch laptop. Load-bearing durability is the most important factor since previous bags tore at the seams. A properly padded laptop sleeve is essential. Comfort comes next, especially thick shoulder straps. He values lots of internal space over sleek looks and doesn\u2019t care much about style. Organization is secondary. His target budget is $120, with a strict maximum of $150, as he is budget-conscious but willing to pay more to avoid replacements.",
+      "context_trail": [
+        "I need a backpack for school.",
+        "The top priority is [[that it can handle heavy books without tearing]].",
+        "It must [[fit and protect a 17-inch laptop]].",
+        "Comfort is important, especially [[thick, supportive shoulder straps]].",
+        "I prefer [[a large main compartment over a slim design]].",
+        "I don\u2019t really care about looks, but [[function matters more than style]].",
+        "I\u2019m trying to keep [[the budget around $120, max $150]].",
+        "Extra pockets are fine, but [[they\u2019re not a major priority]]."
+      ]
+    },
+    {
+      "id": "backpack_005",
+      "gender": "female",
+      "background": "Creative professional who splits time between coworking spaces, caf\u00e9s, and short weekend trips.",
+      "ground_truth_need": "She wants a versatile backpack that works for daily laptop carry and occasional weekend travel. Aesthetic appeal is very important, as she dislikes overly technical or tactical designs. It must still be durable enough for frequent use and protect a 13-inch laptop. Comfort is important but secondary to style and versatility. She likes smart organization for small items. Her target budget is $200, with a hard cap at $250, as she\u2019s willing to pay for design and quality combined.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "What matters most is [[a stylish design that doesn\u2019t look too technical]].",
+        "It should still [[protect a 13-inch laptop for daily work]].",
+        "I want [[enough durability for constant city use and short trips]].",
+        "Comfort is important, but [[I\u2019m okay trading a bit of padding for style]].",
+        "I really like [[thoughtful pockets for small accessories]].",
+        "I\u2019m budgeting [[around $200, with $250 as my limit]].",
+        "Ideally, [[it can double as a personal item for flights]]."
+      ]
+    },
+    {
+      "id": "backpack_006",
+      "gender": "male",
+      "background": "Outdoor enthusiast who bikes daily and goes on weekend hikes with minimal gear.",
+      "ground_truth_need": "He needs a backpack that works equally well for cycling in the city and light hiking on weekends. Stability while riding is the most important factor, so a snug fit and good weight distribution matter most. Weather resistance is next because he rides in light rain. Capacity around 25\u201330 liters is ideal. He prefers a simple, outdoorsy look. Durability is expected but not extreme. His target budget is $140, with a hard maximum of $180.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "The most important thing is [[that it stays stable and comfortable while biking]].",
+        "I need [[some weather resistance for riding in light rain]].",
+        "I\u2019m looking for [[a mid-sized capacity suitable for day hikes]].",
+        "I prefer [[a simple outdoor style rather than something flashy]].",
+        "It should be durable, but [[I don\u2019t need expedition-level toughness]].",
+        "My budget is [[around $140, with $180 as a hard cap]].",
+        "A small chest strap would be nice, but [[it\u2019s not a dealbreaker]]."
+      ]
+    },
+    {
+      "id": "backpack_007",
+      "gender": "unspecified",
+      "background": "IT professional who carries multiple electronics and accessories between home, office, and client sites.",
+      "ground_truth_need": "They need a highly organized laptop backpack that can manage cables, chargers, and small tools without becoming a tangled mess. Organization is the top priority. It must securely carry a 15-inch laptop and accessories. Durability matters because the bag is used daily. Comfort is important but secondary. The look can be utilitarian rather than stylish. The target budget is $160, with a maximum of $200, justified by daily professional use.",
+      "context_trail": [
+        "I\u2019m looking for a laptop backpack.",
+        "My top priority is [[excellent internal organization for cables and tools]].",
+        "It must [[securely hold a 15-inch laptop]].",
+        "I need [[something durable for everyday professional use]].",
+        "Comfort matters, but [[I can accept a slightly heavier bag]].",
+        "I\u2019m fine with [[a more utilitarian look over a fashionable one]].",
+        "I\u2019m aiming for [[a budget around $160, max $200]].",
+        "External pockets are useful, but [[not strictly necessary]]."
+      ]
+    },
+    {
+      "id": "backpack_008",
+      "gender": "female",
+      "background": "Graduate student who studies abroad and frequently travels between countries during breaks.",
+      "ground_truth_need": "She wants a backpack that can serve as both a daily school bag and a one-week travel pack. Versatility is the most important factor. It needs to carry books and a 15-inch laptop during the semester and clothing when traveling. Airline carry-on compatibility is very important. Durability matters since she wants to avoid frequent replacements. A minimalist design is preferred. Her budget target is $170, with a firm maximum of $220.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "The key thing is [[versatility for both school and travel]].",
+        "It needs [[to work as a carry-on for flights]].",
+        "I have to fit [[a 15-inch laptop and books during the semester]].",
+        "Durability matters because [[I don\u2019t want to replace it while abroad]].",
+        "I prefer [[a minimalist, clean design]].",
+        "My budget is [[around $170, with $220 as a hard limit]].",
+        "Compression features are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_009",
+      "gender": "male",
+      "background": "Motorcycle commuter who rides year-round and carries work and personal items daily.",
+      "ground_truth_need": "He needs a backpack suitable for motorcycle commuting, prioritizing weather resistance and secure closure. Waterproofing is the most important factor since rain exposure is frequent. Stability at speed is next, followed by durability. It should fit a laptop, change of clothes, and tools. A rugged look is fine. Comfort matters but less than security and weather protection. His target budget is $180, with a maximum of $230.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "The biggest priority is [[strong weather resistance for riding in rain]].",
+        "It also needs [[to stay secure and stable at speed]].",
+        "I need [[space for a laptop and a change of clothes]].",
+        "Durability is important because [[it\u2019ll see a lot of wear]].",
+        "I\u2019m okay with [[a rugged, utilitarian appearance]].",
+        "My budget is [[around $180, max $230]].",
+        "Extra comfort features are nice, but [[secondary to protection]]."
+      ]
+    },
+    {
+      "id": "backpack_010",
+      "gender": "female",
+      "background": "High school student involved in clubs and sports, carrying books and gear daily.",
+      "ground_truth_need": "She needs a large, durable backpack that can handle heavy books and occasional sports gear. Capacity is the top priority. Durability comes next because previous bags broke mid-year. Comfort is important due to the weight she carries. Style matters somewhat, but function comes first. Organization is helpful but not critical. Her target budget is $80, with a hard maximum of $110, as she relies on parental support.",
+      "context_trail": [
+        "I need a backpack for school.",
+        "The most important thing is [[having enough space for books and gear]].",
+        "It also needs [[to be durable enough to last the whole school year]].",
+        "Comfort matters because [[I carry a lot of weight every day]].",
+        "I\u2019d like [[a style that doesn\u2019t look childish]].",
+        "Some organization is useful, but [[it\u2019s not a top concern]].",
+        "I need to keep [[the budget around $80, max $110]].",
+        "Water bottle pockets are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_011",
+      "gender": "male",
+      "background": "Photography hobbyist who hikes and travels with camera gear and a laptop.",
+      "ground_truth_need": "He wants a backpack that can safely carry DSLR gear, accessories, and a laptop in one bag. Gear protection is the top priority, especially padded and configurable compartments. Comfort while hiking comes next. Weather resistance is important for outdoor shoots. He wants side or quick access to the camera. Style is secondary. His target budget is $220, with a maximum of $300 for the right design.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "My main priority is [[safe, padded storage for camera gear]].",
+        "It also needs [[to be comfortable for hiking and long walks]].",
+        "Weather protection matters because [[I shoot outdoors often]].",
+        "I\u2019d really like [[quick or side access to my camera]].",
+        "I need [[space for a laptop as well]].",
+        "I\u2019m budgeting [[around $220, with $300 as the upper limit]].",
+        "Looks matter a bit, but [[function is more important]]."
+      ]
+    },
+    {
+      "id": "backpack_012",
+      "gender": "unspecified",
+      "background": "Minimalist commuter who carries only a laptop and a few essentials to work.",
+      "ground_truth_need": "They want a compact laptop backpack that avoids unnecessary bulk. Small size is the most important factor. It must fit a 14\u201315-inch laptop and minimal accessories. Durability should be reasonable for daily commuting. A clean, understated look is preferred. Comfort is important but secondary given the light load. Their target budget is $120, with a strict maximum of $150.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "The key thing is [[a compact size that doesn\u2019t feel bulky]].",
+        "It still needs [[to fit a 14\u201315 inch laptop]].",
+        "I want [[a clean, minimalist appearance]].",
+        "Durability matters, but [[it doesn\u2019t need to be heavy-duty]].",
+        "Comfort is important, though [[I won\u2019t be carrying much weight]].",
+        "I\u2019m aiming for [[a budget around $120, max $150]].",
+        "Extra features are fine, but [[simplicity is preferred]]."
+      ]
+    },
+    {
+      "id": "backpack_013",
+      "gender": "male",
+      "background": "Warehouse technician who carries tools, documents, and a laptop between job sites.",
+      "ground_truth_need": "He needs a tough, utilitarian backpack that can take abuse in industrial environments. Durability is the absolute priority. It must lie flat when set down and have multiple compartments for tools and gear. Laptop protection is required but secondary. Comfort matters, though aesthetics do not. He is willing to pay for toughness. Target budget is $150, with a hard cap at $200.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "The top priority is [[extreme durability for rough work environments]].",
+        "I need [[lots of compartments for tools and gear]].",
+        "It should [[lie flat on the ground when opened]].",
+        "I still need [[a padded laptop section]].",
+        "I don\u2019t care about looks, just [[function over style]].",
+        "My budget is [[around $150, with $200 as a hard limit]].",
+        "Comfort matters, but [[it\u2019s secondary to toughness]]."
+      ]
+    },
+    {
+      "id": "backpack_014",
+      "gender": "female",
+      "background": "Beach-loving remote worker who often carries a laptop outdoors and on short trips.",
+      "ground_truth_need": "She wants a backpack that can handle sand, light rain, and outdoor use while still carrying a laptop safely. Water resistance is the top priority. Durability against abrasion is next. It must fit a 13-inch laptop and daily items. She prefers a casual, outdoorsy style. Comfort matters moderately. Her target budget is $140, with a maximum of $180.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "The most important thing is [[good water resistance for outdoor use]].",
+        "It also needs [[to hold up against sand and wear]].",
+        "I need [[a secure sleeve for a 13-inch laptop]].",
+        "I prefer [[a casual, outdoorsy look]].",
+        "Comfort is important, but [[I won\u2019t overload it]].",
+        "I\u2019m budgeting [[around $140, max $180]].",
+        "Extra tech features are nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_015",
+      "gender": "male",
+      "background": "Longboard-riding college student who uses his backpack as his primary daily carry.",
+      "ground_truth_need": "He needs a backpack that stays secure while longboarding and can carry a laptop and daily essentials. Stability while riding is the top priority. Laptop protection is next. He would like, but does not require, external straps for a board. Durability is important for daily use. Style can be sporty. His target budget is $110, with a hard max of $150.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "The main thing is [[that it stays stable while longboarding]].",
+        "It needs [[to protect my laptop during daily use]].",
+        "External straps for a board would be nice, but [[they\u2019re optional]].",
+        "Durability matters because [[I use it every day]].",
+        "I\u2019m fine with [[a sporty or casual style]].",
+        "I\u2019m trying to stay [[around $110, max $150]].",
+        "Extra storage is helpful, but [[not a top concern]]."
+      ]
+    },
+    {
+      "id": "backpack_016",
+      "gender": "unspecified",
+      "background": "Graduate researcher who carries books, binders, and electronics across campus daily.",
+      "ground_truth_need": "They want a backpack that balances durability and organization for academic use. Reliability is the top concern because replacements disrupt work. It must hold books, binders, and a laptop comfortably. Organization for papers and accessories is important. Comfort matters for long days. Style is secondary. Their target budget is $130, with a hard cap of $170.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "The most important thing is [[reliability so it doesn\u2019t fail mid-semester]].",
+        "It needs [[to carry books, binders, and a laptop easily]].",
+        "Good organization matters for [[keeping papers and gear separated]].",
+        "Comfort is important because [[I\u2019m on campus all day]].",
+        "Style isn\u2019t critical, but [[I prefer something simple]].",
+        "I\u2019m budgeting [[around $130, max $170]].",
+        "Water resistance would be nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_017",
+      "gender": "female",
+      "background": "Young professional who flies several times a year and uses one bag for work and travel.",
+      "ground_truth_need": "She wants a backpack that works as a personal item on flights and as a daily work bag. Airline compatibility is the top priority. It must fit a laptop, documents, and travel essentials. A professional look is important. Durability matters, but weight should stay reasonable. Her target budget is $190, with a hard maximum of $240.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "The most important thing is [[that it works as a flight personal item]].",
+        "It needs [[to fit my laptop and work documents]].",
+        "I want [[a professional look suitable for meetings]].",
+        "Durability matters, but [[I don\u2019t want it to be too heavy]].",
+        "Some internal organization is useful, but [[not critical]].",
+        "My budget is [[around $190, with $240 as the max]].",
+        "External pockets are nice, but [[not a deciding factor]]."
+      ]
+    },
+    {
+      "id": "backpack_018",
+      "gender": "male",
+      "background": "Backpacking enthusiast planning short 3\u20135 day trips in mountainous regions.",
+      "ground_truth_need": "He is looking for a backpack suitable for multi-day backpacking trips with a focus on comfort and load support. Carry comfort is the top priority, including proper suspension and hip support. Capacity for several days of gear is essential. Durability is important but expected at this level. He doesn\u2019t need many pockets. His target budget is $140, with a strict maximum of $180.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "The most important thing is [[comfort and support for multi-day hikes]].",
+        "I need [[enough capacity for 3\u20135 days of gear]].",
+        "Durability is important, but [[I expect it at this level]].",
+        "I actually prefer [[fewer pockets and a simpler layout]].",
+        "Weight matters, but [[not at the expense of comfort]].",
+        "I\u2019m trying to keep [[the budget around $140, max $180]].",
+        "Color and style don\u2019t matter as long as [[it performs well]]."
+      ]
+    },
+    {
+      "id": "backpack_019",
+      "gender": "unspecified",
+      "background": "Daily cyclist who uses public transport and carries work items in crowded cities.",
+      "ground_truth_need": "They need a compact, durable backpack that performs well in crowded urban environments. Maneuverability is the top priority so it doesn\u2019t snag or feel bulky. Weather resistance is important due to cycling. It must fit a laptop and daily items. Comfort matters moderately. Their target budget is $125, with a hard cap of $160.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "The top priority is [[a slim profile for crowded city travel]].",
+        "I also need [[some weather resistance for cycling]].",
+        "It has to [[fit my laptop and daily essentials]].",
+        "Durability matters because [[I use it every day]].",
+        "Comfort is important, but [[the load is usually light]].",
+        "I\u2019m aiming for [[around $125, with $160 max]].",
+        "Extra features are fine, but [[not necessary]]."
+      ]
+    },
+    {
+      "id": "backpack_020",
+      "gender": "female",
+      "background": "Design-conscious student who wants one reliable backpack for school and casual travel.",
+      "ground_truth_need": "She wants a backpack that blends durability with a refined, modern look. Visual appeal is the top priority because she dislikes purely sporty bags. It must still handle daily school use with a laptop and books. Durability is important but balanced with aesthetics. Comfort matters for daily wear. Her target budget is $150, with a hard maximum of $200, justified by wanting one long-term bag.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "The most important thing is [[a modern, design-forward look]].",
+        "It still needs [[to work for daily school use]].",
+        "Durability matters because [[I want it to last several years]].",
+        "Comfort is important since [[I wear it every day]].",
+        "I prefer [[a balance between structure and flexibility]].",
+        "I\u2019m budgeting [[around $150, with $200 as my limit]].",
+        "Extra travel features are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_021",
+      "gender": "male",
+      "background": "Consultant who walks between client offices and uses the same bag for flights, meetings, and daily commuting.",
+      "ground_truth_need": "He needs a professional work backpack that protects a 16-inch laptop and keeps cables, chargers, and documents organized without looking tactical. The top priority is a polished, office-appropriate appearance paired with practical access for commuting and travel. Comfort matters because he walks a lot, but he won\u2019t carry extreme weight. He prefers a structured bag that stands on its own and doesn\u2019t slump. Water resistance is a plus for rainy sidewalks. Target budget is $220 with a hard maximum of $300; he\u2019ll pay more for durability and workmanship, not brand hype. :contentReference[oaicite:0]{index=0}",
+      "context_trail": [
+        "I\u2019m looking for a backpack for work and travel.",
+        "The most important thing is [[a professional, office-appropriate look]].",
+        "It needs [[a protective laptop compartment for a 16-inch device]].",
+        "I want [[good internal organization for chargers, papers, and small items]].",
+        "Comfort matters because [[I walk a lot between transit and offices]].",
+        "I prefer [[a structured bag that doesn\u2019t slump or collapse]].",
+        "My budget is [[around $220, with $300 as a hard max]].",
+        "Water resistance is nice, but [[it\u2019s not a dealbreaker]]."
+      ]
+    },
+    {
+      "id": "backpack_022",
+      "gender": "female",
+      "background": "Rainy-climate commuter who bikes and takes the subway, carrying a laptop and books nearly every day.",
+      "ground_truth_need": "She needs a backpack that keeps her gear dry during heavy rain and splashes while biking. Weatherproof performance is the dealbreaker, because past bags soaked notebooks and electronics. It must fit a 13-inch laptop plus a couple of binders and books. She prefers a streamlined shape that\u2019s easy in crowded trains and doesn\u2019t stick out. Comfort is important but secondary to staying dry. She\u2019s okay with a simple, utilitarian look. Target budget is $110 with a hard cap of $160; she\u2019ll stretch only for truly reliable rain protection.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for commuting.",
+        "The main priority is [[strong rain protection that actually keeps things dry]].",
+        "It must [[fit a 13-inch laptop and school materials]].",
+        "I want [[a slim profile for crowded trains]].",
+        "Comfort matters, but [[I\u2019ll trade a bit for better weatherproofing]].",
+        "I\u2019m fine with [[a utilitarian style over something fashionable]].",
+        "My budget is [[around $110, with $160 as my max]].",
+        "Extra pockets are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_023",
+      "gender": "male",
+      "background": "Gym-after-work commuter who carries office items plus workout clothes on most weekdays.",
+      "ground_truth_need": "He needs an everyday backpack that can carry a laptop and office essentials while also fitting gym clothes and shoes several times a week. Capacity for the gym add-on is the primary driver, since he hates juggling a second bag. It must protect a 15-inch laptop and have enough separation to keep sweaty items away from electronics. Comfort matters for walking and transit. He prefers a clean, neutral look. Target budget is $150 with a firm maximum of $200; he\u2019ll pay more if the compartments actually solve the gym/work separation problem.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for daily use.",
+        "The most important thing is [[room for both work stuff and gym gear without a second bag]].",
+        "It needs [[a safe compartment for a 15-inch laptop]].",
+        "I really want [[separation so shoes or clothes don\u2019t mix with electronics]].",
+        "Comfort matters because [[I carry it on transit and short walks]].",
+        "I prefer [[a simple, neutral look for the office]].",
+        "My budget is [[around $150, max $200]].",
+        "A water bottle pocket is nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_024",
+      "gender": "unspecified",
+      "background": "One-bag traveler who does frequent weekend trips and wants to avoid checking luggage whenever possible.",
+      "ground_truth_need": "They want a travel backpack optimized for 2\u20134 day trips that stays within typical carry-on constraints and packs efficiently. Carry-on suitability is the dealbreaker, followed by clamshell-style packing access to avoid a bottomless pit. They dislike bulky hip belts and want the bag to feel manageable in city streets and hostels. It should fit a tablet and small tech kit, not necessarily a full laptop. Durability is important but secondary to travel usability. Target budget is $170 with a hard maximum of $230.",
+      "context_trail": [
+        "I\u2019m looking for a travel backpack.",
+        "The main priority is [[carry-on compatibility so I don\u2019t have to check a bag]].",
+        "I\u2019d really like [[packing access that makes it easy to organize clothes]].",
+        "I prefer [[no bulky hip belt since I travel fairly light]].",
+        "It should feel [[manageable in crowded cities and hostels]].",
+        "I need space for tech, but [[a tablet slot is enough]].",
+        "My budget is [[around $170, with $230 as the max]].",
+        "I\u2019m not picky about style as long as [[it\u2019s not overly outdoorsy]]."
+      ]
+    },
+    {
+      "id": "backpack_025",
+      "gender": "female",
+      "background": "Art student who carries sketchbooks, a laptop, and supplies and hates digging through one giant compartment.",
+      "ground_truth_need": "She needs a backpack with strong organization so supplies don\u2019t get crushed or lost at the bottom. Organization is the top priority: multiple compartments, quick-access pockets, and a layout that separates delicate items. It must fit a 15-inch laptop and a large sketchbook. Durability matters because she\u2019s rough on zippers and seams. Comfort is moderate. She prefers a slightly stylish look but won\u2019t sacrifice function. Target budget is $90 with a hard cap of $140; she\u2019ll pay toward the top only if the internal layout is truly useful.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school.",
+        "My main priority is [[lots of usable compartments so everything isn\u2019t a messy pile]].",
+        "It has to [[fit a 15-inch laptop safely]].",
+        "I need [[space for a large sketchbook without bending it]].",
+        "Durability matters because [[my bags usually fail at zippers and seams]].",
+        "I\u2019d like it to look decent, but [[function comes first]].",
+        "My budget is [[around $90, with $140 as the absolute max]].",
+        "A top quick-access pocket would be nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_026",
+      "gender": "male",
+      "background": "Motorcycle rider who camps on weekends and carries tech and small essentials in unpredictable weather.",
+      "ground_truth_need": "He needs a high-capacity backpack that can handle weekend camping by motorcycle while also protecting a tablet or laptop. Weather protection is the dealbreaker, ideally waterproof materials or a reliable rain cover. He wants multiple compartments so gear doesn\u2019t shift while riding. Comfort and stability matter, including a sternum strap. He prefers rugged construction and durable zippers. Style is unimportant. Target budget is $180 with a hard maximum of $260, since he\u2019s trying to avoid replacing cheaper bags that fail in rain and abrasion.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for riding and camping.",
+        "The biggest priority is [[serious rain protection for unpredictable weather]].",
+        "I need [[high capacity for weekend gear]].",
+        "I want [[multiple compartments so things don\u2019t shift around]].",
+        "It should include [[a padded section for a tablet or laptop]].",
+        "Stability matters, so [[a sternum strap would help]].",
+        "My budget is [[around $180, with $260 as the max]].",
+        "I don\u2019t care about looks as long as [[it\u2019s rugged]]."
+      ]
+    },
+    {
+      "id": "backpack_027",
+      "gender": "unspecified",
+      "background": "Minimal traveler who wants a small daypack that can compress into a larger backpacking pack.",
+      "ground_truth_need": "They need a compact daypack that can be flattened or stuffed into a larger backpacking pack for international trips. Packability is the top priority: it must compress well without awkward rigid frames. It should still fit a 13-inch laptop and charger for flights and caf\u00e9 work. Basic durability is important because they\u2019re tired of flimsy nylon bags tearing. They prefer a simple design with minimal dangling straps. Target budget is $80 with a hard cap of $130; they\u2019ll pay more if packability and durability are both proven.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for travel.",
+        "The key thing is [[that it can compress flat to pack inside a larger bag]].",
+        "It still needs [[to carry a 13-inch laptop and charger]].",
+        "I want [[better durability than flimsy lightweight nylon bags]].",
+        "I prefer [[a simple design without lots of dangling straps]].",
+        "Comfort matters, but [[the load will usually be light]].",
+        "My budget is [[around $80, with $130 as my max]].",
+        "Extra organization is nice, but [[not a priority]]."
+      ]
+    },
+    {
+      "id": "backpack_028",
+      "gender": "male",
+      "background": "Tactical-gear fan who uses a backpack daily and wants something oversized and modular for constant travel.",
+      "ground_truth_need": "He wants a very large, modular backpack with external attachment points for pouches and gear, plus enough space for a 17-inch laptop. Modularity is the top priority because he relies on customizable loadouts. Durability is next; he\u2019s tired of bags failing after months of hard travel. Comfort features like strong shoulder straps matter, but he can accept weight. He prefers a rugged, utilitarian aesthetic. Budget is flexible, with a target around $250 and a hard maximum of $400, justified by repeated replacements in the past.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "My main priority is [[a modular setup with attachment points for extra pouches]].",
+        "I need [[a very large capacity for constant travel]].",
+        "It must [[fit a 17-inch laptop]].",
+        "Durability is crucial because [[my bags usually fail in under a year]].",
+        "I can tolerate weight if [[the straps are genuinely supportive]].",
+        "I\u2019m budgeting [[around $250, with $400 as a hard limit]].",
+        "I prefer rugged styling, but [[performance is what matters]]."
+      ]
+    },
+    {
+      "id": "backpack_029",
+      "gender": "female",
+      "background": "Commuter who carries a lunch container daily and hates when bags tip over or leak into other items.",
+      "ground_truth_need": "She needs a structured commuter backpack that can fit a laptop, documents, and a medium-large lunch container without crushing it. Structure and carry stability are the top priority so items don\u2019t shift and the bag doesn\u2019t topple over. Laptop protection is essential. She wants easy access pockets for keys and transit card. Durability matters, especially for the top handle and zippers. Style should be simple and office-friendly. Target budget is $160 with a hard maximum of $210.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for commuting.",
+        "The top priority is [[a structured bag that keeps items stable and upright]].",
+        "It needs [[space for a lunch container without getting crushed]].",
+        "I also need [[a protective laptop compartment]].",
+        "Quick access matters, so [[a small pocket for keys and card is important]].",
+        "Durability matters, especially [[strong zippers and a reliable top handle]].",
+        "My budget is [[around $160, with $210 as the max]].",
+        "A bottle pocket is nice, but [[not a dealbreaker]]."
+      ]
+    },
+    {
+      "id": "backpack_030",
+      "gender": "male",
+      "background": "Budget-conscious student who bikes to campus and carries a tablet and a few books, not much else.",
+      "ground_truth_need": "He needs a lightweight, compact backpack for biking to school that fits a 10-inch tablet and two to three books. Low cost is the primary driver, because he\u2019s paying out of pocket and just needs something functional. Weight and comfort are important since he bikes daily. Durability should be decent, but he\u2019s realistic about tradeoffs at a low price. He prefers a simple, understated design. Target budget is $35 with a hard maximum of $60, and he\u2019s willing to sacrifice premium materials for affordability.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "My main priority is [[keeping it cheap\u2014ideally under $60]].",
+        "It needs [[to be lightweight for biking]].",
+        "I only need [[enough room for a 10-inch tablet and a few books]].",
+        "Comfort matters, but [[I\u2019m carrying a pretty light load]].",
+        "I still want [[reasonable durability for daily use]].",
+        "I prefer [[a simple look without loud branding]].",
+        "Extra pockets are fine, but [[not necessary]]."
+      ]
+    },
+    {
+      "id": "backpack_031",
+      "gender": "unspecified",
+      "background": "Frequent flyer who wants one compact bag that slides under airline seats and doesn\u2019t look huge in caf\u00e9s.",
+      "ground_truth_need": "They want a small-to-medium travel daypack that fits under an airline seat as a personal item, stays tidy in caf\u00e9s, and doesn\u2019t look oversized. Compactness is the top priority. It should still fit a light jacket, water bottle, and a small camera. They want at least two compartments so items don\u2019t tumble together. Light weather resistance is preferred. Durability should be good for years of weekend trips. Target budget is $90 with a hard cap of $140.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for travel days.",
+        "The most important thing is [[a compact size that fits under an airline seat]].",
+        "I want [[a shape that doesn\u2019t feel huge in caf\u00e9s or transit]].",
+        "I need [[at least two compartments to avoid a single messy pocket]].",
+        "It should hold [[a light jacket, water bottle, and small camera]].",
+        "Some rain resistance is nice, but [[it doesn\u2019t need to be fully waterproof]].",
+        "My budget is [[around $90, max $140]].",
+        "Style matters a bit, but [[function comes first]]."
+      ]
+    },
+    {
+      "id": "backpack_032",
+      "gender": "female",
+      "background": "Healthcare worker who does long shifts and carries a laptop, snacks, and personal items between home and workplace.",
+      "ground_truth_need": "She needs a comfortable backpack that won\u2019t aggravate shoulder pain during long commutes and long workdays. Comfort is the dealbreaker, especially supportive straps and breathable back panel. It must fit a 14-inch laptop, a water bottle, snacks, and small personal items. Durability is important since it will be used daily, but she prioritizes comfort over extreme ruggedness. She prefers a calm, professional appearance. Target budget is $140 with a hard maximum of $190, because she\u2019s willing to pay for comfort but not luxury branding.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for daily commuting.",
+        "The biggest priority is [[comfort that won\u2019t worsen my shoulder pain]].",
+        "It needs [[supportive straps and a breathable back panel]].",
+        "I need [[space for a 14-inch laptop plus snacks and essentials]].",
+        "Durability matters because [[I\u2019ll use it every day]].",
+        "I prefer [[a professional look rather than something sporty]].",
+        "My budget is [[around $140, with $190 as the max]].",
+        "External pockets are nice, but [[not a requirement]]."
+      ]
+    },
+    {
+      "id": "backpack_033",
+      "gender": "male",
+      "background": "Photographer who wants to ditch multiple bags and carry camera kit, tripod, and a laptop in one pack.",
+      "ground_truth_need": "He needs a single backpack that replaces separate camera, tripod, and personal-item bags. Consolidation is the top priority: configurable padded camera storage plus space for non-camera items. He also wants a laptop sleeve for a 13-inch device and straps for a tripod. Comfort is important for hiking and city walking. Weather resistance matters, but he can use a cover if needed. He dislikes designs that require laying the entire bag flat to access everything. Target budget is $240 with a hard maximum of $320.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for camera and daily carry.",
+        "The main priority is [[one bag that replaces my camera bag and personal bag]].",
+        "I need [[padded, configurable space for camera gear]].",
+        "It should have [[a way to carry a tripod externally]].",
+        "I also need [[a sleeve for a 13-inch laptop]].",
+        "Comfort matters because [[I\u2019ll hike and walk with it]].",
+        "My budget is [[around $240, max $320]].",
+        "I\u2019d prefer access that\u2019s quick, but [[it\u2019s not a strict dealbreaker]]."
+      ]
+    },
+    {
+      "id": "backpack_034",
+      "gender": "unspecified",
+      "background": "Commuter in a wet climate who is tired of soaked books and wants a tougher everyday bag for classes.",
+      "ground_truth_need": "They need a school backpack that handles frequent rain without wetting books and electronics. Rain resistance is the top priority. It should be similar in capacity to a standard school bag, fitting textbooks, notebooks, and optionally a laptop sleeve. Durability is important because they\u2019ve seen fabric sag and tear in cheaper bags. They don\u2019t need a ton of specialized pockets. Target budget is $85 with a hard cap of $120; they want value and are willing to wait for a sale.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school.",
+        "The most important thing is [[strong rain resistance for frequent bad weather]].",
+        "I need [[a normal school-sized capacity for books and notebooks]].",
+        "Durability matters because [[I\u2019m tired of bags sagging and tearing]].",
+        "A laptop sleeve is nice, but [[not required]].",
+        "I don\u2019t need many pockets, so [[a simple layout is fine]].",
+        "My budget is [[under $120, ideally around $85]].",
+        "A bottle pocket would be convenient, but [[not a dealbreaker]]."
+      ]
+    },
+    {
+      "id": "backpack_035",
+      "gender": "male",
+      "background": "Weekend camper who also needs a daily pack for commuting and wants one do-it-all option.",
+      "ground_truth_need": "He wants one backpack that can handle light camping weekends and daily commuting without feeling like a giant hiking pack. Versatility is the top priority. He wants around 30\u201335 liters so it can carry extra layers and gear, but still look normal in an office. Durability matters due to repeated zipper failures in past bags. Comfort is important, especially with a chest strap, but he doesn\u2019t want a huge hip belt. Target budget is $150 with a hard maximum of $220.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for everyday use.",
+        "The top priority is [[a do-it-all bag for commuting and weekend camping]].",
+        "I\u2019m aiming for [[around 30\u201335 liters of capacity]].",
+        "Durability is crucial because [[my old bags kept failing at the zippers]].",
+        "Comfort matters, especially [[a good chest strap for stability]].",
+        "I\u2019d rather avoid [[a big hip belt]].",
+        "My budget is [[around $150, with $220 as the max]].",
+        "Style isn\u2019t huge, but [[I don\u2019t want it to look like expedition gear]]."
+      ]
+    },
+    {
+      "id": "backpack_036",
+      "gender": "female",
+      "background": "New graduate who is constantly on the move and prefers lots of small pockets for everyday carry.",
+      "ground_truth_need": "She needs an everyday backpack for constant errands and day trips, prioritizing easy access and lots of small pockets rather than one large dump compartment. Organization is the dealbreaker. It must include a laptop pocket for occasional work days. She likes a flap-top or roll-top vibe but doesn\u2019t want something overly outdoorsy. Durability should be good for daily use. Target budget is $120 with a hard maximum of $170; she\u2019s willing to pay for clever pocketing and comfort but not gimmicky extras.",
+      "context_trail": [
+        "I\u2019m looking for an everyday backpack.",
+        "The most important thing is [[lots of small pockets so everything is easy to find]].",
+        "It needs [[a dedicated laptop pocket]].",
+        "I really like [[a flap-top or roll-top style]].",
+        "I want durability because [[it\u2019ll be used constantly]].",
+        "I prefer [[something not too outdoorsy-looking]].",
+        "My budget is [[around $120, max $170]].",
+        "A bottle pocket is nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_037",
+      "gender": "unspecified",
+      "background": "Student who wants a stylish bag for campus but also needs real protection for a laptop in bad weather.",
+      "ground_truth_need": "They want a backpack that looks stylish enough for campus but can handle rainy walks and protect a laptop. Laptop protection is the dealbreaker, including good padding and a secure compartment. Weather resistance comes next. They want a moderate capacity for books and daily items, and they dislike overly bulky bags. Organization is useful but not the main point. Target budget is $130 with a hard maximum of $180; they\u2019ll pay more if the laptop protection is clearly better than typical school bags.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school.",
+        "The main priority is [[excellent protection for my laptop]].",
+        "I also need [[some rain resistance for walking in bad weather]].",
+        "It should have [[enough room for books and daily items]].",
+        "I don\u2019t want it huge, so [[a not-too-bulky profile matters]].",
+        "Some organization is nice, but [[not the top priority]].",
+        "My budget is [[around $130, with $180 as the max]].",
+        "I\u2019d like it to look good, but [[function comes first]]."
+      ]
+    },
+    {
+      "id": "backpack_038",
+      "gender": "male",
+      "background": "Gadget-heavy traveler who sometimes carries two laptops plus tablets and chargers during trips.",
+      "ground_truth_need": "He needs a backpack that can safely carry two laptops during travel days and keep multiple chargers from tangling. Multi-device capacity is the dealbreaker. Organization is next, specifically pockets that separate chargers and cables. Comfort matters because airports involve long walks, but he can accept some weight. He prefers a functional look over fashion. Durability should be solid. Target budget is $200 with a hard maximum of $280, since replacing failed bags mid-trip is a nightmare.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for work and travel.",
+        "The biggest priority is [[space to safely carry two laptops on travel days]].",
+        "I really need [[organization that keeps chargers and cables separated]].",
+        "Comfort matters because [[I walk a lot in airports]].",
+        "I\u2019m okay with a heavier bag if [[it manages the tech load well]].",
+        "I prefer [[function over fashion]].",
+        "My budget is [[around $200, with $280 as the max]].",
+        "Extra compartments are fine, but [[I don\u2019t need anything flashy]]."
+      ]
+    },
+    {
+      "id": "backpack_039",
+      "gender": "female",
+      "background": "Festival-goer who also attends classes and wants one backpack that works for both settings.",
+      "ground_truth_need": "She needs a backpack that can handle outdoor festivals and still look acceptable for school. Durability is the top priority because it will be tossed around and worn for long hours. Water resistance is important for unexpected rain. It must protect a laptop and not be overly bulky. She wants some personalizable surfaces or attachment points for pins, but that\u2019s secondary. Comfort matters for long standing days. Target budget is $100 with a hard maximum of $160.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "The most important thing is [[durability for rough festival use]].",
+        "I\u2019d like [[some water resistance for surprise rain]].",
+        "It needs [[to protect my laptop for school]].",
+        "I don\u2019t want it huge, so [[not-too-bulky matters]].",
+        "It\u2019d be cool if [[there\u2019s a way to add pins or personalize it]].",
+        "My budget is [[around $100, with $160 as the max]].",
+        "A more polished look is nice, but [[not as important as toughness]]."
+      ]
+    },
+    {
+      "id": "backpack_040",
+      "gender": "unspecified",
+      "background": "Book-heavy commuter who is frustrated with blown-out fabric and wants a simple, long-lasting school bag.",
+      "ground_truth_need": "They need a straightforward backpack for carrying several heavy books daily without sagging or tearing. Load durability is the dealbreaker, especially strong stitching and abrasion-resistant bottom fabric. It should fit a 15-inch laptop occasionally and have at least one secondary compartment for small items. Comfort is important because of the weight. They don\u2019t want complex straps or hiking harnesses. Target budget is $70 with a hard maximum of $120; they want the best longevity per dollar and are wary of paying extra for looks.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school.",
+        "The main priority is [[handling heavy books without sagging or tearing]].",
+        "Comfort matters because [[the load gets pretty heavy]].",
+        "I\u2019d like [[a reinforced bottom or tough fabric where it wears out first]].",
+        "It should [[fit a 15-inch laptop when I need it]].",
+        "I want [[at least one extra compartment for small items]].",
+        "My budget is [[around $70, with $120 as a hard max]].",
+        "I prefer simple straps, so [[no complicated hiking harness]]."
+      ]
+    },
+    {
+      "id": "backpack_041",
+      "gender": "female",
+      "background": "Graduate student who cycles daily and carries a laptop and research materials between labs and home.",
+      "ground_truth_need": "She needs a backpack that can withstand daily cycling and keep her research documents, laptop, and lab accessories dry and well-organized. Weatherproofing is the top priority, because unprotected papers and electronics have been damaged before from rain. Next is organization: distinct compartments for documents, laptop, and small tools. Comfort is important for long rides, especially breathable padding. A slim profile that doesn\u2019t snag on coat tails is preferred. Her target budget is $140 with a hard maximum of $190, justified by frequent use and the need to protect sensitive materials.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for cycling and school.",
+        "The main priority is [[weatherproofing that protects my documents and electronics]].",
+        "I also need [[distinct compartments for research materials and accessories]].",
+        "A snug fit that [[doesn\u2019t snag on my coat while cycling]] is important.",
+        "Comfort matters, especially [[breathable padding for long rides]].",
+        "I want [[a slim profile that stays close to my back]].",
+        "My budget is [[around $140, with $190 as my hard cap]].",
+        "It\u2019s nice if [[there\u2019s a secure phone pocket up front]]."
+      ]
+    },
+    {
+      "id": "backpack_042",
+      "gender": "male",
+      "background": "Technology consultant who travels frequently for work and carries multiple devices.",
+      "ground_truth_need": "He requires a professional travel backpack that securely stores multiple devices, including a 15-inch laptop and tablet, while still fitting within carry-on size constraints. Device protection is the top priority. After that, airline carry-on compliance is crucial to avoid checked baggage fees. He also values organization for accessories like chargers and external drives. Comfort for long airport walks is important. A sleek, understated look is preferred. Target budget is $230 with a hard cap of $300, as he\u2019s willing to pay for quality and reliability.",
+      "context_trail": [
+        "I\u2019m looking for a travel and work backpack.",
+        "The biggest priority is [[secure protection for my multiple devices]].",
+        "It needs [[to fit carry-on size limits for flights]].",
+        "Good organization for accessories like chargers [[matters a lot]].",
+        "Comfort is important because [[I walk long distances in airports]].",
+        "I prefer [[a sleek, understated look]].",
+        "My budget is [[around $230, with $300 as max]].",
+        "A water bottle pocket would be nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_043",
+      "gender": "unspecified",
+      "background": "Artist who carries supplies, sketchbooks, and a light laptop to classes and caf\u00e9s.",
+      "ground_truth_need": "They need a backpack with creative organization that protects art supplies and sketchbooks without causing any bending or crumpling. Protection for flat items and a dedicated padded laptop section for a 14-inch device are essential. Comfort for walking between classes and caf\u00e9s is important. They\u2019d also like a bit of style that feels artistic rather than plain or sporty. Durability and weather resistance are useful but secondary to safe storage. Target budget is $130 with a strict cap at $180.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for art classes and caf\u00e9s.",
+        "My main priority is [[safe, flat storage for sketchbooks and supplies]].",
+        "It must [[protect my 14-inch laptop]].",
+        "Comfort matters because [[I walk between classes and caf\u00e9s]].",
+        "I\u2019d like [[a bit of artistic style, not plain or sporty]].",
+        "Durability is important, but [[secondary to storage]].",
+        "My budget is [[around $130, max $180]].",
+        "A bottle pocket is nice, but [[not necessary]]."
+      ]
+    },
+    {
+      "id": "backpack_044",
+      "gender": "female",
+      "background": "Casual traveler who likes weekend getaways and needs something flexible yet stylish.",
+      "ground_truth_need": "She wants a backpack that serves for weekend travel and casual daily use without looking too rugged or technical. A versatile design that accommodates clothes for 2\u20133 days and a tablet is her top priority. Next, aesthetics matter: she prefers a stylish, modern look. Comfort for walking and public transport matters. Weather resistance is a bonus but not essential. Target budget is $170 with a hard cap at $230; she\u2019ll spend more for style and versatility combined.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for travel and daily use.",
+        "My top priority is [[a versatile design for 2\u20133 day getaways]].",
+        "I also want [[a stylish, modern look]].",
+        "Comfort matters because [[I walk a lot during travel]].",
+        "It should [[fit a tablet and clothes]].",
+        "Weather resistance would be nice, but [[not essential]].",
+        "My budget is [[around $170, max $230]].",
+        "Easy-to-reach pockets are nice, but [[not a must]]."
+      ]
+    },
+    {
+      "id": "backpack_045",
+      "gender": "male",
+      "background": "Urban commuter who needs a lightweight, sleek pack for tech and daily essentials.",
+      "ground_truth_need": "He needs a lightweight backpack that fits a 13-inch laptop, chargers, and daily essentials without extra bulk or weight. Compactness and minimal bulk is the primary concern. Next is protection for the laptop and tech gear. Looks matter too\u2014he wants something sleek and urban. Water resistance is important for errand runs in light rain. Organization for small accessories is helpful. Target budget is $120 with a hard cap at $160.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for daily commuting.",
+        "The biggest priority is [[a lightweight, sleek profile with minimal bulk]].",
+        "It needs [[proper protection for my 13-inch laptop]].",
+        "I also want [[some weather resistance for errands in light rain]].",
+        "I prefer [[a sleek, urban design]].",
+        "Organization for small accessories would be nice, but [[not critical]].",
+        "My budget is [[around $120, max $160]].",
+        "A bottle pocket is nice, but [[not necessary]]."
+      ]
+    },
+    {
+      "id": "backpack_046",
+      "gender": "male",
+      "background": "City-based consultant who alternates between office days, client visits, and short domestic flights.",
+      "ground_truth_need": "He needs a professional backpack that transitions cleanly between office use and air travel. Professional appearance is the top priority because he meets clients regularly and wants to avoid anything that looks sporty or tactical. It must securely hold a 15-inch laptop, documents, and chargers. Organization matters for quick access during security checks. Comfort is important but secondary, since loads are moderate. He values structure so the bag stands upright. Target budget is $210 with a hard maximum of $280, reflecting daily use and frequent travel.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for work and travel.",
+        "The most important thing is [[a professional look that works in client meetings]].",
+        "It needs [[secure storage for a 15-inch laptop and documents]].",
+        "Good organization matters for [[quick access during airport security]].",
+        "I like [[a structured bag that stands upright]].",
+        "Comfort is important, but [[I don\u2019t carry very heavy loads]].",
+        "My budget is [[around $210, with $280 as a hard cap]].",
+        "Water resistance is nice, but [[not critical]]."
+      ]
+    },
+    {
+      "id": "backpack_047",
+      "gender": "female",
+      "background": "Undergraduate student living on campus and carrying books, laptop, and daily essentials.",
+      "ground_truth_need": "She needs a reliable school backpack that lasts through college without ripping or broken zippers. Durability is the dealbreaker, since previous backpacks failed mid-semester. It must fit a 14-inch laptop, several textbooks, and notebooks. Comfort matters due to long days on campus. Style is secondary but she prefers something simple and not childish. Organization is useful but not the main driver. Target budget is $90 with a hard maximum of $130, as she\u2019s budget-conscious but wants to avoid replacements.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for college.",
+        "The most important thing is [[durability that lasts multiple years]].",
+        "It has to [[fit my laptop and textbooks comfortably]].",
+        "Comfort matters because [[I wear it all day on campus]].",
+        "I prefer [[a simple, not childish style]].",
+        "Organization is helpful, but [[not the top priority]].",
+        "My budget is [[around $90, with $130 as the max]].",
+        "A water bottle pocket is nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_048",
+      "gender": "unspecified",
+      "background": "Freelancer who works from caf\u00e9s and co-working spaces with laptop and accessories.",
+      "ground_truth_need": "They want a compact everyday backpack that protects a laptop while fitting into tight caf\u00e9 seating and public transit. Compact size is the top priority. It must hold a 13-inch laptop, charger, notebook, and small accessories. A sleek, minimal design is preferred to blend into professional environments. Comfort matters moderately. Durability should be decent but not heavy-duty. Target budget is $110 with a hard cap of $160, balancing portability and quality.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for everyday work.",
+        "The main priority is [[a compact size that fits easily in caf\u00e9s]].",
+        "It needs [[to protect a 13-inch laptop]].",
+        "I want [[a clean, minimalist design]].",
+        "Comfort matters, but [[I carry a fairly light load]].",
+        "Durability is important, though [[not extreme ruggedness]].",
+        "My budget is [[around $110, max $160]].",
+        "Extra pockets are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_049",
+      "gender": "male",
+      "background": "Outdoor commuter who walks long distances daily and hikes on weekends.",
+      "ground_truth_need": "He needs a backpack that works for daily commuting and occasional day hikes. Comfort is the top priority, especially supportive straps and breathable back panels. Capacity around 25\u201330 liters is ideal to carry layers and food. Durability matters due to frequent use. He prefers an outdoorsy look but not full expedition gear. Organization is secondary. Target budget is $140 with a hard maximum of $190.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for daily use.",
+        "The biggest priority is [[comfort for long walks and hikes]].",
+        "I want [[around 25\u201330 liters of usable space]].",
+        "Durability matters because [[I use it almost every day]].",
+        "I like [[an outdoorsy but not extreme look]].",
+        "Organization is useful, but [[not critical]].",
+        "My budget is [[around $140, with $190 as the max]].",
+        "A sternum strap is nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_050",
+      "gender": "female",
+      "background": "Office worker who carries lunch, laptop, and personal items by bus and train.",
+      "ground_truth_need": "She needs a commuter backpack that keeps items organized and prevents spills or crushing. Structure is the dealbreaker so lunch containers and electronics don\u2019t shift. It must fit a 15-inch laptop and daily items. Comfort matters for standing commutes. She wants a professional, neutral look. Durability is important for daily use. Target budget is $160 with a hard maximum of $210.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for commuting.",
+        "The most important thing is [[a structured design that keeps items from shifting]].",
+        "It needs [[space for a 15-inch laptop and lunch]].",
+        "Comfort matters because [[I commute by bus and train]].",
+        "I want [[a professional, neutral look]].",
+        "Durability is important, but [[I don\u2019t need extreme ruggedness]].",
+        "My budget is [[around $160, max $210]].",
+        "External pockets are helpful, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_051",
+      "gender": "unspecified",
+      "background": "Student traveler studying abroad and relying on one main backpack for classes and trips.",
+      "ground_truth_need": "They need a backpack that works equally well for everyday classes and multi-day travel. Versatility is the top priority. It must fit books and a laptop during school weeks and clothing during trips. Airline carry-on compatibility is important. Durability matters since replacements abroad are difficult. A clean, minimal look is preferred. Target budget is $170 with a hard maximum of $230.",
+      "context_trail": [
+        "I\u2019m looking for a backpack.",
+        "The main priority is [[one bag that works for school and travel]].",
+        "It needs [[to fit carry-on size limits]].",
+        "I need [[room for books and a laptop during classes]].",
+        "Durability matters because [[I\u2019m abroad long-term]].",
+        "I prefer [[a clean, minimalist style]].",
+        "My budget is [[around $170, with $230 as the max]].",
+        "Compression features are nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_052",
+      "gender": "male",
+      "background": "Technical field worker who carries tools, documents, and electronics between sites.",
+      "ground_truth_need": "He needs a tough backpack that can handle rough handling and frequent setting down on concrete. Durability is the absolute top priority, especially reinforced seams and abrasion-resistant materials. It must have multiple compartments for tools and accessories and a padded laptop section. Comfort matters but is secondary to toughness. He prefers a utilitarian look. Target budget is $180 with a hard maximum of $250.",
+      "context_trail": [
+        "I\u2019m looking for a work backpack.",
+        "The top priority is [[extreme durability for rough job sites]].",
+        "I need [[multiple compartments for tools and accessories]].",
+        "It should include [[a padded laptop section]].",
+        "Comfort matters, but [[toughness comes first]].",
+        "I\u2019m fine with [[a utilitarian, no-frills look]].",
+        "My budget is [[around $180, with $250 as the max]].",
+        "Water resistance is nice, but [[not the main concern]]."
+      ]
+    },
+    {
+      "id": "backpack_053",
+      "gender": "female",
+      "background": "Style-conscious commuter who wants a polished bag for work without sacrificing comfort.",
+      "ground_truth_need": "She wants a backpack that looks refined and professional while still being comfortable for daily wear. Aesthetic appeal is the top priority, as she dislikes bulky or sporty designs. It must hold a laptop, planner, and small essentials. Comfort matters due to walking and transit. Durability should be good but not overbuilt. Target budget is $180 with a hard maximum of $240, reflecting willingness to pay for design.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for work.",
+        "The most important thing is [[a polished, professional appearance]].",
+        "It needs [[to fit my laptop and daily essentials]].",
+        "Comfort matters because [[I walk and use transit]].",
+        "I prefer [[a streamlined, not bulky shape]].",
+        "Durability is important, but [[not heavy-duty gear]].",
+        "My budget is [[around $180, max $240]].",
+        "A luggage pass-through is nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_054",
+      "gender": "male",
+      "background": "College athlete who carries books, laptop, and sports gear daily.",
+      "ground_truth_need": "He needs a large backpack that can handle heavy textbooks plus sports clothes and shoes. Capacity is the dealbreaker, as he hates carrying multiple bags. Durability is next, since seams and zippers often fail under heavy loads. Comfort matters because of the weight. Style is secondary. Organization is helpful but not critical. Target budget is $120 with a hard maximum of $170.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school.",
+        "The main priority is [[enough capacity for books and sports gear]].",
+        "Durability matters because [[the load gets heavy]].",
+        "Comfort is important due to [[carrying it long distances]].",
+        "It should [[fit my laptop safely]].",
+        "Style isn\u2019t important, but [[function matters]].",
+        "My budget is [[around $120, max $170]].",
+        "Extra pockets are useful, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_055",
+      "gender": "unspecified",
+      "background": "Urban cyclist who rides year-round and carries work items through all weather.",
+      "ground_truth_need": "They need a cycling-friendly backpack that stays stable on the back and protects contents from rain. Stability while riding is the top priority. Weather resistance is next because of frequent exposure. It must fit a laptop and daily work items. Comfort matters moderately. They prefer a slim, aerodynamic profile. Target budget is $130 with a hard maximum of $180.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for cycling.",
+        "The most important thing is [[stability so it doesn\u2019t shift while riding]].",
+        "I also need [[good rain protection]].",
+        "It must [[fit my laptop and work items]].",
+        "Comfort matters, but [[the load is moderate]].",
+        "I prefer [[a slim, close-to-the-back profile]].",
+        "My budget is [[around $130, with $180 as the max]].",
+        "Reflective details are nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_056",
+      "gender": "female",
+      "background": "Library-heavy student who carries multiple thick textbooks every day.",
+      "ground_truth_need": "She needs a backpack that can handle very heavy book loads without sagging or tearing. Load durability is the dealbreaker, especially reinforced stitching and strong bottom fabric. Comfort is next, as shoulder pain is an issue. It should fit a laptop occasionally. Style is not important. Target budget is $80 with a hard maximum of $130, focused on value and longevity.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school.",
+        "The most important thing is [[handling very heavy textbooks without damage]].",
+        "Comfort matters because [[the bag gets really heavy]].",
+        "I\u2019d like [[reinforced stitching and a strong bottom]].",
+        "It should [[fit a laptop when needed]].",
+        "I don\u2019t care about looks, just [[function]].",
+        "My budget is [[around $80, with $130 as the max]].",
+        "Extra features are fine, but [[not necessary]]."
+      ]
+    },
+    {
+      "id": "backpack_057",
+      "gender": "male",
+      "background": "Frequent weekend traveler who packs light and dislikes bulky luggage.",
+      "ground_truth_need": "He wants a compact travel backpack that can handle 2\u20133 day trips without looking oversized. Compactness is the top priority. It should fit clothes, toiletries, and a tablet, and still comply with carry-on or personal item limits. Durability matters but weight should stay low. He prefers a clean, urban look. Target budget is $100 with a hard maximum of $160.",
+      "context_trail": [
+        "I\u2019m looking for a travel backpack.",
+        "The main priority is [[a compact size for short trips]].",
+        "It needs [[to fit clothes and a tablet for 2\u20133 days]].",
+        "I want [[carry-on friendly dimensions]].",
+        "Durability matters, but [[I don\u2019t want it heavy]].",
+        "I prefer [[a clean, urban style]].",
+        "My budget is [[around $100, max $160]].",
+        "Extra straps are fine, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_058",
+      "gender": "unspecified",
+      "background": "Research assistant who carries laptop, notebooks, and lab supplies between buildings.",
+      "ground_truth_need": "They need a backpack that balances organization and comfort for daily academic use. Organization is the top priority, especially compartments that separate notebooks, laptop, and small lab items. Comfort matters due to walking between buildings. Durability is important but secondary. A professional, understated look is preferred. Target budget is $140 with a hard maximum of $190.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for daily academic use.",
+        "The main priority is [[good organization for different materials]].",
+        "It needs [[a secure laptop compartment]].",
+        "Comfort matters because [[I walk a lot between buildings]].",
+        "Durability is important, but [[not extreme ruggedness]].",
+        "I prefer [[a professional, understated look]].",
+        "My budget is [[around $140, max $190]].",
+        "A top grab handle is nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_059",
+      "gender": "female",
+      "background": "Casual hiker who wants a daypack that also works for everyday errands.",
+      "ground_truth_need": "She wants a small-to-medium backpack that works for day hikes and daily errands. Versatility is the top priority. It should be comfortable, have space for water, a jacket, and small items, and not look overly technical. Durability matters for outdoor use. She prefers lighter weight. Target budget is $95 with a hard maximum of $150.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for hiking and errands.",
+        "The most important thing is [[versatility for outdoors and daily use]].",
+        "Comfort matters because [[I wear it for hours on hikes]].",
+        "I want [[space for water, a jacket, and essentials]].",
+        "Durability is important for [[outdoor use]].",
+        "I prefer [[something not too technical-looking]].",
+        "My budget is [[around $95, max $150]].",
+        "Extra pockets are nice, but [[not critical]]."
+      ]
+    },
+    {
+      "id": "backpack_060",
+      "gender": "male",
+      "background": "Tech-savvy commuter who carries many cables, gadgets, and accessories every day.",
+      "ground_truth_need": "He needs a backpack that excels at internal organization for electronics. Organization is the dealbreaker, with dedicated pockets to prevent tangled cables and lost accessories. It must fit a 15-inch laptop and be comfortable for daily commuting. Durability matters because zippers often fail first. He prefers a functional look over fashion. Target budget is $150 with a hard maximum of $210.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for commuting.",
+        "The most important thing is [[excellent internal organization for tech gear]].",
+        "It needs [[to fit a 15-inch laptop]].",
+        "Comfort matters because [[I carry it every day]].",
+        "Durability is important, especially [[strong zippers]].",
+        "I prefer [[a functional, no-frills look]].",
+        "My budget is [[around $150, with $210 as the max]].",
+        "External styling isn\u2019t important as long as [[it works well]]."
+      ]
+    },
+    {
+      "id": "backpack_061",
+      "gender": "female",
+      "background": "Graduate student commuting in a rainy city, carrying laptop, notebooks, and personal items.",
+      "ground_truth_need": "She needs a weatherproof backpack that protects a 14-inch laptop, notebooks, and small personal items. Weather resistance is the dealbreaker because wet conditions have damaged previous bags. Comfort for long walks is important. Organization for separating laptop and documents is next. She prefers a sleek, professional look. Durability is expected for daily use. Target budget is $140 with a hard cap of $190.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for commuting.",
+        "The main priority is [[weatherproofing to keep my items dry]].",
+        "It needs [[space for a 14-inch laptop and notebooks]].",
+        "Comfort matters for [[long walks across campus]].",
+        "I want [[organization to separate laptop from papers]].",
+        "I prefer [[a sleek, professional look]].",
+        "My budget is [[around $140, max $190]].",
+        "Durability is important, but [[not extreme]]."
+      ]
+    },
+    {
+      "id": "backpack_062",
+      "gender": "male",
+      "background": "College athlete carrying books, a laptop, and sports gear daily.",
+      "ground_truth_need": "He needs a backpack with enough capacity for books, a laptop, and sports gear. Capacity is the dealbreaker. Durability comes next due to frequent heavy loads. Comfort is important for walking between classes and training. He prefers a casual sporty look. Organization is secondary. Target budget is $120 with a hard maximum of $170.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school and sports.",
+        "The top priority is [[enough space for books and sports gear]].",
+        "Durability matters because [[it will carry heavy loads often]].",
+        "Comfort is important for [[walking around campus and training]].",
+        "I\u2019d like [[it to fit a laptop safely]].",
+        "Style is casual and sporty, [[not a major concern]].",
+        "My budget is [[around $120, max $170]].",
+        "Extra pockets are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_063",
+      "gender": "female",
+      "background": "Traveler who wants a versatile backpack for short trips and daily use.",
+      "ground_truth_need": "She wants a backpack that works for both daily commuting and weekend trips. Versatility is the top priority. It should fit clothes for 2\u20133 days, a tablet, and daily essentials. Comfort for walking and public transport matters. She prefers a stylish, modern design. Durability is important but secondary. Target budget is $170 with a hard maximum of $230.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for travel and daily use.",
+        "The main priority is [[versatility for short trips and daily use]].",
+        "It needs [[space for clothes, a tablet, and essentials]].",
+        "Comfort matters for [[walking and transit]].",
+        "I prefer [[a stylish, modern design]].",
+        "Durability is important, but [[secondary to versatility]].",
+        "My budget is [[around $170, max $230]].",
+        "Extra pockets are nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_064",
+      "gender": "male",
+      "background": "Motorcycle commuter who carries a laptop and personal items in wet weather.",
+      "ground_truth_need": "He needs a backpack that protects a 15-inch laptop and personal items while riding. Weather resistance is the dealbreaker due to rain exposure. Stability on the back is next, so straps and fit matter. Durability is important but secondary. He prefers a rugged, utilitarian design. Target budget is $180 with a hard cap of $230.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for commuting.",
+        "The top priority is [[weather resistance for my laptop and items]].",
+        "It needs [[stability on the back while riding]].",
+        "Durability is important, but [[comfort and stability come first]].",
+        "I prefer [[a rugged, utilitarian style]].",
+        "Organization is useful, but [[not the top priority]].",
+        "My budget is [[around $180, max $230]].",
+        "Extra compartments are nice, but [[optional]]."
+      ]
+    },
+    {
+      "id": "backpack_065",
+      "gender": "female",
+      "background": "University student who commutes daily and carries a laptop, notebooks, and lunch.",
+      "ground_truth_need": "She needs a structured backpack that protects a laptop and prevents spills or crushing of lunch containers. Structure and laptop protection are the top priorities. Comfort is important for long walks across campus. Durability matters, especially for zippers and fabric. A simple, stylish design is preferred. Target budget is $160 with a hard maximum of $210.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school.",
+        "The main priority is [[structure to prevent spills and protect items]].",
+        "It must [[fit a laptop securely]].",
+        "Comfort matters because [[I walk long distances]].",
+        "Durability is important for [[zippers and fabric]].",
+        "I prefer [[a simple, stylish look]].",
+        "My budget is [[around $160, max $210]].",
+        "Extra pockets are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_066",
+      "gender": "male",
+      "background": "Outdoor enthusiast who needs a backpack for biking and day hikes.",
+      "ground_truth_need": "He needs a backpack that balances comfort and capacity for biking and day hikes. Comfort and stability are the top priorities, especially adjustable straps. Capacity for 20\u201325 liters is ideal. Durability is important but secondary. Weather resistance is preferred. Style should be outdoorsy but not overly tactical. Target budget is $140 with a hard maximum of $180.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for outdoor use.",
+        "The biggest priority is [[comfort and stability for biking and hiking]].",
+        "Capacity should [[fit 20\u201325 liters comfortably]].",
+        "Durability is important, but [[comfort comes first]].",
+        "Some weather resistance is nice, but [[not mandatory]].",
+        "I prefer [[an outdoorsy but not tactical look]].",
+        "My budget is [[around $140, max $180]].",
+        "Extra compartments are useful, but [[optional]]."
+      ]
+    },
+    {
+      "id": "backpack_067",
+      "gender": "female",
+      "background": "Artist who carries sketchbooks, supplies, and a tablet daily between home and studio.",
+      "ground_truth_need": "She needs a backpack that keeps sketchbooks and tablet protected and organized. Protection and organization are the top priorities. Comfort for daily walks is important. She prefers a creative, stylish design. Durability should be moderate for frequent use. Target budget is $130 with a hard cap of $180.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for art and studio use.",
+        "The main priority is [[protection and organization for sketchbooks and tablet]].",
+        "Comfort matters for [[walking between home and studio]].",
+        "I prefer [[a creative, stylish design]].",
+        "Durability is important, but [[not extreme]].",
+        "Organization for small supplies is helpful, but [[secondary]].",
+        "My budget is [[around $130, max $180]].",
+        "Extra pockets are nice, but [[optional]]."
+      ]
+    },
+    {
+      "id": "backpack_068",
+      "gender": "male",
+      "background": "Tech professional who carries multiple devices and cables on public transport.",
+      "ground_truth_need": "He needs a backpack that organizes tech gear, including laptops and cables. Organization and device protection are the top priorities. Comfort for daily commuting is important. Durability matters due to daily use. A simple professional style is preferred. Target budget is $150 with a hard cap of $210.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for commuting.",
+        "The main priority is [[organization for multiple devices and cables]].",
+        "It must [[protect laptops and accessories]].",
+        "Comfort matters for [[daily transit]].",
+        "Durability is important, but [[secondary to organization]].",
+        "I prefer [[a simple, professional style]].",
+        "My budget is [[around $150, max $210]].",
+        "Extra compartments are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_069",
+      "gender": "female",
+      "background": "Student commuter who carries textbooks, laptop, and lunch daily.",
+      "ground_truth_need": "She needs a structured backpack that protects her laptop and prevents lunch from spilling on books. Structure and protection are the top priorities. Comfort matters due to long walks. Durability for daily use is next. She prefers a clean, simple style. Target budget is $160 with a hard cap of $210.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school.",
+        "The top priority is [[a structured design to protect items]].",
+        "It must [[fit a laptop and keep lunch separate]].",
+        "Comfort matters because [[I walk across campus]].",
+        "Durability is important, but [[not extreme]].",
+        "I prefer [[a clean, simple style]].",
+        "My budget is [[around $160, max $210]].",
+        "Extra pockets are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_070",
+      "gender": "male",
+      "background": "College student who carries heavy textbooks, laptop, and gym gear daily.",
+      "ground_truth_need": "He needs a backpack with sufficient capacity and reinforced construction for heavy daily loads. Capacity and durability are the top priorities. Comfort is next, with padded straps and breathable back. Organization for laptop, books, and gym gear is secondary. Style is unimportant. Target budget is $130 with a hard cap of $180.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school and gym.",
+        "The main priority is [[sufficient capacity for books and gym gear]].",
+        "Durability matters because [[it will carry heavy loads daily]].",
+        "Comfort is important for [[long walks across campus]].",
+        "It needs [[organization for laptop and accessories]].",
+        "Style is not important, [[function comes first]].",
+        "My budget is [[around $130, max $180]].",
+        "Extra pockets are nice, but [[optional]]."
+      ]
+    },
+    {
+      "id": "backpack_071",
+      "gender": "female",
+      "background": "Commuter in a rainy city who carries laptop, documents, and daily essentials.",
+      "ground_truth_need": "She needs a backpack that protects her laptop and documents from rain while being comfortable for walking. Weatherproofing is the top priority. Comfort and breathable padding come next. Organization for laptop and documents is important. Style should be professional but understated. Target budget is $140 with a hard cap of $190.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for commuting.",
+        "The main priority is [[weatherproofing to protect laptop and documents]].",
+        "Comfort is important for [[walking long distances]].",
+        "Organization matters for [[laptop and documents]].",
+        "I prefer [[a professional, understated look]].",
+        "Durability is important but [[not extreme]].",
+        "My budget is [[around $140, max $190]].",
+        "Extra pockets are nice, but [[optional]]."
+      ]
+    },
+    {
+      "id": "backpack_072",
+      "gender": "male",
+      "background": "Weekend hiker who needs a small backpack for day trips.",
+      "ground_truth_need": "He needs a lightweight, comfortable backpack for short hikes. Comfort and weight distribution are the top priority. Capacity for water, snacks, and layers is next. Durability is important but secondary. Simple, outdoorsy style is preferred. Target budget is $100 with a hard cap of $150.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for hiking.",
+        "The biggest priority is [[comfort and proper weight distribution]].",
+        "Capacity should [[fit water, snacks, and layers for a day]].",
+        "Durability matters, but [[not extreme]].",
+        "I prefer [[a simple, outdoorsy look]].",
+        "Organization is optional, [[not a priority]].",
+        "My budget is [[around $100, max $150]].",
+        "Extra straps are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_073",
+      "gender": "female",
+      "background": "Graduate student who needs a backpack for daily commute and weekend trips.",
+      "ground_truth_need": "She needs a versatile backpack for commuting and weekend travel. Versatility is the top priority. It must fit a 13-inch laptop, books, and clothes for short trips. Comfort for long walks is important. Style should be clean and professional. Durability matters but not extreme. Target budget is $160 with a hard maximum of $220.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for daily use and trips.",
+        "The main priority is [[versatility for commuting and short trips]].",
+        "It needs [[to fit a 13-inch laptop and books]].",
+        "Comfort matters for [[long walks across campus]].",
+        "I\u2019d like [[space for clothes for 2\u20133 day trips]].",
+        "Style should be clean and professional, [[not bulky]].",
+        "My budget is [[around $160, max $220]].",
+        "Extra compartments are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_074",
+      "gender": "male",
+      "background": "Daily commuter who carries a laptop, documents, and lunch to the office.",
+      "ground_truth_need": "He needs a structured backpack that keeps laptop and lunch separate and stable. Structure and laptop protection are the top priorities. Comfort for walking and transit matters. Durability is important for daily use. Style should be professional and simple. Target budget is $160 with a hard maximum of $210.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for commuting.",
+        "The main priority is [[structured design to keep laptop and lunch stable]].",
+        "Comfort matters for [[walking and public transit]].",
+        "Durability is important for [[daily use]].",
+        "Style should be professional and simple, [[not flashy]].",
+        "Organization for small items is helpful, [[secondary]].",
+        "My budget is [[around $160, max $210]].",
+        "A bottle pocket is nice, but [[optional]]."
+      ]
+    },
+    {
+      "id": "backpack_075",
+      "gender": "female",
+      "background": "Student traveler who needs a backpack for daily classes and weekend trips.",
+      "ground_truth_need": "She wants a backpack that works for both school and short travel. Versatility is the top priority. It must fit books, a laptop, and clothes for weekend trips. Comfort is important for walking long distances. Style should be modern and simple. Durability matters but not extreme. Target budget is $170 with a hard maximum of $230.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school and travel.",
+        "The main priority is [[versatility for both school and short trips]].",
+        "It needs [[to fit books, laptop, and clothes]].",
+        "Comfort matters because [[I walk a lot on campus]].",
+        "I prefer [[a modern, simple design]].",
+        "Durability is important, but [[not extreme]].",
+        "My budget is [[around $170, max $230]].",
+        "Extra compartments are nice, but [[optional]]."
+      ]
+    },
+    {
+      "id": "backpack_076",
+      "gender": "male",
+      "background": "Photography enthusiast who hikes regularly and carries camera gear, accessories, and a laptop.",
+      "ground_truth_need": "He needs a backpack that safely protects camera equipment while remaining comfortable for hiking. Camera protection is the dealbreaker, including padded and configurable compartments. Comfort is next because he carries it for hours outdoors. It must also fit a 13-inch laptop and accessories. Weather resistance is important but secondary, since he can use a rain cover. He prefers a functional, outdoorsy design over a sleek one. Target budget is $220 with a hard maximum of $300, justified by the value of his equipment.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for photography and hiking.",
+        "The most important thing is [[safe, padded storage for camera gear]].",
+        "Comfort matters because [[I hike with it for long periods]].",
+        "It needs [[space for a 13-inch laptop and accessories]].",
+        "Weather resistance is important, but [[not the top priority]].",
+        "I prefer [[a functional, outdoorsy design]].",
+        "My budget is [[around $220, with $300 as the max]].",
+        "Quick-access pockets are nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_077",
+      "gender": "unspecified",
+      "background": "Daily commuter who dislikes bulky bags and carries only minimal essentials.",
+      "ground_truth_need": "They need a slim, lightweight backpack that doesn\u2019t feel oversized in crowded spaces. Compactness is the top priority. It must fit a small laptop or tablet, wallet, and a few essentials. Comfort matters moderately for walking and transit. Durability should be reasonable for daily use, but they don\u2019t need heavy-duty materials. A clean, minimalist aesthetic is preferred. Target budget is $90 with a hard maximum of $140.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for daily commuting.",
+        "The main priority is [[a slim, lightweight profile]].",
+        "It needs [[space for a small laptop or tablet]].",
+        "Comfort matters for [[walking and public transit]].",
+        "Durability is important, but [[not heavy-duty]].",
+        "I prefer [[a clean, minimalist design]].",
+        "My budget is [[around $90, max $140]].",
+        "Extra compartments are nice, but [[not necessary]]."
+      ]
+    },
+    {
+      "id": "backpack_078",
+      "gender": "female",
+      "background": "Remote worker who splits time between home, caf\u00e9s, and short trips.",
+      "ground_truth_need": "She wants a backpack that works for daily remote work and occasional overnight trips. Versatility is the top priority. It must hold a laptop, charger, notebook, and clothes for one night. Comfort matters for walking between locations. She prefers a stylish but understated look. Durability should be good but not overbuilt. Target budget is $160 with a hard maximum of $220.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for work and short trips.",
+        "The most important thing is [[versatility for daily work and overnight travel]].",
+        "It needs [[space for a laptop and one night of clothes]].",
+        "Comfort matters because [[I walk between caf\u00e9s and home]].",
+        "I prefer [[a stylish but understated look]].",
+        "Durability is important, but [[not extreme ruggedness]].",
+        "My budget is [[around $160, max $220]].",
+        "External pockets are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_079",
+      "gender": "male",
+      "background": "Student who carries a laptop, books, and personal items and wants maximum value for money.",
+      "ground_truth_need": "He needs a reliable school backpack that balances durability and price. Value for money is the top priority, as he wants something that lasts without being expensive. It must fit a 15-inch laptop and textbooks. Comfort is important for daily campus use. Style is secondary. Organization is useful but not critical. Target budget is $70 with a hard maximum of $120.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school.",
+        "The main priority is [[getting the best durability for the price]].",
+        "It needs [[to fit a 15-inch laptop and books]].",
+        "Comfort matters because [[I carry it every day]].",
+        "Style isn\u2019t very important, [[function comes first]].",
+        "Organization is helpful, but [[not critical]].",
+        "My budget is [[around $70, max $120]].",
+        "Extra features are nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_080",
+      "gender": "female",
+      "background": "Urban professional who wants a single refined backpack for commuting and light travel.",
+      "ground_truth_need": "She wants a backpack that looks polished enough for professional settings but still works for commuting and occasional travel. Refined appearance is the top priority. It must fit a laptop, documents, and a few personal items. Comfort matters for daily wear. Durability should be solid for long-term use. She prefers a structured shape that holds its form. Target budget is $190 with a hard maximum of $260, reflecting willingness to pay for design and quality.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for work and commuting.",
+        "The most important thing is [[a refined, professional appearance]].",
+        "It needs [[to fit my laptop and documents]].",
+        "Comfort matters because [[I wear it daily]].",
+        "I like [[a structured shape that holds its form]].",
+        "Durability is important for [[long-term use]].",
+        "My budget is [[around $190, max $260]].",
+        "Travel features are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_081",
+      "gender": "male",
+      "background": "Urban commuter who walks long distances daily and dislikes shoulder strain from poorly designed bags.",
+      "ground_truth_need": "He needs a backpack that minimizes shoulder and upper-back strain during long daily walks. Ergonomic comfort is the dealbreaker, especially well-padded straps and good weight distribution. It must fit a 15-inch laptop and daily essentials. Breathability matters to avoid sweat buildup. Durability is important but secondary to comfort. He prefers a neutral, everyday look. Target budget is $140 with a hard maximum of $190, as he\u2019s willing to pay for noticeable comfort improvements.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for daily commuting.",
+        "The most important thing is [[excellent comfort to reduce shoulder strain]].",
+        "It needs [[to fit a 15-inch laptop and essentials]].",
+        "Breathability matters because [[I walk long distances]].",
+        "Durability is important, but [[comfort comes first]].",
+        "I prefer [[a neutral, everyday style]].",
+        "My budget is [[around $140, max $190]].",
+        "Extra pockets are nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_082",
+      "gender": "female",
+      "background": "Student who takes public transit and wants a backpack that stays secure in crowds.",
+      "ground_truth_need": "She needs a backpack that feels secure in crowded buses and trains. Security is the top priority, especially hidden zippers or tight access points to deter theft. It must fit a laptop and daily school items. Comfort matters for commuting. Durability should be good for everyday use. She prefers a sleek, low-profile look. Target budget is $120 with a hard maximum of $170.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school commuting.",
+        "The main priority is [[feeling secure against theft in crowded transit]].",
+        "It needs [[to fit my laptop and daily items]].",
+        "Comfort matters because [[I commute every day]].",
+        "Durability is important, but [[not extreme]].",
+        "I prefer [[a sleek, low-profile design]].",
+        "My budget is [[around $120, max $170]].",
+        "Extra organization is nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_083",
+      "gender": "unspecified",
+      "background": "Remote worker who carries a laptop, keyboard, and accessories between locations.",
+      "ground_truth_need": "They need a backpack that can safely carry a laptop plus bulky accessories like a keyboard and mouse. Internal organization is the top priority so items don\u2019t shift or collide. It must fit a 16-inch laptop. Comfort matters for walking between locations. Durability is important due to frequent use. Style should be understated and professional. Target budget is $170 with a hard maximum of $230.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for work gear.",
+        "The most important thing is [[organization that keeps bulky accessories in place]].",
+        "It needs [[to fit a 16-inch laptop]].",
+        "Comfort matters because [[I move between locations]].",
+        "Durability is important for [[frequent daily use]].",
+        "I prefer [[an understated, professional look]].",
+        "My budget is [[around $170, max $230]].",
+        "Exterior styling is secondary as long as [[it works well]]."
+      ]
+    },
+    {
+      "id": "backpack_084",
+      "gender": "male",
+      "background": "Frequent bus commuter who carries a laptop and hates bags that tip over or collapse.",
+      "ground_truth_need": "He wants a backpack that stays upright when placed on the ground or bus floor. Structure is the dealbreaker, since collapsing bags spill contents. It must fit a 15-inch laptop and daily work items. Durability matters, especially at the base. Comfort is important but secondary. He prefers a clean, professional look. Target budget is $150 with a hard maximum of $200.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for commuting.",
+        "The main priority is [[a structured design that stays upright]].",
+        "It needs [[space for a 15-inch laptop and work items]].",
+        "Durability matters, especially [[at the bottom of the bag]].",
+        "Comfort is important, but [[not the top concern]].",
+        "I prefer [[a clean, professional appearance]].",
+        "My budget is [[around $150, max $200]].",
+        "Extra pockets are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_085",
+      "gender": "female",
+      "background": "Weekend traveler who prefers soft, flexible bags over rigid luggage.",
+      "ground_truth_need": "She needs a flexible backpack that can adapt to different packing loads for short trips. Flexibility is the top priority, as she dislikes rigid shells. It should fit clothes for 2\u20133 days and a tablet. Comfort matters for walking. Durability should be decent but lightweight. She prefers a casual, stylish look. Target budget is $130 with a hard maximum of $190.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for short trips.",
+        "The most important thing is [[a flexible bag that adapts to different loads]].",
+        "It needs [[space for clothes and a tablet]].",
+        "Comfort matters because [[I walk a lot when traveling]].",
+        "Durability is important, but [[I want to keep it lightweight]].",
+        "I prefer [[a casual, stylish design]].",
+        "My budget is [[around $130, max $190]].",
+        "Extra straps are fine, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_086",
+      "gender": "male",
+      "background": "Engineering student who carries a large laptop and heavy textbooks daily.",
+      "ground_truth_need": "He needs a backpack that can reliably carry a large laptop and heavy books. Load-bearing durability is the dealbreaker, since seams and straps have failed before. It must fit a 17-inch laptop securely. Comfort is important due to weight. Organization is secondary. Style doesn\u2019t matter. Target budget is $120 with a hard maximum of $170.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school.",
+        "The main priority is [[handling heavy loads without breaking]].",
+        "It must [[fit a 17-inch laptop safely]].",
+        "Comfort matters because [[the bag gets very heavy]].",
+        "Durability at stress points is critical, [[especially straps]].",
+        "Style isn\u2019t important, [[function is]].",
+        "My budget is [[around $120, max $170]].",
+        "Extra organization is fine, but [[not necessary]]."
+      ]
+    },
+    {
+      "id": "backpack_087",
+      "gender": "unspecified",
+      "background": "Cyclist who rides in all seasons and carries work items daily.",
+      "ground_truth_need": "They need a backpack that stays stable on the bike and handles all-season weather. Stability while riding is the top priority. Weather resistance is next due to frequent rain. It must fit a laptop and daily essentials. Comfort matters for longer rides. Durability should be solid. Target budget is $140 with a hard maximum of $190.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for cycling.",
+        "The most important thing is [[stability so it doesn\u2019t shift while riding]].",
+        "I also need [[good weather resistance]].",
+        "It must [[fit my laptop and daily items]].",
+        "Comfort matters for [[longer rides]].",
+        "Durability is important, but [[secondary to stability]].",
+        "My budget is [[around $140, max $190]].",
+        "Reflective details are nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_088",
+      "gender": "female",
+      "background": "Office worker who carries a laptop, planner, and personal items and wants easy access.",
+      "ground_truth_need": "She needs a backpack that allows quick access to frequently used items during the day. Easy access is the dealbreaker, especially top or front pockets. It must fit a 14-inch laptop securely. Comfort matters for commuting. Durability should be good for daily use. She prefers a professional, simple style. Target budget is $150 with a hard maximum of $200.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for work.",
+        "The most important thing is [[easy access to items I use all day]].",
+        "It needs [[to fit a 14-inch laptop]].",
+        "Comfort matters because [[I commute daily]].",
+        "Durability is important for [[everyday use]].",
+        "I prefer [[a professional, simple look]].",
+        "My budget is [[around $150, max $200]].",
+        "Extra compartments are helpful, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_089",
+      "gender": "male",
+      "background": "Minimalist traveler who packs extremely light and dislikes unnecessary features.",
+      "ground_truth_need": "He wants a minimalist backpack with only essential features for light travel. Simplicity is the top priority, as he dislikes excess straps and pockets. It should fit clothes for 1\u20132 days and a tablet. Weight should be low. Durability should be reasonable. Style should be clean and understated. Target budget is $90 with a hard maximum of $140.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for light travel.",
+        "The main priority is [[a very minimalist design without extra features]].",
+        "It needs [[space for 1\u20132 days of clothes and a tablet]].",
+        "Weight matters because [[I pack very light]].",
+        "Durability is important, but [[not heavy-duty]].",
+        "I prefer [[a clean, understated look]].",
+        "My budget is [[around $90, max $140]].",
+        "Extra pockets are unnecessary, [[I don\u2019t want them]]."
+      ]
+    },
+    {
+      "id": "backpack_090",
+      "gender": "female",
+      "background": "Student who walks everywhere and needs a backpack that doesn\u2019t trap heat.",
+      "ground_truth_need": "She needs a backpack that stays cool and breathable during long walks. Ventilation is the dealbreaker, especially mesh back panels. It must fit a laptop and school items. Comfort matters for daily wear. Durability should be solid but not extreme. She prefers a simple style. Target budget is $110 with a hard maximum of $160.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school.",
+        "The most important thing is [[good ventilation so my back doesn\u2019t overheat]].",
+        "It needs [[to fit my laptop and books]].",
+        "Comfort matters because [[I walk everywhere]].",
+        "Durability is important, but [[not extreme]].",
+        "I prefer [[a simple, everyday style]].",
+        "My budget is [[around $110, max $160]].",
+        "Extra padding is nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_091",
+      "gender": "male",
+      "background": "Sales representative who frequently drives and walks between client locations.",
+      "ground_truth_need": "He needs a backpack that\u2019s easy to get in and out of during frequent stops. Accessibility is the top priority, especially wide openings. It must fit a laptop, documents, and small samples. Comfort matters for walking. Durability is important but secondary. He prefers a professional look. Target budget is $170 with a hard maximum of $230.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for work.",
+        "The most important thing is [[easy access during frequent stops]].",
+        "It needs [[to fit my laptop and documents]].",
+        "Comfort matters for [[walking between locations]].",
+        "Durability is important, but [[accessibility comes first]].",
+        "I prefer [[a professional appearance]].",
+        "My budget is [[around $170, max $230]].",
+        "Extra organization is nice, but [[not critical]]."
+      ]
+    },
+    {
+      "id": "backpack_092",
+      "gender": "female",
+      "background": "Graduate student who carries sensitive electronics and wants extra protection.",
+      "ground_truth_need": "She needs a backpack that offers excellent protection for sensitive electronics. Padding and shock protection are the dealbreakers. It must fit a laptop and accessories securely. Comfort matters for daily commuting. Durability is important but secondary to protection. She prefers a clean, professional look. Target budget is $160 with a hard maximum of $220.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for electronics.",
+        "The main priority is [[strong padding and shock protection]].",
+        "It needs [[secure space for laptop and accessories]].",
+        "Comfort matters for [[daily commuting]].",
+        "Durability is important, but [[protection comes first]].",
+        "I prefer [[a clean, professional style]].",
+        "My budget is [[around $160, max $220]].",
+        "Extra pockets are fine, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_093",
+      "gender": "unspecified",
+      "background": "Urban resident who carries groceries and personal items on foot.",
+      "ground_truth_need": "They need a backpack that can handle occasional grocery runs without tearing. Load strength is the top priority. It should have a wide opening for bulky items and still fit daily essentials. Comfort matters for walking. Durability is important. Style should be casual. Target budget is $100 with a hard maximum of $150.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for daily errands.",
+        "The most important thing is [[strength for carrying heavier grocery loads]].",
+        "I want [[a wide opening for bulky items]].",
+        "Comfort matters because [[I walk everywhere]].",
+        "Durability is important for [[regular use]].",
+        "I prefer [[a casual, everyday look]].",
+        "My budget is [[around $100, max $150]].",
+        "Extra compartments are nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_094",
+      "gender": "male",
+      "background": "Office worker who travels occasionally and wants luggage compatibility.",
+      "ground_truth_need": "He wants a backpack that works well with rolling luggage during trips. Luggage compatibility is the top priority, especially a pass-through sleeve. It must fit a laptop and work items. Comfort matters for walking through airports. Durability is important but secondary. Style should be professional. Target budget is $180 with a hard maximum of $240.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for work and travel.",
+        "The main priority is [[compatibility with rolling luggage]].",
+        "It needs [[to fit my laptop and work items]].",
+        "Comfort matters for [[airport walking]].",
+        "Durability is important, but [[not extreme]].",
+        "I prefer [[a professional style]].",
+        "My budget is [[around $180, max $240]].",
+        "Extra travel features are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_095",
+      "gender": "female",
+      "background": "Student who wants a cute backpack but still needs it to function well.",
+      "ground_truth_need": "She wants a backpack that looks cute and stylish but still works for school. Appearance is the top priority. It must fit a laptop and notebooks. Comfort matters for daily wear. Durability should be reasonable but she\u2019s willing to trade some toughness for style. Target budget is $90 with a hard maximum of $140.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school.",
+        "The most important thing is [[a cute, stylish appearance]].",
+        "It needs [[to fit my laptop and notebooks]].",
+        "Comfort matters because [[I wear it every day]].",
+        "Durability is important, but [[style comes first]].",
+        "I prefer [[a compact, trendy shape]].",
+        "My budget is [[around $90, max $140]].",
+        "Extra features are nice, but [[not necessary]]."
+      ]
+    },
+    {
+      "id": "backpack_096",
+      "gender": "male",
+      "background": "Warehouse worker who carries personal items and a tablet on the job.",
+      "ground_truth_need": "He needs a rugged backpack that can handle rough handling in a warehouse environment. Toughness is the dealbreaker, especially abrasion-resistant fabric. It should fit a tablet and personal items securely. Comfort matters moderately. Style is unimportant. Target budget is $130 with a hard maximum of $190.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for work.",
+        "The most important thing is [[rugged materials that handle rough environments]].",
+        "It needs [[space for a tablet and personal items]].",
+        "Comfort matters for [[long shifts]].",
+        "Durability is important overall, but [[materials matter most]].",
+        "Style doesn\u2019t matter, [[function does]].",
+        "My budget is [[around $130, max $190]].",
+        "Extra compartments are nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_097",
+      "gender": "unspecified",
+      "background": "Daily commuter who dislikes noisy or stiff materials in bags.",
+      "ground_truth_need": "They need a backpack made from soft, quiet materials that don\u2019t rustle loudly. Material feel is the top priority. It must fit a laptop and daily items. Comfort matters for commuting. Durability should be reasonable. Style should be understated. Target budget is $120 with a hard maximum of $170.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for commuting.",
+        "The main priority is [[soft, quiet materials that don\u2019t make noise]].",
+        "It needs [[to fit my laptop and daily items]].",
+        "Comfort matters for [[daily wear]].",
+        "Durability is important, but [[not extreme]].",
+        "I prefer [[an understated look]].",
+        "My budget is [[around $120, max $170]].",
+        "Extra padding is nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_098",
+      "gender": "female",
+      "background": "Traveler who likes to keep shoes separate from clothes in her bag.",
+      "ground_truth_need": "She needs a backpack that keeps shoes separate from clean clothes when traveling. Compartment separation is the dealbreaker. It must fit clothes for short trips and a tablet. Comfort matters for walking. Durability is important but secondary. She prefers a practical, simple style. Target budget is $150 with a hard maximum of $210.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for travel.",
+        "The most important thing is [[separate space for shoes away from clothes]].",
+        "It needs [[room for clothes and a tablet]].",
+        "Comfort matters because [[I walk a lot while traveling]].",
+        "Durability is important, but [[organization comes first]].",
+        "I prefer [[a practical, simple design]].",
+        "My budget is [[around $150, max $210]].",
+        "Extra straps are nice, but [[not required]]."
+      ]
+    },
+    {
+      "id": "backpack_099",
+      "gender": "male",
+      "background": "Student who wants a backpack that doesn\u2019t look worn after a few months.",
+      "ground_truth_need": "He needs a backpack that maintains its appearance over time. Long-term aesthetics are the top priority, as he hates faded or misshapen bags. It must fit a laptop and school items. Durability of fabric and color retention matter. Comfort is important. Target budget is $110 with a hard maximum of $160.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for school.",
+        "The main priority is [[maintaining a clean look over time]].",
+        "It needs [[to fit my laptop and books]].",
+        "Durability matters for [[fabric and color retention]].",
+        "Comfort is important for [[daily wear]].",
+        "I prefer [[a simple, modern style]].",
+        "My budget is [[around $110, max $160]].",
+        "Extra features are nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "backpack_100",
+      "gender": "female",
+      "background": "Professional who wants one dependable backpack to replace several cheaper ones.",
+      "ground_truth_need": "She wants a single high-quality backpack that lasts for years and replaces multiple cheap bags. Longevity is the dealbreaker, as she\u2019s tired of frequent replacements. It must fit a laptop, documents, and daily essentials. Comfort matters for commuting. Style should be professional and timeless. Target budget is $200 with a hard maximum of $280, justified by long-term value.",
+      "context_trail": [
+        "I\u2019m looking for a backpack for daily use.",
+        "The most important thing is [[long-term durability so it lasts for years]].",
+        "It needs [[to fit my laptop and daily essentials]].",
+        "Comfort matters for [[commuting every day]].",
+        "I prefer [[a professional, timeless style]].",
+        "Quality materials matter more than [[extra features]].",
+        "My budget is [[around $200, max $280]].",
+        "Travel-specific features are nice, but [[not required]]."
+      ]
+    }
+  ]
+}

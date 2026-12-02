@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "chair_001",
+      "gender": "male",
+      "background": "Remote software developer in a small apartment, spends long weekdays at a desktop setup and games at night.",
+      "ground_truth_need": "He needs a task chair for 10\u201312 hours/day that won\u2019t develop wobble, sinking height, or flattened seat foam. Durability is the top priority: metal frame or reinforced components, reliable gas lift, and sturdy arm attachments are dealbreakers. Next is long-session comfort with adjustable lumbar support and a seat that won\u2019t cut off circulation. He prefers breathable materials over bonded leather. He wants a neutral look and doesn\u2019t care about flashy gaming styling. Target budget is $300, hard max $450, and he\u2019ll buy refurbished if it includes a real warranty and return option.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[long-term durability without wobble or sinking]].",
+        "I also need [[strong lower-back support for long sessions]].",
+        "I\u2019d like [[breathable materials like mesh or fabric]].",
+        "I strongly prefer [[a neutral, non-gamer look]].",
+        "I need [[adjustable armrests that won\u2019t loosen]].",
+        "I want to keep it [[around $300 with a hard max of $450]].",
+        "I\u2019d be fine with [[refurbished if there\u2019s a warranty and returns]]."
+      ]
+    },
+    {
+      "id": "chair_002",
+      "gender": "female",
+      "background": "Graduate student living with roommates, studies at a desk for hours and moves furniture often between rooms.",
+      "ground_truth_need": "She wants a compact ergonomic desk chair that fits a tight study nook and is easy to move without feeling flimsy. Her top requirement is posture support\u2014especially a supportive back that encourages upright sitting and doesn\u2019t force a slouch. Second is size: it must not be bulky, and the seat shouldn\u2019t be overly deep for her frame. She dislikes peeling faux leather and loud \u201cracing\u201d aesthetics. She prefers simple adjustments (height, tilt tension) and quiet casters for shared floors. Target budget is $180, hard max $250, and she will accept a simpler feature set if it feels solid.",
+      "context_trail": [
+        "I need a chair.",
+        "The biggest thing for me is [[good posture support]].",
+        "It also has to be [[compact and not bulky]].",
+        "I want [[a seat that isn\u2019t too deep]].",
+        "I\u2019d prefer [[quiet rolling on indoor floors]].",
+        "I don\u2019t want [[peeling faux leather materials]].",
+        "My budget is [[about $180, max $250]].",
+        "I\u2019d like [[simple adjustments rather than dozens of knobs]]."
+      ]
+    },
+    {
+      "id": "chair_003",
+      "gender": "male",
+      "background": "Tall office worker with a high desk at home, alternates between video calls and typing for most of the day.",
+      "ground_truth_need": "He needs an office chair that can reach a higher-than-average seat height to match a 33-inch desk, with stability at full extension. The primary dealbreaker is height range: seat height must go above 20 inches without sinking over time. Next is sturdiness\u2014no creaking tilt mechanism, solid base, and dependable cylinder. He wants comfortable support for 6\u20138 hours/day, including lumbar support and a back that doesn\u2019t push his shoulders forward. He prefers a restrained, professional look and doesn\u2019t need thick pillow cushioning. Target budget is $350, hard max $550, prioritizing reliability over premium branding.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "It must [[sit higher than a typical office chair]].",
+        "I need [[stability at full height without sinking]].",
+        "I want [[solid lumbar support for long typing sessions]].",
+        "I prefer [[a professional, understated style]].",
+        "I\u2019d like [[a tilt that feels smooth and controlled]].",
+        "I\u2019m aiming for [[$350, with a hard max of $550]].",
+        "I don\u2019t need [[extra-thick executive-style padding]]."
+      ]
+    },
+    {
+      "id": "chair_004",
+      "gender": "female",
+      "background": "Customer support agent working from home, sits nearly all day and frequently shifts positions while on calls.",
+      "ground_truth_need": "She needs an ergonomic desk chair for 9\u201311 hours/day that stays comfortable in the seat and doesn\u2019t go flat quickly. Her top priority is seat comfort over time\u2014pressure relief and a cushion that retains shape are dealbreakers. Next is adjustability for fit: lumbar depth/height and tilt tension that works for her lighter body weight. She prefers a headrest for occasional reclining breaks. She dislikes squeaky mechanisms and cheap armrests that loosen. She\u2019s okay with mesh back as long as the seat isn\u2019t hard. Target budget is $250, hard max $400, and she values a good return policy.",
+      "context_trail": [
+        "I want a chair.",
+        "My top need is [[a seat cushion that won\u2019t flatten quickly]].",
+        "I also need [[adjustability that works for a lighter person]].",
+        "I\u2019d like [[reliable lumbar support adjustments]].",
+        "I prefer [[a headrest for short reclining breaks]].",
+        "I can\u2019t deal with [[squeaks or rattly mechanisms]].",
+        "I\u2019m trying to stay [[around $250, max $400]].",
+        "I want [[a strong return policy if it doesn\u2019t fit me]]."
+      ]
+    },
+    {
+      "id": "chair_005",
+      "gender": "male",
+      "background": "Large-framed gamer and online student, spends evenings at the computer and has had chairs fail frequently.",
+      "ground_truth_need": "He needs a desk chair that can handle high daily use and a higher body weight without loosening, wobbling, or cracking at the seat plate. The primary requirement is weight-rated durability with reinforced frame and base; anything that feels flimsy is a dealbreaker. Next is stability and comfort for 8\u201310 hours/day, especially a supportive seat that doesn\u2019t bottom out. He doesn\u2019t care about luxury branding but wants practical ergonomics and armrests that don\u2019t break. He\u2019s open to used/refurbished if it\u2019s inspected and backed by a warranty. Target budget is $300, hard max $500.",
+      "context_trail": [
+        "I need a chair.",
+        "My biggest concern is [[durability for a higher weight rating]].",
+        "I also need [[a stable base that won\u2019t wobble]].",
+        "I want [[a seat that won\u2019t bottom out]].",
+        "I need [[armrests that won\u2019t snap or loosen]].",
+        "I\u2019d prefer [[practical ergonomics over gamer styling]].",
+        "My budget is [[$300 target, $500 hard max]].",
+        "I\u2019m open to [[used or refurbished if it\u2019s warrantied]]."
+      ]
+    },
+    {
+      "id": "chair_006",
+      "gender": "female",
+      "background": "Parent who attends outdoor youth sports weekly, carries gear from parking lots and sits through long games.",
+      "ground_truth_need": "She wants a portable folding chair that won\u2019t tear, bend, or get wobbly after heavy seasonal use. The top priority is durability of the frame and fabric\u2014no flimsy rivets, weak stitching, or sagging seat. Next is carry convenience: it should have a comfortable strap or bag and fold reliably without pinching. Comfort matters but only after it proves sturdy. She prefers a higher seat height than ultralow beach chairs and wants stable feet for uneven grass. Target budget is $60, hard max $120, and she\u2019s willing to pay more for a chair that lasts many seasons.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "The most important thing is [[a folding chair that won\u2019t break after a season]].",
+        "I need [[a carry strap or bag that\u2019s actually usable]].",
+        "I prefer [[a slightly higher seat off the ground]].",
+        "I want [[stable feet for uneven grass]].",
+        "I\u2019d like [[comfort for sitting a couple hours]].",
+        "I\u2019m aiming for [[$60, with a hard max of $120]].",
+        "I\u2019d rather avoid [[fabric that sags or stretches quickly]]."
+      ]
+    },
+    {
+      "id": "chair_007",
+      "gender": "male",
+      "background": "Weekend camper near the coast, stores gear in a small vehicle and deals with humid, salty air.",
+      "ground_truth_need": "He needs a compact folding camping chair that resists corrosion and doesn\u2019t seize up after exposure to salt air. The primary dealbreaker is rust resistance: he wants an aluminum frame or similarly corrosion-resistant construction. Next is packability\u2014must fold compactly and fit into tight storage, ideally with an easy-carry sleeve. He wants sturdy joints and fabric that won\u2019t rip at stress points. Comfort is secondary but he prefers armrests and a supportive back. He doesn\u2019t care about cupholders. Target budget is $70, hard max $150, and he\u2019d rather buy one good chair than replace cheap ones annually.",
+      "context_trail": [
+        "I need a chair.",
+        "My top requirement is [[corrosion resistance for coastal use]].",
+        "It also must [[fold compactly for tight storage]].",
+        "I want [[a durable frame that won\u2019t bend easily]].",
+        "I need [[fabric that won\u2019t tear at the seams]].",
+        "I\u2019d prefer [[armrests for comfort]].",
+        "My budget is [[around $70, max $150]].",
+        "I don\u2019t really care about [[extra features like cupholders]]."
+      ]
+    },
+    {
+      "id": "chair_008",
+      "gender": "unspecified",
+      "background": "Apartment dweller with a tiny balcony, relaxes outside after work and needs furniture that stores easily.",
+      "ground_truth_need": "They want a reclining patio chair that\u2019s genuinely sturdy and won\u2019t collapse or loosen after repeated folding and use. The top priority is structural reliability\u2014locking/recline mechanisms must feel secure and consistent. Next is fold-flat storage so it can tuck into a narrow closet or against a wall. Comfort matters: they want a recline that supports lounging for reading, not just upright sitting. They prefer easy-clean materials and minimal rattling hardware. Target budget is $120, hard max $220, and they will prioritize proven build quality over trendy designs.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "The main thing is [[a sturdy recliner that won\u2019t collapse]].",
+        "I need [[it to fold down for small-space storage]].",
+        "I want [[a recline angle that\u2019s good for lounging]].",
+        "I\u2019d like [[easy-to-clean outdoor materials]].",
+        "I want to avoid [[rattly or flimsy hardware]].",
+        "I\u2019m targeting [[$120, with a hard max of $220]].",
+        "I prefer [[simple, proven designs over trendy ones]]."
+      ]
+    },
+    {
+      "id": "chair_009",
+      "gender": "female",
+      "background": "New parent preparing a nursery, spends evenings reading and expects frequent rocking sessions for soothing.",
+      "ground_truth_need": "She needs an indoor rocking chair (not a glider) that is comfortable for long feeding sessions and won\u2019t squeak or loosen over time. The top priority is smooth, stable rocking with solid joinery; any wobble or creaking is a dealbreaker. Next is comfort: supportive seat and back that work for 45\u201390 minutes at a time, ideally with a higher back. Aesthetics matter\u2014she wants something that looks warm and not overly bulky. She\u2019s fine with a matching cushion or ottoman but doesn\u2019t need them. Target budget is $500, hard max $900, balancing comfort and appearance.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My biggest priority is [[a stable rocker that doesn\u2019t creak or wobble]].",
+        "I also need [[comfort for long sitting sessions]].",
+        "I prefer [[a higher back for support]].",
+        "I care about [[a warm, home-friendly look]].",
+        "I want [[materials and joints that hold up for years]].",
+        "I\u2019m aiming for [[$500, with a hard max of $900]].",
+        "I\u2019m open to [[an optional cushion rather than built-in plush]]."
+      ]
+    },
+    {
+      "id": "chair_010",
+      "gender": "male",
+      "background": "Home musician and teacher, alternates between desk work and practicing guitar in a dedicated corner space.",
+      "ground_truth_need": "He needs a chair that supports upright posture while playing guitar and reading, with arm geometry that won\u2019t interfere with strumming. The top requirement is functional ergonomics for guitar: low or no arms and a seat height that keeps his hips and knees comfortable. Next is comfort for multi-hour sessions without a deep recline. He wants a stable base\u2014no rolling away while playing\u2014so a fixed or lockable base is preferred. He likes natural materials and avoids overly plush recliners. Target budget is $250, hard max $450, and durability is important but secondary to playability.",
+      "context_trail": [
+        "I need a chair.",
+        "The main thing is [[it must work well for playing guitar]].",
+        "I strongly prefer [[no arms or very low arms]].",
+        "I need [[a stable base that won\u2019t roll around]].",
+        "I want [[comfortable seat height for long sessions]].",
+        "I prefer [[a more upright posture over deep recline]].",
+        "My budget is [[about $250, max $450]].",
+        "I\u2019d like [[natural-looking materials instead of faux leather]]."
+      ]
+    },
+    {
+      "id": "chair_011",
+      "gender": "female",
+      "background": "Host who entertains often in a coastal home, keeps outdoor furniture by a saltwater pool year-round.",
+      "ground_truth_need": "She needs outdoor patio chairs that will resist corrosion near a saltwater pool and still look presentable after constant exposure. The top priority is anti-corrosion materials and hardware; rusting frames or fasteners are a dealbreaker. Next is durability in sun and heat\u2014she wants finishes and slings that won\u2019t crack, fade, or get brittle quickly. She prefers stackable chairs for storage and easy cleaning for pool splashes. Comfort matters but not at the expense of longevity. Target budget is $150 per chair, hard max $250 per chair, and she\u2019s willing to pay more for materials that last.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My top requirement is [[no corrosion around a saltwater pool]].",
+        "I also need [[materials that handle sun without cracking]].",
+        "I\u2019d prefer [[stackable chairs for storage]].",
+        "I want [[easy-to-clean surfaces]].",
+        "I\u2019d like [[a look that stays nice over time]].",
+        "I\u2019m targeting [[$150 per chair, max $250 per chair]].",
+        "Comfort is nice, but [[longevity matters more than plushness]]."
+      ]
+    },
+    {
+      "id": "chair_012",
+      "gender": "male",
+      "background": "Frequent mover living in temporary rentals, needs furniture that packs down and survives repeated transport.",
+      "ground_truth_need": "He wants a portable chair that can fold or disassemble without becoming loose after repeated setup, and that still feels like a real seat for daily work. The top priority is travel-proof build: strong hinges, hardware that won\u2019t strip, and materials that don\u2019t tear in transit. Next is packability\u2014must fit in a car trunk with other household items. He needs decent back support for a few hours of laptop use, but it doesn\u2019t have to be a full ergonomic task chair. He prefers minimal fuss and quick setup. Target budget is $100, hard max $200.",
+      "context_trail": [
+        "I need a chair.",
+        "The main thing is [[it must hold up to frequent moving and packing]].",
+        "I need [[it to fold or break down compactly]].",
+        "I want [[hardware that won\u2019t loosen after repeats]].",
+        "I\u2019d like [[quick setup without tools]].",
+        "I need [[reasonable back support for laptop work]].",
+        "My budget is [[$100 target, $200 max]].",
+        "I prefer [[a simple design with fewer failure points]]."
+      ]
+    },
+    {
+      "id": "chair_013",
+      "gender": "non-binary",
+      "background": "Reader who spends evenings by a fireplace, likes flexible lounging and has limited space for bulky furniture.",
+      "ground_truth_need": "They want a chair-like lounging option for reading that supports the back without forcing rigid posture. The top priority is comfort for long sessions\u2014something that feels soft yet supportive, not a stiff desk chair. Next is space efficiency: it should fit a small living room and not dominate the area. They prefer materials that feel cozy and don\u2019t trap heat. Durability matters because they don\u2019t want seams splitting or fillings clumping after a year. They\u2019re open to a beanbag-style or low lounge chair as long as it\u2019s well-constructed. Target budget is $300, hard max $700, with willingness to pay for better materials.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My top priority is [[comfort for long reading sessions]].",
+        "It needs to be [[space-efficient and not bulky]].",
+        "I want [[support that doesn\u2019t force rigid posture]].",
+        "I\u2019d prefer [[cozy materials that don\u2019t trap heat]].",
+        "I need [[durability so it won\u2019t clump or split]].",
+        "My budget is [[around $300, max $700]].",
+        "I\u2019m open to [[a beanbag-style option if it\u2019s well-made]]."
+      ]
+    },
+    {
+      "id": "chair_014",
+      "gender": "female",
+      "background": "Office manager furnishing a dining area for a busy household, expects constant use and frequent cleaning.",
+      "ground_truth_need": "She needs dining chairs that feel sturdy and stay tight over years of daily use, including kids climbing and adults leaning back. The top priority is construction quality\u2014solid joinery and frames that won\u2019t loosen or wobble. Next is durability of finishes: she wants surfaces that resist scratches and wipe clean easily. Comfort is important for long dinners, but she can add cushions if needed. Style should be classic and not overly trendy, matching mixed furniture. Target budget is $200 per chair, hard max $350 per chair, prioritizing lasting build over bargain sets.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[dining chairs that won\u2019t loosen or wobble over time]].",
+        "I also need [[finishes that stand up to daily wear]].",
+        "I want [[easy-clean surfaces]].",
+        "I prefer [[a classic style rather than trendy]].",
+        "I\u2019d like [[comfort for longer meals]].",
+        "My budget is [[$200 per chair, max $350 per chair]].",
+        "I\u2019m okay adding [[separate cushions instead of built-in padding]]."
+      ]
+    },
+    {
+      "id": "chair_015",
+      "gender": "male",
+      "background": "Night-shift IT worker who watches movies at his desk, wants a chair for leaning back and relaxing.",
+      "ground_truth_need": "He wants an office-style chair with a recline that\u2019s easy to activate at a lighter body weight, allowing comfortable lounging without bracing with his feet. The top priority is effortless reclining and a tilt mechanism that moves smoothly with low resistance. Next is comfort: a cushy seat and back that feel lounge-like rather than strict ergonomic posture. He still needs basic support and stable armrests, but he\u2019s not chasing perfect posture. He prefers a chair that doesn\u2019t look overly flashy and has quiet operation. Target budget is $250, hard max $500, and he values a forgiving return policy.",
+      "context_trail": [
+        "I need a chair.",
+        "The main thing is [[a recline that works easily with light body weight]].",
+        "I also want [[a cushy, lounge-like feel]].",
+        "I\u2019d like [[smooth tilt without jerky movement]].",
+        "I prefer [[quiet operation without squeaks]].",
+        "I want [[a look that isn\u2019t flashy]].",
+        "My budget is [[$250 target, $500 max]].",
+        "I really want [[a return policy in case the recline isn\u2019t right]]."
+      ]
+    },
+    {
+      "id": "chair_016",
+      "gender": "female",
+      "background": "Market vendor who sits outdoors for long stretches, carries gear in and out weekly and sets up quickly.",
+      "ground_truth_need": "She needs a durable, comfortable folding chair for weekly markets that won\u2019t rip at the fabric, sag, or become unstable after repeated transport. The top priority is durability at stress points\u2014reinforced stitching, strong joints, and a frame that doesn\u2019t bend. Next is comfort for 6\u20138 hours, with supportive back and seat that won\u2019t cut into legs. She wants it easy to carry, ideally with a shoulder strap or bag, and quick to open/close. Weather resistance matters since it\u2019s outdoors, though she\u2019s usually under a canopy. Target budget is $80, hard max $160.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My top priority is [[a folding chair that won\u2019t rip or sag with heavy use]].",
+        "I need [[a frame that won\u2019t bend during transport]].",
+        "I want [[comfort for sitting most of the day]].",
+        "I\u2019d like [[a carry bag or strap]].",
+        "I prefer [[quick open/close without fuss]].",
+        "My budget is [[$80 target, $160 max]].",
+        "I\u2019d like [[outdoor-friendly materials]]."
+      ]
+    },
+    {
+      "id": "chair_017",
+      "gender": "male",
+      "background": "Home office worker with shoulder issues, wants a supportive setup that still looks good in a shared living space.",
+      "ground_truth_need": "He needs an ergonomic office chair that supports posture and reduces shoulder strain during long workdays. The top priority is posture and upper-back support\u2014effective lumbar plus a backrest shape that encourages neutral shoulders. Next is adjustability to fine-tune fit (seat depth, arm height/width, lumbar). He also cares about aesthetics: it should look clean and not like an industrial eyesore. He prefers durable materials and a strong warranty since this is a long-term purchase. Target budget is $600, hard max $900, with flexibility if it clearly improves comfort and lasts.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[posture support that helps with shoulder strain]].",
+        "I also need [[fine-grained adjustability to fit properly]].",
+        "I care about [[a clean look that blends in at home]].",
+        "I want [[durable materials and build quality]].",
+        "I need [[a strong warranty]].",
+        "My budget is [[$600 target, $900 hard max]].",
+        "I\u2019d prefer [[a reputable brand with serviceable parts]]."
+      ]
+    },
+    {
+      "id": "chair_018",
+      "gender": "female",
+      "background": "College senior finishing a thesis, wants a chair that\u2019s comfortable now and acceptable for a few years afterward.",
+      "ground_truth_need": "She needs a desk chair that\u2019s comfortable for several-hour study blocks and won\u2019t feel like a waste of money. The top priority is comfort for sitting\u2014she\u2019s sensitive to hard seats and wants something that feels good right away. Next is reasonable lifespan: she wants it to last through the last year of school and ideally a couple years beyond without falling apart. She prefers a style that matches a simple apartment aesthetic and avoids flashy gaming looks. She also wants a good return policy because she can\u2019t try many chairs locally. Target budget is $200, hard max $300.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[comfort that feels good right away]].",
+        "I also need [[it to last at least a few years]].",
+        "I prefer [[a simple style that matches my space]].",
+        "I want [[a seat that isn\u2019t overly firm]].",
+        "I\u2019d like [[easy assembly without weird tools]].",
+        "My budget is [[$200 target, $300 max]].",
+        "I really want [[a return option if it\u2019s uncomfortable]]."
+      ]
+    },
+    {
+      "id": "chair_019",
+      "gender": "male",
+      "background": "Outdoor worker who sits in shade for most of an 8-hour shift, currently uses a flimsy folding chair.",
+      "ground_truth_need": "He needs an outdoor-appropriate chair with real back support that won\u2019t start hurting after a week of daily sitting. The top priority is supportive backrest and overall ergonomics for long hours, even if it\u2019s still portable. Next is durability: it should withstand daily use without fabric tearing, joints loosening, or frame bending. Ideally it folds or partially disassembles for transport, but portability is secondary to support and sturdiness. He prefers materials that handle dirt and dust easily. Target budget is $120, hard max $220, and he\u2019s fine skipping extras like cupholders.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[strong back support for all-day sitting]].",
+        "I also need [[durability for daily use]].",
+        "I\u2019d prefer [[it to fold or partially disassemble]].",
+        "I want [[materials that handle outdoor dust easily]].",
+        "I\u2019d like [[a stable seat that doesn\u2019t feel flimsy]].",
+        "My budget is [[$120 target, $220 max]].",
+        "I don\u2019t need [[extras like cupholders]]."
+      ]
+    },
+    {
+      "id": "chair_020",
+      "gender": "unspecified",
+      "background": "Homebody interested in relaxation tech, wants a reliable chair-like purchase that feels premium without constant repairs.",
+      "ground_truth_need": "They are researching a massage chair and want something dependable rather than the flashiest feature list. The top priority is reliability: motors, rollers, and reclining mechanisms should have a strong track record and service support, with a meaningful warranty. Next is comfort and fit\u2014programs should feel smooth and not overly aggressive, and the chair should accommodate average-to-tall users without forcing awkward posture. They also care about noise level because it will be used in a shared living space. They can allocate a higher budget but still want value. Target budget is $1,200, hard max $2,000, preferring reputable service networks.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My top priority is [[reliability of the mechanisms over fancy features]].",
+        "I also need [[a strong warranty and service support]].",
+        "I want [[comfort that feels smooth, not harsh]].",
+        "I need [[a fit that works for average-to-tall users]].",
+        "I care about [[low operating noise]].",
+        "My budget is [[$1,200 target, $2,000 hard max]].",
+        "I prefer [[brands with an established repair network]]."
+      ]
+    },
+    {
+      "id": "chair_021",
+      "gender": "female",
+      "background": "Remote marketing analyst sharing a home office, works long hours and frequently switches between sitting and standing.",
+      "ground_truth_need": "She needs an office chair that pairs well with a sit-stand desk and remains supportive when frequently adjusted throughout the day. The most important requirement is ease and reliability of adjustments\u2014height, tilt, and lumbar must respond smoothly without slipping. Next is comfort during seated blocks of 2\u20134 hours, with breathable materials to prevent overheating. She prefers a slim profile that doesn\u2019t crowd a shared space and dislikes loud colors. Target budget is $400, hard max $650, and she values build quality over extra features like headrests.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My top priority is [[easy, reliable adjustments that don\u2019t slip]].",
+        "I also need [[comfort for a few hours at a time]].",
+        "I want [[breathable materials to avoid overheating]].",
+        "I prefer [[a slim profile for a shared office]].",
+        "I don\u2019t want [[bright or flashy colors]].",
+        "My budget is [[around $400, max $650]].",
+        "I\u2019m okay skipping [[extras like headrests or footrests]]."
+      ]
+    },
+    {
+      "id": "chair_022",
+      "gender": "male",
+      "background": "Retiree who enjoys woodworking and reading, spends afternoons seated in a workshop corner.",
+      "ground_truth_need": "He wants a comfortable chair for a workshop environment that provides support without delicate parts that could break or clog with dust. The top priority is sturdiness\u2014solid frame, simple mechanisms, and nothing flimsy. Next is comfort for several hours of sitting, with a supportive back and forgiving seat. He prefers a chair that stays put rather than rolling and can handle a rougher environment. Appearance matters less than function. Target budget is $200, hard max $350, and he favors straightforward designs that are easy to maintain.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[a sturdy build that won\u2019t feel flimsy]].",
+        "I also need [[comfort for sitting a few hours]].",
+        "I prefer [[a non-rolling base that stays put]].",
+        "I want [[simple mechanisms that won\u2019t clog with dust]].",
+        "I don\u2019t care much about [[a polished or modern look]].",
+        "My budget is [[about $200, max $350]].",
+        "I\u2019d like [[easy maintenance over complex features]]."
+      ]
+    },
+    {
+      "id": "chair_023",
+      "gender": "female",
+      "background": "Urban renter with frequent guests, needs flexible seating that can move between rooms easily.",
+      "ground_truth_need": "She needs lightweight accent chairs that can be moved around without scraping floors or feeling fragile. The top priority is portability\u2014chairs should be easy to lift and reposition while still feeling stable when sat on. Next is versatility: they should work in a living room or bedroom without looking out of place. Comfort matters for conversations lasting an hour or two, but they don\u2019t need to be lounge-deep. She prefers neutral fabrics that hide wear. Target budget is $150 per chair, hard max $250 per chair, and she values balance between looks and practicality.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[lightweight chairs that are easy to move]].",
+        "I also need [[stability so they don\u2019t feel fragile]].",
+        "I want [[a design that works in multiple rooms]].",
+        "I\u2019d like [[comfort for an hour or two of sitting]].",
+        "I prefer [[neutral fabrics that hide wear]].",
+        "My budget is [[$150 per chair, max $250 per chair]].",
+        "I don\u2019t need [[very deep lounge seating]]."
+      ]
+    },
+    {
+      "id": "chair_024",
+      "gender": "male",
+      "background": "Startup founder who works long days and often eats meals at the desk.",
+      "ground_truth_need": "He needs an office chair that stays comfortable through extended workdays and handles frequent shifting, leaning, and quick breaks. The top priority is all-day comfort\u2014seat and back support that doesn\u2019t create pressure points after hours. Next is durability, as he tends to fidget and recline often. He wants materials that clean easily due to desk meals. A professional look is important for video calls. Target budget is $500, hard max $800, and he prefers proven designs over experimental features.",
+      "context_trail": [
+        "I need a chair.",
+        "The biggest thing for me is [[comfort that lasts all day]].",
+        "I also need [[durability for frequent shifting and leaning]].",
+        "I want [[easy-to-clean materials]].",
+        "I care about [[a professional look for video calls]].",
+        "I\u2019d like [[smooth reclining without strain]].",
+        "My budget is [[around $500, max $800]].",
+        "I prefer [[proven designs over experimental ones]]."
+      ]
+    },
+    {
+      "id": "chair_025",
+      "gender": "female",
+      "background": "Yoga instructor who teaches online classes and occasionally uses a chair for demonstrations.",
+      "ground_truth_need": "She wants a chair that supports upright sitting and occasional movement without restricting posture or range of motion. The top priority is freedom of movement\u2014open sides, flexible seating, and no bulky armrests. Next is stability so the chair feels secure during demonstrations. Comfort matters but should not encourage slouching. She prefers natural or minimalist aesthetics and materials that are easy to wipe down. Target budget is $300, hard max $500, and she values thoughtful design more than plush padding.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My top priority is [[freedom of movement without bulky arms]].",
+        "I also need [[stability for demonstrations]].",
+        "I want [[supportive but upright seating]].",
+        "I prefer [[minimalist or natural aesthetics]].",
+        "I need [[materials that wipe clean easily]].",
+        "My budget is [[around $300, max $500]].",
+        "I don\u2019t want [[overly plush cushioning]]."
+      ]
+    },
+    {
+      "id": "chair_026",
+      "gender": "male",
+      "background": "High school teacher grading papers at home, sits for moderate stretches in the evenings.",
+      "ground_truth_need": "He needs a reliable desk chair that supports good posture during grading sessions without feeling overly technical or intimidating. The top priority is balanced ergonomic support\u2014enough lumbar and back support to avoid aches, but simple to adjust. Next is quiet operation since he works late at night. He wants a chair that fits under a standard desk and doesn\u2019t dominate the room. Target budget is $250, hard max $400, and he prefers a straightforward setup with minimal assembly hassle.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[comfortable ergonomic support without complexity]].",
+        "I also need [[quiet operation for late nights]].",
+        "I want [[a size that fits easily under a desk]].",
+        "I prefer [[simple, intuitive adjustments]].",
+        "I\u2019d like [[a low-key look]].",
+        "My budget is [[about $250, max $400]].",
+        "I want [[easy assembly with clear instructions]]."
+      ]
+    },
+    {
+      "id": "chair_027",
+      "gender": "female",
+      "background": "Event coordinator who attends conferences and often sits through long keynote sessions.",
+      "ground_truth_need": "She wants a portable seating solution she can bring to events when venue seating is uncomfortable or limited. The top priority is comfort for extended sitting\u2014supportive back and seat that reduce fatigue over several hours. Next is portability: it should fold compactly and be light enough to carry between sessions. She also wants something discreet that doesn\u2019t draw attention. Durability matters since it will be used frequently. Target budget is $90, hard max $160, prioritizing comfort over extra features.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[comfort for sitting several hours straight]].",
+        "I also need [[a portable, foldable design]].",
+        "I want [[lightweight carrying between sessions]].",
+        "I prefer [[a discreet, low-profile look]].",
+        "I need [[durability for frequent use]].",
+        "My budget is [[around $90, max $160]].",
+        "I don\u2019t care much about [[extra add-ons or storage pockets]]."
+      ]
+    },
+    {
+      "id": "chair_028",
+      "gender": "male",
+      "background": "DIY home renovator who takes frequent breaks and wants a comfortable rest spot in the garage.",
+      "ground_truth_need": "He wants a chair for quick rests that can handle a dusty, rough environment without delicate fabrics or mechanisms. The top priority is ruggedness\u2014materials and frame that won\u2019t be damaged by dirt, tools, or heavy clothing. Next is comfort for short breaks, with a supportive back and forgiving seat. Portability matters so it can be moved around the garage easily. Appearance is not important. Target budget is $100, hard max $180, and he values practicality over refinement.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[rugged construction for a garage]].",
+        "I also need [[comfort for short rest breaks]].",
+        "I want [[materials that handle dirt and dust]].",
+        "I\u2019d like [[easy portability around the space]].",
+        "I don\u2019t care about [[looks or style]].",
+        "My budget is [[about $100, max $180]].",
+        "I prefer [[a simple, no-frills design]]."
+      ]
+    },
+    {
+      "id": "chair_029",
+      "gender": "female",
+      "background": "Therapist conducting virtual sessions, sits attentively and needs professional presentation.",
+      "ground_truth_need": "She needs a chair that supports attentive upright posture during hour-long sessions while presenting a calm, professional appearance on camera. The top priority is posture support\u2014firm yet comfortable back support that encourages alert sitting. Next is aesthetics: it should look refined and neutral on video. She wants quiet adjustments and a stable base to avoid distractions. Comfort matters, but she doesn\u2019t want a chair that encourages slouching. Target budget is $450, hard max $700, with preference for quality materials and subtle design.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[posture support for attentive sitting]].",
+        "I also need [[a professional look on video]].",
+        "I want [[quiet adjustments without distractions]].",
+        "I prefer [[a stable base that doesn\u2019t swivel too freely]].",
+        "I don\u2019t want [[overly soft or slouchy seating]].",
+        "My budget is [[around $450, max $700]].",
+        "I value [[high-quality materials and finishes]]."
+      ]
+    },
+    {
+      "id": "chair_030",
+      "gender": "male",
+      "background": "Teenager building a first gaming setup with limited space and a tight allowance-based budget.",
+      "ground_truth_need": "He needs an affordable desk chair that feels comfortable for gaming and homework without breaking quickly. The top priority is price\u2014he has a strict budget and needs something that delivers basic comfort without costly extras. Next is comfort for a few hours of sitting, especially a seat that isn\u2019t rock-hard. He wants adjustable height and a look that fits a gaming setup, but durability only needs to be moderate. Target budget is $120, hard max $180, and he\u2019s willing to sacrifice premium materials to stay within budget.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[keeping the price low]].",
+        "I also need [[basic comfort for gaming and homework]].",
+        "I want [[adjustable height]].",
+        "I prefer [[a look that fits a gaming setup]].",
+        "I\u2019m okay with [[simpler materials]].",
+        "My budget is [[$120 target, $180 max]].",
+        "I don\u2019t need [[premium brand names]]."
+      ]
+    },
+    {
+      "id": "chair_031",
+      "gender": "female",
+      "background": "Freelance illustrator who alternates between drawing and standing breaks in a compact studio.",
+      "ground_truth_need": "She needs a chair that supports precise, forward-leaning work without straining her back or shoulders. The top priority is supportive seating for focused tasks\u2014firm support that keeps her stable while leaning slightly forward. Next is adjustability for height and tilt to match different drawing surfaces. She wants a compact footprint that doesn\u2019t crowd her studio. She prefers breathable materials and minimal arm interference. Target budget is $350, hard max $550, valuing ergonomic function over decorative style.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[support for focused, forward-leaning work]].",
+        "I also need [[adjustability for different working heights]].",
+        "I want [[a compact footprint]].",
+        "I prefer [[breathable materials]].",
+        "I\u2019d like [[minimal or adjustable armrests]].",
+        "My budget is [[around $350, max $550]].",
+        "Style matters less than [[ergonomic performance]]."
+      ]
+    },
+    {
+      "id": "chair_032",
+      "gender": "male",
+      "background": "Sports fan who hosts weekly watch parties and needs extra seating that stores easily.",
+      "ground_truth_need": "He wants extra chairs that are comfortable enough for a full game but can be stored compactly between events. The top priority is easy storage\u2014chairs should stack or fold without taking up much space. Next is comfort for a few hours, with decent back support. Durability matters since guests may be rougher on furniture. Appearance should be neutral and blend with existing decor. Target budget is $80 per chair, hard max $150 per chair, aiming for reliable seating without overspending.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[easy storage when not in use]].",
+        "I also need [[comfort for watching a full game]].",
+        "I want [[durability for guest use]].",
+        "I prefer [[a neutral look]].",
+        "I\u2019d like [[chairs that stack or fold neatly]].",
+        "My budget is [[$80 per chair, max $150 per chair]].",
+        "I don\u2019t need [[high-end finishes]]."
+      ]
+    },
+    {
+      "id": "chair_033",
+      "gender": "female",
+      "background": "Remote HR professional who spends most of the day on video calls from a home office.",
+      "ground_truth_need": "She needs an office chair that remains comfortable and supportive while sitting upright for long stretches on calls. The top priority is back and lumbar support that maintains posture without constant adjustment. Next is comfort for extended sitting, particularly in the seat cushion. She also cares about appearance on camera, preferring a clean, professional style. Quiet movement and reliable adjustments are important. Target budget is $500, hard max $750, and she values quality materials and long-term reliability.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My top priority is [[consistent lumbar and back support]].",
+        "I also need [[comfort for long video-call days]].",
+        "I care about [[a professional appearance on camera]].",
+        "I want [[quiet movement and adjustments]].",
+        "I prefer [[durable, quality materials]].",
+        "My budget is [[around $500, max $750]].",
+        "I\u2019d like [[a chair that doesn\u2019t need constant tweaking]]."
+      ]
+    },
+    {
+      "id": "chair_034",
+      "gender": "male",
+      "background": "Caf\u00e9 owner who needs seating that withstands daily use and frequent cleaning.",
+      "ground_truth_need": "He needs chairs for a caf\u00e9 environment that can handle constant use, spills, and regular cleaning without loosening or degrading. The top priority is commercial-grade durability\u2014frames and joints must stay solid under heavy turnover. Next is ease of cleaning, with surfaces that wipe down quickly. Comfort should be adequate for customers staying an hour or two. Stackability is preferred for closing time. Target budget is $180 per chair, hard max $300 per chair, prioritizing longevity and low maintenance over upscale design.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[commercial-grade durability]].",
+        "I also need [[easy-to-clean surfaces]].",
+        "I want [[comfort for customers staying a while]].",
+        "I\u2019d like [[chairs that stack for storage]].",
+        "I prefer [[low-maintenance materials]].",
+        "My budget is [[$180 per chair, max $300 per chair]].",
+        "Design matters less than [[long-term reliability]]."
+      ]
+    },
+    {
+      "id": "chair_035",
+      "gender": "female",
+      "background": "Home decorator refreshing a reading nook, focused on aesthetics and occasional use.",
+      "ground_truth_need": "She wants a statement chair that anchors a reading nook and feels comfortable for shorter reading sessions. The top priority is design and aesthetics\u2014the chair should add visual interest and match her d\u00e9cor. Next is comfort for 30\u201360 minutes, with supportive cushioning. Durability matters but is secondary since use will be occasional. She prefers quality upholstery and a solid feel. Target budget is $700, hard max $1,200, willing to pay more for distinctive design and materials.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My top priority is [[a design that really stands out]].",
+        "I also need [[comfort for reading sessions]].",
+        "I want [[quality upholstery and finishes]].",
+        "I prefer [[a solid, well-built feel]].",
+        "I don\u2019t need [[all-day ergonomic support]].",
+        "My budget is [[around $700, max $1,200]].",
+        "I\u2019m okay if [[durability is secondary to style]]."
+      ]
+    },
+    {
+      "id": "chair_036",
+      "gender": "male",
+      "background": "Night-shift security guard who sits intermittently and needs a dependable chair in a control room.",
+      "ground_truth_need": "He needs a chair that stays comfortable during long monitoring periods but can handle frequent standing and sitting without wearing out. The top priority is durability under repeated use\u2014strong base, reliable height adjustment, and sturdy seat. Next is comfort for extended sitting, especially back support. He wants something quiet and stable, with minimal rolling. Appearance is not important. Target budget is $300, hard max $500, focusing on function and reliability.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[durability with frequent sit-stand cycles]].",
+        "I also need [[comfort for long monitoring periods]].",
+        "I want [[a stable base with minimal rolling]].",
+        "I prefer [[quiet adjustments]].",
+        "I don\u2019t care about [[how it looks]].",
+        "My budget is [[around $300, max $500]].",
+        "I value [[function over extra features]]."
+      ]
+    },
+    {
+      "id": "chair_037",
+      "gender": "female",
+      "background": "Elderly homeowner seeking a supportive chair for daily activities and occasional naps.",
+      "ground_truth_need": "She needs a comfortable, supportive chair that\u2019s easy to get in and out of without feeling unstable. The top priority is ease of sitting and standing\u2014seat height and firmness must support mobility. Next is comfort for extended sitting, including gentle back support. She wants sturdy armrests to assist with standing. She prefers simple controls and a calm, classic look. Target budget is $600, hard max $1,000, valuing safety and comfort over modern features.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[ease of sitting down and standing up]].",
+        "I also need [[comfort for long periods of sitting]].",
+        "I want [[sturdy armrests for support]].",
+        "I prefer [[simple controls or adjustments]].",
+        "I like [[a calm, classic style]].",
+        "My budget is [[around $600, max $1,000]].",
+        "Safety matters more than [[modern tech features]]."
+      ]
+    },
+    {
+      "id": "chair_038",
+      "gender": "male",
+      "background": "Remote call center worker in a warm climate, struggles with overheating while seated.",
+      "ground_truth_need": "He needs an office chair that stays cool and comfortable during long shifts in a warm room. The top priority is airflow\u2014breathable mesh or similar materials that prevent heat buildup. Next is comfort for long sitting hours, especially a supportive seat that doesn\u2019t trap warmth. He wants reliable adjustments and a chair that doesn\u2019t squeak during calls. Appearance is secondary. Target budget is $300, hard max $450, focusing on cooling performance and basic ergonomics.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[maximum breathability to stay cool]].",
+        "I also need [[comfort for long shifts]].",
+        "I want [[materials that don\u2019t trap heat]].",
+        "I need [[quiet operation during calls]].",
+        "I prefer [[reliable, simple adjustments]].",
+        "My budget is [[around $300, max $450]].",
+        "Looks matter less than [[cooling performance]]."
+      ]
+    },
+    {
+      "id": "chair_039",
+      "gender": "female",
+      "background": "Interior design student furnishing a studio apartment on a modest but flexible budget.",
+      "ground_truth_need": "She needs a chair that balances aesthetics and function in a small studio space. The top priority is design\u2014it should look intentional and complement her interior style. Next is comfort for moderate daily use, including desk work and casual sitting. She wants something that doesn\u2019t overwhelm the room visually. Durability matters but is secondary to look and feel. Target budget is $400, hard max $650, willing to stretch slightly for the right design.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[a design that fits my interior style]].",
+        "I also need [[comfort for everyday use]].",
+        "I want [[a scale that works in a small studio]].",
+        "I prefer [[a clean, modern look]].",
+        "I\u2019d like [[materials that feel high quality]].",
+        "My budget is [[around $400, max $650]].",
+        "I can stretch a bit if [[the design is perfect]]."
+      ]
+    },
+    {
+      "id": "chair_040",
+      "gender": "male",
+      "background": "Frequent traveler setting up a temporary home office in short-term rentals.",
+      "ground_truth_need": "He needs a chair that\u2019s easy to assemble and disassemble while still providing decent support for daily laptop work. The top priority is portability\u2014lightweight and compact enough to move between rentals. Next is quick assembly without specialized tools. He wants acceptable comfort for a few hours a day, but doesn\u2019t expect premium ergonomics. Durability matters to survive repeated moves. Target budget is $150, hard max $250, prioritizing convenience and flexibility over luxury.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[portability between short-term rentals]].",
+        "I also need [[quick assembly without special tools]].",
+        "I want [[lightweight construction]].",
+        "I need [[acceptable comfort for laptop work]].",
+        "I want [[durability for repeated moves]].",
+        "My budget is [[$150 target, $250 max]].",
+        "I\u2019m not expecting [[luxury-level ergonomics]]."
+      ]
+    },
+    {
+      "id": "chair_041",
+      "gender": "female",
+      "background": "Academic researcher balancing time between a home office and occasional lab collaborations, values reliable furniture.",
+      "ground_truth_need": "She needs a chair that supports intense focus during research writing and doesn\u2019t lose seat support over long hours. The top priority is seat comfort\u2014dense yet resilient cushioning and support that avoids sore hips even after 6\u20138 hours. Next is dependable long-term durability of mechanisms and materials with minimal maintenance. She also prefers a breathable back and simple, stable adjustments. A professional, understated look matters for shared workspaces. Target budget is $450, hard max $700, and she values a strong warranty given heavy daily use.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[seat comfort for long research writing sessions]].",
+        "I also need [[long-term durability of mechanisms and materials]].",
+        "I want [[a breathable back to prevent overheating]].",
+        "I prefer [[simple, stable adjustments]].",
+        "I care about [[a professional look]].",
+        "My budget is [[around $450, max $700]].",
+        "I\u2019d like [[a strong warranty due to heavy daily use]]."
+      ]
+    },
+    {
+      "id": "chair_042",
+      "gender": "male",
+      "background": "Game developer working long hours with dual monitors, needs ergonomic seating for coding and playtesting.",
+      "ground_truth_need": "He needs a highly adjustable ergonomic chair to support mixed work-play sessions without fatigue or numbness. The top priority is adjustability\u2014height, armrests, tilt, and lumbar must tune precisely to his body. Next is comfort for extended coding and playtesting sessions, especially pressure relief in the seat and lower back. He prefers a breathable material and a professional aesthetic that doesn\u2019t scream gamer. Durability of moving parts is also important. Target budget is $600, hard max $900, prioritizing function over frills.",
+      "context_trail": [
+        "I need a chair.",
+        "The main thing for me is [[precise adjustability in every direction]].",
+        "I also need [[comfort for extended coding and playtesting]].",
+        "I want [[pressure relief in the seat and lower back]].",
+        "I prefer [[breathable materials]].",
+        "I care about [[a professional, understated look]].",
+        "My budget is [[around $600, max $900]].",
+        "I value [[durability of moving parts]]."
+      ]
+    },
+    {
+      "id": "chair_043",
+      "gender": "female",
+      "background": "College freshman sharing a dorm room, needs seating for desk work and visitors with modest budget constraints.",
+      "ground_truth_need": "She needs a chair that\u2019s comfortable for homework and simple enough for occasional guests without taking up too much space. The top priority is compact comfort\u2014a seat that supports typical desk work without strain. Next is budget friendliness due to limited student finances. She also wants a chair that looks good yet isn\u2019t overly showy. Durability for dorm life matters, and easy assembly is a plus. Target budget is $100, hard max $180, and she\u2019d take a secondhand chair if it\u2019s solid.",
+      "context_trail": [
+        "I need a chair.",
+        "My main priority is [[compact comfort for desk work]].",
+        "I also need [[a student-friendly budget]].",
+        "I want [[a look that fits a dorm room]].",
+        "I prefer [[durability for daily use]].",
+        "I\u2019d like [[easy assembly]].",
+        "My budget is [[about $100, max $180]].",
+        "I\u2019m open to [[a solid secondhand option]]."
+      ]
+    },
+    {
+      "id": "chair_044",
+      "gender": "non-binary",
+      "background": "Photographer editing long sessions of images and video, desires a chair that supports concentration without distraction.",
+      "ground_truth_need": "They need a chair with minimal noise and a stable base to avoid distraction during focused editing. The top priority is quiet operation\u2014no squeaks or rattles even when adjusting. Next is stable support with a base that doesn\u2019t unintentionally swivel or roll. Comfort for long editing sessions with breathable materials also matters. A clean, minimalist look is desired. Target budget is $350, hard max $550, and they value quality build and thoughtful ergonomics.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My top priority is [[quiet operation without squeaks or rattles]].",
+        "I also need [[stable support that doesn\u2019t unintentionally swivel]].",
+        "I want [[comfort for long editing sessions]].",
+        "I prefer [[breathable materials]].",
+        "I care about [[a clean, minimalist look]].",
+        "My budget is [[around $350, max $550]].",
+        "I value [[quality build and thoughtful ergonomics]]."
+      ]
+    },
+    {
+      "id": "chair_045",
+      "gender": "male",
+      "background": "Graduate teaching assistant who sometimes holds small group tutorials from home.",
+      "ground_truth_need": "He wants a chair that remains comfortable through several short sessions per day and visually aligns with a home office backdrop. The top priority is ease of getting in and out of the chair repeatedly without pressure on hips. Next is visual presentation\u2014something that looks tidy in video backgrounds. Comfort for multiple short sessions is also needed, with supportive back and modest padding. Durable materials matter, and he prefers simple assembly. Target budget is $300, hard max $450.",
+      "context_trail": [
+        "I need a chair.",
+        "My main priority is [[ease of getting in and out without hip pressure]].",
+        "I also need [[good presentation on video]].",
+        "I want [[supportive comfort for multiple sessions]].",
+        "I prefer [[modest padding, not bulky]].",
+        "I\u2019d like [[durable materials]].",
+        "My budget is [[around $300, max $450]].",
+        "I want [[simple assembly]]."
+      ]
+    },
+    {
+      "id": "chair_046",
+      "gender": "male",
+      "background": "Financial analyst working from a compact home office, spends long uninterrupted stretches reviewing spreadsheets.",
+      "ground_truth_need": "He needs an office chair that supports long, focused work sessions without causing lower back or hip discomfort. His top priority is consistent lumbar and seat support that remains comfortable for 8\u201310 hours. Next is durability, as he expects the chair to hold its shape and stability for several years of daily use. He prefers a restrained, professional look and dislikes bulky headrests. Breathable materials are a plus. Target budget is $500, hard max $800, and he is willing to pay more for proven reliability and warranty coverage.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My top priority is [[support that stays comfortable all day]].",
+        "I also need [[long-term durability for daily use]].",
+        "I want [[reliable lumbar support]].",
+        "I prefer [[a professional, understated look]].",
+        "I\u2019d like [[breathable materials]].",
+        "My budget is [[around $500, max $800]].",
+        "I don\u2019t need [[a headrest or extra accessories]]."
+      ]
+    },
+    {
+      "id": "chair_047",
+      "gender": "female",
+      "background": "Elementary school teacher preparing lessons at home in the evenings after long days on her feet.",
+      "ground_truth_need": "She needs a comfortable desk chair for moderate evening use that helps her relax while planning lessons. Her top priority is immediate comfort, especially a seat that feels soft without being unsupportive. Next is quiet operation, since she works late and doesn\u2019t want squeaks. She prefers easy adjustments and a friendly, home-like look rather than a corporate aesthetic. Durability matters but is secondary to comfort. Target budget is $250, hard max $400, and she values a smooth return process if it doesn\u2019t feel right.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[immediate seat comfort]].",
+        "I also need [[quiet operation without squeaks]].",
+        "I want [[simple, easy adjustments]].",
+        "I prefer [[a warm, home-friendly look]].",
+        "I\u2019d like [[supportive but soft cushioning]].",
+        "My budget is [[about $250, max $400]].",
+        "I want [[a good return policy]]."
+      ]
+    },
+    {
+      "id": "chair_048",
+      "gender": "male",
+      "background": "Mechanical engineering student working late nights on CAD projects at a shared apartment desk.",
+      "ground_truth_need": "He needs a desk chair that supports focused technical work for several hours at a time without causing back fatigue. The top priority is posture support, particularly a firm back that encourages upright sitting. Next is adjustability, including seat height and armrest positioning to match different desk setups. He wants a durable chair that won\u2019t wobble despite frequent repositioning. A clean, simple design is preferred. Target budget is $300, hard max $500, and he prioritizes function over style.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[posture support for long work sessions]].",
+        "I also need [[adjustability for different desk setups]].",
+        "I want [[a stable frame without wobble]].",
+        "I prefer [[a simple, clean design]].",
+        "I\u2019d like [[armrests that adjust properly]].",
+        "My budget is [[around $300, max $500]].",
+        "I care more about [[function than style]]."
+      ]
+    },
+    {
+      "id": "chair_049",
+      "gender": "female",
+      "background": "Remote content writer living in a warm climate, works from a small apartment living area.",
+      "ground_truth_need": "She needs a desk chair that stays cool and comfortable during long writing sessions in a warm room. Her top priority is breathability to prevent sweating and discomfort. Next is comfort for extended sitting, particularly a seat that doesn\u2019t feel stiff. She prefers a compact footprint and neutral colors that blend into her living space. Quiet adjustments and smooth movement matter. Target budget is $350, hard max $550, and she values comfort over advanced ergonomic tuning.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[maximum breathability]].",
+        "I also need [[comfort for long writing sessions]].",
+        "I want [[a compact footprint]].",
+        "I prefer [[neutral colors]].",
+        "I\u2019d like [[quiet, smooth adjustments]].",
+        "My budget is [[around $350, max $550]].",
+        "I don\u2019t need [[advanced ergonomic features]]."
+      ]
+    },
+    {
+      "id": "chair_050",
+      "gender": "male",
+      "background": "Home barista who enjoys long conversations with guests seated around a kitchen island.",
+      "ground_truth_need": "He needs counter-height chairs that feel sturdy and comfortable for extended sitting during social gatherings. The top priority is stability at counter height, with no wobble or flex. Next is comfort for one to two hours of sitting, including a supportive seat and footrest. He prefers materials that clean easily from spills. Style should feel modern but approachable. Target budget is $180 per chair, hard max $300 per chair, prioritizing build quality over decorative details.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My top priority is [[stability at counter height]].",
+        "I also need [[comfort for long conversations]].",
+        "I want [[easy-to-clean materials]].",
+        "I prefer [[a built-in footrest]].",
+        "I like [[a modern but approachable style]].",
+        "My budget is [[about $180 per chair, max $300]].",
+        "I value [[solid construction over decoration]]."
+      ]
+    },
+    {
+      "id": "chair_051",
+      "gender": "female",
+      "background": "Freelance translator switching between multiple languages and screens throughout the day.",
+      "ground_truth_need": "She needs an ergonomic chair that supports frequent posture changes and keeps her comfortable across varied tasks. The top priority is adjustability, allowing quick changes in seat height, tilt, and arm position. Next is comfort for long days without pressure points. She wants breathable materials and a quiet, smooth tilt. Appearance should be professional but unobtrusive. Target budget is $550, hard max $850, and she values reliability over cutting-edge features.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[quick, flexible adjustability]].",
+        "I also need [[comfort for long multi-tasking days]].",
+        "I want [[breathable materials]].",
+        "I prefer [[a smooth, quiet tilt]].",
+        "I like [[a professional, unobtrusive look]].",
+        "My budget is [[around $550, max $850]].",
+        "I value [[reliability over flashy features]]."
+      ]
+    },
+    {
+      "id": "chair_052",
+      "gender": "male",
+      "background": "Weekend sports photographer who edits photos at home and transports gear frequently.",
+      "ground_truth_need": "He needs a chair that provides solid support during editing sessions but can also be moved easily around his workspace. The top priority is a stable, supportive seat and back that prevent fatigue during several-hour edits. Next is portability within the room, with smooth rolling and light repositioning. He prefers durable materials that handle occasional bumps from equipment. Style is secondary. Target budget is $400, hard max $650, prioritizing function and durability.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[support for long photo-editing sessions]].",
+        "I also need [[easy mobility around my workspace]].",
+        "I want [[durable materials that handle bumps]].",
+        "I prefer [[smooth-rolling casters]].",
+        "I don\u2019t care much about [[a stylish look]].",
+        "My budget is [[around $400, max $650]].",
+        "I value [[function and durability]]."
+      ]
+    },
+    {
+      "id": "chair_053",
+      "gender": "female",
+      "background": "Book club organizer who hosts monthly gatherings and needs flexible extra seating.",
+      "ground_truth_need": "She needs chairs that are comfortable enough for long discussions but easy to store between events. The top priority is comfort for sitting one to two hours, with supportive backs. Next is storage efficiency, preferring chairs that fold or stack neatly. She wants a neutral design that blends with different rooms. Durability matters for repeated guest use. Target budget is $100 per chair, hard max $180 per chair, balancing comfort with practicality.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[comfort for long discussions]].",
+        "I also need [[easy storage between events]].",
+        "I want [[supportive backs]].",
+        "I prefer [[a neutral design]].",
+        "I need [[durability for guest use]].",
+        "My budget is [[about $100 per chair, max $180]].",
+        "I don\u2019t need [[premium finishes]]."
+      ]
+    },
+    {
+      "id": "chair_054",
+      "gender": "male",
+      "background": "Home office worker with limited floor space, values efficiency and minimal clutter.",
+      "ground_truth_need": "He needs a compact office chair that fits neatly under his desk and doesn\u2019t dominate the room. The top priority is size efficiency, ensuring the chair tucks away cleanly. Next is comfort for several hours of work, with adequate back support. He prefers simple controls and a minimalist look. Durability matters but extreme adjustability is unnecessary. Target budget is $300, hard max $500, prioritizing space-saving design.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[a compact size that tucks under my desk]].",
+        "I also need [[comfort for several hours of work]].",
+        "I want [[adequate back support]].",
+        "I prefer [[simple controls]].",
+        "I like [[a minimalist look]].",
+        "My budget is [[around $300, max $500]].",
+        "I don\u2019t need [[extreme adjustability]]."
+      ]
+    },
+    {
+      "id": "chair_055",
+      "gender": "female",
+      "background": "Small business owner working from a converted dining room, wants furniture that blends with home decor.",
+      "ground_truth_need": "She needs an office chair that doesn\u2019t look out of place in a dining area while still being comfortable for daily work. The top priority is appearance, ensuring the chair blends with home furniture. Next is comfort for several hours of sitting. She prefers durable upholstery and a solid feel. Adjustments can be basic. Target budget is $450, hard max $700, valuing aesthetics and comfort equally.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[a look that blends with home decor]].",
+        "I also need [[comfort for daily work]].",
+        "I want [[durable upholstery]].",
+        "I prefer [[a solid, well-built feel]].",
+        "I\u2019m fine with [[basic adjustments]].",
+        "My budget is [[around $450, max $700]].",
+        "I want [[style and comfort balanced]]."
+      ]
+    },
+    {
+      "id": "chair_056",
+      "gender": "male",
+      "background": "Remote customer support agent working rotating shifts from a shared apartment.",
+      "ground_truth_need": "He needs a comfortable, quiet office chair that won\u2019t disturb roommates during late-night shifts. The top priority is silent operation, including rolling and adjustments. Next is comfort for long shifts, especially a supportive seat. He prefers breathable materials and a modest footprint. Durability matters but aesthetics are secondary. Target budget is $280, hard max $450, focusing on comfort and quietness.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[silent operation for night shifts]].",
+        "I also need [[comfort for long support shifts]].",
+        "I want [[a supportive seat]].",
+        "I prefer [[breathable materials]].",
+        "I like [[a modest footprint]].",
+        "My budget is [[around $280, max $450]].",
+        "Looks matter less than [[comfort and quiet]]."
+      ]
+    },
+    {
+      "id": "chair_057",
+      "gender": "female",
+      "background": "Craft hobbyist who alternates between sewing, cutting, and desk planning.",
+      "ground_truth_need": "She needs a versatile chair that supports frequent movement and varied seated tasks. The top priority is ease of movement, allowing her to swivel and reposition smoothly. Next is comfort for moderate sitting periods, with a supportive but flexible back. She prefers adjustable height and a compact base. Durability is important due to constant use. Target budget is $300, hard max $500, valuing flexibility and practicality.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[easy movement and repositioning]].",
+        "I also need [[comfort for varied tasks]].",
+        "I want [[a supportive but flexible back]].",
+        "I prefer [[adjustable height]].",
+        "I need [[durability for frequent use]].",
+        "My budget is [[around $300, max $500]].",
+        "I value [[flexibility over rigid ergonomics]]."
+      ]
+    },
+    {
+      "id": "chair_058",
+      "gender": "male",
+      "background": "Podcast editor working long hours with headphones, sensitive to distracting noises.",
+      "ground_truth_need": "He needs a chair that stays completely quiet and stable during long editing sessions. The top priority is zero noise\u2014no creaks, clicks, or rattles even when shifting. Next is comfort for extended sitting, especially consistent back support. He prefers minimal rolling and a firm, stable base. Appearance is not important. Target budget is $400, hard max $650, prioritizing silence and comfort.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[absolutely no noise when moving]].",
+        "I also need [[comfort for long editing sessions]].",
+        "I want [[consistent back support]].",
+        "I prefer [[a stable base with minimal rolling]].",
+        "I don\u2019t care about [[how it looks]].",
+        "My budget is [[around $400, max $650]].",
+        "Silence matters more than [[extra features]]."
+      ]
+    },
+    {
+      "id": "chair_059",
+      "gender": "female",
+      "background": "Remote UX researcher who frequently participates in interviews and usability tests.",
+      "ground_truth_need": "She needs a chair that supports attentive sitting and quick posture changes during interviews. The top priority is ergonomic support that keeps her upright and engaged. Next is adjustability to shift positions smoothly between sessions. She prefers a professional appearance and breathable materials. Quiet operation is important to avoid distractions. Target budget is $500, hard max $800, valuing reliability and comfort.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[ergonomic support for attentive sitting]].",
+        "I also need [[adjustability for quick posture changes]].",
+        "I want [[a professional appearance]].",
+        "I prefer [[breathable materials]].",
+        "I need [[quiet operation]].",
+        "My budget is [[around $500, max $800]].",
+        "I value [[reliability for daily interviews]]."
+      ]
+    },
+    {
+      "id": "chair_060",
+      "gender": "male",
+      "background": "Home renovator who takes frequent seated breaks between physical tasks.",
+      "ground_truth_need": "He needs a sturdy chair for quick rests that won\u2019t tip, wobble, or wear out in a dusty environment. The top priority is rugged stability, ensuring the chair feels solid every time he sits down. Next is comfort for short breaks, with a forgiving seat and back. Portability within the space matters, but appearance does not. Target budget is $120, hard max $220, focusing on toughness and practicality.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[rugged stability without wobble]].",
+        "I also need [[comfort for short rest breaks]].",
+        "I want [[materials that handle dust and debris]].",
+        "I prefer [[easy portability around the space]].",
+        "I don\u2019t care about [[appearance]].",
+        "My budget is [[about $120, max $220]].",
+        "I value [[toughness over comfort features]]."
+      ]
+    },
+    {
+      "id": "chair_061",
+      "gender": "female",
+      "background": "Virtual fitness coach who occasionally uses a chair during live-streamed sessions.",
+      "ground_truth_need": "She needs a chair that supports upright posture and occasional movement while looking good on camera. The top priority is stability during seated demonstrations. Next is ease of movement, allowing her to shift positions smoothly. She prefers a clean, modern look and materials that wipe clean easily. Comfort matters for short sessions, but plushness is unnecessary. Target budget is $350, hard max $550, valuing versatility and presentation.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[stability during demonstrations]].",
+        "I also need [[easy movement for position changes]].",
+        "I want [[a clean, modern look on camera]].",
+        "I prefer [[materials that wipe clean easily]].",
+        "I don\u2019t need [[extra cushioning]].",
+        "My budget is [[around $350, max $550]].",
+        "I value [[versatility over specialization]]."
+      ]
+    },
+    {
+      "id": "chair_062",
+      "gender": "male",
+      "background": "Startup intern working from a temporary home setup with limited furniture.",
+      "ground_truth_need": "He needs a basic, affordable chair that supports daily laptop work without falling apart quickly. The top priority is affordability, as his budget is limited. Next is basic comfort for a few hours of sitting. He wants a simple design that assembles easily and fits under a desk. Durability should be adequate but doesn\u2019t need to be premium. Target budget is $100, hard max $180, prioritizing value for money.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[keeping costs as low as possible]].",
+        "I also need [[basic comfort for daily work]].",
+        "I want [[easy assembly]].",
+        "I prefer [[a simple, compact design]].",
+        "I\u2019m okay with [[average durability]].",
+        "My budget is [[around $100, max $180]].",
+        "I value [[good value over premium quality]]."
+      ]
+    },
+    {
+      "id": "chair_063",
+      "gender": "female",
+      "background": "Remote legal assistant handling confidential calls and document review from home.",
+      "ground_truth_need": "She needs a chair that supports upright posture and remains quiet and stable during calls. The top priority is posture support, especially consistent lumbar alignment. Next is silent operation to avoid distractions on calls. She prefers a professional look and comfortable seat for long sessions. Durability and quality materials matter. Target budget is $450, hard max $700, valuing reliability and discretion.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[consistent posture support]].",
+        "I also need [[silent operation during calls]].",
+        "I want [[comfort for long review sessions]].",
+        "I prefer [[a professional appearance]].",
+        "I value [[quality materials]].",
+        "My budget is [[around $450, max $700]].",
+        "I want [[reliability over novelty]]."
+      ]
+    },
+    {
+      "id": "chair_064",
+      "gender": "male",
+      "background": "Woodshop hobbyist who occasionally sits to sketch and plan projects.",
+      "ground_truth_need": "He needs a sturdy, no-nonsense chair that handles a workshop environment and provides decent comfort for planning sessions. The top priority is durability in a dusty, rough space. Next is comfort for moderate sitting, with a supportive back. He prefers a stable, non-rolling base and simple construction. Appearance is irrelevant. Target budget is $150, hard max $250, prioritizing toughness.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[durability in a workshop environment]].",
+        "I also need [[comfort for planning sessions]].",
+        "I want [[a stable, non-rolling base]].",
+        "I prefer [[simple construction]].",
+        "I don\u2019t care about [[appearance]].",
+        "My budget is [[around $150, max $250]].",
+        "I value [[toughness over features]]."
+      ]
+    },
+    {
+      "id": "chair_065",
+      "gender": "female",
+      "background": "Remote project manager coordinating teams across time zones from a home office.",
+      "ground_truth_need": "She needs a chair that supports long hours of meetings and planning without discomfort. The top priority is all-day comfort, especially consistent seat and back support. Next is adjustability to fine-tune fit for long sessions. She prefers a polished, professional look and quiet operation. Breathable materials are a plus. Target budget is $600, hard max $900, prioritizing comfort and reliability.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[comfort for long meeting-heavy days]].",
+        "I also need [[adjustability for a precise fit]].",
+        "I want [[consistent seat and back support]].",
+        "I prefer [[a polished, professional look]].",
+        "I need [[quiet operation]].",
+        "My budget is [[around $600, max $900]].",
+        "I value [[reliability over experimental features]]."
+      ]
+    },
+    {
+      "id": "chair_066",
+      "gender": "male",
+      "background": "Remote data analyst working from a narrow apartment desk, spends most weekdays seated.",
+      "ground_truth_need": "He needs a compact office chair that fits a tight workspace while staying comfortable for long analytical sessions. The most important requirement is a small footprint that slides fully under his desk when not in use. Next is comfort for 6\u20138 hours, especially consistent lower-back support. He prefers a simple, professional look and quiet operation. Durability matters but extreme adjustability is unnecessary. Target budget is $300, hard max $500, prioritizing space efficiency and comfort.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My top priority is [[a compact size that fits a narrow workspace]].",
+        "I also need [[comfort for long analysis sessions]].",
+        "I want [[reliable lower-back support]].",
+        "I prefer [[a simple, professional look]].",
+        "I need [[quiet operation]].",
+        "My budget is [[around $300, max $500]].",
+        "I don\u2019t need [[advanced adjustability]]."
+      ]
+    },
+    {
+      "id": "chair_067",
+      "gender": "female",
+      "background": "Remote editor working from a shared living room, sensitive to clutter and noise.",
+      "ground_truth_need": "She needs an office chair that blends into her living space while staying comfortable during long editing sessions. The top priority is a low-visual-impact design that doesn\u2019t look like office equipment. Next is comfort for several hours of focused work, with a supportive but not bulky seat. Quiet adjustments and smooth movement are important. She prefers breathable materials. Target budget is $400, hard max $650, balancing aesthetics and comfort.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[a design that blends into my living space]].",
+        "I also need [[comfort for long editing sessions]].",
+        "I want [[a supportive but not bulky seat]].",
+        "I prefer [[quiet adjustments]].",
+        "I like [[breathable materials]].",
+        "My budget is [[around $400, max $650]].",
+        "I don\u2019t want [[an overtly office-looking chair]]."
+      ]
+    },
+    {
+      "id": "chair_068",
+      "gender": "male",
+      "background": "Graduate researcher alternating between reading, typing, and video meetings.",
+      "ground_truth_need": "He needs an ergonomic chair that supports upright posture across varied tasks throughout the day. The top priority is consistent ergonomic support, especially lumbar alignment that reduces fatigue. Next is adjustability to shift between reading and typing positions. He wants a stable base and breathable materials. Appearance should be neutral and academic-friendly. Target budget is $500, hard max $800, prioritizing function and reliability.",
+      "context_trail": [
+        "I need a chair.",
+        "My top priority is [[consistent ergonomic support]].",
+        "I also need [[adjustability for different tasks]].",
+        "I want [[reliable lumbar alignment]].",
+        "I prefer [[a stable base]].",
+        "I like [[breathable materials]].",
+        "My budget is [[around $500, max $800]].",
+        "I value [[function over visual flair]]."
+      ]
+    },
+    {
+      "id": "chair_069",
+      "gender": "female",
+      "background": "Remote nonprofit coordinator working long hours with limited equipment budget.",
+      "ground_truth_need": "She needs a dependable office chair that provides comfort without exceeding a modest budget. The top priority is value for money\u2014solid comfort and support at a reasonable price. Next is comfort for long workdays, particularly seat cushioning that doesn\u2019t flatten quickly. She prefers simple adjustments and a neutral appearance. Durability matters, but premium materials are unnecessary. Target budget is $250, hard max $400.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "The most important thing is [[getting good value for the price]].",
+        "I also need [[comfort for long workdays]].",
+        "I want [[a seat that doesn\u2019t flatten quickly]].",
+        "I prefer [[simple adjustments]].",
+        "I like [[a neutral appearance]].",
+        "My budget is [[around $250, max $400]].",
+        "I don\u2019t need [[premium materials]]."
+      ]
+    },
+    {
+      "id": "chair_070",
+      "gender": "male",
+      "background": "Home office worker with mild back pain, recently replaced a sagging old chair.",
+      "ground_truth_need": "He needs a chair that improves back comfort and avoids the sagging issues of his previous one. The top priority is firm, supportive seating that maintains posture throughout the day. Next is durability so the seat and back don\u2019t lose support over time. He prefers a professional look and straightforward adjustments. Breathability is a bonus. Target budget is $450, hard max $700, prioritizing comfort and longevity.",
+      "context_trail": [
+        "I need a chair.",
+        "My main priority is [[firm support that helps my back]].",
+        "I also need [[durability so it won\u2019t sag over time]].",
+        "I want [[consistent posture support]].",
+        "I prefer [[a professional look]].",
+        "I\u2019d like [[breathable materials]].",
+        "My budget is [[around $450, max $700]].",
+        "I don\u2019t want [[overly soft cushioning]]."
+      ]
+    },
+    {
+      "id": "chair_071",
+      "gender": "female",
+      "background": "Remote language tutor conducting one-on-one video lessons from home.",
+      "ground_truth_need": "She needs a chair that supports attentive sitting and looks calm and professional on camera. The top priority is upright posture support that keeps her alert during lessons. Next is comfort for several consecutive sessions, with a supportive seat and back. Quiet adjustments are important. She prefers a simple, tidy look. Target budget is $350, hard max $550.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My top priority is [[upright support for attentive teaching]].",
+        "I also need [[comfort for multiple sessions in a row]].",
+        "I want [[quiet adjustments]].",
+        "I prefer [[a calm, professional look]].",
+        "I\u2019d like [[a supportive seat and back]].",
+        "My budget is [[around $350, max $550]].",
+        "I don\u2019t need [[extra reclining features]]."
+      ]
+    },
+    {
+      "id": "chair_072",
+      "gender": "male",
+      "background": "Home gamer who also uses his desk for schoolwork, shares space with siblings.",
+      "ground_truth_need": "He needs a chair that balances gaming comfort with everyday school use while staying affordable. The top priority is comfort for gaming sessions without being too flashy. Next is price, since he\u2019s budget-conscious. He wants adjustable height and a sturdy feel. Durability should be reasonable for daily use. Target budget is $180, hard max $280.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[comfort for gaming sessions]].",
+        "I also need [[to keep the price affordable]].",
+        "I want [[adjustable height]].",
+        "I prefer [[a sturdy feel]].",
+        "I don\u2019t want [[overly flashy styling]].",
+        "My budget is [[around $180, max $280]].",
+        "I\u2019m okay with [[moderate durability]]."
+      ]
+    },
+    {
+      "id": "chair_073",
+      "gender": "female",
+      "background": "Interior stylist staging apartments for sale, needs movable seating for short-term use.",
+      "ground_truth_need": "She needs chairs that are visually appealing and easy to move during staging sessions. The top priority is appearance, ensuring the chair photographs well. Next is portability so it can be repositioned quickly. Comfort is needed for short sitting periods only. Durability is secondary since use is light. Target budget is $250 per chair, hard max $400 per chair.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[a look that photographs well]].",
+        "I also need [[easy portability for staging]].",
+        "I want [[comfort for short sitting periods]].",
+        "I prefer [[a lightweight build]].",
+        "I don\u2019t need [[heavy-duty durability]].",
+        "My budget is [[around $250 per chair, max $400]].",
+        "Style matters more than [[long-term wear]]."
+      ]
+    },
+    {
+      "id": "chair_074",
+      "gender": "male",
+      "background": "Remote QA tester spending long hours seated while switching between multiple devices.",
+      "ground_truth_need": "He needs a chair that stays comfortable and supportive during long, repetitive testing sessions. The top priority is all-day comfort, especially consistent seat cushioning. Next is adjustability to accommodate different working positions. He wants a stable base and quiet movement. Appearance is not important. Target budget is $400, hard max $650.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[all-day comfort]].",
+        "I also need [[adjustability for changing positions]].",
+        "I want [[consistent seat cushioning]].",
+        "I prefer [[a stable base]].",
+        "I need [[quiet movement]].",
+        "My budget is [[around $400, max $650]].",
+        "I don\u2019t care about [[how it looks]]."
+      ]
+    },
+    {
+      "id": "chair_075",
+      "gender": "female",
+      "background": "Retired librarian who enjoys reading and writing letters at a small desk.",
+      "ground_truth_need": "She needs a comfortable chair that supports upright sitting and is easy to get in and out of. The top priority is ease of use, with a seat height and firmness that aid mobility. Next is comfort for reading and writing sessions. She prefers a stable chair with armrests and a classic look. Target budget is $500, hard max $800.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[ease of sitting down and standing up]].",
+        "I also need [[comfort for reading and writing]].",
+        "I want [[a stable chair with armrests]].",
+        "I prefer [[a classic look]].",
+        "I\u2019d like [[firm but comfortable seating]].",
+        "My budget is [[around $500, max $800]].",
+        "Safety matters more than [[modern features]]."
+      ]
+    },
+    {
+      "id": "chair_076",
+      "gender": "male",
+      "background": "Remote operations manager who spends most of the day in scheduled video meetings.",
+      "ground_truth_need": "He needs a chair that maintains comfort and posture during back-to-back meetings. The top priority is consistent back and seat support throughout long days. Next is adjustability to fine-tune fit. He prefers a polished professional look and quiet operation. Durability matters for daily use. Target budget is $600, hard max $900.",
+      "context_trail": [
+        "I need a chair.",
+        "My top priority is [[support that stays comfortable all day]].",
+        "I also need [[adjustability for a precise fit]].",
+        "I want [[consistent back and seat support]].",
+        "I prefer [[a polished professional look]].",
+        "I need [[quiet operation]].",
+        "My budget is [[around $600, max $900]].",
+        "I value [[durability for daily use]]."
+      ]
+    },
+    {
+      "id": "chair_077",
+      "gender": "female",
+      "background": "Art student working in a small studio apartment, alternates between drawing and digital work.",
+      "ground_truth_need": "She needs a chair that supports creative work while fitting a small studio layout. The top priority is flexibility, allowing her to shift posture easily. Next is comfort for moderate sitting periods. She prefers a compact design and adjustable height. Durability should handle frequent movement. Target budget is $280, hard max $450.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[flexibility for changing postures]].",
+        "I also need [[comfort for creative sessions]].",
+        "I want [[a compact design]].",
+        "I prefer [[adjustable height]].",
+        "I need [[durability for frequent movement]].",
+        "My budget is [[around $280, max $450]].",
+        "I value [[function over luxury]]."
+      ]
+    },
+    {
+      "id": "chair_078",
+      "gender": "male",
+      "background": "Home office worker recovering from a minor injury, cautious about seating support.",
+      "ground_truth_need": "He needs a chair that offers stable, supportive seating while he recovers and avoids strain. The top priority is stability and support, ensuring the chair feels secure. Next is comfort for several hours without pressure points. He prefers simple adjustments and a calm appearance. Durability matters. Target budget is $450, hard max $700.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[stable, supportive seating]].",
+        "I also need [[comfort without pressure points]].",
+        "I want [[simple adjustments]].",
+        "I prefer [[a calm appearance]].",
+        "I value [[durable construction]].",
+        "My budget is [[around $450, max $700]].",
+        "Safety matters more than [[extra features]]."
+      ]
+    },
+    {
+      "id": "chair_079",
+      "gender": "female",
+      "background": "Remote HR coordinator who splits time between desk work and short breaks.",
+      "ground_truth_need": "She needs a chair that remains comfortable while allowing frequent posture changes throughout the day. The top priority is comfort that adapts to movement. Next is adjustability to support different sitting positions. She prefers breathable materials and a tidy professional look. Quiet operation is important. Target budget is $420, hard max $650.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[comfort that adapts to movement]].",
+        "I also need [[adjustability for different positions]].",
+        "I want [[breathable materials]].",
+        "I prefer [[a tidy professional look]].",
+        "I need [[quiet operation]].",
+        "My budget is [[around $420, max $650]].",
+        "I value [[daily comfort over extras]]."
+      ]
+    },
+    {
+      "id": "chair_080",
+      "gender": "male",
+      "background": "Startup employee working from a temporary home setup, expects to upgrade later.",
+      "ground_truth_need": "He needs a chair that is comfortable enough for daily work but doesn\u2019t require a large investment right now. The top priority is affordability with acceptable comfort. Next is ease of assembly and portability, since his setup may change. He wants basic adjustability and a neutral look. Durability should be reasonable for short-term use. Target budget is $200, hard max $300.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[keeping the cost reasonable]].",
+        "I also need [[acceptable comfort for daily work]].",
+        "I want [[easy assembly]].",
+        "I prefer [[basic adjustability]].",
+        "I like [[a neutral look]].",
+        "My budget is [[around $200, max $300]].",
+        "I\u2019m fine with [[short-term durability]]."
+      ]
+    },
+    {
+      "id": "chair_081",
+      "gender": "female",
+      "background": "Remote policy analyst working long days reviewing documents from a quiet home office.",
+      "ground_truth_need": "She needs an office chair that supports sustained concentration without discomfort or distraction. The top priority is consistent back and seat support for 7\u20139 hour workdays. Next is quiet operation, as even small noises break focus. She prefers breathable materials and a neutral, professional look. Adjustments should be simple and reliable. Target budget is $500, hard max $800, prioritizing comfort and low distraction over advanced features.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[support that stays comfortable for full workdays]].",
+        "I also need [[quiet operation with no distracting noises]].",
+        "I want [[reliable back and seat support]].",
+        "I prefer [[breathable materials]].",
+        "I like [[a neutral, professional look]].",
+        "My budget is [[around $500, max $800]].",
+        "I don\u2019t need [[advanced or flashy features]]."
+      ]
+    },
+    {
+      "id": "chair_082",
+      "gender": "male",
+      "background": "Remote sales manager who spends much of the day alternating between calls and short breaks.",
+      "ground_truth_need": "He needs a chair that supports frequent sitting and standing without losing comfort. The top priority is ease of movement in and out of the chair. Next is comfort for sitting blocks of one to two hours. He prefers a polished look suitable for video calls and quiet operation. Durability is important due to constant use. Target budget is $450, hard max $700.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[ease of getting in and out frequently]].",
+        "I also need [[comfort for repeated short sitting sessions]].",
+        "I want [[a polished look for video calls]].",
+        "I prefer [[quiet adjustments]].",
+        "I need [[durability for constant daily use]].",
+        "My budget is [[around $450, max $700]].",
+        "I value [[practical comfort over luxury]]."
+      ]
+    },
+    {
+      "id": "chair_083",
+      "gender": "female",
+      "background": "Remote nonprofit grant writer working from a small shared apartment bedroom.",
+      "ground_truth_need": "She needs a chair that fits a very small space while remaining comfortable for long writing sessions. The top priority is a compact footprint that doesn\u2019t overwhelm the room. Next is comfort for several hours of sitting, particularly seat cushioning. She prefers a quiet chair with a simple, home-friendly look. Durability matters, but advanced ergonomics are not required. Target budget is $280, hard max $450.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[a compact footprint for a small room]].",
+        "I also need [[comfort for long writing sessions]].",
+        "I want [[a seat that stays comfortable over time]].",
+        "I prefer [[quiet operation]].",
+        "I like [[a home-friendly look]].",
+        "My budget is [[around $280, max $450]].",
+        "I don\u2019t need [[high-end ergonomic tuning]]."
+      ]
+    },
+    {
+      "id": "chair_084",
+      "gender": "male",
+      "background": "Remote infrastructure engineer working extended hours and on-call nights.",
+      "ground_truth_need": "He needs a chair that remains supportive and comfortable during very long shifts and overnight on-call periods. The top priority is all-day and night comfort, especially consistent seat and lumbar support. Next is durability, as he relies on the chair daily. He prefers breathable materials and a professional, understated look. Quiet operation is important. Target budget is $600, hard max $900.",
+      "context_trail": [
+        "I need a chair.",
+        "My top priority is [[comfort that lasts through very long shifts]].",
+        "I also need [[durability for heavy daily use]].",
+        "I want [[consistent lumbar and seat support]].",
+        "I prefer [[breathable materials]].",
+        "I like [[a professional, understated look]].",
+        "My budget is [[around $600, max $900]].",
+        "I need [[quiet operation during overnight work]]."
+      ]
+    },
+    {
+      "id": "chair_085",
+      "gender": "female",
+      "background": "Freelance copy editor working part-time from a dining table setup.",
+      "ground_truth_need": "She needs a chair that provides good posture support without looking out of place in a dining area. The top priority is blending visually with home furniture. Next is comfort for several-hour editing sessions. She prefers simple adjustments and a solid feel. Durability matters for regular use. Target budget is $400, hard max $650.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[a look that blends with dining furniture]].",
+        "I also need [[comfort for several-hour editing sessions]].",
+        "I want [[good posture support]].",
+        "I prefer [[simple, intuitive adjustments]].",
+        "I like [[a solid, well-built feel]].",
+        "My budget is [[around $400, max $650]].",
+        "I don\u2019t want [[a chair that looks overly office-like]]."
+      ]
+    },
+    {
+      "id": "chair_086",
+      "gender": "male",
+      "background": "Remote cybersecurity consultant who frequently shifts posture while analyzing data.",
+      "ground_truth_need": "He needs a chair that supports frequent movement and posture changes without losing support. The top priority is adaptability\u2014supportive seating that feels good when shifting positions. Next is adjustability to dial in fit for long workdays. He prefers breathable materials and a stable base. Durability of moving parts is important. Target budget is $550, hard max $850.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[support that adapts to frequent movement]].",
+        "I also need [[adjustability for precise fit]].",
+        "I want [[a stable, supportive base]].",
+        "I prefer [[breathable materials]].",
+        "I value [[durability of moving parts]].",
+        "My budget is [[around $550, max $850]].",
+        "I care more about [[function than looks]]."
+      ]
+    },
+    {
+      "id": "chair_087",
+      "gender": "female",
+      "background": "Remote academic advisor conducting frequent one-on-one video meetings.",
+      "ground_truth_need": "She needs a chair that supports attentive, upright posture and looks professional on camera. The top priority is posture support that keeps her alert and comfortable. Next is comfort for consecutive meetings without soreness. Quiet adjustments and a tidy appearance matter. She prefers durable materials. Target budget is $420, hard max $650.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[upright posture support for meetings]].",
+        "I also need [[comfort for back-to-back sessions]].",
+        "I want [[quiet adjustments]].",
+        "I prefer [[a tidy, professional appearance]].",
+        "I value [[durable materials]].",
+        "My budget is [[around $420, max $650]].",
+        "I don\u2019t need [[deep recline features]]."
+      ]
+    },
+    {
+      "id": "chair_088",
+      "gender": "male",
+      "background": "Home-based accountant preparing tax filings for long seasonal workdays.",
+      "ground_truth_need": "He needs a chair that supports extended sitting during peak tax season without causing fatigue. The top priority is consistent seat comfort that doesn\u2019t compress over time. Next is lumbar support to reduce lower back strain. He prefers a professional look and quiet operation. Durability matters due to seasonal heavy use. Target budget is $480, hard max $750.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[seat comfort that doesn\u2019t compress]].",
+        "I also need [[reliable lumbar support]].",
+        "I want [[comfort for very long sitting days]].",
+        "I prefer [[a professional appearance]].",
+        "I need [[quiet operation]].",
+        "My budget is [[around $480, max $750]].",
+        "I value [[durability during peak seasons]]."
+      ]
+    },
+    {
+      "id": "chair_089",
+      "gender": "female",
+      "background": "Remote communications specialist working from a small shared home office.",
+      "ground_truth_need": "She needs a chair that stays comfortable while fitting neatly into a shared workspace. The top priority is space efficiency so the chair doesn\u2019t crowd the room. Next is comfort for several hours of daily work. She prefers breathable materials and a calm, professional look. Quiet movement is important. Target budget is $320, hard max $520.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[space efficiency in a shared office]].",
+        "I also need [[comfort for daily work hours]].",
+        "I want [[breathable materials]].",
+        "I prefer [[a calm, professional look]].",
+        "I need [[quiet movement]].",
+        "My budget is [[around $320, max $520]].",
+        "I don\u2019t need [[extra-large features]]."
+      ]
+    },
+    {
+      "id": "chair_090",
+      "gender": "male",
+      "background": "Remote IT support technician who spends long hours troubleshooting at a desk.",
+      "ground_truth_need": "He needs a chair that remains comfortable and supportive during long troubleshooting sessions. The top priority is comfort for extended sitting, especially seat and back support. Next is durability, since the chair will be used daily. He prefers a simple look and quiet operation. Adjustments should be reliable. Target budget is $380, hard max $600.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[comfort for long troubleshooting sessions]].",
+        "I also need [[durability for daily use]].",
+        "I want [[supportive seat and back]].",
+        "I prefer [[a simple, no-frills look]].",
+        "I need [[quiet operation]].",
+        "My budget is [[around $380, max $600]].",
+        "I value [[reliability over extras]]."
+      ]
+    },
+    {
+      "id": "chair_091",
+      "gender": "female",
+      "background": "Remote UX writer alternating between focused writing and frequent collaboration calls.",
+      "ground_truth_need": "She needs a chair that supports both deep focus and interactive meetings without discomfort. The top priority is adaptable comfort that works across different postures. Next is adjustability to fine-tune fit throughout the day. She prefers breathable materials and a professional appearance. Quiet operation is important. Target budget is $520, hard max $800.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[comfort that adapts to different tasks]].",
+        "I also need [[adjustability throughout the day]].",
+        "I want [[breathable materials]].",
+        "I prefer [[a professional look]].",
+        "I need [[quiet operation]].",
+        "My budget is [[around $520, max $800]].",
+        "I value [[daily usability over novelty]]."
+      ]
+    },
+    {
+      "id": "chair_092",
+      "gender": "male",
+      "background": "Remote logistics coordinator managing dashboards and reports for most of the day.",
+      "ground_truth_need": "He needs a chair that supports upright posture and stays comfortable during long stretches of monitoring data. The top priority is posture support that reduces fatigue. Next is comfort for extended sitting, particularly a supportive seat. He prefers a stable base and quiet adjustments. Appearance is secondary. Target budget is $420, hard max $650.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[posture support that reduces fatigue]].",
+        "I also need [[comfort for extended sitting]].",
+        "I want [[a supportive seat]].",
+        "I prefer [[a stable base]].",
+        "I need [[quiet adjustments]].",
+        "My budget is [[around $420, max $650]].",
+        "I don\u2019t care about [[decorative details]]."
+      ]
+    },
+    {
+      "id": "chair_093",
+      "gender": "female",
+      "background": "Remote grant manager splitting time between spreadsheets and video conferences.",
+      "ground_truth_need": "She needs a chair that remains comfortable across varied tasks without constant adjustment. The top priority is consistent comfort, especially seat cushioning and back support. Next is adjustability for switching between typing and calls. She prefers a professional look and breathable materials. Quiet operation matters. Target budget is $500, hard max $780.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[consistent comfort across tasks]].",
+        "I also need [[adjustability for typing and calls]].",
+        "I want [[supportive seat and back]].",
+        "I prefer [[breathable materials]].",
+        "I need [[quiet operation]].",
+        "My budget is [[around $500, max $780]].",
+        "I value [[comfort over complexity]]."
+      ]
+    },
+    {
+      "id": "chair_094",
+      "gender": "male",
+      "background": "Remote startup recruiter conducting frequent interviews from a home office.",
+      "ground_truth_need": "He needs a chair that supports attentive posture and looks professional on camera. The top priority is upright posture support that keeps him alert. Next is comfort for long interview blocks. He prefers a polished look and quiet movement. Durability matters due to daily use. Target budget is $450, hard max $700.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[upright posture for interviews]].",
+        "I also need [[comfort for long interview blocks]].",
+        "I want [[a polished professional look]].",
+        "I prefer [[quiet movement]].",
+        "I need [[durability for daily use]].",
+        "My budget is [[around $450, max $700]].",
+        "I value [[function over flashy design]]."
+      ]
+    },
+    {
+      "id": "chair_095",
+      "gender": "female",
+      "background": "Remote healthcare administrator handling sensitive calls and paperwork.",
+      "ground_truth_need": "She needs a chair that is quiet, supportive, and comfortable during long administrative tasks. The top priority is silent operation to avoid distractions on calls. Next is comfort for extended sitting, particularly seat and back support. She prefers a calm, professional look and breathable materials. Durability matters. Target budget is $480, hard max $750.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[silent operation during calls]].",
+        "I also need [[comfort for long administrative tasks]].",
+        "I want [[supportive seat and back]].",
+        "I prefer [[a calm, professional look]].",
+        "I like [[breathable materials]].",
+        "My budget is [[around $480, max $750]].",
+        "I value [[reliability over novelty]]."
+      ]
+    },
+    {
+      "id": "chair_096",
+      "gender": "male",
+      "background": "Remote DevOps engineer monitoring systems with frequent posture shifts.",
+      "ground_truth_need": "He needs a chair that supports long hours while allowing frequent posture changes without losing support. The top priority is adaptable ergonomic support. Next is adjustability to dial in fit precisely. He prefers breathable materials, a stable base, and quiet operation. Durability of components is important. Target budget is $600, hard max $900.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[ergonomic support that adapts to movement]].",
+        "I also need [[precise adjustability]].",
+        "I want [[a stable base]].",
+        "I prefer [[breathable materials]].",
+        "I need [[quiet operation]].",
+        "My budget is [[around $600, max $900]].",
+        "I value [[durable components]]."
+      ]
+    },
+    {
+      "id": "chair_097",
+      "gender": "female",
+      "background": "Remote communications trainer leading virtual workshops from home.",
+      "ground_truth_need": "She needs a chair that supports upright posture and quick transitions during interactive sessions. The top priority is posture support that keeps her engaged. Next is comfort for multiple short sessions. She prefers a professional look and quiet adjustments. Durability matters. Target budget is $430, hard max $650.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[posture support for active sessions]].",
+        "I also need [[comfort for multiple short workshops]].",
+        "I want [[quiet adjustments]].",
+        "I prefer [[a professional appearance]].",
+        "I value [[durable materials]].",
+        "My budget is [[around $430, max $650]].",
+        "I don\u2019t need [[deep recline options]]."
+      ]
+    },
+    {
+      "id": "chair_098",
+      "gender": "male",
+      "background": "Remote financial planner working long days reviewing portfolios and client notes.",
+      "ground_truth_need": "He needs a chair that provides reliable comfort and posture support throughout long, detail-heavy workdays. The top priority is consistent ergonomic support. Next is comfort for extended sitting without pressure points. He prefers a professional look and quiet movement. Durability matters. Target budget is $550, hard max $850.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[consistent ergonomic support]].",
+        "I also need [[comfort for long, detailed workdays]].",
+        "I want [[support without pressure points]].",
+        "I prefer [[a professional look]].",
+        "I need [[quiet movement]].",
+        "My budget is [[around $550, max $850]].",
+        "I value [[long-term reliability]]."
+      ]
+    },
+    {
+      "id": "chair_099",
+      "gender": "female",
+      "background": "Remote program manager juggling planning documents and frequent meetings.",
+      "ground_truth_need": "She needs a chair that remains comfortable and supportive across long planning sessions and meetings. The top priority is all-day comfort. Next is adjustability to maintain good posture throughout the day. She prefers breathable materials and a polished look. Quiet operation matters. Target budget is $580, hard max $900.",
+      "context_trail": [
+        "I\u2019m looking for a chair.",
+        "My main priority is [[all-day comfort]].",
+        "I also need [[adjustability for maintaining posture]].",
+        "I want [[supportive seat and back]].",
+        "I prefer [[breathable materials]].",
+        "I like [[a polished professional look]].",
+        "My budget is [[around $580, max $900]].",
+        "I value [[comfort over extra features]]."
+      ]
+    },
+    {
+      "id": "chair_100",
+      "gender": "male",
+      "background": "Remote startup generalist working from a temporary home office with limited furniture.",
+      "ground_truth_need": "He needs a chair that is comfortable enough for daily work without committing to a premium purchase yet. The top priority is affordability with reasonable comfort. Next is ease of assembly and portability, as he may move again soon. He wants basic adjustability and a neutral look. Durability should be acceptable for short-term use. Target budget is $220, hard max $320.",
+      "context_trail": [
+        "I need a chair.",
+        "The most important thing is [[keeping costs reasonable]].",
+        "I also need [[comfortable enough seating for daily work]].",
+        "I want [[easy assembly]].",
+        "I prefer [[basic adjustability]].",
+        "I like [[a neutral look]].",
+        "My budget is [[around $220, max $320]].",
+        "I\u2019m fine with [[short-term durability]]."
+      ]
+    }
+  ]
+}

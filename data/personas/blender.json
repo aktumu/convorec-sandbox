@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "blender_001",
+      "gender": "male",
+      "background": "Busy remote worker who meal-preps smoothies and protein shakes daily in a small apartment kitchen with thin walls.",
+      "ground_truth_need": "He needs a countertop blender primarily for 7\u201310 smoothies per week using frozen fruit, ice, and occasional nut butter, and he is replacing units that burned out quickly. The top priority is reliable power that won\u2019t stall or strip gears on ice. Next is long-term durability with readily available replacement parts (jar, blades, gasket) because he wants to keep it running for years. Noise matters for early mornings, but he will trade quiet for performance. He wants simple controls and dishwasher-safe components. Target budget is $250, hard max $350, preferably with a strong warranty. :contentReference[oaicite:0]{index=0}",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[it needs to crush ice and frozen fruit without stalling]].",
+        "Next, I care most about [[durability that won\u2019t burn out the motor after frequent use]].",
+        "After that, I want [[replacement parts like blades and gaskets to be easy to buy]].",
+        "I\u2019d also strongly prefer [[it not be extremely loud for early-morning blending]].",
+        "If possible, I want [[dishwasher-safe parts for easier cleanup]].",
+        "I\u2019m aiming for [[around $250 with a hard cap of $350]].",
+        "As a smaller bonus, I\u2019d like [[simple controls rather than lots of presets]]."
+      ]
+    },
+    {
+      "id": "blender_002",
+      "gender": "female",
+      "background": "Home cook who makes pureed vegetable soups and sauces a few nights a week for a family of four.",
+      "ground_truth_need": "She wants a blender that can handle thick soups, roasted vegetables, and emulsified sauces without leaving grit. The dealbreaker is smooth texture from fibrous ingredients (kale stems, carrots) without needing to strain. She also wants safe blending of warm ingredients and a jar design that prevents splatter. Durability matters, but she\u2019s okay replacing wear parts if the core machine lasts. Cleaning must be manageable because she uses it often. She prefers a larger jar for batch cooking, and she dislikes flimsy plastic. Target budget is $180 with a hard max of $250; she\u2019ll stretch only if the blend quality clearly improves.",
+      "context_trail": [
+        "I need a blender.",
+        "The most important thing is [[getting very smooth purees from fibrous vegetables]].",
+        "Next, I need [[it to handle thick soups without overheating]].",
+        "I also want [[a jar design that minimizes splatter when blending warm food]].",
+        "I\u2019d prefer [[a larger capacity jar for batch cooking]].",
+        "Cleaning matters, so I want [[easy-to-rinse parts without lots of crevices]].",
+        "My budget is [[about $180 and I won\u2019t go over $250]].",
+        "As a preference, I\u2019d like [[a jar material that doesn\u2019t feel cheap or flimsy]]."
+      ]
+    },
+    {
+      "id": "blender_003",
+      "gender": "non-binary",
+      "background": "Fitness-focused graduate student making quick smoothies in a shared house with limited storage space.",
+      "ground_truth_need": "They need a personal-sized blender mainly for single-serve smoothies and protein shakes, with frozen berries and ice a few times per week. The top requirement is compact footprint and easy storage, because counter space is tight. They also need strong blending performance in a small format so it doesn\u2019t leave chunks. Cleanup is a major pain point; they want minimal parts and preferably dishwasher-safe cups. Durability is moderate\u2014better than bargain models, but it doesn\u2019t need to last decades. They want a reasonable price since they\u2019re on a student budget: target $80, hard max $120. They dislike complicated buttons and prefer a straightforward one-touch workflow.",
+      "context_trail": [
+        "I want to buy a blender.",
+        "My top need is [[a compact, personal-size setup that doesn\u2019t take much counter space]].",
+        "Next, it has to [[blend frozen berries smoothly in a single-serve cup]].",
+        "Cleanup is key, so I want [[as few parts as possible to wash]].",
+        "Ideally, I\u2019d like [[dishwasher-safe cups or attachments]].",
+        "I\u2019m trying to keep it [[around $80 and under $120 max]].",
+        "I also prefer [[simple one-touch operation rather than many settings]].",
+        "If I can, I\u2019d like [[a design that stores neatly in a cabinet]]."
+      ]
+    },
+    {
+      "id": "blender_004",
+      "gender": "female",
+      "background": "Early-riser who makes breakfast smoothies while a baby sleeps in the next room.",
+      "ground_truth_need": "She needs a countertop blender mainly for smoothies with frozen fruit, Greek yogurt, and occasional ice. Her primary driver is low perceived noise and vibration so she can blend without waking the baby; she will accept slower blending if it\u2019s quieter. The blender must still be strong enough to break down frozen ingredients into a consistent texture. She prefers a stable base and a lid that doesn\u2019t pop off. Easy cleaning matters because she uses it daily. She\u2019s wary of spending premium prices unless the noise improvement is real. Target budget is $150, hard max $220. She prefers a mid-size jar for 2 servings and doesn\u2019t need fancy programs.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My biggest priority is [[a blender that\u2019s noticeably quiet and low-vibration]].",
+        "Next, I need [[smooth results with frozen fruit so it\u2019s not chunky]].",
+        "I also want [[a stable base that doesn\u2019t walk across the counter]].",
+        "I\u2019d prefer [[a secure lid that won\u2019t leak or pop off]].",
+        "For convenience, I want [[easy cleaning after daily use]].",
+        "I\u2019m aiming for [[about $150 and won\u2019t exceed $220]].",
+        "A smaller preference is [[no complicated presets or extra modes]]."
+      ]
+    },
+    {
+      "id": "blender_005",
+      "gender": "male",
+      "background": "Minimalist home bar enthusiast who makes frozen cocktails and occasional salsa for gatherings.",
+      "ground_truth_need": "He wants a blender that can reliably crush ice for frozen drinks without bogging down, because weak motors and worn couplers have ruined past purchases. The dealbreaker is consistent ice crushing and a jar that handles repeated ice loads without cracking. He also cares about serviceability: replaceable coupler/blade assembly and a brand that sells parts. Noise is less important than performance. He wants a larger jar for parties but still wants it to fit under cabinets. He is budget-flexible but hates overpaying for gimmicks: target $200, hard max $320. He prefers sturdy materials and straightforward controls.",
+      "context_trail": [
+        "Need a blender.",
+        "The main thing is [[it must crush lots of ice for frozen drinks reliably]].",
+        "Next, I want [[a jar that won\u2019t crack from repeated ice blending]].",
+        "I also care about [[replaceable parts like the coupler or blade assembly]].",
+        "I\u2019d prefer [[a larger capacity jar for entertaining]].",
+        "My budget is [[around $200 with a firm cap of $320]].",
+        "I\u2019m fine with loud, but I want [[simple controls without gimmicky presets]].",
+        "As a fit constraint, I\u2019d like [[a design that can sit under standard cabinets]]."
+      ]
+    },
+    {
+      "id": "blender_006",
+      "gender": "unspecified",
+      "background": "UK-based renter who makes daily smoothies and milkshakes and shops mostly during seasonal sales.",
+      "ground_truth_need": "They need a durable blender for smoothies and milkshakes, using frozen fruit and occasional ice, and they\u2019re replacing a cheap unit that failed quickly. The main requirement is durability at a low budget, since they can\u2019t justify premium brands at full price. They prioritize a solid motor and build quality over features. Cleanup should be straightforward, and they prefer parts that feel secure rather than flimsy. They don\u2019t need massive capacity\u2014just enough for 1\u20132 servings. They will consider refurbished or on-sale options if warranty coverage is decent. Target budget is \u00a360, hard max \u00a375. Noise is a mild preference but not a dealbreaker.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My top priority is [[staying under \u00a375 total]].",
+        "Next, I need [[a blender that won\u2019t die after a few months of regular use]].",
+        "I mainly make smoothies, so it should [[handle frozen fruit without struggling]].",
+        "I\u2019d prefer [[a size that\u2019s enough for 1\u20132 servings, not huge]].",
+        "I also want [[straightforward cleaning without hard-to-reach spots]].",
+        "If possible, I\u2019d like [[to find it on sale or a good-value deal]].",
+        "As a nice-to-have, I\u2019d prefer [[it not be extremely noisy]]."
+      ]
+    },
+    {
+      "id": "blender_007",
+      "gender": "female",
+      "background": "Plant-forward eater who blends raw greens and seeds into smoothies several times a week.",
+      "ground_truth_need": "She needs a blender that can break down raw vegetables (kale, celery) plus seeds (chia, flax) into a smooth drinkable texture. Her dealbreaker is avoiding gritty, pulpy smoothies from tough greens, so blending performance and blade design matter most. Durability is important because she uses it frequently and has experienced motors overheating. She wants a mid-size jar and a tamper or vortex behavior that keeps ingredients moving. Cleaning should be manageable, but she can tolerate a bit more effort if performance is excellent. Target budget is $120, hard max $180. She dislikes fragile plastic jars and prefers a solid feel.",
+      "context_trail": [
+        "I want a blender.",
+        "The main priority is [[smoothly blending raw greens so there\u2019s no gritty pulp]].",
+        "Next, I need [[it to handle seeds like flax or chia without leaving bits]].",
+        "I\u2019m also worried about failures, so I want [[a motor that won\u2019t overheat with frequent use]].",
+        "I\u2019d prefer [[a mid-size jar that\u2019s practical for daily smoothies]].",
+        "My budget is [[around $120 and I can\u2019t go past $180]].",
+        "Cleaning matters, so I\u2019d like [[a design that\u2019s not annoying to rinse out]].",
+        "As a preference, I want [[materials that feel sturdy rather than flimsy plastic]]."
+      ]
+    },
+    {
+      "id": "blender_008",
+      "gender": "male",
+      "background": "Home chef who already owns a food processor and wants a blender mainly for sauces, dressings, and smoothies.",
+      "ground_truth_need": "He needs a versatile blender that excels at emulsifying sauces and salad dressings, while also making occasional smoothies. The dealbreaker is poor vortexing that leaves oil-and-vinegar separated or chunks of herbs; he wants consistently smooth emulsions. He also wants a jar shape that works well for smaller quantities, since he often makes single-batch dressings. Durability is secondary but he wants reputable build quality. He prefers glass or stainless over plastic for odor resistance. He is price-sensitive but flexible for the right jar design: target $160, hard max $240. He values easy cleanup and a compact footprint.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[strong emulsifying for sauces and salad dressings]].",
+        "Next, I need [[good performance on small batches, not just large volumes]].",
+        "I\u2019d prefer [[a glass or stainless jar instead of typical plastic]].",
+        "I also want [[a compact footprint that doesn\u2019t dominate my counter]].",
+        "My budget is [[around $160 and I won\u2019t exceed $240]].",
+        "Cleanup matters, so I\u2019d like [[a design that rinses clean easily]].",
+        "As a general preference, I want [[reliable build quality from a reputable brand]]."
+      ]
+    },
+    {
+      "id": "blender_009",
+      "gender": "female",
+      "background": "Apartment dweller who cooks soups weekly and dislikes extra appliances cluttering the kitchen.",
+      "ground_truth_need": "She wants an immersion (stick) blender for blending soups directly in the pot, replacing an old one that only had extreme speeds and caused splatter. The dealbreaker is precise control: true variable speed that starts gently to avoid spraying hot soup. She needs enough torque for thick purees (lentils, squash) without stalling, and she wants robust construction that will last years. She prefers a comfortable grip and attachments are optional, but a whisk would be useful. Cleanup should be fast. Target budget is $90, hard max $160. Noise is minor; control and robustness are most important.",
+      "context_trail": [
+        "I need a blender.",
+        "The most important thing is [[a stick blender with true variable speed for control]].",
+        "Next, I need [[it to avoid splattering when I blend hot soup]].",
+        "It also must [[handle thick soups without stalling]].",
+        "I want [[a sturdy build that lasts for years]].",
+        "My budget is [[about $90 with a hard cap of $160]].",
+        "For comfort, I\u2019d like [[a grip that feels secure in wet hands]].",
+        "As a nice extra, I\u2019d enjoy [[a whisk attachment if available]]."
+      ]
+    },
+    {
+      "id": "blender_010",
+      "gender": "male",
+      "background": "Meal-prepper who makes big batches of smoothies and uses the blender for family breakfasts on weekends.",
+      "ground_truth_need": "He needs a large-capacity blender for 4 servings at a time, focusing on smoothie performance with frozen fruit and ice. The dealbreaker is capacity combined with power: it must blend a full jar smoothly without leaving frozen chunks, even at higher volumes. He also cares about jar durability and secure lid sealing to prevent leaks. Cleaning time matters because weekend mornings are busy, so he prefers a jar that rinses easily. Noise is tolerable. Target budget is $180 with a hard max $260; he prefers spending less but will pay for proven performance at large volume. He dislikes overly tall units that don\u2019t store well.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My top priority is [[a large jar that can make multiple servings at once]].",
+        "Next, it must [[blend a full jar of frozen fruit smoothly without chunks]].",
+        "I also need [[a lid that seals well and won\u2019t leak]].",
+        "Durability matters, so I want [[a jar that can take regular use without cracking]].",
+        "My budget is [[around $180 and I can\u2019t go above $260]].",
+        "I\u2019d prefer [[quick cleanup with easy rinsing after use]].",
+        "As a fit preference, I want [[a design that isn\u2019t excessively tall to store]]."
+      ]
+    },
+    {
+      "id": "blender_011",
+      "gender": "female",
+      "background": "Health-conscious commuter who likes taking smoothies to work and hates hand-washing bulky jars.",
+      "ground_truth_need": "She wants a personal blender with an on-the-go cup system for smoothies and occasional sauces. The dealbreaker is convenience: she wants to blend directly in a travel cup that seals reliably for commuting. Cleaning is a major pain point, so dishwasher-safe cups and minimal gasket funk are important. It still needs enough power for frozen fruit and ice in small quantities, but she doesn\u2019t need commercial performance. Durability matters because she\u2019s had gaskets wear out, so she prefers a brand with replacement blades/gaskets. Target budget is $70, hard max $130. She prefers a compact base and avoids overly loud motors.",
+      "context_trail": [
+        "I want to buy a blender.",
+        "My main priority is [[an on-the-go cup I can blend in and then take to work]].",
+        "Next, I really want [[dishwasher-safe parts to avoid hand-washing]].",
+        "It should also [[handle frozen fruit in a single-serve format]].",
+        "I\u2019ve had failures before, so I want [[replaceable gaskets or blades to be available]].",
+        "My budget is [[around $70 and I won\u2019t exceed $130]].",
+        "I\u2019d prefer [[a compact base that doesn\u2019t take much counter space]].",
+        "As a minor preference, I\u2019d like [[it not to be painfully loud]]."
+      ]
+    },
+    {
+      "id": "blender_012",
+      "gender": "unspecified",
+      "background": "Hobby baker who uses a blender for pancake batter, occasional smoothies, and mixing small wet ingredients.",
+      "ground_truth_need": "They want a straightforward blender mainly for pancake batter and occasional smoothies, replacing a cheap unit that struggled with thicker mixtures. The dealbreaker is handling medium-thick batters without stalling or leaving dry pockets. They don\u2019t need extreme power for nuts or heavy ice, but they want consistent mixing and a jar that pours cleanly. Cleanup should be simple, and they prefer a moderate noise level. They\u2019re value-oriented and open to sales. Target budget is $90, hard max $150. They prefer a mid-size jar and simple controls, and they dislike overly complex touchscreen interfaces.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My top priority is [[it should mix pancake batter smoothly without stalling]].",
+        "Next, I want [[a jar that pours neatly without dribbling everywhere]].",
+        "I\u2019d prefer [[simple controls instead of a complicated interface]].",
+        "Cleanup matters, so I want [[easy cleaning after thicker mixtures]].",
+        "My budget is [[around $90 and I can\u2019t go over $150]].",
+        "I\u2019d like [[a mid-size jar that isn\u2019t oversized]].",
+        "As a small preference, I want [[moderate noise rather than an obnoxious roar]]."
+      ]
+    },
+    {
+      "id": "blender_013",
+      "gender": "male",
+      "background": "Tech-savvy home cook interested in durable appliances and willing to invest for long warranties and service.",
+      "ground_truth_need": "He wants a buy-it-for-life style blender for frequent use across smoothies, nut butters, and soups, after multiple cheap motors failed. The dealbreaker is long-term durability of the drivetrain and motor under heavy loads, especially thick blends and frozen ingredients. He prioritizes strong warranty coverage and a repairable ecosystem with accessible parts. He wants excellent blending performance approaching professional results, but he doesn\u2019t care about smart features. Jar material matters: he prefers heavy-duty, heat-tolerant construction. Noise is acceptable if performance and longevity are strong. Target budget is $400, hard max $500. He values a proven track record over aesthetics.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[maximum durability for heavy blending so it lasts for years]].",
+        "Next, I want [[near professional blending performance for thick and frozen mixes]].",
+        "I also care about [[a strong warranty and service support]].",
+        "Another priority is [[easy access to replacement parts for repairs]].",
+        "My budget is [[about $400 with a hard cap of $500]].",
+        "I\u2019d prefer [[a jar built for heat and tough use]].",
+        "I don\u2019t need extras, so I want [[no smart features or app connectivity]]."
+      ]
+    },
+    {
+      "id": "blender_014",
+      "gender": "female",
+      "background": "Sustainability-minded shopper who tries to minimize waste and keeps appliances running via repairs and spare parts.",
+      "ground_truth_need": "She wants a blender for smoothies and dressings, but her primary concern is sustainability: she prefers brands with repairability, available spare parts, and manufacturing practices aligned with ethical sourcing. The dealbreaker is a disposable design where blades, seals, or jars can\u2019t be replaced. Performance should be good for frozen fruit and basic sauces, but she doesn\u2019t need extreme commercial power. She prefers durable materials and a longer warranty. Noise and aesthetics are secondary. She is willing to pay more for ethical/repairable value: target $220, hard max $350. She avoids overly cheap models that fail quickly and dislikes proprietary accessories that are hard to source.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a repairable blender with readily available spare parts]].",
+        "Next, I care a lot about [[more ethical and sustainable manufacturing practices]].",
+        "It also needs [[reliable performance for smoothies and dressings]].",
+        "I\u2019d prefer [[durable materials that don\u2019t feel disposable]].",
+        "My budget is [[around $220 and I won\u2019t go past $350]].",
+        "I\u2019d like [[a solid warranty that supports keeping it longer]].",
+        "As a minor preference, I want [[to avoid proprietary accessories that are hard to source]]."
+      ]
+    },
+    {
+      "id": "blender_015",
+      "gender": "male",
+      "background": "Busy parent who wants quick hot soups without extra pots and prefers one appliance that can do it all.",
+      "ground_truth_need": "He wants a blender capable of making hot soup directly\u2014either via a heating function or friction-heating strong enough for soup-style blends\u2014because he values one-step convenience. The dealbreaker is safe, reliable hot blending with temperature control or a proven method, plus a lid and venting that won\u2019t spray. It must also handle standard smoothies and purees. Durability is important because it will be used several times a week. He prefers simple operation and a jar that cleans easily after thick soups. Target budget is $250, hard max $400, and he\u2019ll pay more only if the hot-soup capability is dependable and not a gimmick.",
+      "context_trail": [
+        "I want a blender.",
+        "My main priority is [[being able to make hot soup directly in the blender]].",
+        "Next, I need [[safe hot blending that won\u2019t spray or vent poorly]].",
+        "It should also [[handle regular smoothies and purees well]].",
+        "I want [[durability for multiple uses each week]].",
+        "My budget is [[about $250 with a hard cap of $400]].",
+        "Cleanup matters, so I want [[easy cleaning after thick soup blends]].",
+        "As a preference, I\u2019d like [[simple controls rather than a complex menu]]."
+      ]
+    },
+    {
+      "id": "blender_016",
+      "gender": "female",
+      "background": "Small-kitchen cook who prefers glass or metal over plastic and is sensitive to odors and staining.",
+      "ground_truth_need": "She needs a reasonably powerful blender for smoothies and occasional sauces, but she strongly prefers avoiding plastic jars due to staining, odors, and micro-scratch wear. The dealbreaker is jar material: she wants glass or stainless steel. It must still have enough power to blend frozen fruit smoothly, though she\u2019s not making nut butter. She values a stable base and a secure lid. Cleaning should be easy, and she prefers parts that feel sturdy. She\u2019s moderately budget-conscious: target $140, hard max $220. She\u2019s open to slightly smaller capacity if it means getting the jar material she wants.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a glass or stainless jar instead of plastic]].",
+        "Next, I need [[smooth blending for frozen-fruit smoothies]].",
+        "I\u2019d like [[a stable base that feels solid on the counter]].",
+        "I also want [[a lid that seals securely without leaks]].",
+        "My budget is [[around $140 with a hard cap of $220]].",
+        "For convenience, I want [[easy cleaning without lingering smells]].",
+        "As a preference, I\u2019m okay with [[a smaller capacity if it meets my jar requirement]]."
+      ]
+    },
+    {
+      "id": "blender_017",
+      "gender": "unspecified",
+      "background": "Coffee hobbyist who also makes smoothies and wants one compact appliance for both tasks in a tight kitchen.",
+      "ground_truth_need": "They want a small blender primarily for smoothies but also capable of grinding coffee beans occasionally, replacing a personal blender whose blade gasket wore out. The dealbreaker is a compact footprint with multi-use capability: it must fit easily on limited counter space and handle both blending and light grinding without immediate wear. They want decent performance on frozen fruit in single servings. Cleaning must be simple, and they want replacement parts to be available because they\u2019ve been burned by off-brand replacements. Target budget is $100, hard max $160. They prefer a straightforward design with durable seals and dislike complicated accessory ecosystems.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[a compact blender that fits in very limited counter space]].",
+        "Next, I want [[the ability to grind coffee beans occasionally as a bonus function]].",
+        "It also needs [[good single-serve smoothie performance with frozen fruit]].",
+        "I care about upkeep, so I want [[durable seals that won\u2019t fail quickly]].",
+        "My budget is [[around $100 and I won\u2019t exceed $160]].",
+        "I\u2019d like [[replacement parts to be available from reliable sources]].",
+        "As a preference, I want [[a simple setup without a huge accessory ecosystem]]."
+      ]
+    },
+    {
+      "id": "blender_018",
+      "gender": "male",
+      "background": "Serious home cook who wants strong performance but is trying to avoid premium-brand pricing unless necessary.",
+      "ground_truth_need": "He wants a high-performing blender that can approach professional results for smoothies, sauces, and occasional ice crushing, but he is price-sensitive compared with top-tier flagship models. The dealbreaker is performance-per-dollar: it must produce smooth blends without constant pausing or stirring, and the motor should feel robust. He prefers a larger jar (around 50 oz or more) for batch blending. Durability and warranty are important, but he\u2019s willing to accept fewer bells and whistles. Cleaning should be reasonable. Target budget is $190, hard max $220. He prefers proven brands and avoids overly cheap models with weak couplers.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[excellent blending performance that feels close to pro results]].",
+        "Next, I need [[a larger capacity jar, roughly 50 ounces or more]].",
+        "I also want [[a robust motor that doesn\u2019t feel underpowered]].",
+        "I\u2019m trying to keep it [[under $200 with a hard cap of $220]].",
+        "Durability matters, so I want [[solid build quality that won\u2019t wear out couplers fast]].",
+        "I\u2019d like [[a decent warranty for peace of mind]].",
+        "As a preference, I want [[reasonable cleaning without lots of tiny parts]]."
+      ]
+    },
+    {
+      "id": "blender_019",
+      "gender": "female",
+      "background": "New homeowner outfitting a wedding registry kitchen and wants one dependable appliance gift that won\u2019t disappoint.",
+      "ground_truth_need": "She wants a dependable blender as a gift purchase, primarily for smoothies and occasional soups, and she values buying something that feels \u201cworth it\u201d and unlikely to fail early. The dealbreaker is overall reliability and reputation, since it\u2019s for a shared household and she wants fewer returns or regrets. She prefers a straightforward unit with consistent results and a secure lid. Noise is a moderate concern. She\u2019d like a mid-to-large capacity jar for two people plus guests. She\u2019s willing to spend more than entry-level but wants a clear cap: target $300, hard max $450. She prefers easy cleaning and dislikes overly complicated interfaces that intimidate casual users.",
+      "context_trail": [
+        "I want to buy a blender.",
+        "My main priority is [[a highly reliable blender with a strong reputation for longevity]].",
+        "Next, I want [[consistent smoothie results without lots of fiddling]].",
+        "I\u2019d prefer [[a mid-to-large jar that can serve more than one person]].",
+        "For shared use, I want [[simple controls that won\u2019t confuse anyone]].",
+        "My budget is [[around $300 with a hard max of $450]].",
+        "I\u2019d like [[a secure lid to prevent messes]].",
+        "As a preference, I want [[easy cleaning for everyday use]]."
+      ]
+    },
+    {
+      "id": "blender_020",
+      "gender": "non-binary",
+      "background": "Active outdoorsy person who makes smoothies after workouts and wants a rugged personal blender for daily use.",
+      "ground_truth_need": "They need a powerful personal blender that can reliably blend frozen fruit and ice into smooth shakes, with an emphasis on durability and easy cleaning. The dealbreaker is performance in a compact form: it must not leave ice chunks, and it should feel robust enough for daily use. They want quick cleanup, ideally with dishwasher-safe cups, because they\u2019re often rushing. They also want a design that doesn\u2019t leak in a gym bag. They are willing to pay for quality but still want a cap: target $140, hard max $220. They prefer minimal settings and dislike fragile seals that fail after a year.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a powerful personal blender that fully blends ice and frozen fruit]].",
+        "Next, I need [[durability for daily use without parts wearing out quickly]].",
+        "Cleanup matters, so I want [[easy-to-clean parts that don\u2019t take long to wash]].",
+        "I\u2019d strongly prefer [[a cup that won\u2019t leak when I toss it in a bag]].",
+        "My budget is [[about $140 with a hard max of $220]].",
+        "If possible, I\u2019d like [[dishwasher-safe cups or components]].",
+        "As a preference, I want [[minimal settings and a simple workflow]]."
+      ]
+    },
+    {
+      "id": "blender_021",
+      "gender": "female",
+      "background": "Runner who makes post-workout smoothies twice a day and shares a kitchen with roommates who complain about mess.",
+      "ground_truth_need": "She needs a personal blender optimized for fast, clean single-serve smoothies with frozen fruit and protein powder, because she uses it morning and evening. Her top requirement is spill prevention: the cup must seal securely and the blending setup should minimize splatter on shared counters. Next is quick cleanup with minimal parts, since she\u2019s often rushing out the door. It still must blend frozen ingredients smoothly without leaving chunks. Durability matters because she uses it daily, but she will trade premium materials for convenience. Target budget is $90, hard max $150, and she prefers a compact base that stores easily.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[a leakproof cup and mess-free setup for a shared kitchen]].",
+        "Next, I want [[quick cleanup with very few parts to wash]].",
+        "It also has to [[blend frozen fruit smoothly in single servings]].",
+        "I use it a lot, so I want [[decent durability for daily blending]].",
+        "My budget is [[around $90 and I won\u2019t go over $150]].",
+        "I\u2019d prefer [[a compact base that\u2019s easy to store]].",
+        "As a minor preference, I want [[simple operation without lots of buttons]]."
+      ]
+    },
+    {
+      "id": "blender_022",
+      "gender": "male",
+      "background": "Home cook who loves making nut butters and thick smoothie bowls and is tired of weak blenders burning out.",
+      "ground_truth_need": "He wants a high-torque countertop blender capable of handling very thick blends like nut butter, hummus, and smoothie bowls without stalling. The dealbreaker is sustained performance on dense mixtures; he does not want a blender that overheats or requires constant scraping. Next, he values a tamper-compatible jar and blade system that keeps ingredients moving. Durability and drivetrain strength are crucial since he will use it several times weekly on heavy loads. Cleaning should be manageable, but he\u2019s willing to put in extra effort for power. Target budget is $320 with a hard max of $450, and he prefers strong warranty coverage.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My top priority is [[handling very thick blends like nut butter without stalling]].",
+        "Next, I need [[a strong motor that can run dense mixtures without overheating]].",
+        "I also want [[a tamper-friendly jar design that keeps things moving]].",
+        "Durability matters, so I want [[a robust drivetrain for heavy weekly use]].",
+        "My budget is [[around $320 with a hard cap of $450]].",
+        "I\u2019d like [[a solid warranty for peace of mind]].",
+        "As a preference, I can accept effort, but I want [[cleanup to be reasonably doable]]."
+      ]
+    },
+    {
+      "id": "blender_023",
+      "gender": "unspecified",
+      "background": "Busy professional who mostly buys appliances online and is skeptical of marketing claims after bad experiences.",
+      "ground_truth_need": "They need a blender mainly for smoothies and occasional crushed-ice drinks, and they\u2019re replacing a unit that claimed high wattage but performed poorly. The top requirement is real-world performance: it must reliably crush ice and blend frozen fruit without leaving chunks, regardless of flashy specs. Next, they want trustworthy build quality with a solid jar and tight lid to avoid leaks. They strongly prefer straightforward, durable controls over touch panels. Cleaning convenience is important but secondary. Target budget is $140 with a hard max of $220, and they prefer a brand with consistent reviews and accessible customer support.",
+      "context_trail": [
+        "I want to buy a blender.",
+        "My main priority is [[proven real-world performance on ice and frozen fruit, not marketing specs]].",
+        "Next, I need [[a lid and jar that don\u2019t leak or feel flimsy]].",
+        "I prefer [[simple, durable controls rather than a touch interface]].",
+        "I also want [[a brand with reliable support and consistent reviews]].",
+        "My budget is [[about $140 and I won\u2019t exceed $220]].",
+        "For convenience, I\u2019d like [[reasonably easy cleaning]].",
+        "As a minor preference, I\u2019d like [[a design that looks neat on the counter]]."
+      ]
+    },
+    {
+      "id": "blender_024",
+      "gender": "female",
+      "background": "Older adult cooking for one who wants something lightweight and easy to handle without wrestling a heavy jar.",
+      "ground_truth_need": "She needs a blender mainly for simple smoothies and pureed soups in small portions, and her biggest challenge is handling heavy, awkward pitchers. The dealbreaker is ease of handling: the jar and base should be lightweight enough to lift, pour, and clean comfortably. Next, she wants intuitive controls with clear labels and a stable base that doesn\u2019t tip. Blending performance should be sufficient for soft ingredients and occasional frozen fruit in small amounts. She prioritizes easy cleaning and a secure lid. Target budget is $110, hard max $170, and she prefers a smaller to mid-size capacity that fits easily in her cabinet.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a lightweight jar that\u2019s easy to lift, pour, and wash]].",
+        "Next, I want [[simple, clearly labeled controls that are easy to understand]].",
+        "I also need [[a stable base that won\u2019t wobble]].",
+        "For my use, it should [[handle small smoothies with occasional frozen fruit]].",
+        "My budget is [[around $110 with a hard cap of $170]].",
+        "I\u2019d like [[easy cleaning without complicated parts]].",
+        "As a preference, I want [[a smaller capacity that stores neatly]]."
+      ]
+    },
+    {
+      "id": "blender_025",
+      "gender": "male",
+      "background": "Parent of a toddler who makes purees, sauces, and smoothies and wants to avoid loud appliances during naps.",
+      "ground_truth_need": "He wants a versatile blender for toddler-friendly purees, sauces, and smoothies, used almost daily. The dealbreaker is noise management: he needs a blender that is noticeably quieter or better insulated so he can blend during nap time. Next, he needs safe, consistent blending for soft foods and frozen fruit without needing to open the lid mid-blend. A secure lid and stable base matter to prevent spills. Cleaning needs to be quick because he\u2019s juggling childcare. He is moderately budget-conscious: target $170, hard max $260. He prefers simple controls and parts that can go in the dishwasher.",
+      "context_trail": [
+        "I need a blender.",
+        "My top priority is [[a noticeably quieter blender for use during nap time]].",
+        "Next, I need [[smooth purees and smoothies without having to stop and stir]].",
+        "I also want [[a secure lid to prevent spills]].",
+        "Cleanup is important, so I want [[parts that are easy to clean quickly]].",
+        "My budget is [[around $170 and I won\u2019t go above $260]].",
+        "I\u2019d prefer [[dishwasher-safe components]].",
+        "As a preference, I want [[simple controls without a learning curve]]."
+      ]
+    },
+    {
+      "id": "blender_026",
+      "gender": "female",
+      "background": "Food-allergy household that avoids cross-contamination and keeps separate tools for specific ingredients.",
+      "ground_truth_need": "She needs a blender primarily for allergen-free smoothies and sauces, and her main concern is preventing cross-contamination with nuts and dairy. The dealbreaker is the ability to clean thoroughly: she wants a jar and blade assembly that can be disassembled or cleaned in a way that doesn\u2019t trap residue under seals. Next, she wants a second container option or the ability to buy an extra jar so she can keep dedicated setups. Performance must be solid for frozen fruit and seed-based smoothies. Durability matters, but hygiene is top priority. Target budget is $200, hard max $300, and she prefers materials that don\u2019t hold odors.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[being able to clean it thoroughly to avoid allergen residue]].",
+        "Next, I want [[a design where gaskets and blade areas don\u2019t trap food]].",
+        "I\u2019d strongly prefer [[the option to buy an extra jar for dedicated use]].",
+        "It also needs [[strong smoothie performance with frozen fruit and seeds]].",
+        "My budget is [[around $200 with a hard cap of $300]].",
+        "I\u2019d like [[materials that don\u2019t retain odors]].",
+        "As a preference, I want [[reliable durability for frequent use]]."
+      ]
+    },
+    {
+      "id": "blender_027",
+      "gender": "male",
+      "background": "Dorm-living college student making cheap smoothies and ramen add-ins with limited outlets and strict quiet hours.",
+      "ground_truth_need": "He needs a small, affordable blender for quick smoothies and occasional blending of soft foods, with a strict budget and limited dorm space. The dealbreaker is price: he needs something inexpensive that still works reliably for basic frozen fruit in small portions. Next, he needs compact size and easy storage. Noise matters because of dorm quiet hours, but he can compromise if it\u2019s quick. Cleanup should be easy because he shares a sink. Durability is a \u201cgood enough\u201d priority; he mainly wants to avoid a unit that dies in a month. Target budget is $40, hard max $70, and he prefers simple one-button operation.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[keeping it under $70, ideally much less]].",
+        "Next, I need [[a compact size that fits in a dorm room]].",
+        "It should still [[blend small smoothies with frozen fruit reasonably well]].",
+        "I\u2019d prefer [[not-too-loud operation because of quiet hours]].",
+        "Cleanup matters, so I want [[something easy to rinse in a shared sink]].",
+        "I also want [[basic reliability so it doesn\u2019t die immediately]].",
+        "As a preference, I want [[one-button simplicity]]."
+      ]
+    },
+    {
+      "id": "blender_028",
+      "gender": "female",
+      "background": "Weekend host who makes dips and margaritas and cares about how appliances look on an open-shelf kitchen.",
+      "ground_truth_need": "She wants a countertop blender for entertaining\u2014frozen drinks, salsas, dips, and occasional smoothies\u2014with a focus on strong ice-crushing performance. The dealbreaker is consistent crushed ice without large shards, because she makes blended cocktails for guests. Next, she cares about aesthetics since the blender is visible on open shelves; she wants a sleek design and cohesive color/finish. She also wants a larger capacity jar and a secure lid to avoid splashes. Cleaning should be straightforward. She is willing to spend for the right look and performance: target $230, hard max $320. She prefers durable materials and uncomplicated controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[excellent ice-crushing for frozen cocktails]].",
+        "Next, I really care about [[a sleek design that looks good on open shelves]].",
+        "I\u2019d prefer [[a larger jar for making drinks for guests]].",
+        "I also want [[a secure lid that prevents splashes]].",
+        "My budget is [[around $230 with a hard cap of $320]].",
+        "I\u2019d like [[durable materials that feel premium]].",
+        "As a preference, I want [[simple controls that are easy for guests to use]]."
+      ]
+    },
+    {
+      "id": "blender_029",
+      "gender": "non-binary",
+      "background": "Meal-prepper who freezes smoothie packs and hates stopping to scrape the sides mid-blend.",
+      "ground_truth_need": "They need a blender primarily for smoothie packs with frozen fruit and greens, and their biggest frustration is having to stop and scrape because ingredients don\u2019t circulate. The dealbreaker is strong vortexing and a jar/blade design that pulls ingredients down without constant intervention. Next, they want enough power to blend dense frozen packs smoothly. Cleaning ease matters because they use it often, and they prefer dishwasher-safe components if possible. Noise is acceptable. They want a mid-size jar and a stable base. Target budget is $160, hard max $240, and they prefer a warranty that covers frequent use.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[a strong vortex that doesn\u2019t require stopping to scrape the sides]].",
+        "Next, I need [[smooth results from dense frozen smoothie packs]].",
+        "I\u2019d like [[a jar shape that keeps ingredients moving on its own]].",
+        "For convenience, I want [[easy cleaning for frequent use]].",
+        "My budget is [[around $160 with a hard cap of $240]].",
+        "I\u2019d prefer [[dishwasher-safe parts if available]].",
+        "As a preference, I\u2019d like [[a warranty that feels suitable for frequent blending]]."
+      ]
+    },
+    {
+      "id": "blender_030",
+      "gender": "male",
+      "background": "Home cook in a small condo who mostly makes soups and wants to avoid transferring hot liquids between containers.",
+      "ground_truth_need": "He wants an immersion blender for blending soups directly in the pot, since transferring hot liquid is messy and risky. The dealbreaker is safety and control with hot soup: he wants a guarded blade head and variable speed that starts gently to prevent splatter. Next, he needs enough power to puree chunky soups smoothly, including potatoes and beans, without bogging down. He prefers a detachable shaft for easy cleaning and storage. Durability matters, and he wants a comfortable grip. Target budget is $80, hard max $140, and he prefers minimal accessories unless they\u2019re genuinely useful.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[an immersion blender so I can blend soup directly in the pot]].",
+        "Next, I need [[good control to avoid splatter with hot liquids]].",
+        "It also must [[puree chunky soups smoothly without bogging down]].",
+        "I\u2019d prefer [[a detachable shaft for easy cleaning and storage]].",
+        "My budget is [[around $80 with a hard cap of $140]].",
+        "Comfort matters, so I want [[a grip that feels secure during use]].",
+        "As a preference, I want [[minimal accessories unless they\u2019re truly useful]]."
+      ]
+    },
+    {
+      "id": "blender_031",
+      "gender": "female",
+      "background": "Person who tracks macros and uses a blender for shakes but is sensitive to plastic smells and staining from spices.",
+      "ground_truth_need": "She needs a blender mainly for protein shakes and occasional blending of spice-heavy sauces, and she strongly dislikes plastic odors and staining. The dealbreaker is odor and stain resistance: she wants materials and seals that won\u2019t hold onto curry, garlic, or protein powder smells. Next, she wants quick cleanup and a lid that seals well. Performance needs are moderate: frozen fruit a few times a week and ice occasionally. She prefers a mid-size jar and a stable base. Budget is mid-range: target $150, hard max $230. She prefers simple controls and a design that doesn\u2019t trap residue under the blade assembly.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[a blender that won\u2019t retain odors or stains from strong ingredients]].",
+        "Next, I want [[a design that doesn\u2019t trap residue under seals or blades]].",
+        "I also need [[a lid that seals tightly without leaks]].",
+        "For convenience, I want [[quick cleanup after daily shakes]].",
+        "My budget is [[around $150 with a hard max of $230]].",
+        "It should still [[handle frozen fruit and occasional ice reasonably well]].",
+        "As a preference, I want [[simple controls without lots of presets]]."
+      ]
+    },
+    {
+      "id": "blender_032",
+      "gender": "male",
+      "background": "Enthusiast who likes experimenting with smoothies, soups, and dips and wants precise manual control rather than presets.",
+      "ground_truth_need": "He wants a blender that prioritizes manual control and consistency across different recipes, because he often experiments with textures for soups, dips, and smoothies. The dealbreaker is a responsive variable speed dial and pulse control that lets him fine-tune texture without jumping between preset programs. Next, he needs reliable blending performance with frozen fruit and thick dips, plus a jar that pours well. Durability matters, and he prefers a sturdy base that feels solid. Cleaning convenience is secondary. Target budget is $200, hard max $280. He dislikes touchscreens and wants tactile controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[precise manual speed control with a good pulse function]].",
+        "Next, I want [[tactile controls instead of a touchscreen or heavy presets]].",
+        "It should also [[handle frozen fruit and thicker dips reliably]].",
+        "I\u2019d like [[a jar that pours cleanly without drips]].",
+        "My budget is [[around $200 with a hard cap of $280]].",
+        "I prefer [[a sturdy base that feels stable and solid]].",
+        "As a preference, I want [[reasonable durability for frequent experimenting]]."
+      ]
+    },
+    {
+      "id": "blender_033",
+      "gender": "female",
+      "background": "Value shopper replacing a blender with cracked jar and stripped coupling after mostly smoothie use.",
+      "ground_truth_need": "She needs a blender for smoothies and light ice crushing, replacing one that developed a cracked jar and stripped coupling. The dealbreaker is durability of the common failure points: jar integrity, coupler, and blade assembly should hold up under regular smoothie use. Next, she wants replacement parts to be available so she can fix wear items instead of replacing the whole unit. Performance should be good for frozen fruit, and she wants a secure lid. Cleaning ease is a plus. Target budget is $120, hard max $200, and she\u2019s willing to compromise on extra features to get better build quality.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[durability so the jar and coupling don\u2019t fail again]].",
+        "Next, I want [[replacement parts to be easy to buy if something wears out]].",
+        "It also should [[blend frozen fruit smoothly for smoothies]].",
+        "I\u2019d like [[a secure lid to avoid leaks]].",
+        "My budget is [[around $120 and I won\u2019t exceed $200]].",
+        "I\u2019m fine skipping extras, so I want [[better build quality over fancy features]].",
+        "As a preference, I\u2019d like [[easy cleaning day to day]]."
+      ]
+    },
+    {
+      "id": "blender_034",
+      "gender": "non-binary",
+      "background": "Home cook focused on low-waste meal prep who blends leftover vegetables into sauces and soups weekly.",
+      "ground_truth_need": "They need a blender to turn leftovers into soups and sauces, often blending mixed textures like cooked vegetables, beans, and broth. The dealbreaker is smoothness across varied ingredients without gritty bits, because they want sauces that feel cohesive. Next, they want a blender that can handle warm blends safely with minimal splatter and a jar that cleans easily after savory foods. Durability matters because it will be used weekly, but they don\u2019t need extreme ice-crushing performance. Target budget is $130, hard max $210, and they prefer a mid-size jar and straightforward controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[getting smooth soups and sauces from mixed leftover ingredients]].",
+        "Next, I need [[safe blending for warm mixtures without splatter]].",
+        "I also want [[easy cleaning after savory foods]].",
+        "A mid-size setup matters, so I want [[a jar that isn\u2019t huge but still practical]].",
+        "My budget is [[around $130 with a hard cap of $210]].",
+        "I\u2019d prefer [[durability for weekly use without constant issues]].",
+        "As a preference, I want [[straightforward controls without lots of modes]]."
+      ]
+    },
+    {
+      "id": "blender_035",
+      "gender": "male",
+      "background": "Coffee-shop shift worker who wants a blender for iced drinks at home but hates loud appliances after late shifts.",
+      "ground_truth_need": "He wants a blender mainly for iced drinks and milkshakes, with frequent ice blending but in a small home kitchen. The dealbreaker is noise and vibration: he needs something that won\u2019t feel painfully loud when he\u2019s making a drink late at night. Next, it must crush ice effectively for a smooth texture, not chunky shards. He wants a compact footprint and a jar that\u2019s easy to rinse. Durability is moderate but he wants a decent warranty. Target budget is $140, hard max $220, and he prefers straightforward controls without complicated programs.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[quieter operation with less harsh vibration]].",
+        "Next, it must [[crush ice smoothly for iced drinks]].",
+        "I\u2019d like [[a compact footprint for a small kitchen]].",
+        "For convenience, I want [[a jar that rinses clean easily]].",
+        "My budget is [[around $140 with a hard cap of $220]].",
+        "I\u2019d like [[a reasonable warranty for confidence]].",
+        "As a preference, I want [[simple controls without lots of presets]]."
+      ]
+    },
+    {
+      "id": "blender_036",
+      "gender": "female",
+      "background": "Frequent smoothie drinker with arthritis who wants controls that are easy to grip and a lid that opens without struggle.",
+      "ground_truth_need": "She needs a blender for daily smoothies, and her main challenge is hand pain that makes tight lids and small buttons hard to use. The dealbreaker is accessibility: she wants a lid that\u2019s easy to remove and controls that are large and easy to operate with limited grip strength. Next, she needs reliable blending for frozen fruit so she doesn\u2019t have to shake or stir. Cleaning should be easy, ideally with fewer parts. Noise is secondary. Target budget is $150, hard max $230, and she prefers a stable base and a pitcher that\u2019s not too heavy to pour.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[easy-to-use controls and a lid that\u2019s simple to open with sore hands]].",
+        "Next, I need [[smooth blending for frozen fruit without having to stir]].",
+        "I\u2019d like [[a pitcher that isn\u2019t too heavy to pour]].",
+        "Cleanup matters, so I want [[fewer parts and easy washing]].",
+        "My budget is [[around $150 with a hard cap of $230]].",
+        "I\u2019d prefer [[a stable base that doesn\u2019t move around]].",
+        "As a preference, I\u2019d like [[moderate noise rather than very loud blending]]."
+      ]
+    },
+    {
+      "id": "blender_037",
+      "gender": "unspecified",
+      "background": "Tiny-home resident who relies on a small power system and wants an efficient blender that won\u2019t trip breakers.",
+      "ground_truth_need": "They need a compact blender for smoothies and simple sauces in a tiny-home setup where power draw and outlet limits matter. The dealbreaker is electrical compatibility: they want a blender that can run reliably on standard low-amp circuits without tripping breakers while still handling small frozen-fruit smoothies. Next, they want compact storage and minimal clutter. Cleaning should be quick because sink space is limited. Performance should be good for single servings, but they don\u2019t need large batches. Target budget is $110, hard max $180. They prefer simple controls and durable seals to avoid leaks in tight spaces.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[one that won\u2019t trip a low-amp circuit in a small power setup]].",
+        "Next, I need [[single-serve smoothie performance with frozen fruit]].",
+        "I\u2019d prefer [[a very compact design for tiny-home storage]].",
+        "Cleanup should be easy, so I want [[quick washing with minimal parts]].",
+        "My budget is [[around $110 with a hard cap of $180]].",
+        "I also want [[durable seals so it doesn\u2019t leak in a small space]].",
+        "As a preference, I want [[simple controls without extra modes]]."
+      ]
+    },
+    {
+      "id": "blender_038",
+      "gender": "male",
+      "background": "Home cook who hates small appliances that are hard to keep clean and wants minimal gunk buildup over time.",
+      "ground_truth_need": "He needs a blender for smoothies and sauces, but his biggest pain point is grime buildup around blades, gaskets, and threaded areas that are hard to scrub. The dealbreaker is cleanability: he wants a design that minimizes trapped residue and can be cleaned thoroughly without special tools. Next, he wants durable seals that don\u2019t degrade or start leaking. Performance must be solid for frozen fruit and basic ice crushing. He prefers a mid-size jar and straightforward controls. Target budget is $160, hard max $250, and he prefers dishwasher-safe components if they genuinely get clean.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a design that\u2019s genuinely easy to clean with minimal gunk traps]].",
+        "Next, I need [[seals and gaskets that don\u2019t start leaking over time]].",
+        "It should also [[blend frozen fruit smoothly for smoothies]].",
+        "I\u2019d like [[basic ice-crushing ability for occasional drinks]].",
+        "My budget is [[around $160 with a hard cap of $250]].",
+        "I\u2019d prefer [[dishwasher-safe parts if they actually clean well]].",
+        "As a preference, I want [[simple controls without unnecessary presets]]."
+      ]
+    },
+    {
+      "id": "blender_039",
+      "gender": "female",
+      "background": "New vegan cook who makes cashew cream, smoothies, and blended soups and wants consistent texture without grit.",
+      "ground_truth_need": "She needs a blender that can produce very smooth results for cashew cream, dairy-free sauces, smoothies, and blended soups. The dealbreaker is eliminating grit in nut-based blends; she wants a blender that can fully break down soaked nuts and fibrous ingredients into a creamy texture. Next, she wants enough power for frozen fruit smoothies as well. She values a jar that handles smaller batches, since she often makes single recipes. Cleaning should be manageable, and she prefers a brand with decent support. Target budget is $220, hard max $320, and she can compromise on noise and extra features if texture is excellent.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[ultra-smooth nut-based sauces like cashew cream with no grit]].",
+        "Next, I want [[strong performance for frozen-fruit smoothies too]].",
+        "I\u2019d prefer [[good results on smaller batches, not only full pitchers]].",
+        "For soups, I want [[smooth blending for cooked vegetables without chunks]].",
+        "My budget is [[around $220 with a hard cap of $320]].",
+        "I\u2019d like [[a brand with decent customer support and reliability]].",
+        "As a preference, I can ignore extras, so I want [[no gimmicky features if they add cost]]."
+      ]
+    },
+    {
+      "id": "blender_040",
+      "gender": "non-binary",
+      "background": "Budget-conscious home cook who wants a blender mainly for occasional use and prefers something easy to put away.",
+      "ground_truth_need": "They need an affordable blender for occasional smoothies and simple sauces, used a few times a month, and they don\u2019t want an appliance that permanently lives on the counter. The dealbreaker is storage and convenience: it should be easy to put away, not too heavy, and quick to assemble. Next, it must be reliable enough to blend frozen fruit in small amounts without constant frustration. Cleaning should be straightforward so it doesn\u2019t become a chore. They are very price-sensitive: target $60, hard max $100. They prefer simple controls, a decent warranty for the price, and they don\u2019t care about premium finishes or many presets.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a blender that\u2019s easy to store away and doesn\u2019t take up counter space]].",
+        "Next, I\u2019m trying to keep it [[around $60 and definitely under $100]].",
+        "It should still [[blend small frozen-fruit smoothies without constant issues]].",
+        "I\u2019d like [[easy cleaning so I\u2019ll actually use it]].",
+        "For convenience, I want [[quick assembly and setup]].",
+        "I\u2019d prefer [[simple controls without lots of presets]].",
+        "As a small preference, I\u2019d like [[a decent warranty for the price]]."
+      ]
+    },
+    {
+      "id": "blender_041",
+      "gender": "male",
+      "background": "Cyclist who makes large post-ride smoothies and prefers buying from brands known for long warranties and repairs.",
+      "ground_truth_need": "He needs a high-performing blender for daily large smoothies using frozen fruit, ice, and oats, and he\u2019s replacing a unit that started leaking at the base. The dealbreaker is reliability of seals and the blade assembly\u2014no leaks, no wobble, and no repeated gasket failures. Next, it must have strong blending power for dense ingredients so he doesn\u2019t get gritty oat bits. Durability and repairability are important, with parts available for years. Cleaning should be reasonable. Target budget is $260, hard max $380, and he will pay more only for better longevity and service support.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a leak-free design with reliable seals and a solid blade base]].",
+        "Next, I need [[strong blending for dense smoothies with oats and ice]].",
+        "I also care about [[durability for daily use without wearing out quickly]].",
+        "I\u2019d prefer [[easy-to-find replacement parts for long-term repairs]].",
+        "My budget is [[around $260 with a hard cap of $380]].",
+        "For convenience, I want [[reasonable cleanup without a complicated assembly]].",
+        "As a preference, I\u2019d like [[a strong warranty and responsive service]]."
+      ]
+    },
+    {
+      "id": "blender_042",
+      "gender": "female",
+      "background": "Home cook who makes creamy soups and wants to avoid noisy, splattery blending in an open-plan kitchen.",
+      "ground_truth_need": "She needs a blender for creamy soups and sauces and is especially frustrated by splatter and loud noise in an open-plan space. The dealbreaker is safe blending of warm ingredients with a lid/venting setup that prevents spurting and a stable jar that doesn\u2019t burp hot liquid. Next, she wants quieter operation than typical high-speed blenders, even if blending takes a bit longer. Texture matters: she wants smooth, velvety soups without chunks. Cleaning should be easy after savory foods. Target budget is $200, hard max $300, and she prefers a mid-size jar and simple controls.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[safe blending for warm soups without splatter or spurting]].",
+        "Next, I want [[noticeably quieter operation for an open-plan kitchen]].",
+        "I also need [[smooth, velvety soup texture without chunks]].",
+        "Cleanup matters, so I want [[easy cleaning after savory blends]].",
+        "My budget is [[around $200 with a hard cap of $300]].",
+        "I\u2019d prefer [[a mid-size jar that\u2019s practical for soups]].",
+        "As a preference, I want [[simple controls rather than lots of modes]]."
+      ]
+    },
+    {
+      "id": "blender_043",
+      "gender": "non-binary",
+      "background": "Busy freelancer who makes smoothies between calls and wants a blender that starts fast and doesn\u2019t require babysitting.",
+      "ground_truth_need": "They need a blender for quick smoothies and occasional crushed-ice drinks, and their biggest pain point is having to hover over the machine, stopping and restarting to get things moving. The dealbreaker is hands-off blending: it should create a strong vortex and handle frozen ingredients without constant tamping or scraping. Next, speed matters\u2014short blend times for single or double servings. They also want easy cleanup to keep downtime minimal. Noise is tolerable but not ideal. Target budget is $170, hard max $260, and they prefer a compact-ish footprint and durable controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[hands-off blending that doesn\u2019t require constant scraping or stirring]].",
+        "Next, I want [[fast blend times for quick smoothies between calls]].",
+        "It should also [[handle frozen ingredients smoothly without chunks]].",
+        "For convenience, I want [[easy cleanup so it\u2019s not a time sink]].",
+        "My budget is [[around $170 with a hard cap of $260]].",
+        "I\u2019d prefer [[a compact footprint that doesn\u2019t dominate my desk-kitchen setup]].",
+        "As a preference, I want [[durable, tactile controls that won\u2019t fail]]."
+      ]
+    },
+    {
+      "id": "blender_044",
+      "gender": "female",
+      "background": "Person on a strict medical diet who blends pureed meals and needs consistent texture for swallowing comfort.",
+      "ground_truth_need": "She needs a blender to puree meals to a consistently smooth texture for a medical diet, including cooked meats, vegetables, and broths, and inconsistent texture is a major risk. The dealbreaker is achieving uniform, lump-free purees reliably, not just smoothies. Next, she needs the blender to handle thicker, savory blends without overheating. Safety with warm liquids matters, and she wants a jar that pours neatly. Cleaning must be thorough and easy because it\u2019s used daily. Target budget is $280, hard max $400, and she will pay more only for proven puree performance and reliability.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[reliably producing completely smooth, lump-free pureed meals]].",
+        "Next, it must [[handle thick savory blends without overheating]].",
+        "I also need [[safe blending for warm liquids without splashing]].",
+        "For daily use, I want [[easy, thorough cleaning to keep it hygienic]].",
+        "My budget is [[around $280 with a hard cap of $400]].",
+        "I\u2019d prefer [[a jar that pours cleanly without drips]].",
+        "As a preference, I want [[reliable performance day after day without fiddling]]."
+      ]
+    },
+    {
+      "id": "blender_045",
+      "gender": "male",
+      "background": "Home bartender who makes blended drinks for friends and wants something that won\u2019t leave sharp ice shards.",
+      "ground_truth_need": "He wants a blender primarily for blended cocktails and frozen drinks, with frequent ice loads. The dealbreaker is ice texture: he needs consistently fine crushed ice with no sharp shards, because guests complain when drinks are chunky. Next, he wants a jar and blade assembly that can withstand repeated ice blending without cracking or loosening. He also wants a larger capacity for parties and a secure lid that prevents splashes. Cleaning should be straightforward. Target budget is $180, hard max $280, and he prefers manual controls over gimmicky preset cocktail buttons.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[consistently fine crushed ice with no sharp shards]].",
+        "Next, I need [[durability for repeated ice blending without cracking parts]].",
+        "I\u2019d prefer [[a larger capacity jar for parties]].",
+        "I also want [[a secure lid that prevents splashes]].",
+        "My budget is [[around $180 with a hard cap of $280]].",
+        "I want [[simple manual controls instead of gimmicky cocktail presets]].",
+        "As a preference, I\u2019d like [[easy cleanup after sticky drink mixes]]."
+      ]
+    },
+    {
+      "id": "blender_046",
+      "gender": "unspecified",
+      "background": "City apartment resident who cooks occasionally and wants one blender that\u2019s easy to store and not too loud.",
+      "ground_truth_need": "They want a compact countertop blender for occasional smoothies and sauces, and they\u2019re constrained by a small apartment kitchen and noise concerns with neighbors. The dealbreaker is a balance of compact size and acceptable noise levels, since the blender will be used early mornings and late evenings. Next, it should be capable enough to blend frozen fruit smoothly for small servings. Cleaning needs to be easy because they won\u2019t use it if it\u2019s a hassle. Durability is moderate. Target budget is $130, hard max $200, and they prefer a sleek design and simple controls with minimal presets.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[a compact blender that isn\u2019t extremely loud in an apartment]].",
+        "Next, I need [[smooth small smoothies with frozen fruit]].",
+        "For convenience, I want [[easy cleaning so I\u2019ll actually use it]].",
+        "I\u2019d prefer [[simple controls with minimal presets]].",
+        "My budget is [[around $130 with a hard cap of $200]].",
+        "I\u2019d like [[a design that stores easily in a cabinet]].",
+        "As a preference, I want [[decent durability for occasional use]]."
+      ]
+    },
+    {
+      "id": "blender_047",
+      "gender": "female",
+      "background": "Person who follows beauty trends and makes smoothie bowls and wants a blender that can handle very thick blends.",
+      "ground_truth_need": "She needs a blender mainly for thick smoothie bowls with frozen fruit and minimal liquid, plus occasional nut-based add-ins. The dealbreaker is thick-blend capability without burning out the motor or needing constant stopping. Next, she wants a tamper or jar design that supports thick blends and lets her control texture. She also cares about aesthetics and countertop appeal. Cleaning matters because thick bowls are sticky. Noise is secondary. Target budget is $240, hard max $360, and she will pay more for reliable thick blending rather than extra presets.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[handling very thick smoothie bowls with minimal liquid]].",
+        "Next, I want [[a tamper-friendly setup or jar design that supports thick blends]].",
+        "I also need [[a motor that won\u2019t overheat with thick mixtures]].",
+        "For convenience, I want [[easy cleaning after sticky bowls]].",
+        "My budget is [[around $240 with a hard cap of $360]].",
+        "I care about appearance, so I\u2019d like [[a blender that looks good on the counter]].",
+        "As a preference, I want [[performance over extra preset programs]]."
+      ]
+    },
+    {
+      "id": "blender_048",
+      "gender": "male",
+      "background": "Home cook who mostly makes sauces and wants a blender that works well for small quantities like single-batch pesto.",
+      "ground_truth_need": "He wants a blender primarily for sauces like pesto, chimichurri, and salad dressings, often in small quantities, and he dislikes appliances that only work well when filled halfway. The dealbreaker is small-batch performance: it must blend and emulsify small volumes without ingredients riding the sides. Next, he wants good pouring control and a jar that\u2019s easy to scrape without mess. He prefers durable materials and minimal plastic staining. Smoothie performance is a secondary use case. Target budget is $170, hard max $250, and he prefers manual controls and easy cleaning.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[excellent small-batch performance for sauces and pesto]].",
+        "Next, I want [[strong emulsifying for dressings without separation]].",
+        "I\u2019d like [[a jar that\u2019s easy to pour and scrape cleanly]].",
+        "For cleanup, I want [[easy cleaning after oily sauces]].",
+        "My budget is [[around $170 with a hard cap of $250]].",
+        "I\u2019d prefer [[durable materials that resist staining and smells]].",
+        "As a preference, I want [[simple manual controls instead of lots of presets]]."
+      ]
+    },
+    {
+      "id": "blender_049",
+      "gender": "female",
+      "background": "Caregiver who prepares smoothies and purees for an elderly relative and needs dependable results with minimal fuss.",
+      "ground_truth_need": "She needs a blender for daily smoothies and soft purees, prioritizing consistent texture and reliability because it supports caregiving routines. The dealbreaker is dependable, repeatable smooth results without having to troubleshoot or re-blend repeatedly. Next, she needs easy cleaning and a jar that isn\u2019t too heavy to handle. Safety with warm liquids is helpful but not essential. Durability matters since it will be used every day, and she prefers a reputable brand and strong warranty. Target budget is $220, hard max $320. She dislikes complex controls and wants straightforward operation.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[consistent smooth results every time without extra fuss]].",
+        "Next, I need [[easy cleaning because it\u2019s used daily]].",
+        "I\u2019d prefer [[a jar that isn\u2019t too heavy to lift and pour]].",
+        "I want [[reliable durability for everyday use]].",
+        "My budget is [[around $220 with a hard cap of $320]].",
+        "I\u2019d like [[a strong warranty from a reputable brand]].",
+        "As a preference, I want [[simple controls that are easy to use]]."
+      ]
+    },
+    {
+      "id": "blender_050",
+      "gender": "non-binary",
+      "background": "Person who likes camping and van trips and wants a portable blending option that fits in a travel kit.",
+      "ground_truth_need": "They want a portable blender for travel and occasional outdoor trips, mainly for simple smoothies and mixing drinks, and space is limited. The dealbreaker is portability and compact packing: it should be lightweight, small, and easy to charge or use on the go. Next, they need adequate blending for soft fruit and small ice pieces, but they do not expect commercial power. Cleanup must be easy because they\u2019ll rinse it in limited sinks. Durability matters for travel knocks, and leak resistance is important in bags. Target budget is $70, hard max $120, and they prefer a simple one-button design.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[a portable, travel-friendly blender that packs small]].",
+        "Next, I want [[leak resistance so it won\u2019t spill in a bag]].",
+        "I\u2019d prefer [[easy charging or convenient power for trips]].",
+        "It should still [[blend soft fruit and small ice pieces decently]].",
+        "My budget is [[around $70 with a hard cap of $120]].",
+        "Cleanup matters, so I want [[easy rinsing with minimal parts]].",
+        "As a preference, I want [[simple one-button operation]]."
+      ]
+    },
+    {
+      "id": "blender_051",
+      "gender": "male",
+      "background": "Home cook who frequently makes salsa and dips and wants a blender that won\u2019t pulverize everything into mush.",
+      "ground_truth_need": "He needs a blender mainly for salsas, dips, and sauces, and his biggest complaint is losing texture\u2014he wants control over chunkiness instead of turning everything into puree. The dealbreaker is precise control and pulsing that stops quickly, allowing him to achieve a chopped texture reliably. Next, he wants a jar that handles small-to-medium batches and pours well. Smoothie performance is a minor use. Cleaning should be easy after tomato and onion mixes. Target budget is $110, hard max $180, and he prefers sturdy, tactile buttons over touch panels.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[good pulse control so salsa stays chunky, not pureed]].",
+        "Next, I want [[controls that stop quickly and feel precise]].",
+        "I\u2019d prefer [[a jar that works well for small-to-medium batches]].",
+        "For convenience, I want [[easy cleaning after savory dips]].",
+        "My budget is [[around $110 with a hard cap of $180]].",
+        "I\u2019d like [[sturdy tactile buttons instead of a touchscreen]].",
+        "As a preference, I want [[decent smoothie capability for occasional use]]."
+      ]
+    },
+    {
+      "id": "blender_052",
+      "gender": "female",
+      "background": "Person who buys appliances for elderly parents and prioritizes safety features and simplicity over high performance.",
+      "ground_truth_need": "She wants a blender for her parents to make smoothies and simple soups, and she is prioritizing safety and ease of use. The dealbreaker is simple, intuitive operation with stable footing and a lid that\u2019s easy to secure correctly. Next, she wants safer behavior around warm liquids\u2014no sudden splashes\u2014and a design that\u2019s easy to clean. Performance should be adequate for soft fruit and small amounts of frozen fruit. She prefers a manageable weight and avoids complicated digital interfaces. Target budget is $140, hard max $220, and she strongly prefers good customer support and a clear warranty.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[simple, intuitive operation that\u2019s easy for older users]].",
+        "Next, I want [[a stable base and a lid that\u2019s easy to secure correctly]].",
+        "I\u2019d prefer [[safer behavior with warm liquids to avoid splashes]].",
+        "Cleanup matters, so I want [[a design that\u2019s easy to clean]].",
+        "My budget is [[around $140 with a hard cap of $220]].",
+        "I\u2019d like [[a manageable weight that\u2019s not hard to lift]].",
+        "As a preference, I want [[good customer support and a clear warranty]]."
+      ]
+    },
+    {
+      "id": "blender_053",
+      "gender": "non-binary",
+      "background": "Home cook who uses a blender for meal prep but is picky about how loud it is during early morning routines.",
+      "ground_truth_need": "They need a blender mainly for smoothies and occasionally for pureed soups, and they\u2019ll use it most mornings. The dealbreaker is low noise and a less harsh sound profile, because they blend before others in the home wake up. Next, they need enough blending performance for frozen fruit without leaving chunks. They prefer a medium capacity jar, easy cleaning, and a secure lid. Durability is important, as they\u2019ve had cheap blenders develop rattling and loosening parts. Target budget is $180, hard max $270. They want simple controls and prefer a design that doesn\u2019t vibrate excessively.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[low-noise blending for early mornings]].",
+        "Next, I need [[smooth performance on frozen fruit without chunks]].",
+        "I\u2019d prefer [[minimal vibration so it doesn\u2019t rattle on the counter]].",
+        "For convenience, I want [[easy cleaning after daily use]].",
+        "My budget is [[around $180 with a hard cap of $270]].",
+        "I want [[durability so parts don\u2019t loosen or start rattling]].",
+        "As a preference, I want [[simple controls without extra modes]]."
+      ]
+    },
+    {
+      "id": "blender_054",
+      "gender": "male",
+      "background": "Person who likes making frozen desserts at home and wants consistent texture for sorbets and slushies.",
+      "ground_truth_need": "He needs a blender mainly for frozen desserts like sorbets, slushies, and smoothie bowls, and he cares a lot about texture consistency. The dealbreaker is handling very cold, dense mixtures without stalling, including frozen fruit with minimal liquid. Next, he wants good control to stop at the right texture and avoid over-blending into a watery mess. Durability matters under heavy loads, and he wants a jar that tolerates repeated cold blending. Cleaning should be reasonable. Target budget is $260, hard max $380, and he prefers a tamper option and manual controls over dessert presets.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[handling dense frozen mixtures like sorbet without stalling]].",
+        "Next, I want [[texture control so I can stop at the right consistency]].",
+        "I\u2019d prefer [[a tamper option or thick-blend-friendly design]].",
+        "I want [[durability for heavy cold blending loads]].",
+        "My budget is [[around $260 with a hard cap of $380]].",
+        "I\u2019d like [[a jar that holds up to repeated frozen blending]].",
+        "As a preference, I want [[manual controls instead of lots of presets]]."
+      ]
+    },
+    {
+      "id": "blender_055",
+      "gender": "female",
+      "background": "Small-business owner who occasionally makes large batches of drinks for events and wants something dependable without buying commercial gear.",
+      "ground_truth_need": "She needs a blender for occasional event prep: blending large batches of smoothies and mixed drinks for small gatherings, but not daily commercial volume. The dealbreaker is batch capacity and reliability\u2014she wants something that can run multiple back-to-back blends without overheating or slowing down. Next, she needs strong ice-crushing and frozen-fruit performance for consistent results. She wants a durable jar and secure lid to avoid spills in a busy setup. Cleaning and speed matter because time is tight during events. Target budget is $300, hard max $450, and she prefers a solid warranty and easy-to-source replacement parts.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[reliably handling multiple back-to-back batches without overheating]].",
+        "Next, I need [[a larger capacity for event-sized blends]].",
+        "It also must [[crush ice and frozen fruit consistently]].",
+        "I want [[a durable jar and secure lid to prevent spills]].",
+        "My budget is [[around $300 with a hard cap of $450]].",
+        "For event use, I want [[fast blending so prep doesn\u2019t drag on]].",
+        "As a preference, I\u2019d like [[good warranty support and available replacement parts]]."
+      ]
+    },
+    {
+      "id": "blender_056",
+      "gender": "unspecified",
+      "background": "Person who prefers buying used or refurbished appliances and wants to ensure parts availability before committing.",
+      "ground_truth_need": "They want a blender primarily for smoothies and sauces, and they plan to buy used or refurbished to save money. The dealbreaker is parts availability: they need a model where jars, blades, gaskets, and lids can be purchased easily so a used purchase doesn\u2019t become a dead end. Next, they want reliable performance on frozen fruit and basic ice crushing. They prefer straightforward controls and a design that\u2019s easy to inspect for wear. Cleaning should be easy, and they want a solid warranty if buying refurb. Target budget is $120, hard max $180. They dislike proprietary, hard-to-find accessories.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[a model with easy-to-find replacement parts for a used/refurb purchase]].",
+        "Next, I want [[good smoothie performance with frozen fruit]].",
+        "I\u2019d like [[basic ice-crushing ability for occasional drinks]].",
+        "I prefer [[simple controls that are less likely to fail]].",
+        "My budget is [[around $120 with a hard cap of $180]].",
+        "For convenience, I want [[easy cleaning and a straightforward jar design]].",
+        "As a preference, I want [[to avoid proprietary accessories that are hard to source]]."
+      ]
+    },
+    {
+      "id": "blender_057",
+      "gender": "male",
+      "background": "Person who dislikes bulky appliances and wants an immersion blender with a sturdy metal shaft for soups and sauces.",
+      "ground_truth_need": "He wants an immersion blender for soups, sauces, and occasional whipped mixtures, and he specifically dislikes flimsy plastic shafts that flex. The dealbreaker is a sturdy metal blending shaft that feels durable and stable in hot pots. Next, he wants enough power and torque to puree thicker soups smoothly without leaving chunks. Control matters; he wants variable speed to prevent splatter. Cleaning should be easy, ideally with a detachable shaft. Target budget is $100, hard max $170, and he prefers a comfortable grip and minimal accessories unless they\u2019re useful.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[an immersion blender with a sturdy metal shaft]].",
+        "Next, I need [[enough power to puree thick soups smoothly]].",
+        "I also want [[variable speed control to avoid splatter]].",
+        "For convenience, I\u2019d like [[a detachable shaft for easy cleaning]].",
+        "My budget is [[around $100 with a hard cap of $170]].",
+        "Comfort matters, so I want [[a grip that feels secure in use]].",
+        "As a preference, I want [[minimal accessories unless they add real value]]."
+      ]
+    },
+    {
+      "id": "blender_058",
+      "gender": "female",
+      "background": "Person who makes smoothies with lots of add-ins and hates clumps of protein powder or peanut butter sticking to the sides.",
+      "ground_truth_need": "She needs a blender for smoothies that include protein powder, peanut butter, and frozen fruit, and her main frustration is clumping and stuck-on ingredients that never fully incorporate. The dealbreaker is thorough mixing and circulation so powders and sticky ingredients fully blend without residue. Next, she wants enough power for frozen fruit while still being easy to clean after oily nut butters. A secure lid is important to avoid mess. Durability is moderate. Target budget is $160, hard max $240, and she prefers a medium jar and simple controls rather than a complicated menu.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[smooth mixing that eliminates clumps of protein powder and nut butter]].",
+        "Next, I need [[good circulation so ingredients don\u2019t stick to the sides]].",
+        "It should also [[handle frozen fruit smoothly]].",
+        "For cleanup, I want [[easy cleaning after oily ingredients]].",
+        "My budget is [[around $160 with a hard cap of $240]].",
+        "I\u2019d like [[a secure lid to keep things mess-free]].",
+        "As a preference, I want [[simple controls rather than lots of programs]]."
+      ]
+    },
+    {
+      "id": "blender_059",
+      "gender": "non-binary",
+      "background": "Person who shares a home office with a partner and wants a blender that doesn\u2019t dominate the soundscape during work hours.",
+      "ground_truth_need": "They need a blender for smoothies and occasional sauces, but they share a work-from-home space and want minimal disruption. The dealbreaker is lower noise and a less piercing sound during daytime blending, even if it sacrifices some top-end speed. Next, they need adequate performance for frozen fruit smoothies without big chunks. Cleaning should be quick, and they want a stable base that doesn\u2019t rattle on the counter. They also prefer a compact design. Target budget is $190, hard max $280, and they value reliability with a decent warranty.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[lower noise so it doesn\u2019t disrupt work-from-home hours]].",
+        "Next, I need [[smooth frozen-fruit smoothies without big chunks]].",
+        "I\u2019d like [[a stable base that doesn\u2019t rattle on the counter]].",
+        "For convenience, I want [[quick cleanup after use]].",
+        "My budget is [[around $190 with a hard cap of $280]].",
+        "I\u2019d prefer [[a compact design that doesn\u2019t take over the kitchen]].",
+        "As a preference, I want [[reliability with a decent warranty]]."
+      ]
+    },
+    {
+      "id": "blender_060",
+      "gender": "unspecified",
+      "background": "Person who cooks spicy sauces and wants a blender that won\u2019t permanently smell like garlic and chili after washing.",
+      "ground_truth_need": "They need a blender primarily for spicy sauces and marinades, and they\u2019ve had issues with plastic jars and gaskets retaining strong odors. The dealbreaker is odor resistance: materials and seals should not hold onto garlic, chili, or onion smells after cleaning. Next, they want good emulsifying and blending for sauce textures, including small batches. Cleaning should be easy and thorough, with minimal crevices. Smoothie use is occasional. Target budget is $150, hard max $230, and they prefer glass or higher-quality materials, plus simple controls and a secure lid.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[a blender that won\u2019t retain strong garlic and chili odors]].",
+        "Next, I want [[good blending and emulsifying for sauces]].",
+        "I\u2019d prefer [[solid performance on small batches, not only large volumes]].",
+        "For hygiene, I want [[easy, thorough cleaning with few crevices]].",
+        "My budget is [[around $150 with a hard cap of $230]].",
+        "I\u2019d like [[better materials like glass or higher-quality components]].",
+        "As a preference, I want [[simple controls and a secure lid]]."
+      ]
+    },
+    {
+      "id": "blender_061",
+      "gender": "female",
+      "background": "Yoga instructor who makes green smoothies daily and values consistency and calm during early morning routines.",
+      "ground_truth_need": "She needs a blender for daily green smoothies with leafy vegetables, seeds, and frozen fruit, used early in the morning. The dealbreaker is smooth texture from fibrous greens without loud, jarring noise that disrupts a calm routine. Next, she wants reliable blending power so she doesn\u2019t need to re-blend or strain. Cleaning must be quick and simple since it\u2019s used daily. Durability matters for frequent use, but she doesn\u2019t need extreme ice-crushing. Target budget is $170, hard max $260, and she prefers a medium jar and intuitive controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[smooth blending of leafy greens without gritty texture]].",
+        "Next, I want [[quieter operation that won\u2019t feel disruptive early in the morning]].",
+        "It also needs [[reliable power so I don\u2019t have to re-blend]].",
+        "For daily use, I want [[quick and simple cleaning]].",
+        "My budget is [[around $170 with a hard cap of $260]].",
+        "I\u2019d like [[durability for frequent daily blending]].",
+        "As a preference, I want [[intuitive controls that are easy to use]]."
+      ]
+    },
+    {
+      "id": "blender_062",
+      "gender": "male",
+      "background": "Retired hobby cook who enjoys experimenting with soups and sauces but dislikes overly technical appliances.",
+      "ground_truth_need": "He wants a blender mainly for soups and sauces and occasional smoothies, and he prefers appliances that feel straightforward and predictable. The dealbreaker is simplicity and control: he wants clear, physical controls that respond immediately, without digital menus. Next, he needs smooth blending for soups and cooked vegetables. Safety with warm liquids is important, including a stable lid. Cleaning should be easy and not require disassembly gymnastics. Target budget is $140, hard max $220, and he prefers a mid-size jar and a stable, solid feel.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[simple, physical controls without digital menus]].",
+        "Next, I want [[smooth blending for soups and sauces]].",
+        "I also need [[safe handling of warm liquids without splatter]].",
+        "For convenience, I want [[easy cleaning without complex disassembly]].",
+        "My budget is [[around $140 with a hard cap of $220]].",
+        "I\u2019d prefer [[a stable, solid feel during use]].",
+        "As a preference, I want [[a practical mid-size jar]]."
+      ]
+    },
+    {
+      "id": "blender_063",
+      "gender": "non-binary",
+      "background": "Meal-prep enthusiast who batches sauces and smoothies and values efficiency over aesthetics.",
+      "ground_truth_need": "They need a blender for weekly meal prep, including sauces, smoothies, and occasional purees, often in larger batches. The dealbreaker is efficiency: it must blend quickly and evenly so prep doesn\u2019t take forever. Next, they want strong performance on mixed textures like frozen fruit with liquids and cooked vegetables. Cleaning speed matters because of frequent use. Durability is important for weekly batch sessions. Noise is acceptable. Target budget is $210, hard max $320, and they prefer a larger jar and straightforward controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[fast, efficient blending for weekly meal prep]].",
+        "Next, I need [[even results across mixed textures]].",
+        "I\u2019d prefer [[a larger jar for batching]].",
+        "Cleanup matters, so I want [[quick cleaning after multiple blends]].",
+        "My budget is [[around $210 with a hard cap of $320]].",
+        "I want [[durability for repeated weekly use]].",
+        "As a preference, I want [[straightforward controls over fancy features]]."
+      ]
+    },
+    {
+      "id": "blender_064",
+      "gender": "female",
+      "background": "Apartment resident with thin walls who avoids appliances that feel harsh or high-pitched in sound.",
+      "ground_truth_need": "She needs a blender mainly for smoothies and light sauces, and she\u2019s sensitive to noise because of thin apartment walls. The dealbreaker is a softer, less piercing sound profile rather than raw top-end power. Next, it must still blend frozen fruit smoothly in small servings. She prefers a compact size that fits in cabinets. Cleaning should be easy so it doesn\u2019t become a chore. Durability is moderate. Target budget is $150, hard max $230, and she prefers simple controls and minimal vibration.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[a less harsh, lower-pitched blending sound]].",
+        "Next, I need [[smooth blending for frozen-fruit smoothies]].",
+        "I\u2019d like [[a compact size that stores easily]].",
+        "For convenience, I want [[easy cleaning after use]].",
+        "My budget is [[around $150 with a hard cap of $230]].",
+        "I\u2019d prefer [[minimal vibration during blending]].",
+        "As a preference, I want [[simple controls without extra modes]]."
+      ]
+    },
+    {
+      "id": "blender_065",
+      "gender": "male",
+      "background": "Outdoor fitness enthusiast who makes protein shakes and wants equipment that feels rugged and dependable.",
+      "ground_truth_need": "He needs a blender mainly for protein shakes with frozen fruit, ice, and supplements, used almost daily. The dealbreaker is rugged durability: he wants a machine that feels solid and won\u2019t loosen, leak, or rattle over time. Next, it must fully blend powders and ice without clumps. Cleaning should be straightforward because it\u2019s used often. Noise is secondary to toughness. Target budget is $180, hard max $260, and he prefers a medium jar and manual controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a rugged, durable build that won\u2019t loosen or leak]].",
+        "Next, I need [[smooth blending of ice and protein powders]].",
+        "I\u2019d prefer [[a solid feel with minimal rattling]].",
+        "For daily use, I want [[easy cleaning]].",
+        "My budget is [[around $180 with a hard cap of $260]].",
+        "I\u2019d like [[a practical medium-capacity jar]].",
+        "As a preference, I want [[manual controls rather than touch panels]]."
+      ]
+    },
+    {
+      "id": "blender_066",
+      "gender": "female",
+      "background": "Caregiver preparing smoothies and purees in small portions several times a day.",
+      "ground_truth_need": "She needs a blender for frequent small smoothies and purees, and her main challenge is time and fatigue. The dealbreaker is reliability with minimal effort: she wants consistent results without stopping, scraping, or troubleshooting. Next, she wants easy cleaning because it\u2019s used multiple times daily. Safety with warm blends is helpful but secondary. Durability is important for heavy daily use. Target budget is $200, hard max $300, and she prefers a manageable jar weight and simple controls.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[consistent results without stopping or scraping]].",
+        "Next, I want [[very easy cleaning for multiple daily uses]].",
+        "I\u2019d like [[smooth purees and small smoothies]].",
+        "I need [[durability for heavy daily use]].",
+        "My budget is [[around $200 with a hard cap of $300]].",
+        "I\u2019d prefer [[a jar that isn\u2019t heavy to lift]].",
+        "As a preference, I want [[simple, stress-free controls]]."
+      ]
+    },
+    {
+      "id": "blender_067",
+      "gender": "non-binary",
+      "background": "Minimalist renter who dislikes clutter and wants appliances that store cleanly out of sight.",
+      "ground_truth_need": "They want a blender for occasional smoothies and sauces, but they strongly dislike counter clutter. The dealbreaker is easy storage: the blender should be compact, quick to disassemble, and simple to put away. Next, it must still perform reliably on frozen fruit in small amounts. Cleaning should be quick so it doesn\u2019t feel like extra work. Durability is moderate. Target budget is $100, hard max $160, and they prefer neutral aesthetics and basic controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a blender that\u2019s easy to store and keep off the counter]].",
+        "Next, I need [[reliable small smoothie performance with frozen fruit]].",
+        "For convenience, I want [[quick cleaning after use]].",
+        "I\u2019d prefer [[a compact, uncluttered design]].",
+        "My budget is [[around $100 with a hard cap of $160]].",
+        "I want [[simple controls without extras]].",
+        "As a preference, I want [[durability suitable for occasional use]]."
+      ]
+    },
+    {
+      "id": "blender_068",
+      "gender": "male",
+      "background": "Home cook who frequently makes hummus and dislikes grainy textures from underpowered blenders.",
+      "ground_truth_need": "He needs a blender mainly for hummus, dips, and sauces, and he is frustrated by grainy textures from chickpeas and tahini. The dealbreaker is smoothness for dense, savory blends without needing to add excessive liquid. Next, he wants good circulation so ingredients don\u2019t stick to the sides. Cleaning should be manageable after oily foods. Smoothie use is occasional. Target budget is $190, hard max $280, and he prefers manual speed control and a sturdy jar.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[ultra-smooth hummus without grainy texture]].",
+        "Next, I need [[good circulation so thick blends don\u2019t stick to the sides]].",
+        "I\u2019d like [[reliable performance on dense savory mixtures]].",
+        "For cleanup, I want [[easy cleaning after oily foods]].",
+        "My budget is [[around $190 with a hard cap of $280]].",
+        "I\u2019d prefer [[manual speed control for texture adjustments]].",
+        "As a preference, I want [[a sturdy jar that feels solid]]."
+      ]
+    },
+    {
+      "id": "blender_069",
+      "gender": "female",
+      "background": "Person who cooks daily but wants a blender that won\u2019t dominate limited counter space.",
+      "ground_truth_need": "She needs a blender for daily smoothies and sauces but is constrained by limited counter space in a small kitchen. The dealbreaker is footprint: it must fit comfortably without blocking other appliances. Next, she wants reliable blending for frozen fruit and basic ice use. Cleaning needs to be easy since it\u2019s used often. Durability matters, but she\u2019s not blending extremely dense mixtures. Target budget is $160, hard max $240, and she prefers a medium jar and simple, intuitive controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a small footprint that fits on limited counter space]].",
+        "Next, I need [[smooth blending for frozen fruit]].",
+        "I\u2019d like [[basic ice-crushing capability]].",
+        "For daily use, I want [[easy cleaning]].",
+        "My budget is [[around $160 with a hard cap of $240]].",
+        "I\u2019d prefer [[intuitive, simple controls]].",
+        "As a preference, I want [[a practical medium-size jar]]."
+      ]
+    },
+    {
+      "id": "blender_070",
+      "gender": "non-binary",
+      "background": "Remote worker who uses a blender between meetings and wants minimal disruption and fast turnaround.",
+      "ground_truth_need": "They need a blender mainly for quick smoothies during work breaks, and time efficiency is critical. The dealbreaker is speed and convenience: fast blending with minimal setup and cleanup. Next, they want smooth results from frozen fruit without stopping to scrape. Noise should be reasonable for calls but doesn\u2019t need to be silent. Durability matters for frequent use. Target budget is $170, hard max $250, and they prefer compact storage and straightforward controls.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[fast blending with minimal setup and cleanup]].",
+        "Next, I want [[smooth frozen-fruit results without stopping to scrape]].",
+        "I\u2019d prefer [[reasonable noise for work-from-home use]].",
+        "I want [[durability for frequent weekday use]].",
+        "My budget is [[around $170 with a hard cap of $250]].",
+        "I\u2019d like [[compact storage when not in use]].",
+        "As a preference, I want [[simple, efficient controls]]."
+      ]
+    },
+    {
+      "id": "blender_071",
+      "gender": "male",
+      "background": "Home cook replacing a decade-old blender and hoping to avoid another short-lived appliance.",
+      "ground_truth_need": "He needs a blender for general kitchen use\u2014smoothies, sauces, and soups\u2014and he wants this purchase to last. The dealbreaker is long-term durability and build quality, because his previous replacement only lasted a few years. Next, he wants reliable blending for frozen fruit and cooked vegetables. Cleaning should be easy enough for regular use. Noise is acceptable. Target budget is $220, hard max $340, and he prefers a brand with a proven track record and replacement parts availability.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[long-term durability so it lasts many years]].",
+        "Next, I want [[reliable blending for smoothies and soups]].",
+        "I\u2019d prefer [[solid build quality that feels sturdy]].",
+        "For convenience, I want [[easy cleaning for regular use]].",
+        "My budget is [[around $220 with a hard cap of $340]].",
+        "I\u2019d like [[a brand with a proven track record]].",
+        "As a preference, I want [[available replacement parts]]."
+      ]
+    },
+    {
+      "id": "blender_072",
+      "gender": "female",
+      "background": "Person who dislikes overly tall appliances and has low upper cabinets in an older kitchen.",
+      "ground_truth_need": "She needs a blender for smoothies and sauces, but her kitchen has low upper cabinets that limit vertical clearance. The dealbreaker is height: the blender must fit under cabinets when stored on the counter. Next, it should still blend frozen fruit smoothly in moderate portions. Cleaning should be easy. Durability is moderate. Target budget is $150, hard max $230, and she prefers a stable base and simple controls.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[a blender that fits under low kitchen cabinets]].",
+        "Next, I need [[smooth blending for frozen fruit]].",
+        "I\u2019d prefer [[a stable base that doesn\u2019t wobble]].",
+        "For convenience, I want [[easy cleaning]].",
+        "My budget is [[around $150 with a hard cap of $230]].",
+        "I\u2019d like [[simple, intuitive controls]].",
+        "As a preference, I want [[a practical mid-size jar]]."
+      ]
+    },
+    {
+      "id": "blender_073",
+      "gender": "non-binary",
+      "background": "Health-focused person who tracks nutrients and wants consistent smoothie texture every morning.",
+      "ground_truth_need": "They need a blender mainly for daily nutrient-dense smoothies with frozen fruit, seeds, and greens. The dealbreaker is consistency: they want the same smooth texture every time without re-blending. Next, they want enough power for fibrous ingredients like kale and chia. Cleaning should be quick for daily routines. Durability matters. Noise is acceptable. Target budget is $180, hard max $270, and they prefer a medium jar and straightforward controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[consistent smoothie texture every single time]].",
+        "Next, I need [[enough power for seeds and fibrous greens]].",
+        "I\u2019d like [[smooth frozen-fruit blending without chunks]].",
+        "For daily use, I want [[quick cleaning]].",
+        "My budget is [[around $180 with a hard cap of $270]].",
+        "I want [[durability for everyday blending]].",
+        "As a preference, I want [[simple, repeatable controls]]."
+      ]
+    },
+    {
+      "id": "blender_074",
+      "gender": "male",
+      "background": "Home cook who mostly prepares baby food and wants safe, gentle blending without splashes.",
+      "ground_truth_need": "He needs a blender mainly for preparing baby food\u2014pureed fruits, vegetables, and soft proteins. The dealbreaker is safety and control: gentle starts, minimal splatter, and predictable blending behavior. Next, he wants smooth purees without chunks so no extra straining is needed. Cleaning must be easy and thorough for hygiene. Durability is important because it\u2019s used often. Target budget is $160, hard max $240, and he prefers simple controls and a stable base.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[safe, gentle blending without splashing]].",
+        "Next, I need [[smooth purees suitable for baby food]].",
+        "I\u2019d prefer [[predictable, easy-to-control blending]].",
+        "For hygiene, I want [[easy, thorough cleaning]].",
+        "My budget is [[around $160 with a hard cap of $240]].",
+        "I\u2019d like [[durability for frequent use]].",
+        "As a preference, I want [[a stable base that won\u2019t tip]]."
+      ]
+    },
+    {
+      "id": "blender_075",
+      "gender": "female",
+      "background": "Home baker who uses a blender for batters and sauces and dislikes overpowered machines that splatter.",
+      "ground_truth_need": "She needs a blender mainly for batters, sauces, and occasional smoothies, and she dislikes overly aggressive blending that splashes or over-processes. The dealbreaker is control: she wants gentle blending and pulsing that won\u2019t whip air into batters. Next, she wants even mixing without dry pockets. Cleaning should be easy after sticky batters. Durability is moderate. Target budget is $120, hard max $190, and she prefers a manageable jar size and tactile controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[controlled, gentle blending that won\u2019t splatter batters]].",
+        "Next, I want [[even mixing without dry pockets]].",
+        "I\u2019d prefer [[good pulse control for batters]].",
+        "For cleanup, I want [[easy cleaning after sticky mixes]].",
+        "My budget is [[around $120 with a hard cap of $190]].",
+        "I\u2019d like [[a manageable jar size]].",
+        "As a preference, I want [[tactile, responsive controls]]."
+      ]
+    },
+    {
+      "id": "blender_076",
+      "gender": "non-binary",
+      "background": "Person who hates hand-washing and prioritizes dishwasher-safe parts for everyday appliances.",
+      "ground_truth_need": "They need a blender for smoothies and sauces, and their biggest frustration is hand-washing awkward parts. The dealbreaker is dishwasher safety: jars, lids, and blade assemblies must be dishwasher-safe and actually come out clean. Next, they want decent performance on frozen fruit. Durability matters but not at a professional level. Noise is secondary. Target budget is $140, hard max $220, and they prefer simple designs without hidden crevices.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[dishwasher-safe parts that actually get clean]].",
+        "Next, I need [[smooth blending for frozen fruit]].",
+        "I\u2019d prefer [[a design without hidden gunk traps]].",
+        "For convenience, I want [[easy daily cleanup]].",
+        "My budget is [[around $140 with a hard cap of $220]].",
+        "I\u2019d like [[durability suitable for regular use]].",
+        "As a preference, I want [[simple controls]]."
+      ]
+    },
+    {
+      "id": "blender_077",
+      "gender": "male",
+      "background": "Person who makes smoothies occasionally and wants the quietest option possible for shared living spaces.",
+      "ground_truth_need": "He needs a blender mainly for occasional smoothies and protein shakes, and his top concern is minimizing noise in a shared living environment. The dealbreaker is quiet operation, even if it means slower blending or less peak power. Next, it must still handle frozen fruit in small amounts without frustration. Cleaning should be easy so it\u2019s not a hassle for infrequent use. Durability is moderate. Target budget is $160, hard max $240, and he prefers compact storage and straightforward controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[the quietest operation possible]].",
+        "Next, I need [[acceptable blending for small frozen-fruit smoothies]].",
+        "I\u2019d prefer [[compact storage for shared spaces]].",
+        "For convenience, I want [[easy cleaning]].",
+        "My budget is [[around $160 with a hard cap of $240]].",
+        "I\u2019d like [[simple, no-fuss controls]].",
+        "As a preference, I want [[reasonable durability for occasional use]]."
+      ]
+    },
+    {
+      "id": "blender_078",
+      "gender": "female",
+      "background": "Person who often blends citrus-heavy drinks and worries about corrosion and wear over time.",
+      "ground_truth_need": "She needs a blender mainly for citrus drinks, smoothies, and sauces, and she\u2019s concerned about long-term wear from acidic ingredients. The dealbreaker is material resistance: blades, seals, and jar materials should hold up to frequent acidic exposure without corroding or degrading. Next, she wants reliable blending for ice and fruit. Cleaning should be easy and thorough. Durability matters more than aesthetics. Target budget is $180, hard max $270, and she prefers a solid warranty and reputable brand.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[materials that resist corrosion from acidic ingredients]].",
+        "Next, I need [[reliable blending for fruit and ice]].",
+        "I\u2019d prefer [[durable seals that won\u2019t degrade quickly]].",
+        "For hygiene, I want [[easy, thorough cleaning]].",
+        "My budget is [[around $180 with a hard cap of $270]].",
+        "I\u2019d like [[a reputable brand with a solid warranty]].",
+        "As a preference, I want [[a sturdy, long-lasting build]]."
+      ]
+    },
+    {
+      "id": "blender_079",
+      "gender": "non-binary",
+      "background": "Person who makes smoothies and soups but wants to avoid overpaying for features they won\u2019t use.",
+      "ground_truth_need": "They need a blender for smoothies and occasional soups and want strong core performance without paying for unnecessary extras. The dealbreaker is value: good blending performance for the price without gimmicky programs or smart features. Next, it must handle frozen fruit smoothly. Cleaning should be easy enough for regular use. Durability matters but doesn\u2019t need to be commercial-grade. Target budget is $130, hard max $200, and they prefer manual controls and a straightforward design.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[strong performance without paying for unnecessary features]].",
+        "Next, I need [[smooth blending for frozen fruit]].",
+        "I\u2019d prefer [[manual controls instead of preset-heavy interfaces]].",
+        "For convenience, I want [[easy cleaning]].",
+        "My budget is [[around $130 with a hard cap of $200]].",
+        "I want [[durability that justifies the price]].",
+        "As a preference, I want [[a straightforward, no-frills design]]."
+      ]
+    },
+    {
+      "id": "blender_080",
+      "gender": "unspecified",
+      "background": "Person furnishing a rental kitchen and wants a dependable blender that won\u2019t be abused by occasional guests.",
+      "ground_truth_need": "They need a blender for a rental kitchen, used occasionally by guests for smoothies and simple recipes. The dealbreaker is durability and abuse tolerance: it must withstand inconsistent use, occasional misuse, and minimal instruction. Next, it should be simple to operate with clear controls. Cleaning should be straightforward for turnover between guests. Performance needs are basic: frozen fruit and ice in moderation. Target budget is $150, hard max $230, and they prefer a solid warranty and easily replaceable parts.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[durability that can handle occasional misuse by guests]].",
+        "Next, I want [[very simple, self-explanatory controls]].",
+        "It should also [[handle basic smoothies with frozen fruit]].",
+        "For turnover, I want [[easy cleaning between uses]].",
+        "My budget is [[around $150 with a hard cap of $230]].",
+        "I\u2019d like [[replaceable parts in case something breaks]].",
+        "As a preference, I want [[a solid warranty for peace of mind]]."
+      ]
+    },
+    {
+      "id": "blender_081",
+      "gender": "female",
+      "background": "Early-morning commuter who makes smoothies before dawn and wants minimal setup and cleanup.",
+      "ground_truth_need": "She needs a blender for quick morning smoothies using frozen fruit and protein powder, and time pressure is her biggest constraint. The dealbreaker is speed: it must blend quickly and reliably without stopping to scrape or re-blend. Next, cleanup must be minimal so she can rinse and leave immediately. Noise should be reasonable for early hours but she\u2019ll accept some sound if it\u2019s brief. Durability matters for daily weekday use. Target budget is $140, hard max $220, and she prefers a compact footprint with simple, one-touch controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[very fast blending so I\u2019m not late in the mornings]].",
+        "Next, I need [[smooth results with frozen fruit without stopping to scrape]].",
+        "Cleanup matters, so I want [[minimal cleanup that\u2019s quick to rinse]].",
+        "I\u2019d prefer [[reasonable noise since I use it early]].",
+        "My budget is [[around $140 with a hard cap of $220]].",
+        "I want [[durability for daily weekday use]].",
+        "As a preference, I want [[simple one-touch controls]]."
+      ]
+    },
+    {
+      "id": "blender_082",
+      "gender": "male",
+      "background": "Home cook who enjoys making nut milks and wants a blender that can fully break down soaked nuts.",
+      "ground_truth_need": "He needs a blender mainly for homemade nut milks, smoothies, and nut-based sauces, and he is frustrated by gritty results. The dealbreaker is fine blending of soaked nuts into smooth milk without leaving pulp. Next, he wants enough power for frozen fruit smoothies as well. Cleaning is important because nut residue can stick, so easy rinsing matters. Durability is important for frequent use. Target budget is $240, hard max $350, and he prefers manual controls and a jar that handles smaller batches efficiently.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[smooth nut milks without gritty pulp]].",
+        "Next, I want [[strong blending for soaked nuts and seeds]].",
+        "It should also [[handle frozen-fruit smoothies well]].",
+        "For cleanup, I want [[easy rinsing after nut blends]].",
+        "My budget is [[around $240 with a hard cap of $350]].",
+        "I\u2019d prefer [[good performance on smaller batches]].",
+        "As a preference, I want [[manual controls rather than presets]]."
+      ]
+    },
+    {
+      "id": "blender_083",
+      "gender": "non-binary",
+      "background": "Person with limited hand strength who struggles with tight lids and heavy pitchers.",
+      "ground_truth_need": "They need a blender for smoothies and purees, but physical comfort is the main constraint. The dealbreaker is easy handling: a lid that\u2019s simple to remove and a pitcher that isn\u2019t heavy or awkward to pour. Next, it must still blend frozen fruit smoothly without requiring shaking or stirring. Cleaning should be easy with minimal force required. Durability matters, but not at professional levels. Target budget is $150, hard max $230, and they prefer large, tactile controls and a stable base.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a lid and pitcher that are easy to handle with limited grip]].",
+        "Next, I need [[smooth blending for frozen fruit without manual stirring]].",
+        "I\u2019d like [[a pitcher that isn\u2019t heavy to lift and pour]].",
+        "Cleanup matters, so I want [[easy cleaning without scrubbing hard]].",
+        "My budget is [[around $150 with a hard cap of $230]].",
+        "I\u2019d prefer [[large, tactile controls]].",
+        "As a preference, I want [[a stable base that doesn\u2019t move]]."
+      ]
+    },
+    {
+      "id": "blender_084",
+      "gender": "female",
+      "background": "Person who cooks curries and sauces often and wants consistent texture without overheating the motor.",
+      "ground_truth_need": "She needs a blender mainly for curries, sauces, and occasional smoothies, often blending thicker cooked mixtures. The dealbreaker is motor strength and thermal reliability: it must handle thick sauces without overheating or shutting off. Next, she wants smooth, even texture without chunks of spice or vegetable. Cleaning should be easy after oily foods. Durability matters because it\u2019s used weekly. Target budget is $190, hard max $280, and she prefers a mid-size jar and simple speed controls.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[handling thick sauces without overheating]].",
+        "Next, I need [[smooth texture with no chunks in curries]].",
+        "I\u2019d prefer [[reliable performance on cooked vegetables and spices]].",
+        "For cleanup, I want [[easy cleaning after oily foods]].",
+        "My budget is [[around $190 with a hard cap of $280]].",
+        "I want [[durability for regular weekly use]].",
+        "As a preference, I want [[simple speed controls]]."
+      ]
+    },
+    {
+      "id": "blender_085",
+      "gender": "male",
+      "background": "Home cook who hates splatter and wants predictable blending behavior every time.",
+      "ground_truth_need": "He needs a blender for smoothies, soups, and sauces, and his biggest frustration is unpredictable splatter when starting blends. The dealbreaker is controlled startup and predictable blending behavior that doesn\u2019t shoot ingredients upward. Next, he wants consistent blending results without needing to adjust repeatedly. Cleaning should be easy after messy recipes. Durability matters for frequent use. Target budget is $170, hard max $260, and he prefers physical controls and a secure lid design.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[controlled startup that prevents splatter]].",
+        "Next, I want [[predictable blending results without constant adjustment]].",
+        "I\u2019d prefer [[a secure lid that stays sealed]].",
+        "For cleanup, I want [[easy cleaning after messy blends]].",
+        "My budget is [[around $170 with a hard cap of $260]].",
+        "I want [[durability for frequent kitchen use]].",
+        "As a preference, I want [[physical buttons instead of touch controls]]."
+      ]
+    },
+    {
+      "id": "blender_086",
+      "gender": "non-binary",
+      "background": "Person who makes smoothies sporadically and prefers not to store bulky appliances long term.",
+      "ground_truth_need": "They need a blender for occasional smoothies and sauces but don\u2019t want something bulky taking up space year-round. The dealbreaker is compact storage: it should disassemble easily and fit into a small cabinet. Next, it must still handle frozen fruit in small quantities without frustration. Cleaning should be quick so it doesn\u2019t discourage use. Durability is moderate. Target budget is $90, hard max $150, and they prefer simple controls and neutral design.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[easy storage in a small cabinet when not in use]].",
+        "Next, I need [[reliable blending for small frozen-fruit smoothies]].",
+        "For convenience, I want [[quick cleaning so I\u2019ll use it]].",
+        "I\u2019d prefer [[a compact, lightweight setup]].",
+        "My budget is [[around $90 with a hard cap of $150]].",
+        "I want [[simple, no-fuss controls]].",
+        "As a preference, I want [[durability suitable for occasional use]]."
+      ]
+    },
+    {
+      "id": "blender_087",
+      "gender": "female",
+      "background": "Health-conscious person who tracks fiber intake and blends whole fruits with skins intact.",
+      "ground_truth_need": "She needs a blender for smoothies that include whole fruits with skins, seeds, and fibrous vegetables. The dealbreaker is breaking down fibrous ingredients into a drinkable texture without straining. Next, she wants consistent performance so each smoothie has the same texture. Cleaning should be easy since she uses it daily. Durability matters. Noise is secondary. Target budget is $180, hard max $270, and she prefers a medium jar and straightforward controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[breaking down fibrous fruit skins and vegetables smoothly]].",
+        "Next, I want [[consistent texture every time I blend]].",
+        "It should also [[handle seeds without leaving grit]].",
+        "For daily use, I want [[easy cleaning]].",
+        "My budget is [[around $180 with a hard cap of $270]].",
+        "I\u2019d prefer [[durability for everyday smoothies]].",
+        "As a preference, I want [[simple, repeatable controls]]."
+      ]
+    },
+    {
+      "id": "blender_088",
+      "gender": "male",
+      "background": "Person who frequently makes frozen coffee drinks and wants consistent texture without icy chunks.",
+      "ground_truth_need": "He needs a blender mainly for frozen coffee drinks and frapp\u00e9-style beverages, and texture consistency is crucial. The dealbreaker is evenly crushed ice that blends smoothly into drinks without hard chunks. Next, he wants enough power to handle ice repeatedly without wearing out components. Cleaning should be easy after sugary drinks. Durability matters because of frequent ice use. Target budget is $200, hard max $300, and he prefers manual controls and a stable base.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[smooth frozen coffee drinks with evenly crushed ice]].",
+        "Next, I need [[durable performance for repeated ice blending]].",
+        "I\u2019d prefer [[consistent texture without large ice chunks]].",
+        "For cleanup, I want [[easy cleaning after sugary drinks]].",
+        "My budget is [[around $200 with a hard cap of $300]].",
+        "I want [[a stable base that doesn\u2019t shake]].",
+        "As a preference, I want [[manual controls over drink presets]]."
+      ]
+    },
+    {
+      "id": "blender_089",
+      "gender": "non-binary",
+      "background": "Person furnishing a vacation home and wants a blender that guests can\u2019t easily misuse.",
+      "ground_truth_need": "They need a blender for a vacation home that guests will use occasionally for smoothies and drinks. The dealbreaker is simplicity and misuse resistance: it should be hard to operate incorrectly and tolerant of mistakes. Next, it should handle basic frozen fruit and ice blending. Cleaning should be easy for turnovers. Durability matters because it won\u2019t be supervised. Target budget is $160, hard max $240, and they prefer a solid warranty and available replacement parts.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a simple, misuse-resistant design for guests]].",
+        "Next, I need [[basic smoothie performance with frozen fruit]].",
+        "It should also [[handle light ice blending]].",
+        "For turnovers, I want [[easy cleaning]].",
+        "My budget is [[around $160 with a hard cap of $240]].",
+        "I\u2019d prefer [[durable construction for unsupervised use]].",
+        "As a preference, I want [[replaceable parts if something breaks]]."
+      ]
+    },
+    {
+      "id": "blender_090",
+      "gender": "female",
+      "background": "Person who meal-preps smoothies for the freezer and blends very cold, dense packs.",
+      "ground_truth_need": "She needs a blender for pre-frozen smoothie packs that are very dense and cold. The dealbreaker is power and circulation: it must blend frozen packs without stalling or needing excessive liquid. Next, she wants consistent results across multiple packs. Cleaning should be manageable despite sticky residue. Durability matters because of heavy frozen loads. Target budget is $230, hard max $350, and she prefers a jar design that supports thick blends and manual speed control.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[blending dense frozen smoothie packs without stalling]].",
+        "Next, I want [[consistent results across multiple frozen batches]].",
+        "I\u2019d prefer [[a jar design that supports thick blends]].",
+        "For cleanup, I want [[manageable cleaning after sticky blends]].",
+        "My budget is [[around $230 with a hard cap of $350]].",
+        "I want [[durability for heavy frozen use]].",
+        "As a preference, I want [[manual speed control]]."
+      ]
+    },
+    {
+      "id": "blender_091",
+      "gender": "male",
+      "background": "Home cook who dislikes loud startup noises and prefers gradual ramp-up when blending.",
+      "ground_truth_need": "He needs a blender for smoothies and sauces, and his biggest annoyance is sudden loud startup noise. The dealbreaker is a smooth, gradual ramp-up when starting blends rather than an abrupt full-speed blast. Next, it must still blend frozen fruit effectively. Cleaning should be easy for regular use. Durability matters. Target budget is $160, hard max $240, and he prefers manual controls and a stable base.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a gentle startup instead of a sudden loud blast]].",
+        "Next, I need [[effective blending for frozen fruit]].",
+        "I\u2019d prefer [[manual speed control for gradual ramp-up]].",
+        "For convenience, I want [[easy cleaning]].",
+        "My budget is [[around $160 with a hard cap of $240]].",
+        "I want [[durability for frequent use]].",
+        "As a preference, I want [[a stable, non-slipping base]]."
+      ]
+    },
+    {
+      "id": "blender_092",
+      "gender": "female",
+      "background": "Person who frequently makes salad dressings and wants reliable emulsification in small volumes.",
+      "ground_truth_need": "She needs a blender mainly for salad dressings, vinaigrettes, and small-batch sauces. The dealbreaker is strong emulsification in small volumes without separation. Next, she wants good pouring control and a jar that works well with small quantities. Cleaning should be easy after oily mixtures. Smoothie use is secondary. Target budget is $130, hard max $200, and she prefers manual controls and a compact footprint.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[reliable emulsification for small-batch dressings]].",
+        "Next, I want [[good performance on very small volumes]].",
+        "I\u2019d prefer [[a jar that pours cleanly without drips]].",
+        "For cleanup, I want [[easy cleaning after oily sauces]].",
+        "My budget is [[around $130 with a hard cap of $200]].",
+        "I want [[manual controls for precise blending]].",
+        "As a preference, I want [[a compact footprint]]."
+      ]
+    },
+    {
+      "id": "blender_093",
+      "gender": "non-binary",
+      "background": "Person who dislikes complex appliances and wants a blender that feels intuitive immediately.",
+      "ground_truth_need": "They need a blender for smoothies and sauces and strongly prefer appliances that require no learning curve. The dealbreaker is intuitive operation: controls and behavior should be obvious on first use. Next, it must blend frozen fruit smoothly without special techniques. Cleaning should be easy. Durability matters but not at premium levels. Target budget is $120, hard max $190, and they prefer a compact, no-frills design.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[intuitive, no-learning-curve operation]].",
+        "Next, I need [[smooth blending for frozen fruit]].",
+        "I\u2019d prefer [[predictable behavior without fiddling]].",
+        "For convenience, I want [[easy cleaning]].",
+        "My budget is [[around $120 with a hard cap of $190]].",
+        "I want [[durability appropriate for regular use]].",
+        "As a preference, I want [[a compact, no-frills design]]."
+      ]
+    },
+    {
+      "id": "blender_094",
+      "gender": "female",
+      "background": "Person who makes soups weekly and wants a blender that won\u2019t retain savory odors.",
+      "ground_truth_need": "She needs a blender mainly for weekly soups and savory sauces, and she dislikes lingering smells from garlic and onion. The dealbreaker is odor resistance: materials and seals should not retain savory odors after washing. Next, she wants smooth soup texture without chunks. Cleaning should be easy and thorough. Durability matters for weekly use. Target budget is $170, hard max $260, and she prefers glass or high-quality materials and simple controls.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[not retaining garlic or onion odors after cleaning]].",
+        "Next, I want [[smooth soup texture without chunks]].",
+        "I\u2019d prefer [[materials that clean thoroughly]].",
+        "For convenience, I want [[easy cleaning after soups]].",
+        "My budget is [[around $170 with a hard cap of $260]].",
+        "I want [[durability for weekly use]].",
+        "As a preference, I want [[simple, reliable controls]]."
+      ]
+    },
+    {
+      "id": "blender_095",
+      "gender": "male",
+      "background": "Home cook who wants a blender that feels mechanically solid and not flimsy during operation.",
+      "ground_truth_need": "He needs a blender for smoothies, sauces, and ice use, and he strongly dislikes appliances that feel flimsy or unstable. The dealbreaker is mechanical solidity: minimal flex, wobble, or rattling during operation. Next, it must blend frozen fruit and ice effectively. Cleaning should be straightforward. Durability matters for frequent use. Target budget is $200, hard max $300, and he prefers a stable base and manual controls.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a mechanically solid feel with no wobble or flex]].",
+        "Next, I need [[strong blending for frozen fruit and ice]].",
+        "I\u2019d prefer [[a stable base that stays planted]].",
+        "For cleanup, I want [[easy cleaning]].",
+        "My budget is [[around $200 with a hard cap of $300]].",
+        "I want [[durability for long-term use]].",
+        "As a preference, I want [[manual controls]]."
+      ]
+    },
+    {
+      "id": "blender_096",
+      "gender": "non-binary",
+      "background": "Person who uses a blender mainly for sauces and hates units that only work well when full.",
+      "ground_truth_need": "They need a blender primarily for sauces and small-batch recipes, and they\u2019re frustrated by blenders that only work properly when filled halfway. The dealbreaker is reliable performance on small quantities without ingredients riding the sides. Next, they want good emulsification and even blending. Cleaning should be easy after oily sauces. Smoothie use is occasional. Target budget is $150, hard max $230, and they prefer a compact design and manual controls.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[reliable blending for small quantities]].",
+        "Next, I want [[even emulsification without separation]].",
+        "I\u2019d prefer [[a jar design that works well when not full]].",
+        "For cleanup, I want [[easy cleaning after sauces]].",
+        "My budget is [[around $150 with a hard cap of $230]].",
+        "I want [[a compact footprint]].",
+        "As a preference, I want [[manual speed control]]."
+      ]
+    },
+    {
+      "id": "blender_097",
+      "gender": "female",
+      "background": "Person who makes smoothies for kids and wants safe, predictable blending behavior.",
+      "ground_truth_need": "She needs a blender mainly for kids\u2019 smoothies and occasional purees. The dealbreaker is safety and predictability: no sudden surges, splatter, or unexpected behavior. Next, she wants smooth results without chunks so kids will drink them. Cleaning should be easy and hygienic. Durability matters for frequent family use. Target budget is $160, hard max $240, and she prefers simple controls and a stable base.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[safe, predictable blending behavior]].",
+        "Next, I need [[smooth results with no chunks for kids]].",
+        "I\u2019d prefer [[gentle startup without splatter]].",
+        "For hygiene, I want [[easy cleaning]].",
+        "My budget is [[around $160 with a hard cap of $240]].",
+        "I want [[durability for family use]].",
+        "As a preference, I want [[simple, easy-to-use controls]]."
+      ]
+    },
+    {
+      "id": "blender_098",
+      "gender": "male",
+      "background": "Person who enjoys cooking but wants a blender that doesn\u2019t sound or feel overly aggressive.",
+      "ground_truth_need": "He needs a blender for smoothies, soups, and sauces and prefers a calmer blending experience. The dealbreaker is a smoother, less aggressive sound and feel, even if peak power is slightly lower. Next, it must still handle frozen fruit effectively. Cleaning should be easy. Durability matters for regular use. Target budget is $180, hard max $270, and he prefers manual controls and a stable base.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[a calmer, less aggressive blending sound and feel]].",
+        "Next, I need [[effective blending for frozen fruit]].",
+        "I\u2019d prefer [[smooth operation without harsh vibration]].",
+        "For convenience, I want [[easy cleaning]].",
+        "My budget is [[around $180 with a hard cap of $270]].",
+        "I want [[durability for regular cooking]].",
+        "As a preference, I want [[manual controls]]."
+      ]
+    },
+    {
+      "id": "blender_099",
+      "gender": "non-binary",
+      "background": "Person who makes smoothies occasionally and wants to spend as little as possible without constant frustration.",
+      "ground_truth_need": "They need a blender for occasional smoothies and sauces and are very budget-conscious. The dealbreaker is price: it must be affordable while still functioning reliably for basic frozen-fruit smoothies. Next, it should be simple to use and clean so it doesn\u2019t feel like a chore. Durability is moderate; they mainly want to avoid immediate failure. Target budget is $70, hard max $110, and they prefer compact size and minimal features.",
+      "context_trail": [
+        "I need a blender.",
+        "My main priority is [[keeping the cost as low as possible]].",
+        "Next, I need [[basic frozen-fruit smoothie performance]].",
+        "I\u2019d prefer [[simple operation without extra features]].",
+        "For convenience, I want [[easy cleaning]].",
+        "My budget is [[around $70 with a hard cap of $110]].",
+        "I want [[reasonable reliability for the price]].",
+        "As a preference, I want [[a compact size]]."
+      ]
+    },
+    {
+      "id": "blender_100",
+      "gender": "unspecified",
+      "background": "Person buying a blender as a shared household item and wants something broadly acceptable to everyone.",
+      "ground_truth_need": "They need a blender for a shared household, used by multiple people for smoothies, sauces, and occasional ice blending. The dealbreaker is balanced performance and ease of use: it should work well without requiring technique or special knowledge. Next, it must be durable enough to handle different users. Cleaning should be straightforward so no one avoids it. Noise should be reasonable. Target budget is $200, hard max $300, and they prefer a mid-size jar, simple controls, and a reputable brand.",
+      "context_trail": [
+        "I\u2019m looking for a blender.",
+        "My main priority is [[easy, no-fuss performance that works for everyone]].",
+        "Next, I need [[durability for multiple different users]].",
+        "It should also [[handle smoothies and light ice blending reliably]].",
+        "For shared use, I want [[easy cleaning so no one avoids it]].",
+        "My budget is [[around $200 with a hard cap of $300]].",
+        "I\u2019d prefer [[simple controls that anyone can understand]].",
+        "As a preference, I want [[a reputable brand]]."
+      ]
+    }
+  ]
+}

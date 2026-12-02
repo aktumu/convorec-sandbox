@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "air mattress_001",
+      "gender": "female",
+      "background": "Lives in a small apartment and occasionally hosts friends overnight, prioritizing practicality and easy storage.",
+      "ground_truth_need": "She needs a queen air mattress primarily for guests a few times a month, not for daily sleeping. The top priority is reliability: it must hold air overnight without sagging or slow leaks, since past beds deflated by morning. Comfort matters but is secondary to durability, especially even support for two adults. She prefers a built-in electric pump for convenience and faster setup. Storage size and ease of deflation are helpful but not critical. She wants a neutral look. Budget-wise, she targets around $120 and will not exceed $160, believing mid-range prices are safer than very cheap options.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My biggest issue is [[it absolutely has to hold air all night without sagging]].",
+        "I\u2019d really prefer [[a queen size that comfortably fits two adults]].",
+        "Convenience matters to me, so [[a built-in electric pump is important]].",
+        "I\u2019m aiming to spend [[around $120 and won\u2019t go over $160]].",
+        "It would be nice if [[it\u2019s easy to deflate and store in a closet]].",
+        "I slightly prefer [[a raised design so guests aren\u2019t sleeping on the floor]].",
+        "If possible, I\u2019d like [[a simple, neutral color without flashy branding]]."
+      ]
+    },
+    {
+      "id": "air mattress_002",
+      "gender": "male",
+      "background": "Goes car camping several times each summer with a partner and values comfort over ultralight gear.",
+      "ground_truth_need": "He wants a large air mattress for camping trips, used outdoors on tent floors. The most critical factor is durability against leaks and punctures, since repeated failures have ruined past trips. Weight is not important because it\u2019s car camping, but the mattress must support two people without collapsing in the middle. Comfort and firmness consistency through the night matter next. He prefers a manual or battery pump rather than built-in electrics. Budget is flexible but not unlimited, targeting about $180 with a hard cap of $250 if longevity is proven.",
+      "context_trail": [
+        "I need an air mattress.",
+        "The main thing I care about is [[serious durability so it doesn\u2019t leak while camping]].",
+        "It needs to be [[big and supportive enough for two people sleeping on it]].",
+        "I want [[it to stay firm through the night without sinking in the middle]].",
+        "I\u2019m comfortable spending [[around $180 but not more than $250]].",
+        "Since I camp, [[I don\u2019t want a built-in electric pump]].",
+        "I\u2019m fine with [[extra weight if it means thicker materials]].",
+        "Bonus points if [[the surface isn\u2019t slippery inside a sleeping bag]]."
+      ]
+    },
+    {
+      "id": "air mattress_003",
+      "gender": "male",
+      "background": "College student furnishing a first off-campus apartment on a tight budget.",
+      "ground_truth_need": "He plans to use an air mattress as his primary bed for about a year while saving money. Price is the top constraint, but it still must last daily use without constant reinflation. A twin or full size is acceptable. It will stay in one place almost all the time, so portability is irrelevant. He wants reasonable comfort for nightly sleep and studying in bed. A built-in pump is preferred but not required. His target budget is $100, with a firm maximum of $140, and he is willing to sacrifice luxury for durability at that price.",
+      "context_trail": [
+        "I\u2019m looking to buy an air mattress.",
+        "My top priority is [[keeping the price low since I\u2019m on a student budget]].",
+        "I need [[something that can survive everyday sleeping for months]].",
+        "Size-wise, [[a twin or full is totally fine for me]].",
+        "I\u2019d like to stay [[under $100 if possible and never above $140]].",
+        "Since it won\u2019t move, [[portability doesn\u2019t matter to me]].",
+        "I\u2019d prefer [[not having to pump it up every single day]].",
+        "A built-in pump would be nice, but [[it\u2019s not a dealbreaker]]."
+      ]
+    },
+    {
+      "id": "air mattress_004",
+      "gender": "female",
+      "background": "Frequently hosts family during holidays and wants a dependable guest sleeping solution.",
+      "ground_truth_need": "She needs a reliable air mattress for older relatives visiting several times a year. Stability and firmness are the main concerns, since guests struggle with beds that sag or feel uneven. A raised height is important to make getting in and out easier. It must hold air for multiple nights in a row. Noise from movement should be minimal. She values easy setup with a built-in pump. Budget-wise, she expects to pay for quality, aiming around $150 and willing to go up to $220 for proven comfort and support.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[that it feels stable and supportive, not saggy]].",
+        "I really need [[a raised height so it\u2019s easier to get in and out of]].",
+        "It has to [[hold air for several nights without refilling]].",
+        "I\u2019m planning to spend [[around $150 and can stretch to $220]].",
+        "I strongly prefer [[a built-in pump for easy setup]].",
+        "I want [[minimal noise when someone moves around]].",
+        "Looks matter a little, so [[nothing that looks cheap or flimsy]]."
+      ]
+    },
+    {
+      "id": "air mattress_005",
+      "gender": "male",
+      "background": "Long-haul truck driver sleeping in a sleeper cab for extended periods.",
+      "ground_truth_need": "He needs a twin air mattress to replace a worn bunk mattress in his truck. Durability under constant daily use is the biggest concern, since replacements are inconvenient on the road. It must maintain firmness for sleeping and occasional lounging. Size compatibility with the bunk space is critical. Noise and motion transfer should be minimal. He prefers a mattress that can be topped off easily with a small pump. Budget is moderate: he aims for $130 and will not exceed $180 if it clearly lasts longer.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The key thing is [[it needs to handle constant daily use without failing]].",
+        "It has to be [[a twin that fits in a truck bunk space]].",
+        "I want [[it to stay firm enough for sleeping and sitting]].",
+        "I\u2019m aiming for [[about $130 and no more than $180]].",
+        "I\u2019d like [[minimal squeaking or crinkly noise]].",
+        "Easy refilling matters, so [[compatibility with a small pump is helpful]].",
+        "I don\u2019t care about looks, just [[function over style]]."
+      ]
+    },
+    {
+      "id": "air mattress_006",
+      "gender": "female",
+      "background": "Renter between moves who needs a temporary sleeping solution.",
+      "ground_truth_need": "She plans to sleep on an air mattress full-time for two to three months during a move. The priority is air retention over multiple nights, since daily reinflation is frustrating. Comfort for side sleeping is important but secondary. It must fit on a standard bed frame if possible. A built-in pump is preferred. She is cautious about price but realistic, targeting $140 with a hard stop at $200, believing cheaper models won\u2019t survive continuous use.",
+      "context_trail": [
+        "I need an air mattress.",
+        "My biggest concern is [[not having it lose air every night]].",
+        "I\u2019ll be sleeping on it a lot, so [[side-sleeping comfort matters]].",
+        "Ideally, [[it should work on a standard bed frame]].",
+        "I\u2019m looking to spend [[around $140 and not exceed $200]].",
+        "I\u2019d really like [[a built-in pump to make setup easy]].",
+        "It only needs to last a few months, so [[long-term lifespan is less critical]].",
+        "I don\u2019t need extras, just [[a straightforward, reliable design]]."
+      ]
+    },
+    {
+      "id": "air mattress_007",
+      "gender": "male",
+      "background": "Outdoor enthusiast who camps occasionally but prioritizes sleep quality.",
+      "ground_truth_need": "He wants an air mattress mainly for weekend camping trips. Comfort is the top priority, especially even support and cushioning on uneven ground. Durability against slow leaks comes next, as past mattresses failed mid-trip. Weight is not a major concern, but packability matters somewhat. He prefers a battery-powered pump. Budget-wise, he\u2019s willing to pay for comfort, aiming at $170 and capping at $230, but only if reviews suggest consistent performance.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[getting a really comfortable night\u2019s sleep]].",
+        "I also need [[something that won\u2019t slowly leak overnight]].",
+        "It should handle [[uneven ground when camping]].",
+        "I\u2019m okay spending [[around $170 and up to $230]].",
+        "I prefer [[using a battery-powered pump instead of an outlet]].",
+        "Weight isn\u2019t critical, but [[it shouldn\u2019t be a nightmare to pack]].",
+        "I don\u2019t care about height, just [[consistent firmness]]."
+      ]
+    },
+    {
+      "id": "air mattress_008",
+      "gender": "female",
+      "background": "Lives in a studio apartment and occasionally needs extra sleeping space.",
+      "ground_truth_need": "She wants an air mattress that\u2019s easy to store and quick to set up for occasional overnight guests. Compact storage is the top concern due to limited space. It must still be comfortable enough for one adult and not feel flimsy. Air retention for one or two nights is sufficient. A built-in pump is helpful but not essential. Budget is moderate: she hopes to stay near $90 and will not go past $130, prioritizing space-saving over premium materials.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[that it stores compactly in a small apartment]].",
+        "It should still be [[comfortable enough for an adult guest]].",
+        "I just need [[it to hold air for a night or two]].",
+        "I\u2019m trying to spend [[around $90 and no more than $130]].",
+        "A built-in pump would be nice, but [[it\u2019s optional for me]].",
+        "I prefer [[something lightweight and easy to move]].",
+        "I don\u2019t need fancy features, just [[simple and practical]]."
+      ]
+    },
+    {
+      "id": "air mattress_009",
+      "gender": "male",
+      "background": "Married camper who frequently shares a mattress with a partner.",
+      "ground_truth_need": "He and his partner need a large air mattress for camping that won\u2019t sag toward the middle. Weight capacity and structural support are the top priorities. Leak resistance is critical, especially over multiple nights. Comfort and firmness consistency matter more than portability. He avoids ultra-cheap models. Budget-wise, he targets $200 and is willing to go to $280 if the mattress clearly supports two adults reliably.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The biggest thing is [[strong support so two people don\u2019t sink together]].",
+        "It also needs [[excellent leak resistance for multi-night trips]].",
+        "Comfort matters, so [[it should stay evenly firm]].",
+        "I\u2019m expecting to spend [[around $200 and up to $280]].",
+        "I don\u2019t care about weight since [[it\u2019s for car camping]].",
+        "I\u2019d rather avoid [[very cheap brands with spotty reviews]].",
+        "Extras are fine, but [[support comes before convenience]]."
+      ]
+    },
+    {
+      "id": "air mattress_010",
+      "gender": "female",
+      "background": "Occasional host who wants a dependable backup bed for emergencies.",
+      "ground_truth_need": "She needs an air mattress mainly for unexpected overnight stays. Reliability is the key factor, as she wants confidence it won\u2019t fail when needed. Setup speed is important for last-minute use. Comfort is secondary but should be acceptable for one or two nights. Storage ease matters. Budget is conservative: she aims for $110 and won\u2019t exceed $150, preferring a known reliable option over experimental features.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main concern is [[reliability when I need it unexpectedly]].",
+        "I want [[fast and simple setup without hassle]].",
+        "It just needs [[basic comfort for short stays]].",
+        "I\u2019m planning to spend [[around $110 and no more than $150]].",
+        "Storage matters, so [[it should fold down easily]].",
+        "I\u2019d prefer [[a brand with a decent track record]].",
+        "I don\u2019t need luxury, just [[peace of mind]]."
+      ]
+    },
+    {
+      "id": "air mattress_011",
+      "gender": "male",
+      "background": "Lives alone and uses an air mattress as a couch and bed.",
+      "ground_truth_need": "He uses an air mattress daily both for sleeping and lounging. Durability under constant sitting and movement is the top priority. Air retention over several days is essential. Comfort for mixed use matters more than portability. Size should be full or queen. He prefers thick materials and reinforced seams. Budget-wise, he\u2019s realistic, targeting $160 and capping at $230 if it truly outlasts cheaper options.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[durability with constant sitting and sleeping]].",
+        "I need [[it to hold air for days without refilling]].",
+        "Comfort matters because [[I use it like a couch too]].",
+        "I\u2019m okay spending [[around $160 and up to $230]].",
+        "Size-wise, [[a full or queen works best]].",
+        "I prefer [[thicker materials and reinforced seams]].",
+        "Portability isn\u2019t important since [[it stays in one room]]."
+      ]
+    },
+    {
+      "id": "air mattress_012",
+      "gender": "female",
+      "background": "Parent preparing for kids\u2019 sleepovers and visiting relatives.",
+      "ground_truth_need": "She needs an air mattress that can handle frequent use by kids and adults. Puncture resistance and toughness are the top concerns. It must inflate quickly and deflate safely. Comfort is less critical than resilience. Size flexibility is helpful. Budget is controlled but not minimal: she targets $130 and will not exceed $190, preferring fewer replacements over saving upfront.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The top priority is [[toughness so it can handle rough use]].",
+        "I want [[fast inflation and deflation for quick setup]].",
+        "Comfort is secondary, but [[it shouldn\u2019t feel flimsy]].",
+        "I\u2019m budgeting [[around $130 and no more than $190]].",
+        "Size flexibility helps, so [[multiple size options are nice]].",
+        "I want [[something easy for kids to use safely]].",
+        "I value longevity over looks, so [[appearance doesn\u2019t matter]]."
+      ]
+    },
+    {
+      "id": "air mattress_013",
+      "gender": "male",
+      "background": "Occasional traveler who needs a temporary bed while visiting family.",
+      "ground_truth_need": "He wants an air mattress he can rely on during extended visits, sometimes lasting a week. Consistent firmness over multiple nights is the main requirement. Comfort is important, especially for back sleeping. Portability and quick packing matter. He doesn\u2019t want overly heavy models. Budget-wise, he aims for $140 and caps at $200, balancing comfort and ease of transport.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The biggest thing for me is [[consistent firmness night after night]].",
+        "I care about [[comfort for back sleeping]].",
+        "It should be [[easy to pack and travel with]].",
+        "I\u2019m aiming to spend [[around $140 and not over $200]].",
+        "I\u2019d rather avoid [[very heavy or bulky designs]].",
+        "Quick setup matters, so [[fast inflation is a plus]].",
+        "I don\u2019t need luxury extras, just [[reliable performance]]."
+      ]
+    },
+    {
+      "id": "air mattress_014",
+      "gender": "female",
+      "background": "Minimalist who dislikes clutter and temporary furniture.",
+      "ground_truth_need": "She wants an air mattress strictly as a backup bed that stays stored most of the year. Storage size and ease of packing are the most important factors. It still must work reliably when needed, holding air overnight. Comfort is acceptable but not luxurious. Setup should be intuitive. Budget is low to mid-range: she aims for $80 and won\u2019t exceed $120, prioritizing simplicity over premium features.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[how compact it is when stored]].",
+        "It still needs [[to work reliably when I actually use it]].",
+        "Comfort just needs [[to be acceptable for one night]].",
+        "I\u2019m trying to stay [[around $80 and under $120]].",
+        "I prefer [[simple setup with minimal parts]].",
+        "I don\u2019t want [[bulky carrying bags or accessories]].",
+        "A clean look is nice, but [[function comes first]]."
+      ]
+    },
+    {
+      "id": "air mattress_015",
+      "gender": "male",
+      "background": "Tall individual who struggles with standard mattress lengths.",
+      "ground_truth_need": "He needs an air mattress that accommodates his height without feet hanging off. Length and usable sleeping area are the top priorities. It must maintain firmness and not bow in the center. Comfort matters, especially for side sleeping. Portability is less important. Budget is flexible: he targets $170 and will go up to $240 if the size and support are right.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[enough length so I can stretch out fully]].",
+        "It needs [[solid support without center sagging]].",
+        "Comfort matters, especially [[for side sleeping]].",
+        "I\u2019m planning to spend [[around $170 and up to $240]].",
+        "Portability isn\u2019t critical since [[it won\u2019t move much]].",
+        "I prefer [[a wider sleeping surface if possible]].",
+        "Extras are fine, but [[size and support are key]]."
+      ]
+    },
+    {
+      "id": "air mattress_016",
+      "gender": "female",
+      "background": "Hosts guests in a home office that doubles as a spare room.",
+      "ground_truth_need": "She wants an air mattress that feels close to a real bed for guests. Comfort is the top priority, especially even firmness and a stable surface. Height is important so it doesn\u2019t feel like camping indoors. Noise reduction matters. It must hold air for several nights. Budget-wise, she expects to invest in comfort, aiming for $180 with a maximum of $260.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My top priority is [[guest comfort that feels bed-like]].",
+        "I want [[a raised height so it doesn\u2019t feel like the floor]].",
+        "It should [[stay firm over multiple nights]].",
+        "I\u2019m budgeting [[around $180 and up to $260]].",
+        "I care about [[minimal noise when someone moves]].",
+        "A built-in pump helps, but [[comfort matters more]].",
+        "Looks matter a bit, so [[nothing overly utilitarian]]."
+      ]
+    },
+    {
+      "id": "air mattress_017",
+      "gender": "male",
+      "background": "Occasional camper who has had repeated mattress failures.",
+      "ground_truth_need": "He wants a camping air mattress that finally lasts more than a few trips. Leak resistance is the top concern, followed closely by material thickness. Comfort is important but secondary to not waking up on the ground. Weight doesn\u2019t matter much. He prefers simple, rugged designs. Budget-wise, he\u2019s willing to spend $150 and stretch to $220 if it clearly solves past issues.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The main thing is [[not dealing with leaks after a few uses]].",
+        "I want [[thick, durable materials]].",
+        "Comfort matters, but [[staying inflated matters more]].",
+        "I\u2019m aiming for [[around $150 and up to $220]].",
+        "Weight isn\u2019t an issue since [[I\u2019m not backpacking]].",
+        "I prefer [[simple designs without lots of failure points]].",
+        "Brand doesn\u2019t matter if [[performance is proven]]."
+      ]
+    },
+    {
+      "id": "air mattress_018",
+      "gender": "female",
+      "background": "Shares a small home and occasionally needs overflow sleeping space.",
+      "ground_truth_need": "She wants an air mattress that can be set up quickly when family visits. Ease of use is the top priority, especially fast inflation. It must still be reliable and not deflate overnight. Comfort is acceptable but not luxurious. Storage space is limited. Budget is modest: she targets $100 and caps at $140, preferring convenience and reliability over premium comfort.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[quick and easy setup]].",
+        "It still needs [[to hold air through the night]].",
+        "Comfort just needs [[to be decent for guests]].",
+        "I want to spend [[around $100 and not over $140]].",
+        "Storage matters, so [[it shouldn\u2019t take up much space]].",
+        "I like [[straightforward controls with no learning curve]].",
+        "I don\u2019t need luxury features, just [[simplicity]]."
+      ]
+    },
+    {
+      "id": "air mattress_019",
+      "gender": "male",
+      "background": "Budget-conscious renter furnishing a temporary living space.",
+      "ground_truth_need": "He needs an air mattress for short-term daily use while between furniture purchases. Price is the main driver, but it must last at least several months. A full size is preferred. Air retention is important but some refilling is acceptable. Comfort should be reasonable for nightly sleep. Budget-wise, he aims for $90 and absolutely will not exceed $130, accepting compromises elsewhere.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My biggest priority is [[keeping the cost as low as possible]].",
+        "It still needs [[to last at least a few months of use]].",
+        "I\u2019d prefer [[a full size for more space]].",
+        "I\u2019m trying to stay [[around $90 and under $130]].",
+        "I\u2019m okay with [[adding air occasionally]].",
+        "Comfort should be fine, but [[it doesn\u2019t need to be fancy]].",
+        "Portability isn\u2019t important since [[it stays put]]."
+      ]
+    },
+    {
+      "id": "air mattress_020",
+      "gender": "female",
+      "background": "Works from home and needs a flexible guest sleeping option.",
+      "ground_truth_need": "She wants an air mattress that can double as a comfortable guest bed without disrupting her workspace. Stability and firmness are the most important factors. It must inflate and deflate quickly. Comfort should be good enough for multiple nights. Noise matters because of a quiet home. Budget is mid-range: she targets $160 and won\u2019t exceed $220, prioritizing reliability and ease of use.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[a stable, firm sleeping surface]].",
+        "I need [[quick inflation and deflation]].",
+        "It should be [[comfortable enough for several nights]].",
+        "I\u2019m budgeting [[around $160 and no more than $220]].",
+        "I care about [[quiet materials with minimal noise]].",
+        "Storage convenience matters, so [[easy folding is helpful]].",
+        "I don\u2019t need luxury, just [[reliable guest comfort]]."
+      ]
+    },
+    {
+      "id": "air mattress_021",
+      "gender": "unspecified",
+      "background": "Car-camps on weekends with a partner and a dog, and is tired of gear failing mid-trip.",
+      "ground_truth_need": "They need a queen air mattress for car camping that reliably stays inflated all night on a tent floor, even with frequent use. The top priority is puncture and leak resistance, because prior beds developed slow leaks and left them on the ground. Next is strong edge and center support so two adults don\u2019t roll together. Comfort is important but secondary to durability. They prefer thicker material and a repair kit, and don\u2019t mind extra weight. Budget target is $180 with a hard max of $260; they\u2019ll pay more only if longevity is credible. ",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[something that resists leaks and punctures for camping]].",
+        "It also needs [[solid support for two people without caving in]].",
+        "I\u2019d like [[a queen size for enough sleeping space]].",
+        "I\u2019m aiming for [[about $180 and won\u2019t exceed $260]].",
+        "I don\u2019t care about weight since [[it\u2019s for car camping, not backpacking]].",
+        "I\u2019d prefer [[thicker material with a repair kit included]].",
+        "Convenience matters a bit, so [[easy deflation and packing is a plus]]."
+      ]
+    },
+    {
+      "id": "air mattress_022",
+      "gender": "male",
+      "background": "Bigger-bodied camper who shares a bed with a partner and wants dependable sleep outdoors.",
+      "ground_truth_need": "He needs a durable air mattress for camping that can comfortably handle a combined high load without bending or bottoming out. The top dealbreaker is high weight capacity paired with structural stability so he doesn\u2019t wake up folded toward the middle. Leak resistance is next, since overnight deflation ruins trips. He wants a roomy queen or king, and prefers a flocked top for less sliding. Built-in pumps are optional; he\u2019s fine with an external pump. Budget target is $200 with a hard cap of $300, prioritizing capacity and support over bells and whistles.",
+      "context_trail": [
+        "I want an air mattress.",
+        "The most important thing is [[high weight capacity with real stability]].",
+        "I can\u2019t deal with [[it losing air overnight while camping]].",
+        "I\u2019m looking for [[a queen or king size for two people]].",
+        "My budget is [[around $200 with a hard max of $300]].",
+        "I\u2019d prefer [[a surface that isn\u2019t slippery for sleeping bags]].",
+        "A built-in pump isn\u2019t required, so [[external pump compatibility is fine]].",
+        "I\u2019d like [[strong edge support so it doesn\u2019t feel tippy]]."
+      ]
+    },
+    {
+      "id": "air mattress_023",
+      "gender": "female",
+      "background": "Lives in a shared home and frequently hosts visiting relatives for multi-night stays.",
+      "ground_truth_need": "She needs a raised queen air mattress that feels stable for guests over several nights in a row. The top priority is ease of getting in and out\u2014height and bed-like feel matter because guests may have mobility concerns. Next is reliable air retention across multiple nights without noticeable sagging. She prefers an integrated electric pump for quick setup and a quiet sleep surface that doesn\u2019t crinkle. She cares somewhat about aesthetics since it\u2019s used indoors. Budget target is $170 with a firm maximum of $240, prioritizing comfort and stability over portability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The main thing is [[a raised height that feels like a real bed]].",
+        "It needs [[to stay inflated for multiple nights without sagging]].",
+        "I strongly prefer [[a built-in electric pump for quick setup]].",
+        "I\u2019m planning to spend [[around $170 and no more than $240]].",
+        "I care about [[a quieter surface that doesn\u2019t crinkle]].",
+        "I\u2019d like [[a queen size so guests have room]].",
+        "If possible, [[a simple neutral look would be better indoors]]."
+      ]
+    },
+    {
+      "id": "air mattress_024",
+      "gender": "female",
+      "background": "Moving between leases and needs a temporary primary bed that\u2019s easy to relocate.",
+      "ground_truth_need": "She will sleep on an air mattress nightly for about three months and needs it to be dependable as a short-term primary bed. The biggest dealbreaker is air retention\u2014she doesn\u2019t want to top it off every day. Comfort for side sleeping is next, followed by compatibility with a standard bed frame to keep it off the floor. A built-in pump is preferred but not mandatory. She\u2019s fine with a full size to save space. Budget target is $140 with a hard max of $210; she\u2019ll pay more for fewer headaches during the transition.",
+      "context_trail": [
+        "I need an air mattress.",
+        "My top priority is [[not having it lose air every night]].",
+        "I also need [[decent comfort for side sleeping]].",
+        "Ideally it should [[work on a standard bed frame]].",
+        "I\u2019m looking to spend [[about $140 and not go over $210]].",
+        "Size-wise, [[a full is fine to save room]].",
+        "I\u2019d like [[simple inflation without a complicated setup]].",
+        "I don\u2019t need luxury, just [[reliability for a few months]]."
+      ]
+    },
+    {
+      "id": "air mattress_025",
+      "gender": "male",
+      "background": "Budget-focused student in a small apartment trying to avoid buying a full mattress this year.",
+      "ground_truth_need": "He needs an air mattress as his main bed for roughly nine to twelve months. Price is the primary constraint, but it must be durable enough for nightly use without developing leaks quickly. He wants stable firmness, and a twin or full size is acceptable. Portability is irrelevant because it will stay in one room. He prefers something easy to refill occasionally, and would like a built-in pump if it fits the budget. Target spend is $90 with a hard cap of $140, prioritizing low cost first, then durability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[keeping it as inexpensive as possible]].",
+        "It still needs [[to survive nightly use for close to a year]].",
+        "I\u2019m fine with [[twin or full size]].",
+        "I want to spend [[around $90 and never more than $140]].",
+        "Since it\u2019s stationary, [[portability doesn\u2019t matter to me]].",
+        "I\u2019d like [[firmness that doesn\u2019t feel wobbly]].",
+        "A built-in pump would be great, but [[it\u2019s optional]]."
+      ]
+    },
+    {
+      "id": "air mattress_026",
+      "gender": "non-binary",
+      "background": "Hosts friends for game nights and wants a reliable extra bed that sets up fast.",
+      "ground_truth_need": "They need an indoor guest air mattress that can be deployed quickly with minimal effort. The primary requirement is fast inflation/deflation, since it\u2019s used spontaneously. Next is overnight air retention so guests don\u2019t wake up on the floor. Comfort matters for one- or two-night stays, with a preference for a softer top surface. Storage size is a consideration but not the main driver. They want a queen if possible. Budget target is $120 with a hard max of $170, prioritizing convenience and basic reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The main thing is [[really fast setup and takedown]].",
+        "It also needs [[to stay inflated through the night]].",
+        "I\u2019d prefer [[a comfortable top surface for guests]].",
+        "My budget is [[around $120 with a max of $170]].",
+        "If possible, [[a queen size would be best]].",
+        "I\u2019d like [[something that stores neatly]].",
+        "I don\u2019t need premium features, just [[easy and dependable]]."
+      ]
+    },
+    {
+      "id": "air mattress_027",
+      "gender": "female",
+      "background": "Occasional camper who sleeps cold and wants better rest without upgrading to heavy gear.",
+      "ground_truth_need": "She wants an air mattress for camping that helps her sleep comfortably and doesn\u2019t feel icy at night. The top priority is warmth/insulation against cold ground, since she\u2019s a cold sleeper. Next is leak resistance so it doesn\u2019t deflate by morning. Comfort and a stable surface matter, and she prefers a queen for sharing. Pump choice is flexible, but she likes battery options. Budget target is $160 with a hard cap of $230, prioritizing insulation first, then reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My top priority is [[better insulation so it doesn\u2019t feel cold at night]].",
+        "I also need [[it to resist slow leaks overnight]].",
+        "I\u2019d like [[a stable, comfortable surface for sleeping]].",
+        "I\u2019m budgeting [[around $160 and up to $230]].",
+        "I prefer [[a queen size for sharing]].",
+        "A wall outlet isn\u2019t always available, so [[battery pump compatibility helps]].",
+        "Weight isn\u2019t a big deal, but [[packability is still nice]]."
+      ]
+    },
+    {
+      "id": "air mattress_028",
+      "gender": "male",
+      "background": "Skeptical online shopper who\u2019s been burned by misleading reviews and wants something trustworthy.",
+      "ground_truth_need": "He needs a queen air mattress for indoor guests and is primarily concerned with avoiding unreliable, overhyped products. The top requirement is proven durability and air retention, because he distrusts flimsy models that fail quickly. He strongly values credible warranty support and reputable branding as proxies for reliability. Comfort and a raised height are nice-to-haves. He prefers a built-in pump for convenience. Budget target is $150 with a hard cap of $220, and he is willing to pay more for a dependable brand and warranty.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[reliability from a reputable brand, not a flimsy knockoff]].",
+        "I really want [[a solid warranty or good customer support]].",
+        "It should [[hold air overnight without noticeable sagging]].",
+        "I\u2019m aiming for [[around $150 and no more than $220]].",
+        "Convenience-wise, [[a built-in pump would be ideal]].",
+        "If possible, [[a raised height is nicer for guests]].",
+        "Comfort matters, but [[durability matters more than plushness]]."
+      ]
+    },
+    {
+      "id": "air mattress_029",
+      "gender": "female",
+      "background": "Lives with pets and wants a guest bed that won\u2019t instantly fail from claws or rough use.",
+      "ground_truth_need": "She needs an indoor air mattress used a few times per month, but her main concern is damage from pets. The primary requirement is tough, puncture-resistant material and reinforced seams so minor claw contact doesn\u2019t end the mattress. Next is dependable air retention overnight. She prefers a raised queen for comfort and easier cleaning underneath. Noise should be minimal. Budget target is $160 with a hard max of $240; she\u2019ll pay extra for tougher construction and fewer replacements.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My biggest need is [[puncture resistance because of pets in the house]].",
+        "It also has to [[stay inflated overnight reliably]].",
+        "I\u2019d prefer [[a raised queen size for guest comfort]].",
+        "I\u2019m budgeting [[around $160 and not above $240]].",
+        "I\u2019d like [[reinforced seams for durability]].",
+        "Noise matters, so [[less crinkly material would be great]].",
+        "Extras are optional, but [[easy cleanup is a plus]]."
+      ]
+    },
+    {
+      "id": "air mattress_030",
+      "gender": "male",
+      "background": "Frequent road-tripper who needs a compact bed option for occasional nights in a vehicle or cabin.",
+      "ground_truth_need": "He needs an air mattress that packs small and inflates easily for travel. The top priority is portability and compact storage, since he\u2019s often moving between locations. Next is quick inflation with an external pump and standard valve compatibility. It must still hold air overnight and be comfortable enough for a few nights at a time. He prefers a twin or narrow full. Budget target is $110 with a hard cap of $170, prioritizing packability first, then ease of setup and basic reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[compact packing for travel]].",
+        "I need [[easy inflation with a standard valve]].",
+        "It should [[hold air overnight without constant topping off]].",
+        "I\u2019m trying to spend [[around $110 and no more than $170]].",
+        "I\u2019m okay with [[a twin or narrow full size]].",
+        "Comfort matters for short trips, so [[it shouldn\u2019t feel like a pool toy]].",
+        "I\u2019d like [[a carrying bag that\u2019s actually usable]]."
+      ]
+    },
+    {
+      "id": "air mattress_031",
+      "gender": "female",
+      "background": "Hosts older parents occasionally and cares about stability and ease of access.",
+      "ground_truth_need": "She wants an indoor guest air mattress that feels safe and stable for older visitors. The top priority is strong edge support and a stable, non-wobbly feel to reduce the chance of rolling off. Next is a higher profile for easier entry and exit. It must maintain firmness overnight, and she prefers a built-in pump. Comfort is important but secondary to stability. Budget target is $190 with a hard max of $270, prioritizing stability and accessibility features above cost.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[strong edge support and a stable feel for safety]].",
+        "I really need [[a higher profile so it\u2019s easier to get in and out]].",
+        "It should [[stay firm overnight without sagging]].",
+        "I\u2019m budgeting [[around $190 and up to $270]].",
+        "I prefer [[a built-in pump for simplicity]].",
+        "I\u2019d like [[a queen size for comfort]].",
+        "I\u2019d rather pay more for stability than [[extra luxury features]]."
+      ]
+    },
+    {
+      "id": "air mattress_032",
+      "gender": "male",
+      "background": "Lives in a basement room and wants an everyday air bed that won\u2019t feel damp or clammy.",
+      "ground_truth_need": "He uses an air mattress daily and needs it to remain comfortable in a cooler, sometimes humid space. The top priority is a surface and build that doesn\u2019t feel clammy and is easy to keep clean. Next is durability for daily use, including sitting and lounging. It must hold air for multiple days with minimal topping off. He prefers a full size. Budget target is $150 with a hard max of $220, prioritizing a comfortable, maintainable surface first, then long-lasting construction.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[a surface that doesn\u2019t feel clammy and is easy to wipe clean]].",
+        "I need [[durability for everyday sleeping and lounging]].",
+        "It should [[hold air for several days without major sagging]].",
+        "I\u2019m aiming for [[around $150 and no more than $220]].",
+        "I\u2019d prefer [[a full size for a bit more room]].",
+        "I don\u2019t care about height, but [[a stable feel matters]].",
+        "I\u2019m fine with occasional refills, just [[not constant maintenance]]."
+      ]
+    },
+    {
+      "id": "air mattress_033",
+      "gender": "female",
+      "background": "Apartment dweller preparing for frequent weekend guests and wants a predictable experience each time.",
+      "ground_truth_need": "She wants a queen air mattress for regular guest use and cares most about consistency. The top requirement is repeatable firmness\u2014she doesn\u2019t want a bed that feels different each time or slowly sags overnight. Next is a dependable built-in pump that inflates to the same level quickly. She prefers a quieter mattress surface and easy storage. She\u2019s moderately budget-conscious with a target of $140 and a hard max of $200, prioritizing consistent comfort and pump reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[consistent firmness that doesn\u2019t sag overnight]].",
+        "I really want [[a reliable built-in pump for repeatable setup]].",
+        "I\u2019d prefer [[a queen size for guests]].",
+        "I\u2019m budgeting [[around $140 and no more than $200]].",
+        "Noise matters, so [[a quieter surface is better]].",
+        "I\u2019d like [[easy storage when not in use]].",
+        "I don\u2019t need extras, just [[predictable performance]]."
+      ]
+    },
+    {
+      "id": "air mattress_034",
+      "gender": "male",
+      "background": "Sleeps light and gets annoyed by squeaks and crinkly materials when shifting positions.",
+      "ground_truth_need": "He needs an air mattress mainly for indoor use a few nights per month, but his biggest pain point is noise. The top priority is low-noise materials and construction so turning over doesn\u2019t wake him or guests. Next is stability and minimal wobble. It must hold air overnight without noticeable deflation. He prefers a full size and a flocked top. Budget target is $130 with a hard cap of $190, prioritizing quietness and stable feel over premium height or accessories.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The main thing I want is [[minimal squeaking or crinkly noise]].",
+        "I also need [[a stable surface that doesn\u2019t wobble]].",
+        "It should [[stay inflated through the night]].",
+        "I\u2019m aiming for [[around $130 and no more than $190]].",
+        "I\u2019d prefer [[a full size for a bit more space]].",
+        "A softer top would help, so [[a flocked surface is a plus]].",
+        "Height isn\u2019t important, just [[quiet and stable]]."
+      ]
+    },
+    {
+      "id": "air mattress_035",
+      "gender": "female",
+      "background": "Small-home parent who needs an occasional bed for kids\u2019 sleepovers and visiting cousins.",
+      "ground_truth_need": "She needs an air mattress that can tolerate frequent setup by kids and still last. The top priority is rugged durability against seams splitting and small punctures. Next is quick inflation with simple controls so adults can set it up fast. Comfort matters but is secondary because it\u2019s mostly for kids or short stays. She prefers twin size to fit small rooms. Budget target is $95 with a hard max of $150, prioritizing durability first, then speed and ease.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My top priority is [[durability that can handle kids using it often]].",
+        "I need [[quick inflation with simple controls]].",
+        "I\u2019d prefer [[a twin size that fits small rooms]].",
+        "I\u2019m trying to spend [[around $95 and no more than $150]].",
+        "Comfort matters some, but [[it\u2019s mostly for short stays]].",
+        "I\u2019d like [[something easy to deflate and store]].",
+        "I don\u2019t care about looks, just [[a tough build]]."
+      ]
+    },
+    {
+      "id": "air mattress_036",
+      "gender": "male",
+      "background": "Minimalist renter who only needs a backup bed and dislikes complicated gadgets.",
+      "ground_truth_need": "He wants an air mattress as an emergency spare bed used rarely, so his main requirement is simplicity and low failure points. The top priority is a straightforward, durable design that won\u2019t break due to complicated integrated parts. Next is acceptable overnight air retention. Comfort is secondary and only needs to be fine for one night. Storage should be compact. Budget target is $100 with a hard max of $160; he won\u2019t overpay for features he won\u2019t use.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The main thing is [[a simple design with fewer parts that can fail]].",
+        "It still needs [[to hold air overnight reliably]].",
+        "I want [[compact storage when it\u2019s not in use]].",
+        "I\u2019m budgeting [[around $100 and no more than $160]].",
+        "Comfort only needs [[to be okay for a single night]].",
+        "I\u2019m fine with manual setup, so [[a built-in pump isn\u2019t necessary]].",
+        "I\u2019d rather have simple durability than [[extra features]]."
+      ]
+    },
+    {
+      "id": "air mattress_037",
+      "gender": "female",
+      "background": "Works in healthcare and needs good rest during a short-term housing situation.",
+      "ground_truth_need": "She needs an air mattress for daily sleeping over a few months and values restorative sleep. The top priority is comfort and support, particularly for back and hip alignment after long shifts. Next is reliable firmness through the night so she doesn\u2019t wake up sore. She prefers a raised bed height for ease and a built-in pump for quick setup. A queen is ideal but full is acceptable. Budget target is $200 with a hard max of $280, prioritizing comfort and stable support over cost.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[comfort and support so I don\u2019t wake up sore]].",
+        "It needs [[to stay firm through the night without sagging]].",
+        "I\u2019d prefer [[a raised height for easier getting in and out]].",
+        "I can spend [[around $200 and up to $280]].",
+        "I\u2019d like [[a built-in pump for quick setup]].",
+        "Size-wise, [[queen is ideal but full is okay]].",
+        "I don\u2019t care about looks, just [[sleep quality]]."
+      ]
+    },
+    {
+      "id": "air mattress_038",
+      "gender": "male",
+      "background": "Outdoor hobbyist who prioritizes robust gear and likes fixing things rather than replacing them.",
+      "ground_truth_need": "He wants a camping air mattress that\u2019s built to last and can be maintained over time. The top priority is rugged construction with seams and valves that don\u2019t become chronic leak points. Next is having repairability\u2014patchable material and accessible valves, ideally with included patch kit. Comfort is important but comes after durability and maintainability. Weight is not critical. Budget target is $170 with a hard max of $250, prioritizing long-term usefulness and repairability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[rugged construction that doesn\u2019t develop valve or seam leaks]].",
+        "I really want [[something patchable and repair-friendly]].",
+        "Comfort matters, but [[durability comes first]].",
+        "I\u2019m budgeting [[around $170 and no more than $250]].",
+        "Weight isn\u2019t a concern because [[it\u2019s not for backpacking]].",
+        "I\u2019d like [[a patch kit included in the box]].",
+        "I prefer [[a stable surface that doesn\u2019t feel bouncy]]."
+      ]
+    },
+    {
+      "id": "air mattress_039",
+      "gender": "female",
+      "background": "Hosts friends in a carpeted living room and wants an indoor mattress that doesn\u2019t slide around.",
+      "ground_truth_need": "She needs an indoor air mattress for guests that stays put and feels secure. The top priority is a non-slip base or stable design that won\u2019t drift on carpet while someone gets in and out. Next is overnight air retention so it doesn\u2019t soften by morning. Comfort and a flocked top are preferred, and she likes a raised height. Budget target is $150 with a hard max of $210, prioritizing stability first, then air retention and comfort.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The main thing I need is [[a stable, non-slip base so it doesn\u2019t slide around]].",
+        "It also must [[hold air overnight without going soft]].",
+        "I\u2019d like [[a comfortable top surface for guests]].",
+        "I\u2019m aiming for [[around $150 and no more than $210]].",
+        "A raised design is nice, so [[some height off the floor is preferred]].",
+        "I\u2019d prefer [[a queen size for space]].",
+        "I don\u2019t need extra gadgets, just [[stable and reliable]]."
+      ]
+    },
+    {
+      "id": "air mattress_040",
+      "gender": "unspecified",
+      "background": "Lives in a shared house and wants a dependable spare bed that won\u2019t require constant troubleshooting.",
+      "ground_truth_need": "They need an air mattress mainly for occasional indoor use and want it to be low-maintenance. The top priority is dependable air retention, because they dislike waking up to a partially deflated bed. Next is durability over repeated setups\u2014valves, seams, and top surface should hold up. They prefer a queen size and a built-in pump for convenience. Storage should be manageable, and comfort should be decent for one to three nights. Budget target is $140 with a hard max of $200, prioritizing reliability and durability over premium comfort.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[reliable air retention so it doesn\u2019t go flat overnight]].",
+        "I also need [[durability over repeated setups without seam issues]].",
+        "I\u2019d prefer [[a queen size for guests]].",
+        "My budget is [[around $140 with a hard max of $200]].",
+        "Convenience matters, so [[a built-in pump is strongly preferred]].",
+        "I\u2019d like [[manageable storage that isn\u2019t overly bulky]].",
+        "Comfort should be decent, but [[reliability matters more than plushness]]."
+      ]
+    },
+    {
+      "id": "air mattress_041",
+      "gender": "female",
+      "background": "Rents a furnished room and needs a dependable temporary bed during a short-term contract.",
+      "ground_truth_need": "She will use an air mattress as her primary bed for about four months and needs it to feel dependable night after night. The most important factor is consistent air retention, since daily reinflation disrupts her routine. Comfort for side and back sleeping is next in importance. She prefers a raised profile to avoid the cold floor and to make getting up easier. A built-in pump is highly preferred. Budget-wise, she targets $160 and will not exceed $230, prioritizing stability and sleep quality over compactness.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My biggest concern is [[consistent air retention without daily refilling]].",
+        "I also need [[comfortable support for side and back sleeping]].",
+        "I\u2019d prefer [[a raised height so it doesn\u2019t feel like the floor]].",
+        "I\u2019m aiming to spend [[around $160 and no more than $230]].",
+        "A built-in pump is important, so [[easy inflation matters to me]].",
+        "It only needs to last a few months, so [[extreme longevity isn\u2019t required]].",
+        "I don\u2019t care much about looks, just [[stable sleep]]."
+      ]
+    },
+    {
+      "id": "air mattress_042",
+      "gender": "male",
+      "background": "Travels for work and frequently stays with friends instead of hotels.",
+      "ground_truth_need": "He needs an air mattress that\u2019s comfortable enough for week-long stays while visiting friends. The top priority is comfort and firmness consistency, since poor sleep affects his work. Next is easy portability and quick setup, as he moves locations often. It must hold air for multiple nights. He prefers a full size to balance comfort and portability. Budget target is $150 with a hard max of $220, prioritizing comfort first, then ease of transport.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[comfort that stays consistent night to night]].",
+        "I also need [[easy portability since I move around a lot]].",
+        "It has to [[hold air for several nights in a row]].",
+        "I\u2019m planning to spend [[around $150 and up to $220]].",
+        "I\u2019d prefer [[a full size instead of a twin]].",
+        "Fast setup helps, so [[quick inflation is a plus]].",
+        "I don\u2019t need luxury features, just [[reliable sleep]]."
+      ]
+    },
+    {
+      "id": "air mattress_043",
+      "gender": "female",
+      "background": "Lives in a condo and hosts guests during holidays and long weekends.",
+      "ground_truth_need": "She wants an indoor guest air mattress that feels dependable and polished. The top priority is bed-like stability and firmness, so guests feel comfortable over multiple nights. Next is a quiet sleep surface that doesn\u2019t squeak with movement. She prefers a queen with a built-in pump and moderate height. Storage ease matters somewhat. Budget target is $170 with a firm max of $240, prioritizing guest comfort and perceived quality.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[a stable, bed-like feel for guests]].",
+        "I also care about [[minimal noise when someone moves]].",
+        "I\u2019d prefer [[a queen size for comfort]].",
+        "I\u2019m budgeting [[around $170 and no more than $240]].",
+        "A built-in pump is important, so [[setup should be easy]].",
+        "Some height is nice, but [[it doesn\u2019t need to be extra tall]].",
+        "Storage matters, so [[it should pack away neatly]]."
+      ]
+    },
+    {
+      "id": "air mattress_044",
+      "gender": "male",
+      "background": "Uses an air mattress occasionally as a couch substitute in a small studio.",
+      "ground_truth_need": "He wants an air mattress that can handle frequent sitting and lounging in addition to sleeping. The most important factor is durability under daily use, especially seam strength. Next is air retention over several days. Comfort matters for mixed sitting and sleeping. A full or queen works. Portability is irrelevant. Budget target is $150 with a hard max of $220, prioritizing build quality over extra features.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The top priority is [[durability for sitting and sleeping every day]].",
+        "It also needs [[to hold air for multiple days]].",
+        "Comfort matters since [[I use it like a couch too]].",
+        "I\u2019m aiming for [[around $150 and no more than $220]].",
+        "Size-wise, [[full or queen both work]].",
+        "Portability doesn\u2019t matter since [[it stays in one room]].",
+        "I don\u2019t need extras, just [[strong construction]]."
+      ]
+    },
+    {
+      "id": "air mattress_045",
+      "gender": "female",
+      "background": "Occasional camper who prioritizes easy setup and teardown.",
+      "ground_truth_need": "She needs an air mattress for short camping trips and values convenience over extreme performance. The most important factor is fast, simple inflation and deflation, since she dislikes fiddly gear. Next is acceptable overnight air retention. Comfort is important but secondary. Weight isn\u2019t critical. Budget target is $120 with a hard cap of $180, prioritizing ease of use and basic reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[quick and simple inflation and deflation]].",
+        "It still needs [[to stay inflated through the night]].",
+        "Comfort matters, but [[it\u2019s for short trips]].",
+        "I\u2019m budgeting [[around $120 and no more than $180]].",
+        "Weight isn\u2019t a concern since [[I\u2019m car camping]].",
+        "I\u2019d like [[straightforward controls with no fuss]].",
+        "I don\u2019t need premium features, just [[easy camping sleep]]."
+      ]
+    },
+    {
+      "id": "air mattress_046",
+      "gender": "male",
+      "background": "Lives in a shared apartment and wants a reliable spare bed for rotating roommates.",
+      "ground_truth_need": "He needs an indoor air mattress that can be used by different people over time without constant issues. The top priority is durability across repeated setups and users. Next is dependable overnight firmness so no one complains. A queen is preferred. Built-in pump is helpful. Budget target is $140 with a hard max of $200, prioritizing reliability and ease of use over aesthetics.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[durability with repeated setups and users]].",
+        "It also needs [[to stay firm overnight]].",
+        "I\u2019d prefer [[a queen size for flexibility]].",
+        "My budget is [[around $140 and no more than $200]].",
+        "Convenience matters, so [[a built-in pump is helpful]].",
+        "I don\u2019t care about looks, just [[reliability]].",
+        "Storage should be easy, but [[it\u2019s not a top concern]]."
+      ]
+    },
+    {
+      "id": "air mattress_047",
+      "gender": "female",
+      "background": "Sensitive sleeper who wakes easily if the bed shifts or sinks.",
+      "ground_truth_need": "She wants an air mattress mainly for indoor use but is very sensitive to movement and sinking. The top priority is firmness stability, especially preventing gradual sagging during the night. Next is low motion transfer so movement doesn\u2019t ripple across the bed. Comfort matters, especially even support. She prefers a queen with a flocked top. Budget target is $160 with a hard max of $230, prioritizing stable sleep over price.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My biggest need is [[firmness that doesn\u2019t slowly sink overnight]].",
+        "I also want [[low motion transfer when someone moves]].",
+        "Comfort matters, so [[even support is important]].",
+        "I\u2019m planning to spend [[around $160 and up to $230]].",
+        "I\u2019d prefer [[a queen size for space]].",
+        "A softer top helps, so [[a flocked surface is nice]].",
+        "Height isn\u2019t critical, just [[stable sleep]]."
+      ]
+    },
+    {
+      "id": "air mattress_048",
+      "gender": "male",
+      "background": "Outdoor enthusiast who camps in colder seasons and values insulation.",
+      "ground_truth_need": "He needs a camping air mattress that performs well in cold conditions. The most important factor is insulation from the ground so heat isn\u2019t lost overnight. Next is durability against leaks in colder temperatures. Comfort matters but comes after warmth and reliability. Weight isn\u2019t critical. Budget target is $180 with a hard max of $260, prioritizing insulation and cold-weather performance.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The top priority is [[good insulation from cold ground]].",
+        "It also needs [[durable materials that won\u2019t leak in the cold]].",
+        "Comfort matters, but [[warmth comes first]].",
+        "I\u2019m budgeting [[around $180 and up to $260]].",
+        "Weight isn\u2019t a concern since [[it\u2019s not backpacking]].",
+        "I\u2019d like [[a stable surface that doesn\u2019t feel bouncy]].",
+        "Pack size matters a bit, but [[performance matters more]]."
+      ]
+    },
+    {
+      "id": "air mattress_049",
+      "gender": "female",
+      "background": "Lives in a small townhouse and wants an air bed that stores neatly.",
+      "ground_truth_need": "She needs an air mattress primarily for guests but has limited storage space. The top priority is compact storage when deflated. Next is reliable overnight air retention. Comfort should be good for one or two nights. She prefers a full size to save space. Budget target is $110 with a hard max of $160, prioritizing compactness first, then reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[compact storage when it\u2019s deflated]].",
+        "It also needs [[to hold air overnight reliably]].",
+        "Comfort just needs [[to be fine for short stays]].",
+        "I\u2019m aiming for [[around $110 and no more than $160]].",
+        "I\u2019d prefer [[a full size to save space]].",
+        "Easy setup helps, but [[it\u2019s not my top concern]].",
+        "I don\u2019t need extras, just [[practical design]]."
+      ]
+    },
+    {
+      "id": "air mattress_050",
+      "gender": "male",
+      "background": "Hosts friends after late nights and needs something quick and dependable.",
+      "ground_truth_need": "He wants an indoor air mattress that can be deployed fast after social gatherings. The top priority is speed and simplicity of setup. Next is basic comfort and firmness for a single night\u2019s sleep. It must hold air overnight without surprise deflation. Storage should be easy. Budget target is $100 with a hard max of $150, prioritizing convenience and reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[super fast and easy setup]].",
+        "It also needs [[to stay inflated through the night]].",
+        "Comfort matters, but [[only for one-night use]].",
+        "I\u2019m trying to spend [[around $100 and no more than $150]].",
+        "Storage convenience matters, so [[easy folding is nice]].",
+        "I don\u2019t care about size much, just [[enough space to sleep]].",
+        "I don\u2019t need luxury, just [[no hassle]]."
+      ]
+    },
+    {
+      "id": "air mattress_051",
+      "gender": "female",
+      "background": "Works remotely and wants a guest bed that doesn\u2019t disrupt her daily setup.",
+      "ground_truth_need": "She needs an air mattress for guests that can be set up and removed without disturbing her work-from-home space. The top priority is easy setup and teardown. Next is stability so guests sleep comfortably. It must hold air for multiple nights. She prefers a raised queen with a built-in pump. Budget target is $170 with a hard max of $240, prioritizing convenience and guest comfort.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[easy setup and teardown]].",
+        "It also needs [[a stable surface for guests]].",
+        "I want [[it to hold air for several nights]].",
+        "I\u2019m budgeting [[around $170 and up to $240]].",
+        "I\u2019d prefer [[a raised queen size]].",
+        "A built-in pump helps, but [[simplicity matters more]].",
+        "I don\u2019t care about looks, just [[smooth guest turnover]]."
+      ]
+    },
+    {
+      "id": "air mattress_052",
+      "gender": "male",
+      "background": "Skeptical buyer replacing several failed low-cost air beds.",
+      "ground_truth_need": "He needs an air mattress that finally lasts longer than a few uses. The top priority is long-term durability and resistance to leaks. Next is consistent firmness overnight. He prefers a simple design without gimmicks. Comfort matters but is secondary to longevity. Budget target is $150 with a hard max of $230, prioritizing proven durability over price.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main concern is [[durability that lasts beyond a few uses]].",
+        "It also needs [[to stay firm overnight]].",
+        "I prefer [[a simple design without gimmicks]].",
+        "I\u2019m aiming for [[around $150 and no more than $230]].",
+        "Comfort matters, but [[longevity matters more]].",
+        "Size isn\u2019t critical, just [[usable sleeping space]].",
+        "I want fewer replacements, not [[the cheapest option]]."
+      ]
+    },
+    {
+      "id": "air mattress_053",
+      "gender": "female",
+      "background": "Occasionally hosts friends with back pain and wants a supportive option.",
+      "ground_truth_need": "She wants an air mattress that provides better support for guests with back issues. The top priority is even firmness and support across the surface. Next is overnight air retention so firmness doesn\u2019t change. She prefers a raised queen bed. Noise should be minimal. Budget target is $180 with a hard max of $260, prioritizing support and stability over cost.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[even support that doesn\u2019t stress the back]].",
+        "It also needs [[to stay inflated so firmness doesn\u2019t change]].",
+        "I\u2019d prefer [[a raised queen size]].",
+        "I\u2019m budgeting [[around $180 and up to $260]].",
+        "Noise matters, so [[quiet materials are important]].",
+        "A built-in pump is nice, but [[support comes first]].",
+        "I don\u2019t need plushness, just [[consistent support]]."
+      ]
+    },
+    {
+      "id": "air mattress_054",
+      "gender": "male",
+      "background": "Shares a small space and needs a mattress that doesn\u2019t dominate the room.",
+      "ground_truth_need": "He needs an air mattress mainly for occasional use but wants it to stay unobtrusive when not needed. The top priority is compact storage. Next is quick setup. It must hold air overnight reliably. Comfort is secondary. He prefers a twin or narrow full. Budget target is $95 with a hard max of $140, prioritizing space-saving and convenience.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[compact storage that doesn\u2019t take over the room]].",
+        "I also want [[quick setup when needed]].",
+        "It should [[hold air overnight without issues]].",
+        "I\u2019m trying to spend [[around $95 and no more than $140]].",
+        "I\u2019m fine with [[a twin or narrow full size]].",
+        "Comfort is secondary since [[it\u2019s used rarely]].",
+        "I don\u2019t need extras, just [[space efficiency]]."
+      ]
+    },
+    {
+      "id": "air mattress_055",
+      "gender": "female",
+      "background": "Car-camps frequently and values comfort over saving space.",
+      "ground_truth_need": "She needs a camping air mattress that feels comfortable enough for repeated trips. The top priority is comfort and cushioning, especially on uneven ground. Next is leak resistance. Weight and pack size are less important. She prefers a queen with a soft top. Budget target is $170 with a hard max of $240, prioritizing comfort first, then durability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My top priority is [[comfort and cushioning on uneven ground]].",
+        "It also needs [[to resist leaks overnight]].",
+        "I\u2019d prefer [[a queen size for space]].",
+        "I\u2019m budgeting [[around $170 and up to $240]].",
+        "Weight isn\u2019t critical since [[it\u2019s car camping]].",
+        "A soft top is nice, so [[sleeping comfort is improved]].",
+        "I\u2019m okay with bulk if [[sleep quality is better]]."
+      ]
+    },
+    {
+      "id": "air mattress_056",
+      "gender": "male",
+      "background": "Needs a temporary bed while saving up for a real mattress.",
+      "ground_truth_need": "He plans to use an air mattress as his main bed for six months. The top priority is durability under daily use. Next is reasonable comfort for nightly sleep. It must hold air for several days. He prefers a full size. Budget target is $130 with a hard max of $190, prioritizing longevity and sleep comfort.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[durability for daily sleeping]].",
+        "I also need [[comfort that\u2019s good enough every night]].",
+        "It should [[hold air for multiple days]].",
+        "I\u2019m aiming for [[around $130 and no more than $190]].",
+        "I\u2019d prefer [[a full size bed]].",
+        "Portability doesn\u2019t matter since [[it stays put]].",
+        "I don\u2019t need luxury, just [[something that lasts]]."
+      ]
+    },
+    {
+      "id": "air mattress_057",
+      "gender": "female",
+      "background": "Hosts guests with allergies and prefers easy-to-clean surfaces.",
+      "ground_truth_need": "She needs an air mattress that\u2019s hygienic and easy to clean for guests with allergies. The top priority is a smooth, wipeable surface that doesn\u2019t trap dust. Next is reliable overnight air retention. Comfort should be decent. She prefers a raised queen. Budget target is $160 with a hard max of $230, prioritizing cleanliness and reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[an easy-to-clean, wipeable surface]].",
+        "It also needs [[to hold air overnight consistently]].",
+        "Comfort matters, but [[cleanliness comes first]].",
+        "I\u2019m budgeting [[around $160 and no more than $230]].",
+        "I\u2019d prefer [[a raised queen size]].",
+        "Noise should be minimal, so [[quieter materials help]].",
+        "I don\u2019t need plushness, just [[a hygienic design]]."
+      ]
+    },
+    {
+      "id": "air mattress_058",
+      "gender": "male",
+      "background": "Likes buying once and avoiding frequent replacements.",
+      "ground_truth_need": "He wants an air mattress that\u2019s unlikely to fail quickly. The top priority is long-term durability and strong seams. Next is air retention over repeated uses. Comfort is important but secondary. He prefers simple, proven designs. Budget target is $170 with a hard max of $250, prioritizing fewer replacements over saving money upfront.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My top priority is [[long-term durability and strong seams]].",
+        "It also needs [[to keep air reliably over time]].",
+        "Comfort matters, but [[durability matters more]].",
+        "I\u2019m aiming to spend [[around $170 and no more than $250]].",
+        "I prefer [[simple, proven designs]].",
+        "Size isn\u2019t critical, just [[usable sleeping space]].",
+        "I\u2019d rather pay once than [[replace it often]]."
+      ]
+    },
+    {
+      "id": "air mattress_059",
+      "gender": "female",
+      "background": "Needs a flexible bed solution for a multi-purpose guest room.",
+      "ground_truth_need": "She wants an air mattress that\u2019s easy to move in and out of a guest room that doubles as storage. The top priority is easy handling and setup. Next is reliable firmness for overnight stays. Comfort is important for guests staying multiple nights. She prefers a queen with a built-in pump. Budget target is $150 with a hard max of $220, prioritizing convenience and reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[easy handling and setup]].",
+        "It also needs [[reliable firmness overnight]].",
+        "Comfort matters, especially [[for multi-night stays]].",
+        "I\u2019m budgeting [[around $150 and no more than $220]].",
+        "I\u2019d prefer [[a queen size bed]].",
+        "A built-in pump helps, but [[ease of use is key]].",
+        "I don\u2019t need extras, just [[flexibility]]."
+      ]
+    },
+    {
+      "id": "air mattress_060",
+      "gender": "male",
+      "background": "Occasional host who wants a no-nonsense backup bed.",
+      "ground_truth_need": "He needs an air mattress mainly as a backup option a few times a year. The top priority is reliability when it\u2019s pulled out of storage. Next is easy setup without confusion. It must hold air overnight. Comfort is secondary. Budget target is $100 with a hard max of $160, prioritizing peace of mind over premium comfort.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[reliability after sitting in storage]].",
+        "I also want [[simple, straightforward setup]].",
+        "It needs [[to stay inflated overnight]].",
+        "I\u2019m aiming for [[around $100 and no more than $160]].",
+        "Comfort just needs [[to be acceptable for one night]].",
+        "Storage size matters a bit, but [[it\u2019s not critical]].",
+        "I want [[a no-nonsense backup solution]]."
+      ]
+    },
+    {
+      "id": "air mattress_061",
+      "gender": "male",
+      "background": "Lives in a rural area and hosts relatives who stay for several nights at a time.",
+      "ground_truth_need": "He needs an indoor air mattress that can comfortably support guests for three to five consecutive nights. The top priority is maintaining firmness over multiple nights without noticeable air loss. Next is overall comfort comparable to a basic bed, followed by a raised profile for easier access. A built-in pump is strongly preferred to simplify setup. Storage size matters somewhat but is secondary. His budget target is $170 with a firm maximum of $240, prioritizing reliability and guest comfort over compactness or extra features.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[it staying firm over several nights in a row]].",
+        "Comfort matters because [[guests will sleep on it for days]].",
+        "I\u2019d prefer [[a raised height so it\u2019s easier to get in and out of]].",
+        "I\u2019m planning to spend [[around $170 and no more than $240]].",
+        "I strongly prefer [[a built-in pump for easy setup]].",
+        "Storage size matters, but [[it\u2019s not my top concern]].",
+        "I don\u2019t need luxury extras, just [[consistent performance]]."
+      ]
+    },
+    {
+      "id": "air mattress_062",
+      "gender": "female",
+      "background": "Apartment dweller who occasionally sleeps on an air mattress during home renovations.",
+      "ground_truth_need": "She needs an air mattress for short stretches when her bedroom is unavailable. The top priority is quick setup and teardown so she can move it easily. Next is reliable overnight air retention to avoid waking up sore. Comfort matters for temporary daily use, especially for back sleeping. She prefers a full size to balance space and comfort. Budget target is $130 with a hard max of $190, prioritizing convenience first, then sleep quality.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[quick setup and easy teardown]].",
+        "It also needs [[to hold air through the night reliably]].",
+        "Comfort matters since [[I\u2019ll sleep on it for a few days]].",
+        "I\u2019m budgeting [[around $130 and no more than $190]].",
+        "I\u2019d prefer [[a full size instead of a twin]].",
+        "Portability helps, but [[it doesn\u2019t need to be ultralight]].",
+        "I don\u2019t need extras, just [[simple functionality]]."
+      ]
+    },
+    {
+      "id": "air mattress_063",
+      "gender": "male",
+      "background": "Lives in a shared rental and frequently rotates guests between rooms.",
+      "ground_truth_need": "He wants an air mattress that can handle frequent setup and takedown without wearing out. The top priority is durability across repeated use cycles. Next is dependable overnight firmness. He prefers a queen size for flexibility with guests. A built-in pump is helpful but not required. Storage convenience matters somewhat. Budget target is $150 with a hard cap of $210, prioritizing durability and reliability over premium comfort.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[durability with frequent setup and teardown]].",
+        "It also needs [[to stay firm overnight]].",
+        "I\u2019d prefer [[a queen size for flexibility]].",
+        "I\u2019m aiming for [[around $150 and no more than $210]].",
+        "A built-in pump is nice, but [[it\u2019s not essential]].",
+        "Storage should be reasonable, though [[it\u2019s a secondary concern]].",
+        "I value reliability more than [[extra comfort features]]."
+      ]
+    },
+    {
+      "id": "air mattress_064",
+      "gender": "female",
+      "background": "Frequently hosts friends who stay after social gatherings.",
+      "ground_truth_need": "She needs an air mattress that can be deployed quickly late at night. The top priority is fast and foolproof inflation. Next is basic overnight comfort and firmness. It must reliably hold air until morning. Storage ease is helpful. She doesn\u2019t care about height. Budget target is $100 with a hard max of $150, prioritizing convenience and reliability over comfort upgrades.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The main thing I want is [[fast, no-brainer inflation]].",
+        "It still needs [[to stay firm through the night]].",
+        "Comfort matters, but [[only for one-night stays]].",
+        "I\u2019m trying to spend [[around $100 and no more than $150]].",
+        "Storage should be easy, though [[it\u2019s not critical]].",
+        "I don\u2019t care about height, just [[a usable sleeping surface]].",
+        "I want [[minimal hassle above all else]]."
+      ]
+    },
+    {
+      "id": "air mattress_065",
+      "gender": "male",
+      "background": "Tall camper who struggles with standard sleeping lengths.",
+      "ground_truth_need": "He needs a camping air mattress that accommodates his height comfortably. The top priority is extra length so his feet don\u2019t hang off. Next is consistent firmness and leak resistance overnight. Comfort matters, especially for side sleeping. Weight is not important since it\u2019s car camping. Budget target is $180 with a hard max of $260, prioritizing length and support over pack size.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[extra length so I can fully stretch out]].",
+        "It also needs [[to stay firm and not leak overnight]].",
+        "Comfort matters, especially [[for side sleeping]].",
+        "I\u2019m budgeting [[around $180 and up to $260]].",
+        "Weight isn\u2019t an issue since [[it\u2019s car camping]].",
+        "I\u2019d prefer [[a wider sleeping surface if available]].",
+        "I\u2019m fine with bulk if [[it fits my height]]."
+      ]
+    },
+    {
+      "id": "air mattress_066",
+      "gender": "female",
+      "background": "Lives in a humid climate and worries about mold and odors.",
+      "ground_truth_need": "She needs an air mattress for occasional indoor use and is concerned about cleanliness. The top priority is materials that resist moisture and are easy to wipe clean. Next is dependable air retention overnight. Comfort matters for short stays. She prefers a raised queen to allow airflow underneath. Budget target is $160 with a hard max of $230, prioritizing hygiene and reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main concern is [[materials that resist moisture and are easy to clean]].",
+        "It also needs [[to hold air overnight consistently]].",
+        "Comfort matters, but [[cleanliness comes first]].",
+        "I\u2019m aiming for [[around $160 and no more than $230]].",
+        "I\u2019d prefer [[a raised design for airflow]].",
+        "Noise isn\u2019t a big issue, just [[durability]].",
+        "I don\u2019t need plushness, just [[a hygienic option]]."
+      ]
+    },
+    {
+      "id": "air mattress_067",
+      "gender": "male",
+      "background": "Budget-focused renter furnishing a temporary guest room.",
+      "ground_truth_need": "He wants an air mattress that\u2019s affordable but won\u2019t immediately fail. The top priority is low price. Next is acceptable durability for occasional guest use. It must hold air overnight. Comfort is secondary. He prefers a full size. Budget target is $85 with a firm max of $130, prioritizing cost savings first, then basic reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[keeping the price as low as possible]].",
+        "It still needs [[to last more than a couple of uses]].",
+        "It should [[hold air through the night]].",
+        "I\u2019m trying to spend [[around $85 and no more than $130]].",
+        "I\u2019d prefer [[a full size if possible]].",
+        "Comfort is secondary since [[it\u2019s for guests]].",
+        "I don\u2019t need extras, just [[basic functionality]]."
+      ]
+    },
+    {
+      "id": "air mattress_068",
+      "gender": "female",
+      "background": "Hosts relatives with limited mobility who need extra stability.",
+      "ground_truth_need": "She needs an air mattress that feels secure for guests with mobility issues. The top priority is stability and strong edge support. Next is a higher profile to make standing up easier. It must hold air overnight without sagging. Comfort matters but is secondary. Budget target is $190 with a hard max of $270, prioritizing safety and stability over price.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[strong stability and edge support]].",
+        "I really need [[a higher height for easier entry and exit]].",
+        "It must [[stay firm overnight without sagging]].",
+        "I\u2019m budgeting [[around $190 and up to $270]].",
+        "Comfort matters, but [[safety matters more]].",
+        "I\u2019d prefer [[a queen size for space]].",
+        "I don\u2019t need luxury, just [[a secure feel]]."
+      ]
+    },
+    {
+      "id": "air mattress_069",
+      "gender": "male",
+      "background": "Frequently relocates for short-term work assignments.",
+      "ground_truth_need": "He needs an air mattress that\u2019s easy to transport and set up repeatedly. The top priority is portability and manageable packed size. Next is durability under frequent moves. It must hold air overnight. Comfort matters but is secondary. He prefers a twin or narrow full. Budget target is $120 with a hard max of $180, prioritizing portability and toughness.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My top priority is [[portability for frequent moves]].",
+        "It also needs [[durability under repeated packing]].",
+        "It should [[hold air overnight reliably]].",
+        "I\u2019m aiming for [[around $120 and no more than $180]].",
+        "I\u2019m fine with [[a twin or narrow full size]].",
+        "Comfort matters, but [[it\u2019s not the main focus]].",
+        "I want [[something easy to live with on the road]]."
+      ]
+    },
+    {
+      "id": "air mattress_070",
+      "gender": "female",
+      "background": "Lives alone and wants a dependable backup bed for emergencies.",
+      "ground_truth_need": "She wants an air mattress that will work reliably when unexpectedly needed. The top priority is dependable air retention after long storage periods. Next is simple setup without confusing parts. It must be comfortable enough for a night or two. Storage size matters somewhat. Budget target is $110 with a hard max of $160, prioritizing reliability and ease of use.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[reliable air retention after storage]].",
+        "I also want [[simple, intuitive setup]].",
+        "Comfort just needs [[to be fine for a night or two]].",
+        "I\u2019m planning to spend [[around $110 and no more than $160]].",
+        "Storage size matters, but [[it\u2019s not critical]].",
+        "I don\u2019t care about height, just [[dependability]].",
+        "I want peace of mind more than [[extra features]]."
+      ]
+    },
+    {
+      "id": "air mattress_071",
+      "gender": "male",
+      "background": "Shares a basement apartment and wants a bed that stays warm and comfortable.",
+      "ground_truth_need": "He needs an air mattress that doesn\u2019t feel cold against the floor. The top priority is insulation or thickness that keeps warmth in. Next is air retention overnight. Comfort matters for daily use. He prefers a full size. Budget target is $140 with a hard max of $210, prioritizing warmth and reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[not feeling cold from the floor]].",
+        "It also needs [[to hold air overnight consistently]].",
+        "Comfort matters since [[I\u2019ll use it often]].",
+        "I\u2019m aiming for [[around $140 and no more than $210]].",
+        "I\u2019d prefer [[a full size bed]].",
+        "Height isn\u2019t critical, just [[thickness or insulation]].",
+        "I don\u2019t need extras, just [[warm, reliable sleep]]."
+      ]
+    },
+    {
+      "id": "air mattress_072",
+      "gender": "female",
+      "background": "Minimalist who dislikes noisy, crinkly bedding materials.",
+      "ground_truth_need": "She needs an air mattress mainly for guests but is very sensitive to noise. The top priority is low-noise materials that don\u2019t crinkle when someone moves. Next is overnight firmness. Comfort is important but secondary to quietness. She prefers a queen size. Budget target is $150 with a hard max of $220, prioritizing quiet sleep over price.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main concern is [[minimal noise when someone moves]].",
+        "It also needs [[to stay firm overnight]].",
+        "Comfort matters, but [[quietness comes first]].",
+        "I\u2019m budgeting [[around $150 and no more than $220]].",
+        "I\u2019d prefer [[a queen size for guests]].",
+        "Height doesn\u2019t matter, just [[a calm sleeping experience]].",
+        "I don\u2019t need extras, just [[quiet reliability]]."
+      ]
+    },
+    {
+      "id": "air mattress_073",
+      "gender": "male",
+      "background": "Occasional camper who wants a mattress that won\u2019t bottom out.",
+      "ground_truth_need": "He needs a camping air mattress that provides enough support to avoid hitting the ground. The top priority is thickness and firmness. Next is leak resistance overnight. Comfort matters, especially for side sleeping. Weight isn\u2019t critical. Budget target is $160 with a hard max of $230, prioritizing support and durability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[enough thickness so I don\u2019t bottom out]].",
+        "It also needs [[to resist leaks overnight]].",
+        "Comfort matters, especially [[for side sleeping]].",
+        "I\u2019m budgeting [[around $160 and up to $230]].",
+        "Weight isn\u2019t a concern since [[it\u2019s car camping]].",
+        "I\u2019d prefer [[a stable, less bouncy feel]].",
+        "I\u2019m fine with bulk if [[support is solid]]."
+      ]
+    },
+    {
+      "id": "air mattress_074",
+      "gender": "female",
+      "background": "Hosts frequent guests in a living room that doubles as a play area.",
+      "ground_truth_need": "She needs an air mattress that\u2019s quick to deploy and pack away daily. The top priority is ease of setup and storage. Next is durability against repeated handling. It must hold air overnight. Comfort is secondary. Budget target is $120 with a hard max of $180, prioritizing convenience and toughness.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The main thing is [[easy setup and storage every time]].",
+        "It also needs [[durability for frequent handling]].",
+        "It should [[hold air overnight]].",
+        "I\u2019m trying to spend [[around $120 and no more than $180]].",
+        "Comfort matters, but [[it\u2019s not the top priority]].",
+        "I\u2019d prefer [[something not too heavy]].",
+        "I want [[a practical, flexible solution]]."
+      ]
+    },
+    {
+      "id": "air mattress_075",
+      "gender": "male",
+      "background": "Lives in a tiny house and has extremely limited storage.",
+      "ground_truth_need": "He needs an air mattress that compresses very small when stored. The top priority is minimal packed size. Next is overnight air retention. Comfort just needs to be acceptable for rare guest use. He prefers a twin. Budget target is $100 with a hard max of $150, prioritizing space-saving over comfort.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[extremely compact storage]].",
+        "It also needs [[to hold air overnight]].",
+        "Comfort just needs [[to be acceptable for guests]].",
+        "I\u2019m budgeting [[around $100 and no more than $150]].",
+        "I\u2019d prefer [[a twin size to save space]].",
+        "Setup can take longer, since [[space matters more]].",
+        "I don\u2019t need extras, just [[minimal footprint]]."
+      ]
+    },
+    {
+      "id": "air mattress_076",
+      "gender": "female",
+      "background": "Works long hours and wants consistent sleep during a temporary move.",
+      "ground_truth_need": "She needs an air mattress for daily use over several months and values sleep quality. The top priority is consistent firmness and support. Next is air retention without nightly refills. Comfort matters, especially for back sleeping. Budget target is $180 with a hard max of $260, prioritizing sleep quality over cost.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[consistent support for good sleep]].",
+        "It also needs [[to hold air without nightly refilling]].",
+        "Comfort matters, especially [[for back sleeping]].",
+        "I\u2019m budgeting [[around $180 and up to $260]].",
+        "I\u2019d prefer [[a raised design]].",
+        "Noise isn\u2019t a big issue, just [[sleep quality]].",
+        "I don\u2019t need luxury, just [[reliable rest]]."
+      ]
+    },
+    {
+      "id": "air mattress_077",
+      "gender": "male",
+      "background": "Occasional guest sleeper who dislikes overly soft beds.",
+      "ground_truth_need": "He needs an air mattress that stays firm and supportive. The top priority is adjustable or naturally firm support. Next is overnight air retention. Comfort matters, but he prefers firmer surfaces. Budget target is $140 with a hard max of $200, prioritizing firmness and stability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[a firm, supportive feel]].",
+        "It also needs [[to stay inflated overnight]].",
+        "Comfort matters, but [[I don\u2019t like soft beds]].",
+        "I\u2019m aiming for [[around $140 and no more than $200]].",
+        "I\u2019d prefer [[a full or queen size]].",
+        "Height isn\u2019t critical, just [[solid support]].",
+        "I want consistency more than [[plush features]]."
+      ]
+    },
+    {
+      "id": "air mattress_078",
+      "gender": "female",
+      "background": "Hosts friends with pets and wants a mattress that can handle accidents.",
+      "ground_truth_need": "She needs an air mattress that\u2019s resilient to spills, fur, and minor pet damage. The top priority is easy-to-clean, durable materials. Next is leak resistance. Comfort matters but is secondary. She prefers a raised queen. Budget target is $160 with a hard max of $240, prioritizing durability and cleanliness.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My biggest concern is [[durable, easy-to-clean materials]].",
+        "It also needs [[to resist leaks reliably]].",
+        "Comfort matters, but [[durability comes first]].",
+        "I\u2019m budgeting [[around $160 and up to $240]].",
+        "I\u2019d prefer [[a raised queen size]].",
+        "Noise isn\u2019t critical, just [[tough construction]].",
+        "I want fewer worries, not [[delicate fabrics]]."
+      ]
+    },
+    {
+      "id": "air mattress_079",
+      "gender": "male",
+      "background": "Occasional camper replacing several failed low-end air beds.",
+      "ground_truth_need": "He needs a camping air mattress that finally lasts more than a season. The top priority is durability and resistance to slow leaks. Next is stable firmness overnight. Comfort matters, but longevity is more important. Budget target is $170 with a hard max of $250, prioritizing long-term value over low upfront cost.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[durability that lasts more than one season]].",
+        "It also needs [[to stay firm overnight without slow leaks]].",
+        "Comfort matters, but [[longevity matters more]].",
+        "I\u2019m budgeting [[around $170 and no more than $250]].",
+        "Weight isn\u2019t a big deal since [[it\u2019s car camping]].",
+        "I\u2019d prefer [[thicker materials]].",
+        "I want fewer replacements, not [[cheap fixes]]."
+      ]
+    },
+    {
+      "id": "air mattress_080",
+      "gender": "female",
+      "background": "Lives in a condo and wants a polished guest solution without clutter.",
+      "ground_truth_need": "She wants an air mattress that feels presentable for guests and doesn\u2019t clutter her living space. The top priority is a neat, bed-like appearance when set up. Next is overnight firmness and reliability. Comfort matters for multi-night stays. Storage should be tidy. Budget target is $170 with a hard max of $240, prioritizing aesthetics and reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[a neat, bed-like appearance]].",
+        "It also needs [[to stay firm overnight]].",
+        "Comfort matters, especially [[for multi-night guests]].",
+        "I\u2019m planning to spend [[around $170 and no more than $240]].",
+        "Storage should be tidy, but [[it\u2019s secondary]].",
+        "I\u2019d prefer [[a queen size]].",
+        "I want something that feels intentional, not [[like a last-minute fix]]."
+      ]
+    },
+    {
+      "id": "air mattress_081",
+      "gender": "male",
+      "background": "Lives with a partner and camps often, prioritizing dependable sleep over saving money.",
+      "ground_truth_need": "He needs a queen or king air mattress for regular car camping trips with his partner. The top dealbreaker is leak resistance and long-lasting durability, since past beds developed slow leaks and collapsed by morning. Next is strong center support so two sleepers don\u2019t roll into a sagging middle. Comfort matters, but only after reliability. He prefers thicker materials and doesn\u2019t mind bulk. Pump type is flexible, though he likes a dependable external pump option. Budget target is $210 with a hard max of $320, prioritizing longevity and support over convenience features.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[durability so it doesn\u2019t leak during camping trips]].",
+        "It also needs [[strong support so two people don\u2019t collapse into the middle]].",
+        "I\u2019m looking for [[a queen or king size for more room]].",
+        "I\u2019m budgeting [[around $210 and no more than $320]].",
+        "I don\u2019t care about weight since [[it\u2019s for car camping]].",
+        "I\u2019d prefer [[thicker materials over a lightweight build]].",
+        "A built-in pump isn\u2019t required, so [[external pump compatibility is fine]]."
+      ]
+    },
+    {
+      "id": "air mattress_082",
+      "gender": "female",
+      "background": "Hosts friends in a small apartment and wants a dependable guest bed that stores easily.",
+      "ground_truth_need": "She needs an indoor air mattress mainly for guests a few times per month in a limited-space apartment. The top priority is compact storage and easy packing when not in use. Next is dependable overnight air retention, since she\u2019s tired of mattresses that soften by morning. Comfort matters for one- to two-night stays, and she prefers a queen if it still stores reasonably. A built-in pump is helpful for quick setup. Budget target is $120 with a hard max of $170, prioritizing space-saving first, then reliability and convenience.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[compact storage for a small apartment]].",
+        "It also needs [[to hold air overnight without going soft]].",
+        "I\u2019d like [[comfortable support for guests]].",
+        "I\u2019m aiming to spend [[around $120 and no more than $170]].",
+        "If possible, [[a queen size would be ideal]].",
+        "Quick setup matters, so [[a built-in pump is a plus]].",
+        "I don\u2019t need luxury extras, just [[practical reliability]]."
+      ]
+    },
+    {
+      "id": "air mattress_083",
+      "gender": "male",
+      "background": "College student setting up an off-campus apartment and trying to minimize upfront costs.",
+      "ground_truth_need": "He needs an air mattress as a primary bed for roughly one academic year. Price is the top constraint, but it must still last daily use without constant leaks. Next is air retention so he isn\u2019t topping off every day. Comfort is important but secondary to cost and durability. A twin or full size works, and it will be stationary. A built-in pump is nice if affordable. Budget target is $95 with a hard max of $145, prioritizing low price first, then durability and retention.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My top priority is [[keeping the price low for my budget]].",
+        "It still needs [[to last for everyday sleeping for about a year]].",
+        "I\u2019d really like [[it to not lose air every night]].",
+        "I\u2019m trying to spend [[around $95 and not exceed $145]].",
+        "Size-wise, [[twin or full is fine]].",
+        "It will stay put, so [[portability doesn\u2019t matter]].",
+        "A built-in pump would be great, but [[it\u2019s not required]]."
+      ]
+    },
+    {
+      "id": "air mattress_084",
+      "gender": "female",
+      "background": "Between moves and needs a short-term primary bed that feels stable and bed-like.",
+      "ground_truth_need": "She needs an air mattress for nightly use for two to three months. The top priority is staying inflated with consistent firmness through the night, because she has had mattresses that sag by morning. Next is comfort for side sleeping, followed by a raised profile to feel less like sleeping on the floor. A built-in pump is preferred to simplify daily use. A full size is acceptable. Budget target is $160 with a hard max of $230, prioritizing firmness stability and comfort over aesthetics or portability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[firmness that stays consistent all night]].",
+        "I also need [[comfort for side sleeping]].",
+        "I\u2019d prefer [[a raised height to feel more bed-like]].",
+        "I\u2019m budgeting [[around $160 and no more than $230]].",
+        "A built-in pump helps, so [[easy inflation is important]].",
+        "I\u2019m fine with [[a full size to save space]].",
+        "I don\u2019t care about looks, just [[reliable sleep]]."
+      ]
+    },
+    {
+      "id": "air mattress_085",
+      "gender": "male",
+      "background": "Long-haul driver who sleeps in a truck bunk and needs a tough, low-maintenance replacement.",
+      "ground_truth_need": "He needs a twin air mattress for a truck sleeper bunk that can withstand daily use and frequent sitting. The top priority is durability for constant use without seam failure. Next is air retention over multiple days so he isn\u2019t refilling constantly on the road. It must fit a narrow bunk footprint and feel firm enough for sleeping and lounging. Noise should be minimal. Budget target is $140 with a hard max of $200, prioritizing durability and fit over luxury features.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[durability for constant daily use]].",
+        "It also needs [[to hold air for days without constant refills]].",
+        "It has to be [[a twin that fits a truck bunk]].",
+        "I\u2019m aiming for [[around $140 and no more than $200]].",
+        "I want [[firm support for sleeping and sitting]].",
+        "I\u2019d prefer [[minimal squeaking or crinkly noise]].",
+        "I don\u2019t need extras, just [[a dependable workhorse]]."
+      ]
+    },
+    {
+      "id": "air mattress_086",
+      "gender": "female",
+      "background": "Hosts older relatives and wants a safe, stable bed option that\u2019s easy to get in and out of.",
+      "ground_truth_need": "She needs an indoor air mattress for guests with mobility concerns. The top priority is safety-focused stability: strong edge support and a non-wobbly surface. Next is a raised height to make entry and exit easier. It must hold firmness overnight across several nights and be comfortable enough for older sleepers. A built-in pump is preferred for simplicity. Budget target is $200 with a hard max of $290, prioritizing stability and accessibility over price and aesthetics.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[a stable surface with strong edge support]].",
+        "I really need [[a raised height for easier getting up]].",
+        "It has to [[stay firm overnight without sagging]].",
+        "I\u2019m budgeting [[around $200 and up to $290]].",
+        "I\u2019d like [[comfort that works for older sleepers]].",
+        "A built-in pump is preferred, so [[setup should be simple]].",
+        "I don\u2019t need fancy looks, just [[safe and reliable]]."
+      ]
+    },
+    {
+      "id": "air mattress_087",
+      "gender": "male",
+      "background": "Light sleeper who gets irritated by noisy materials and motion ripple when sharing a bed.",
+      "ground_truth_need": "He needs an indoor air mattress mainly for occasional shared sleeping. The top priority is low noise\u2014no loud crinkling or squeaks when turning over. Next is reduced motion transfer so a partner\u2019s movement doesn\u2019t bounce the whole bed. It must keep firmness overnight and feel comfortable enough for two nights. He prefers a queen with a softer top surface. Budget target is $160 with a hard max of $230, prioritizing quietness and stable feel over height or extra accessories.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[minimal noise when someone moves]].",
+        "I also want [[low motion transfer so it doesn\u2019t bounce]].",
+        "It should [[stay firm overnight]].",
+        "I\u2019m aiming for [[around $160 and no more than $230]].",
+        "I\u2019d prefer [[a queen size for two people]].",
+        "A softer top helps, so [[a flocked surface is a plus]].",
+        "Height isn\u2019t important, just [[quiet stability]]."
+      ]
+    },
+    {
+      "id": "air mattress_088",
+      "gender": "female",
+      "background": "Camps a few times a year and wants a comfortable bed without worrying about weight.",
+      "ground_truth_need": "She needs a camping air mattress for car camping where comfort is the main goal. The top priority is comfort and cushioning, especially preventing pressure points. Next is leak resistance so it doesn\u2019t deflate by morning. A queen size is preferred for sharing. Weight and pack size are less important than a stable, less bouncy feel. Budget target is $170 with a hard max of $250, prioritizing comfort first, then reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[comfort and cushioning for camping]].",
+        "It also needs [[to resist leaks overnight]].",
+        "I\u2019d prefer [[a queen size for sharing]].",
+        "I\u2019m budgeting [[around $170 and no more than $250]].",
+        "Weight doesn\u2019t matter since [[it\u2019s car camping]].",
+        "I\u2019d like [[a stable feel that isn\u2019t super bouncy]].",
+        "I\u2019m fine with bulk if [[sleep is better]]."
+      ]
+    },
+    {
+      "id": "air mattress_089",
+      "gender": "male",
+      "background": "Practical homeowner who wants a reliable spare bed and dislikes complicated built-in parts failing.",
+      "ground_truth_need": "He wants an air mattress for occasional indoor guest use and prioritizes low failure risk. The top priority is a simple, robust design with fewer integrated components that can break. Next is dependable overnight air retention so guests aren\u2019t uncomfortable. Comfort should be acceptable for one to three nights. A queen is preferred. He\u2019s fine using an external pump if it improves reliability. Budget target is $130 with a hard max of $190, prioritizing simplicity and reliability over luxury height or features.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[a simple design with fewer things to break]].",
+        "It also needs [[to hold air overnight reliably]].",
+        "Comfort matters, but [[it\u2019s for short stays]].",
+        "I\u2019m aiming for [[around $130 and no more than $190]].",
+        "I\u2019d prefer [[a queen size for guests]].",
+        "I\u2019m okay with [[using an external pump]].",
+        "I want reliability more than [[extra features]]."
+      ]
+    },
+    {
+      "id": "air mattress_090",
+      "gender": "female",
+      "background": "Lives in a humid coastal area and worries about odors and keeping guest gear clean.",
+      "ground_truth_need": "She needs an indoor air mattress used a few times per year and cares most about hygiene. The top priority is a surface that\u2019s easy to wipe down and doesn\u2019t trap moisture or smells. Next is reliable air retention overnight. Comfort should be decent. She prefers a raised queen for airflow underneath. Budget target is $160 with a hard max of $230, prioritizing cleanliness and reliability over plushness or advanced features.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[an easy-to-clean surface that won\u2019t hold moisture or odors]].",
+        "It also needs [[to stay inflated overnight]].",
+        "Comfort matters, but [[hygiene comes first]].",
+        "I\u2019m budgeting [[around $160 and no more than $230]].",
+        "I\u2019d prefer [[a raised height for airflow]].",
+        "A built-in pump is nice, but [[it\u2019s not essential]].",
+        "I want something that feels fresh, not [[musty over time]]."
+      ]
+    },
+    {
+      "id": "air mattress_091",
+      "gender": "male",
+      "background": "Frequent mover who needs a bed that packs small and survives repeated transport.",
+      "ground_truth_need": "He needs an air mattress that can be transported often and set up in new places. The top priority is portability and a manageable packed size. Next is durability under repeated packing and unpacking, especially valves and seams. It must hold air overnight and be comfortable enough for short stints. He prefers a twin or narrow full for easier transport. Budget target is $120 with a hard max of $180, prioritizing portability first, then toughness and reliability.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[portability with a small packed size]].",
+        "It also needs [[durability for repeated moving and setup]].",
+        "It should [[hold air overnight]].",
+        "I\u2019m aiming for [[around $120 and no more than $180]].",
+        "I\u2019m fine with [[a twin or narrow full size]].",
+        "Comfort matters, but [[it\u2019s not the main focus]].",
+        "I want [[something easy to travel with]]."
+      ]
+    },
+    {
+      "id": "air mattress_092",
+      "gender": "female",
+      "background": "Hosts friends frequently and wants a guest bed that looks presentable in the living room.",
+      "ground_truth_need": "She needs an indoor air mattress that she won\u2019t feel embarrassed setting up in a shared space. The top priority is a bed-like look and stable appearance when inflated. Next is overnight firmness so guests aren\u2019t sinking by morning. Comfort matters for multi-night stays. A built-in pump is preferred for neat setup. Storage should be tidy. Budget target is $170 with a hard max of $240, prioritizing presentation and reliability over extra accessories.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[a bed-like look that feels presentable indoors]].",
+        "It also needs [[to stay firm overnight]].",
+        "Comfort matters, especially [[for guests staying multiple nights]].",
+        "I\u2019m budgeting [[around $170 and no more than $240]].",
+        "I\u2019d prefer [[a built-in pump for a cleaner setup]].",
+        "Storage should be tidy, so [[easy folding matters]].",
+        "I don\u2019t need luxury features, just [[polished reliability]]."
+      ]
+    },
+    {
+      "id": "air mattress_093",
+      "gender": "male",
+      "background": "Camping enthusiast who prefers gear he can repair rather than replace.",
+      "ground_truth_need": "He needs a camping air mattress designed for longevity and maintainability. The top priority is rugged construction that avoids chronic leak points at seams and valves. Next is repairability\u2014materials that patch well and valve components that don\u2019t feel fragile. Comfort matters but comes after durability and repairability. Weight is not a concern. Budget target is $180 with a hard max of $260, prioritizing long-term use and the ability to fix small issues in the field.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[rugged construction that avoids seam and valve leaks]].",
+        "I also want [[easy repairability if something happens]].",
+        "Comfort matters, but [[durability comes first]].",
+        "I\u2019m budgeting [[around $180 and no more than $260]].",
+        "Weight isn\u2019t important since [[it\u2019s not backpacking]].",
+        "I\u2019d like [[materials that patch cleanly]].",
+        "I prefer [[a stable feel over a bouncy one]]."
+      ]
+    },
+    {
+      "id": "air mattress_094",
+      "gender": "female",
+      "background": "Needs a backup bed for kids\u2019 sleepovers and wants something tough and simple.",
+      "ground_truth_need": "She needs an air mattress that can handle frequent sleepovers and occasional rough handling by kids. The top priority is durability against punctures and seam failures. Next is fast, easy inflation and deflation for quick setup. It must hold air overnight. Comfort is secondary. She prefers twin size for space efficiency. Budget target is $100 with a hard max of $155, prioritizing toughness and ease of use over plush features.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My top priority is [[tough durability for frequent kids\u2019 sleepovers]].",
+        "I also need [[quick inflation and deflation]].",
+        "It should [[hold air overnight reliably]].",
+        "I\u2019m aiming for [[around $100 and no more than $155]].",
+        "I\u2019d prefer [[a twin size for easier fitting]].",
+        "Comfort matters, but [[durability matters more]].",
+        "I want simple operation, not [[fiddly features]]."
+      ]
+    },
+    {
+      "id": "air mattress_095",
+      "gender": "male",
+      "background": "Uses an air mattress as a temporary bed while furnishing a new place on a tight timeline.",
+      "ground_truth_need": "He needs an air mattress for nightly use for two to four months while waiting on furniture. The top priority is reliable overnight firmness so he can sleep without waking up sore. Next is air retention over several days to reduce maintenance. Comfort matters, and he prefers a full size. A built-in pump is preferred but not required. Budget target is $140 with a hard max of $210, prioritizing firm sleep and low maintenance over appearance or extra height.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[firmness that stays supportive overnight]].",
+        "It also needs [[to hold air for several days without constant topping off]].",
+        "Comfort matters since [[I\u2019ll use it nightly for a while]].",
+        "I\u2019m budgeting [[around $140 and no more than $210]].",
+        "I\u2019d prefer [[a full size for space]].",
+        "A built-in pump is nice, but [[it\u2019s not required]].",
+        "I don\u2019t care about looks, just [[reliable temporary sleep]]."
+      ]
+    },
+    {
+      "id": "air mattress_096",
+      "gender": "female",
+      "background": "Lives in a quiet household and wants a guest mattress that won\u2019t disturb others at night.",
+      "ground_truth_need": "She needs an indoor air mattress for occasional guests where noise and disruption are major concerns. The top priority is quiet materials and construction so movement doesn\u2019t create loud sounds. Next is stable firmness overnight. Comfort matters for one- to two-night stays. She prefers a queen and likes a softer top. Budget target is $150 with a hard max of $220, prioritizing quietness and stability over premium height or accessories.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "My main priority is [[quiet materials that don\u2019t crinkle at night]].",
+        "It also needs [[to stay firm overnight]].",
+        "Comfort matters, but [[quietness comes first]].",
+        "I\u2019m aiming for [[around $150 and no more than $220]].",
+        "I\u2019d prefer [[a queen size for guests]].",
+        "A softer top helps, so [[a flocked surface is nice]].",
+        "I don\u2019t need extra height, just [[quiet stability]]."
+      ]
+    },
+    {
+      "id": "air mattress_097",
+      "gender": "male",
+      "background": "Occasional camper who is frustrated by repeated overnight deflation and wants a reliable upgrade.",
+      "ground_truth_need": "He needs a camping air mattress that stays inflated reliably through the night. The top priority is resistance to slow leaks and overnight deflation. Next is stable support so he doesn\u2019t wake up in a sagging center. Comfort matters, especially for side sleeping, but comes after reliability. Weight is not important. Budget target is $170 with a hard max of $250, prioritizing fewer ruined trips over upfront savings.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[it not deflating overnight from slow leaks]].",
+        "It also needs [[stable support without a sagging center]].",
+        "Comfort matters, especially [[for side sleeping]].",
+        "I\u2019m budgeting [[around $170 and no more than $250]].",
+        "Weight isn\u2019t a concern since [[I\u2019m not backpacking]].",
+        "I\u2019d prefer [[thicker material for durability]].",
+        "I want fewer surprises, not [[a bargain that fails]]."
+      ]
+    },
+    {
+      "id": "air mattress_098",
+      "gender": "female",
+      "background": "Hosts guests in a shared living space and needs quick, tidy setup and storage.",
+      "ground_truth_need": "She needs an indoor guest air mattress that can be set up quickly and stored neatly after visitors leave. The top priority is easy setup and takedown with minimal hassle. Next is compact, tidy storage that doesn\u2019t clutter the room. It must hold air overnight and be comfortable enough for short stays. She prefers a queen if it packs reasonably. Budget target is $130 with a hard max of $190, prioritizing convenience and storage over premium comfort.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[easy setup and takedown]].",
+        "I also need [[compact storage that stays tidy]].",
+        "It should [[hold air overnight reliably]].",
+        "I\u2019m aiming to spend [[around $130 and no more than $190]].",
+        "I\u2019d prefer [[a queen size if it still stores well]].",
+        "Comfort matters, but [[it\u2019s mainly for short stays]].",
+        "I don\u2019t need extras, just [[a clean, simple process]]."
+      ]
+    },
+    {
+      "id": "air mattress_099",
+      "gender": "male",
+      "background": "Practical buyer who wants the best value without paying for features he won\u2019t use.",
+      "ground_truth_need": "He needs an air mattress for occasional indoor use and wants strong value. The top priority is dependable overnight air retention, since that\u2019s the core function. Next is durability so it doesn\u2019t fail after a handful of uses. Comfort is important but secondary. He prefers a full size and is okay with a basic external pump. Budget target is $120 with a hard max of $180, prioritizing reliable performance over premium height or fancy add-ons.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[reliable overnight air retention]].",
+        "It also needs [[durability beyond a few uses]].",
+        "Comfort matters, but [[reliability comes first]].",
+        "I\u2019m budgeting [[around $120 and no more than $180]].",
+        "I\u2019d prefer [[a full size for a bit more room]].",
+        "I\u2019m fine with [[using an external pump]].",
+        "I want value, not [[paying for gimmicks]]."
+      ]
+    },
+    {
+      "id": "air mattress_100",
+      "gender": "female",
+      "background": "Camps with a partner and wants a sturdy, comfortable mattress that won\u2019t cave in overnight.",
+      "ground_truth_need": "She needs a large camping air mattress for two people and wants it to feel stable all night. The top priority is maintaining firmness and support without caving toward the middle. Next is strong leak resistance so it doesn\u2019t slowly deflate by morning. Comfort matters, especially avoiding a bouncy feel. Weight is not important for her car camping style. Budget target is $190 with a hard max of $280, prioritizing stable support and leak resistance over built-in pump convenience or compact pack size.",
+      "context_trail": [
+        "I\u2019m looking for an air mattress.",
+        "The most important thing is [[stable support that doesn\u2019t cave into the middle]].",
+        "It also needs [[strong leak resistance overnight]].",
+        "I\u2019d like [[a less bouncy, more bed-like feel]].",
+        "I\u2019m budgeting [[around $190 and no more than $280]].",
+        "I don\u2019t care about weight since [[it\u2019s for car camping]].",
+        "I\u2019d prefer [[a queen or larger size for two people]].",
+        "Built-in pumps are optional, so [[reliability matters more than convenience]]."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "sunglasses_001",
+      "gender": "female",
+      "background": "Young professional who spends weekends outdoors and wants reliable accessories that feel like long-term purchases rather than disposable items.",
+      "ground_truth_need": "She wants a durable, feminine-looking pair of sunglasses suitable for daily wear and frequent outdoor use, prioritizing long-term build quality and real UV protection over trends. Her main dealbreaker is flimsy plastic frames that warp or crack quickly. She is willing to pay more upfront for longevity, targeting around $150 with a hard maximum of $220. Comfort for all-day wear and a slightly elegant silhouette matter, but she dislikes overly bulky or aggressively sporty styles. Brand prestige is secondary to materials, lens quality, and overall durability.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[that they\u2019re genuinely durable and not cheap plastic that falls apart]].",
+        "I need [[proper UV protection and good lens quality]] because I\u2019m outside a lot.",
+        "I want [[a feminine, slightly elegant look rather than a sporty design]].",
+        "I\u2019m comfortable spending [[around $150, with an absolute max near $220]].",
+        "I\u2019d prefer [[frames that stay comfortable for long periods of wear]].",
+        "I don\u2019t really care much about [[big logos or flashy branding]].",
+        "I\u2019d rather avoid [[overly heavy or bulky frames]] if possible."
+      ]
+    },
+    {
+      "id": "sunglasses_002",
+      "gender": "male",
+      "background": "Seasonal lifeguard who works long days in the sun and wants gear that looks good while performing reliably.",
+      "ground_truth_need": "He needs sunglasses that can handle constant sun exposure, sweat, and movement during lifeguard shifts, making lens performance and secure fit the top priorities. They must reduce glare effectively and stay put during activity. Durability matters, but he is not seeking lifetime gear, just something that lasts multiple seasons. Style is important since he wears them socially as well. His target budget is $80\u2013$120, with a hard ceiling at $150. He dislikes overly fragile hinges and lenses that scratch easily.",
+      "context_trail": [
+        "I need sunglasses.",
+        "The most important thing is [[strong glare reduction for working all day in the sun]].",
+        "I really need [[a secure fit that won\u2019t slip during movement]].",
+        "I want [[a style that still looks good off duty]].",
+        "My budget is [[ideally under $120, maxing out around $150]].",
+        "I\u2019d like [[lenses that don\u2019t scratch easily]].",
+        "I prefer [[frames that can handle sweat and salt exposure]].",
+        "I\u2019m not too concerned about [[premium brand names]]."
+      ]
+    },
+    {
+      "id": "sunglasses_003",
+      "gender": "male",
+      "background": "Recently commissioned military officer preparing for duty in sunnier environments than he is used to.",
+      "ground_truth_need": "He wants sunglasses suitable for wear with a uniform, prioritizing professional appearance and compatibility with military standards. Durability and impact resistance are critical, while price is not a constraint. He is open to tactical or ballistic-rated eyewear as long as it doesn\u2019t look out of place. Lens clarity and eye protection matter more than fashion. Comfort during long hours outdoors is important, but aesthetics must remain conservative. Budget is flexible, with a soft target around $200 and no hard upper limit.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My top requirement is [[that they\u2019re appropriate to wear with a uniform]].",
+        "I need [[very high durability and impact resistance]].",
+        "I care a lot about [[clear optics and eye protection]].",
+        "Price isn\u2019t really an issue, but [[around $200 is a reasonable target]].",
+        "I\u2019m open to [[tactical or ballistic-style designs]].",
+        "They should stay [[comfortable during long outdoor shifts]].",
+        "I don\u2019t want [[flashy or fashion-forward styling]]."
+      ]
+    },
+    {
+      "id": "sunglasses_004",
+      "gender": "unspecified",
+      "background": "College student who carries everything in a backpack and is often on campus all day.",
+      "ground_truth_need": "They want sunglasses that can survive being tossed into bags and pockets without bending, breaking, or losing lens coatings. Durability is the main driver, even more than style. Budget sensitivity is high, with a target of $40\u2013$60 and a hard maximum of $80. Polarization is nice but secondary to physical toughness. They prefer something low-maintenance and neutral-looking, and dislike fragile finishes that peel or scratch quickly.",
+      "context_trail": [
+        "I want sunglasses.",
+        "My main concern is [[that they won\u2019t bend or break in my backpack]].",
+        "I need [[frames that can handle rough daily handling]].",
+        "I have a tight budget, ideally [[under $60 with a max of $80]].",
+        "Polarization would be [[nice but not essential]].",
+        "I prefer [[simple, low-maintenance designs]].",
+        "I\u2019ve had issues with [[coatings wearing off quickly]].",
+        "Style isn\u2019t a big deal as long as [[they don\u2019t look cheap]]."
+      ]
+    },
+    {
+      "id": "sunglasses_005",
+      "gender": "male",
+      "background": "Middle-aged professional who wears prescription glasses and struggles to find comfortable sun protection.",
+      "ground_truth_need": "He needs large sunglasses that fit comfortably over prescription eyeglasses without pressing on his face. Fit and comfort are absolute dealbreakers. He wants something sturdy but affordable, having experienced breakage with cheaply made options before. Target budget is $50\u2013$90, with a hard max of $120. Optical clarity and sufficient coverage matter more than style, though he prefers not to look overly tactical. He dislikes tight fits and pressure points.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "The biggest requirement is [[that they fit comfortably over my eyeglasses]].",
+        "I need [[good coverage without pressing on my face]].",
+        "I\u2019m aiming to spend [[around $50\u2013$90, max $120]].",
+        "I want [[sturdy frames that won\u2019t crack easily]].",
+        "Optical clarity is [[more important than style]].",
+        "I\u2019d prefer [[not overly tactical-looking designs]].",
+        "I can\u2019t tolerate [[tight or narrow frames]]."
+      ]
+    },
+    {
+      "id": "sunglasses_006",
+      "gender": "male",
+      "background": "Outdoor sports enthusiast who regularly goes mountain biking with protective gear.",
+      "ground_truth_need": "He wants impact-resistant sunglasses suitable for mountain biking while wearing a full-face helmet. Safety and shatter resistance are the top priorities, followed by secure helmet compatibility. Fog resistance and stable fit during vibration matter. He is willing to spend for performance, targeting $120 with a hard max of $180. Style is secondary to function. He dislikes lenses that pop out or frames that interfere with helmet padding.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[impact-resistant lenses for riding]].",
+        "They must [[fit properly with a full-face helmet]].",
+        "I want [[a secure fit that won\u2019t bounce around]].",
+        "My budget is [[around $120, maxing at $180]].",
+        "Fog resistance is [[important for hard rides]].",
+        "Style matters less than [[pure function]].",
+        "I want to avoid [[frames that interfere with padding]]."
+      ]
+    },
+    {
+      "id": "sunglasses_007",
+      "gender": "unspecified",
+      "background": "Driver interested in capturing everyday experiences without investing in fragile electronics.",
+      "ground_truth_need": "They are looking for sunglasses with built-in video recording capabilities for casual documentation while driving. Affordability is the primary constraint due to high risk of loss or damage. Target budget is under $70, with a hard cap at $100. Video quality only needs to be adequate, not professional. Comfort and basic UV protection still matter, but advanced optics are secondary. They dislike bulky designs and complicated charging systems.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "The main thing I need is [[built-in video recording]].",
+        "I have to keep the price [[under $70, max $100]].",
+        "I\u2019m okay with [[average video quality]].",
+        "They still need [[basic UV protection]].",
+        "I\u2019d like [[simple charging and storage]].",
+        "Comfort matters, but [[not as much as cost]].",
+        "I want to avoid [[bulky or awkward designs]]."
+      ]
+    },
+    {
+      "id": "sunglasses_008",
+      "gender": "male",
+      "background": "Large-built individual who is rough on accessories and prefers value over branding.",
+      "ground_truth_need": "He wants durable sunglasses that fit a large head comfortably, prioritizing frame size and toughness over brand prestige. He frequently drops or sits on his glasses, so structural strength is critical. Budget sensitivity is moderate, with a target under $50 and a hard max of $70. He prefers aviator or oversized styles. He actively avoids paying for brand hype and dislikes fragile designer frames.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "The most important thing is [[that they fit a large head comfortably]].",
+        "I need [[frames that won\u2019t break when dropped or sat on]].",
+        "My budget is [[under $50, max $70]].",
+        "I like [[aviator or oversized styles]].",
+        "I want [[good durability over fancy materials]].",
+        "I\u2019m trying to avoid [[overpriced designer brands]].",
+        "Lens tech is less important than [[physical toughness]]."
+      ]
+    },
+    {
+      "id": "sunglasses_009",
+      "gender": "unspecified",
+      "background": "Outdoor instructor who spends long days climbing and guiding in variable conditions.",
+      "ground_truth_need": "They need sunglasses that can handle frequent outdoor use, sweat, and occasional impacts, with the ability to replace lenses if needed. Longevity and repairability are the key drivers. Budget is flexible but value-conscious, targeting $100\u2013$150 with a hard max of $200. Secure fit and comfort are essential, while aesthetics are secondary. They dislike disposable designs that force full replacement after minor damage.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My main priority is [[long-term durability for constant outdoor use]].",
+        "I really want [[replaceable or repairable lenses]].",
+        "A secure fit is [[important for active movement]].",
+        "My budget is [[around $100\u2013$150, max $200]].",
+        "Comfort matters for [[wearing them all day]].",
+        "Style is secondary to [[function and longevity]].",
+        "I want to avoid [[disposable, one-season designs]]."
+      ]
+    },
+    {
+      "id": "sunglasses_010",
+      "gender": "male",
+      "background": "Marine worker who spends most days on open water under harsh sunlight.",
+      "ground_truth_need": "He wants rugged sunglasses designed for marine environments, with strong scratch resistance and the ability to float if dropped. Glare reduction over water is a top priority, followed by durability against salt exposure. Budget is moderate, targeting $120 with a hard max of $180. Comfort and secure fit are important for long shifts. He dislikes heavy frames and lenses that degrade quickly in saltwater conditions.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest need is [[strong glare reduction on the water]].",
+        "They must [[float if dropped overboard]].",
+        "I need [[resistance to scratches and salt damage]].",
+        "My budget is [[around $120, max $180]].",
+        "Comfort matters for [[long workdays]].",
+        "I want [[a secure fit that won\u2019t slip]].",
+        "I\u2019d rather avoid [[heavy or chunky frames]]."
+      ]
+    },
+    {
+      "id": "sunglasses_011",
+      "gender": "male",
+      "background": "Casual driver who wears sunglasses daily but often loses or breaks them.",
+      "ground_truth_need": "He wants reasonably durable sunglasses primarily for driving, balancing cost and performance. Budget sensitivity is high, with a target of $40\u2013$60 and a hard cap at $80. He wants lenses that resist scratches and provide clear vision without overly darkening the view. Style matters moderately since he wears them socially. He dislikes flimsy frames and lenses that make everything look dim.",
+      "context_trail": [
+        "I want sunglasses.",
+        "My main concern is [[keeping the cost reasonable]].",
+        "I need [[clear vision for driving, not overly dark lenses]].",
+        "I\u2019m aiming for [[$40\u2013$60, max $80]].",
+        "I want [[better durability than gas-station glasses]].",
+        "Scratch resistance is [[important to me]].",
+        "Style matters, but [[not more than function]].",
+        "I want to avoid [[flimsy hinges]]."
+      ]
+    },
+    {
+      "id": "sunglasses_012",
+      "gender": "unspecified",
+      "background": "Budget-conscious buyer who frequently misplaces sunglasses.",
+      "ground_truth_need": "They want inexpensive sunglasses that still feel well-made enough to last, prioritizing low replacement cost over premium features. Budget is the dominant factor, targeting under $30 with a hard max of $50. Durability is important relative to price, but expectations are realistic. They prefer neutral styling and basic UV protection. They dislike luxury pricing and overly delicate designs.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "The most important thing is [[keeping them cheap to replace]].",
+        "My budget is [[under $30, max $50]].",
+        "I still want [[decent durability for the price]].",
+        "Basic UV protection is [[a must]].",
+        "I prefer [[simple, neutral styles]].",
+        "I\u2019m not interested in [[premium materials]].",
+        "I want to avoid [[anything too fragile]]."
+      ]
+    },
+    {
+      "id": "sunglasses_013",
+      "gender": "male",
+      "background": "Outdoor hobbyist who often drops sunglasses and wants fewer replacements.",
+      "ground_truth_need": "He wants rugged sunglasses that can survive frequent accidents like drops and rough handling. Durability is the top concern, but he still wants them to look acceptable for everyday wear. Budget is moderate, targeting $70\u2013$100 with a hard max of $130. Lens quality should be good enough for bright outdoor conditions. He dislikes disposable-feeling frames and overly flashy styling.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[ruggedness so they don\u2019t break easily]].",
+        "I want [[frames that can survive drops]].",
+        "My budget is [[around $70\u2013$100, max $130]].",
+        "I still want [[them to look decent day to day]].",
+        "Lens quality matters for [[bright outdoor use]].",
+        "I don\u2019t want [[overly flashy designs]].",
+        "I\u2019m trying to avoid [[throwaway-quality builds]]."
+      ]
+    },
+    {
+      "id": "sunglasses_014",
+      "gender": "male",
+      "background": "Ski enthusiast replacing a broken pair after winter sports.",
+      "ground_truth_need": "He wants small-frame metal sunglasses that can handle cold weather and active winter use. Frame material and structural integrity are the primary drivers. Budget is flexible, targeting around $120 with a hard max of $180. Secure fit and compatibility with helmets matter. He prefers understated designs and dislikes plastic frames that become brittle in cold conditions.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "The most important thing is [[metal frames that won\u2019t fail in the cold]].",
+        "I need [[a smaller frame size]].",
+        "They should [[stay secure during skiing]].",
+        "My budget is [[around $120, max $180]].",
+        "I prefer [[understated, simple designs]].",
+        "Durability matters more than [[brand recognition]].",
+        "I want to avoid [[plastic frames altogether]]."
+      ]
+    },
+    {
+      "id": "sunglasses_015",
+      "gender": "unspecified",
+      "background": "Driver sensitive to glare and poor visibility in winter conditions.",
+      "ground_truth_need": "They want sunglasses that significantly reduce low-angle winter sun glare while maintaining color clarity and brightness. Optical performance is the absolute priority. Budget is moderate, targeting $100\u2013$150 with a hard max of $200. Polarization and lens tint are critical factors. Comfort and fit matter, but style is secondary. They dislike lenses that darken the world excessively.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[cutting harsh winter glare]].",
+        "I need [[clear, bright optics that preserve color]].",
+        "Polarization is [[very important to me]].",
+        "My budget is [[around $100\u2013$150, max $200]].",
+        "Comfort matters for [[long drives]].",
+        "Style is less important than [[visibility]].",
+        "I want to avoid [[overly dark lenses]]."
+      ]
+    },
+    {
+      "id": "sunglasses_016",
+      "gender": "unspecified",
+      "background": "Frequent camper and traveler who wants one reliable pair for varied environments.",
+      "ground_truth_need": "They want good-looking sunglasses that can survive camping, canoeing, and travel, prioritizing durability across environments. Budget sensitivity is moderate, targeting $80\u2013$120 with a hard max of $150. Comfort and versatility matter, as they want one pair for multiple contexts. They dislike fragile fashion sunglasses and overly technical looks.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My main concern is [[durability across outdoor trips]].",
+        "I want [[one versatile pair for many situations]].",
+        "My budget is [[around $80\u2013$120, max $150]].",
+        "Comfort matters for [[all-day wear]].",
+        "I still want [[them to look good casually]].",
+        "I\u2019m avoiding [[fragile fashion styles]].",
+        "I don\u2019t want [[overly technical aesthetics]]."
+      ]
+    },
+    {
+      "id": "sunglasses_017",
+      "gender": "female",
+      "background": "Young professional upgrading from free promotional sunglasses for the first time.",
+      "ground_truth_need": "She wants her first high-quality pair of sunglasses, balancing style, comfort, and noticeable quality improvement. Budget is clearly defined, targeting $120\u2013$180 with a hard max of $200. A flattering aviator-style look is important, but she wants the purchase to feel worthwhile beyond aesthetics. She dislikes overly cheap-feeling frames and is curious whether premium options justify their cost.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My top priority is [[a noticeable upgrade in quality]].",
+        "I want [[a flattering, classic style]].",
+        "My budget is [[around $120\u2013$180, max $200]].",
+        "Comfort matters for [[regular daily wear]].",
+        "I want [[something that feels worth the splurge]].",
+        "I don\u2019t want [[cheap-feeling materials]].",
+        "Brand reputation matters, but [[not more than quality]]."
+      ]
+    },
+    {
+      "id": "sunglasses_018",
+      "gender": "unspecified",
+      "background": "Detail-oriented buyer interested in premium optics and warranties.",
+      "ground_truth_need": "They are looking for polarized HD sunglasses with premium build quality and long-term warranty support. Optical clarity and polarization quality are the main drivers, followed by confidence in long-term support. Budget is flexible, targeting $150 with a hard max of $250. Style is secondary to performance. They dislike brands without clear warranty policies.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My main focus is [[top-tier polarized optics]].",
+        "I want [[premium build quality]].",
+        "A strong warranty is [[important to me]].",
+        "My budget is [[around $150, max $250]].",
+        "Style matters less than [[optical performance]].",
+        "I want [[brands with good support]].",
+        "I want to avoid [[unclear warranty policies]]."
+      ]
+    },
+    {
+      "id": "sunglasses_019",
+      "gender": "male",
+      "background": "Fashion-conscious buyer who values visible branding and longevity.",
+      "ground_truth_need": "He wants designer sunglasses that clearly signal brand identity while still being well-built and durable. Aesthetic impact is the primary driver, followed by construction quality. Budget is high, targeting $250 with a hard max of $400. He expects premium materials and solid hinges. He dislikes subtle or logo-free designs and fragile luxury items.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "The most important thing is [[strong designer aesthetics and branding]].",
+        "I also need [[durability that matches the price]].",
+        "My budget is [[around $250, max $400]].",
+        "I expect [[premium materials and hinges]].",
+        "I want [[them to stand out visually]].",
+        "Longevity matters more than [[seasonal trends]].",
+        "I want to avoid [[fragile luxury pieces]]."
+      ]
+    },
+    {
+      "id": "sunglasses_020",
+      "gender": "unspecified",
+      "background": "Everyday wearer who is overwhelmed by options and wants simple guidance.",
+      "ground_truth_need": "They want a reliable, everyday pair of sunglasses with no extreme requirements, prioritizing balanced performance and ease of choice. Budget is moderate, targeting $60\u2013$100 with a hard max of $120. Comfort, basic durability, and decent lens quality matter equally. They dislike confusing marketing claims and overly specialized designs.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My main goal is [[a solid all-around everyday pair]].",
+        "I want [[good comfort for regular use]].",
+        "My budget is [[around $60\u2013$100, max $120]].",
+        "I need [[decent durability]].",
+        "Lens quality should be [[good but not extreme]].",
+        "I don\u2019t want [[overly specialized features]].",
+        "I want to avoid [[confusing marketing hype]]."
+      ]
+    },
+    {
+      "id": "sunglasses_021",
+      "gender": "female",
+      "background": "City commuter who drives daily and gets headaches from glare, especially during winter mornings and late afternoons.",
+      "ground_truth_need": "She needs sunglasses optimized for driving in low-angle sun, prioritizing glare control without making the road look dim or muddy. Her top dealbreaker is lenses that darken everything so much that signs and pedestrians become hard to see. Polarization is important but must be paired with a tint that preserves brightness and contrast. She prefers a medium-sized frame that doesn\u2019t press on her nose during long commutes. Target budget is $90, with a hard maximum of $130, and she\u2019s willing to trade fashion trends for better visibility and comfort.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[reducing harsh glare while driving, especially in low-angle sun]].",
+        "I can\u2019t stand [[lenses that make everything look too dark or gloomy]].",
+        "I want [[good contrast so the road and signs stay crisp]].",
+        "My budget is [[around $90, with a hard max of $130]].",
+        "I\u2019d like [[polarization as long as it doesn\u2019t kill visibility]].",
+        "Comfort matters because I need [[no nose pressure on long commutes]].",
+        "I prefer [[a medium frame that doesn\u2019t block peripheral vision]]."
+      ]
+    },
+    {
+      "id": "sunglasses_022",
+      "gender": "male",
+      "background": "Weekend boater who spends sunny days on open water and regularly loses gear overboard.",
+      "ground_truth_need": "He wants marine-ready sunglasses with strong water glare reduction and durability against salt exposure. Floating capability is a major dealbreaker because he has already lost pairs to the lake. He prefers polarized lenses and a wrap style that blocks side glare, but he doesn\u2019t want something that feels heavy or clamps too tightly. He targets $140 with a hard maximum of $200, prioritizing performance and longevity over fashion, and he\u2019s willing to pay more if the frame and lenses can take repeated wet, sandy, and salty conditions.",
+      "context_trail": [
+        "I need sunglasses.",
+        "The most important thing is [[they float if they fall into the water]].",
+        "I need [[excellent glare reduction on open water]].",
+        "They should handle [[salt exposure and rough conditions]].",
+        "My budget is [[around $140, max $200]].",
+        "I want [[polarized lenses for water glare]].",
+        "I\u2019d like [[side coverage to block peripheral glare]].",
+        "I want to avoid [[heavy frames that feel fatiguing]]."
+      ]
+    },
+    {
+      "id": "sunglasses_023",
+      "gender": "non-binary",
+      "background": "Graduate student who cycles across campus and tosses sunglasses into bags between classes and labs.",
+      "ground_truth_need": "They need sunglasses that survive constant handling: being shoved into pockets, dropped, and rattling around in a backpack. Structural durability is the top priority, followed by scratch resistance for the lenses. They prefer a simple, versatile look that works in class and outdoors. Polarization is optional, but UV protection is required. They\u2019re budget-sensitive, targeting $50 with a hard cap at $85, and they strongly dislike flimsy hinges or coatings that peel after a few months.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My top need is [[a frame that won\u2019t bend or snap in my bag]].",
+        "I really want [[lenses that resist scratches from daily abuse]].",
+        "My budget is [[around $50, max $85]].",
+        "UV protection is [[non-negotiable for me]].",
+        "I prefer [[a simple look that works anywhere]].",
+        "Polarization is [[nice but not required]].",
+        "I want to avoid [[coatings that peel or fade quickly]]."
+      ]
+    },
+    {
+      "id": "sunglasses_024",
+      "gender": "male",
+      "background": "Construction supervisor who works outdoors and needs eye protection that looks professional on job sites.",
+      "ground_truth_need": "He needs sunglasses that can handle dust, impacts, and frequent handling on a work site, with safety-oriented durability as the main driver. He prefers a professional, low-flash appearance that won\u2019t look out of place around clients. Lens clarity is important for reading markings and working in changing light, and he wants solid UV protection. He targets $160 with a hard maximum of $240 and is willing to pay more for robust hinges and long-term reliability, but he dislikes oversized logos and fragile fashion frames.",
+      "context_trail": [
+        "I need sunglasses.",
+        "The biggest requirement is [[worksite-level durability for dust and knocks]].",
+        "I want [[a professional look without flashy branding]].",
+        "I need [[clear optics so I can read details outdoors]].",
+        "My budget is [[around $160, max $240]].",
+        "UV protection is [[a must for long days outside]].",
+        "I\u2019d like [[hinges that don\u2019t loosen quickly]].",
+        "I want to avoid [[fragile, fashion-only frames]]."
+      ]
+    },
+    {
+      "id": "sunglasses_025",
+      "gender": "female",
+      "background": "Frequent traveler who packs light and wants a compact pair that won\u2019t break during flights and city touring.",
+      "ground_truth_need": "She wants folding or compact sunglasses that are genuinely sturdy, with hinge reliability as the top concern. She travels often and needs something that fits in small bags without feeling like a gimmick. Lens quality and UV protection matter, but the folding mechanism cannot be flimsy. She prefers a classic style that works with casual and dressier outfits. She targets $170 with a hard maximum of $260, and she dislikes fragile hinges, wobbly temples, and anything that feels like it will loosen after a few weeks.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My main priority is [[a compact or folding design that\u2019s actually sturdy]].",
+        "I need [[hinges that won\u2019t loosen or feel flimsy]].",
+        "I want [[reliable UV protection and decent optics]].",
+        "My budget is [[around $170, max $260]].",
+        "I prefer [[a classic style for travel and daily wear]].",
+        "I\u2019d like [[something that fits easily in a small bag]].",
+        "I want to avoid [[anything that feels like a gimmick]]."
+      ]
+    },
+    {
+      "id": "sunglasses_026",
+      "gender": "unspecified",
+      "background": "Office worker who wears prescription glasses and needs sun protection for walking meetings and commuting.",
+      "ground_truth_need": "They need sunglasses that can be worn over prescription eyeglasses comfortably, with fit-over compatibility as the top dealbreaker. They want full coverage without pinching at the temples or leaving gaps that let sunlight in. Durability matters because they frequently take them on and off. They target $60 with a hard maximum of $110, preferring a neutral style that doesn\u2019t scream \u201covershield.\u201d They dislike pressure points, lens distortion, and oversized frames that wobble when walking.",
+      "context_trail": [
+        "I need sunglasses.",
+        "The main thing is [[they must fit comfortably over my prescription glasses]].",
+        "I want [[good coverage without gaps around the sides]].",
+        "My budget is [[around $60, max $110]].",
+        "I need [[no pinching at the temples]].",
+        "I want [[stable fit that doesn\u2019t wobble when walking]].",
+        "I prefer [[a neutral look that doesn\u2019t feel awkward]].",
+        "I want to avoid [[lens distortion or weird warping]]."
+      ]
+    },
+    {
+      "id": "sunglasses_027",
+      "gender": "male",
+      "background": "Trail runner who trains in bright sun and needs eyewear that stays put and handles sweat.",
+      "ground_truth_need": "He wants performance sunglasses that stay secure during running, making non-slip fit the top priority. Lenses must provide strong UV protection and enough contrast for changing terrain. He wants lightweight frames and good ventilation to reduce fogging. Durability matters, but comfort and stability come first. He targets $120 with a hard maximum of $180 and dislikes heavy frames, slippery nose pads, and lenses that smudge easily from sweat.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[a secure, non-slip fit for running]].",
+        "I want [[lightweight frames that don\u2019t bounce]].",
+        "Fogging is an issue, so I need [[good ventilation or anti-fog behavior]].",
+        "My budget is [[around $120, max $180]].",
+        "UV protection is [[non-negotiable outdoors]].",
+        "I\u2019d like [[lenses that smudge less with sweat]].",
+        "I want to avoid [[heavy frames that cause pressure]]."
+      ]
+    },
+    {
+      "id": "sunglasses_028",
+      "gender": "female",
+      "background": "Style-focused shopper who wants a signature pair for everyday outfits and social events.",
+      "ground_truth_need": "She wants stylish sunglasses that feel premium and elevate outfits, with aesthetics as the primary driver. However, she has had designer frames fail before, so build quality is also important. She prefers a recognizable silhouette, subtle but noticeable branding, and comfortable wear for long afternoons out. She targets $250 with a hard maximum of $380, accepting higher cost if the hinges and lenses are solid. She dislikes flimsy arms, cheap-feeling acetate, and lenses that scratch easily.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "The top priority is [[a high-end look that elevates my outfits]].",
+        "I still need [[durable construction so they don\u2019t feel flimsy]].",
+        "I want [[some visible branding without it being obnoxious]].",
+        "My budget is [[around $250, max $380]].",
+        "Comfort matters because I\u2019ll wear them [[for long afternoons out]].",
+        "I\u2019d like [[lenses that resist scratching]].",
+        "I want to avoid [[cheap-feeling materials]]."
+      ]
+    },
+    {
+      "id": "sunglasses_029",
+      "gender": "male",
+      "background": "Cost-conscious driver who tried \u201cpolarized\u201d online buys and hated how dark and depressing they looked.",
+      "ground_truth_need": "He needs affordable sunglasses that improve driving visibility rather than dimming it, with bright, clear optics as the main dealbreaker. He wants polarization if it truly helps with glare, but he refuses lenses that make daytime feel like dusk. He prefers aviator or sporty shapes but prioritizes visual clarity and comfort. He targets $55 with a hard maximum of $80. He dislikes marketing hype, overly dark tints, and flimsy nose pads that break off.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My main priority is [[lenses that keep things bright and clear while driving]].",
+        "I can\u2019t deal with [[overly dark tint that makes daytime feel like night]].",
+        "I want [[glare reduction that actually works]].",
+        "My budget is [[under $55, max $80]].",
+        "Polarization is [[great if it doesn\u2019t hurt visibility]].",
+        "I prefer [[aviator or sporty shapes]].",
+        "I want to avoid [[nose pads that break easily]]."
+      ]
+    },
+    {
+      "id": "sunglasses_030",
+      "gender": "unspecified",
+      "background": "Backcountry camper who is rough on gear and wants one pair that survives canoe trips and sandy campsites.",
+      "ground_truth_need": "They need sunglasses that can handle being dropped, scraped, and packed with camping gear, with rugged durability as the top priority. Lens scratch resistance is next, since sand and grit have ruined pairs before. They want decent UV protection and a versatile style suitable for travel. Budget is cautious, targeting $85 with a hard maximum of $130. They dislike delicate frames, loose hinges, and lenses that show scratches quickly.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest need is [[rugged durability for camping and canoe trips]].",
+        "I really want [[scratch resistance because sand ruins my lenses]].",
+        "My budget is [[around $85, max $130]].",
+        "UV protection is [[important for long days outside]].",
+        "I want [[hinges that don\u2019t loosen easily]].",
+        "I prefer [[a versatile style for travel too]].",
+        "I want to avoid [[delicate frames that feel fragile]]."
+      ]
+    },
+    {
+      "id": "sunglasses_031",
+      "gender": "male",
+      "background": "Minimalist buyer who dislikes plastic and prefers the weight and feel of metal accessories.",
+      "ground_truth_need": "He wants metal-frame sunglasses specifically, with material preference as the main requirement. He wants a sturdy build that feels substantial and doesn\u2019t flex like cheap plastic. Lens quality should be good for everyday sun and driving, but the frame material and durability come first. Budget is moderate, targeting $140 with a hard maximum of $210. He prefers timeless shapes and dislikes lightweight plastic frames, squeaky hinges, and coatings that chip.",
+      "context_trail": [
+        "I need sunglasses.",
+        "The top requirement is [[a metal frame, not plastic]].",
+        "I want [[a substantial feel that doesn\u2019t flex easily]].",
+        "My budget is [[around $140, max $210]].",
+        "I prefer [[timeless shapes over trendy styles]].",
+        "I need [[solid hinge construction]].",
+        "Lens quality should be [[good for daily sun and driving]].",
+        "I want to avoid [[coatings that chip or peel]]."
+      ]
+    },
+    {
+      "id": "sunglasses_032",
+      "gender": "female",
+      "background": "Beachgoer who keeps losing sunglasses and wants a practical setup to prevent drops and misplacement.",
+      "ground_truth_need": "She wants a dependable pair of sunglasses for casual outdoor use, but her main frustration is dropping and losing them. She prioritizes a secure retention solution and comfort over premium optics. Durability matters in a sandy environment, and she prefers lenses that clean easily. Budget is modest: target $60 for sunglasses plus a small add-on for a retainer, with a hard max of $100 total. She dislikes slippery fits and anything that looks overly technical with her outfits.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[a way to keep them from dropping or getting lost]].",
+        "I need [[a secure fit that doesn\u2019t slip]].",
+        "My budget is [[about $60, max $100 total]].",
+        "I want [[something comfortable for casual wear]].",
+        "I\u2019d like [[lenses that are easy to clean after the beach]].",
+        "Durability matters because [[sand is rough on my stuff]].",
+        "I want to avoid [[overly technical or sporty looks]]."
+      ]
+    },
+    {
+      "id": "sunglasses_033",
+      "gender": "unspecified",
+      "background": "Remote worker who takes midday walks and is sensitive to eye strain from bright reflections off buildings.",
+      "ground_truth_need": "They want sunglasses that reduce harsh reflections in urban environments while keeping colors natural. Visual comfort is the top priority, with lens clarity and distortion-free optics as dealbreakers. They prefer lightweight frames and a subtle style that suits everyday wear. Budget is moderate: target $100 with a hard maximum of $160. They dislike lenses that warp straight lines, overly mirrored finishes, and frames that pinch behind the ears.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My main priority is [[reducing harsh reflections without eye strain]].",
+        "I need [[distortion-free optics that don\u2019t warp straight lines]].",
+        "My budget is [[around $100, max $160]].",
+        "I prefer [[a lightweight frame for daily walks]].",
+        "I want [[natural-looking color, not weird tint shifts]].",
+        "Comfort matters, especially [[no pinching behind the ears]].",
+        "I want to avoid [[overly mirrored lenses]]."
+      ]
+    },
+    {
+      "id": "sunglasses_034",
+      "gender": "male",
+      "background": "Motorcycle rider who needs eyewear that fits under a helmet and handles wind and debris.",
+      "ground_truth_need": "He wants sunglasses that fit comfortably under a motorcycle helmet and remain stable at speed, with helmet compatibility as the top dealbreaker. Lenses should provide good clarity and protection from wind and dust, and frames must be durable enough for daily commuting. He targets $130 with a hard maximum of $190. He prefers a wrap style but doesn\u2019t want excessive pressure on the temples. He dislikes thick arms that break helmet seals and lenses that scratch from frequent cleaning.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "The main requirement is [[they must fit comfortably under my helmet]].",
+        "I need [[stability at speed so they don\u2019t shift around]].",
+        "I want [[protection from wind and dust]].",
+        "My budget is [[around $130, max $190]].",
+        "I prefer [[wrap coverage for better shielding]].",
+        "I want to avoid [[thick arms that break the helmet seal]].",
+        "I\u2019d like [[lenses that handle frequent cleaning without scratching]]."
+      ]
+    },
+    {
+      "id": "sunglasses_035",
+      "gender": "female",
+      "background": "New parent who spends time outdoors with a stroller and wants practical, comfortable sun protection.",
+      "ground_truth_need": "She wants sunglasses that are comfortable for extended wear and durable enough to survive being tossed into diaper bags. Comfort and secure fit are her top priorities because she\u2019s constantly moving and bending down. Lens quality needs to be reliable for bright days, with UV protection required. Budget is cautious: target $70 with a hard maximum of $110. She prefers a slightly oversized shape for coverage but dislikes heavy frames and slippery nose bridges.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My biggest priority is [[comfortable all-day wear without slipping]].",
+        "I need [[durability for being tossed into bags]].",
+        "My budget is [[around $70, max $110]].",
+        "UV protection is [[a must for daily outdoor time]].",
+        "I\u2019d like [[a bit more coverage with a slightly oversized shape]].",
+        "I want to avoid [[heavy frames that feel tiring]].",
+        "I can\u2019t deal with [[slippery nose bridges]]."
+      ]
+    },
+    {
+      "id": "sunglasses_036",
+      "gender": "male",
+      "background": "Tech-savvy commuter who wants sunglasses with recording capability for personal documentation during travel.",
+      "ground_truth_need": "He wants sunglasses that can record video conveniently for commuting and travel, prioritizing discreet recording and simple storage workflow. Budget is important because he worries about loss or theft, targeting $95 with a hard maximum of $130. He wants acceptable audio/video for evidence and memory, not cinematic quality. Comfort and basic UV protection matter, but he\u2019s willing to compromise on premium optics. He dislikes bulky frames, confusing apps, and short battery life that makes the feature unusable.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My main priority is [[video recording built into the sunglasses]].",
+        "I need [[a simple way to save files without hassle]].",
+        "My budget is [[around $95, max $130]].",
+        "I want [[battery life that lasts a commute]].",
+        "Discretion matters, so I prefer [[a normal-looking frame]].",
+        "UV protection should be [[good enough for everyday use]].",
+        "I want to avoid [[bulky frames that scream \u201ccamera\u201d]]."
+      ]
+    },
+    {
+      "id": "sunglasses_037",
+      "gender": "non-binary",
+      "background": "Fashion-leaning student who wants durable sunglasses but refuses to pay for brand hype.",
+      "ground_truth_need": "They want sunglasses that feel sturdy and look good, but they strongly prioritize value and avoiding inflated brand pricing. Budget is the primary constraint: target $45 with a hard maximum of $70. Durability is next because they are rough on accessories, and they want scratch-resistant lenses for daily use. They prefer a modern aviator-inspired style and dislike huge logos. They\u2019ll sacrifice premium materials if the build holds up and the lenses don\u2019t scratch immediately.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My biggest priority is [[not overpaying for brand hype]].",
+        "My budget is [[around $45, max $70]].",
+        "I still need [[durability since I\u2019m hard on my stuff]].",
+        "I want [[lenses that don\u2019t scratch instantly]].",
+        "I prefer [[a modern aviator-inspired look]].",
+        "I\u2019d rather avoid [[big logos]].",
+        "Premium materials matter less than [[solid build quality]]."
+      ]
+    },
+    {
+      "id": "sunglasses_038",
+      "gender": "male",
+      "background": "Angler who spends dawn-to-afternoon on the water and needs vision clarity to spot movement and structure.",
+      "ground_truth_need": "He needs sunglasses for fishing with maximum glare-cutting and clarity, making polarization and optical quality the top priorities. He wants lens color that improves contrast over water and helps him see into the surface. Durability matters for a wet environment, and he prefers a wrap style with side coverage. Budget is higher for performance: target $180 with a hard maximum of $260. He dislikes lenses that smear easily, frames that slip when wet, and tints that distort colors too much.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My top priority is [[strong polarization and clarity for fishing]].",
+        "I want [[contrast that helps me see into the water]].",
+        "I need [[a secure fit even when wet]].",
+        "My budget is [[around $180, max $260]].",
+        "I prefer [[wrap coverage with side protection]].",
+        "Durability matters for [[constant water exposure]].",
+        "I want to avoid [[tints that distort colors too much]]."
+      ]
+    },
+    {
+      "id": "sunglasses_039",
+      "gender": "female",
+      "background": "Creative professional who works outdoors at events and needs sunglasses that photograph well but also perform.",
+      "ground_truth_need": "She wants sunglasses that look polished on camera while providing reliable eye protection during outdoor events. Aesthetics are the top priority because she\u2019s often photographed, but she still requires solid UV protection and comfortable wear for long shoots. She targets $160 with a hard maximum of $230. She prefers a flattering shape with good lens clarity and dislikes overly mirrored lenses that dominate photos. Durability matters because she handles gear constantly, but she\u2019s willing to accept slightly less ruggedness for a better look.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My biggest priority is [[a polished look that photographs well]].",
+        "UV protection is [[non-negotiable for outdoor work]].",
+        "I need [[comfortable wear for long event days]].",
+        "My budget is [[around $160, max $230]].",
+        "I want [[lens clarity that doesn\u2019t distort]].",
+        "I\u2019d like [[durability for frequent handling]].",
+        "I want to avoid [[super mirrored lenses that steal attention]]."
+      ]
+    },
+    {
+      "id": "sunglasses_040",
+      "gender": "unspecified",
+      "background": "First-time buyer of higher-quality eyewear who wants something that lasts and can be maintained rather than replaced.",
+      "ground_truth_need": "They want sunglasses with strong longevity and the ability to service or replace lenses, prioritizing repairability as the main driver. They are tired of disposable pairs where a small scratch means replacing everything. Build quality and lens replacement options are crucial, while style should be classic and versatile. Budget is planned: target $150 with a hard maximum of $220. They dislike fragile hinges, proprietary parts with no support, and flimsy frames that can\u2019t be maintained over time.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My top priority is [[being able to replace lenses instead of buying a whole new pair]].",
+        "I need [[overall build quality that lasts for years]].",
+        "I want [[a classic style that won\u2019t feel dated]].",
+        "My budget is [[around $150, max $220]].",
+        "I want [[hinges that stay tight and reliable]].",
+        "I\u2019d like [[good warranty or long-term support]].",
+        "I want to avoid [[proprietary parts with no service options]]."
+      ]
+    },
+    {
+      "id": "sunglasses_041",
+      "gender": "male",
+      "background": "Urban cyclist who commutes daily through traffic and changing light conditions.",
+      "ground_truth_need": "He needs sunglasses that perform well during cycling commutes, prioritizing eye protection from wind, debris, and glare. Secure fit is the primary dealbreaker, since slipping glasses are dangerous in traffic. Lens clarity and contrast matter more than style, especially during dawn and dusk rides. He prefers lightweight frames with decent coverage and ventilation. Budget is moderate, targeting $110 with a hard maximum of $160. He dislikes bulky frames, lenses that fog easily, and anything that interferes with helmet straps.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My top priority is [[a secure fit that won\u2019t slip while cycling]].",
+        "I need [[protection from wind and road debris]].",
+        "Lens clarity is important for [[changing light conditions]].",
+        "My budget is [[around $110, max $160]].",
+        "I want [[lightweight frames for long rides]].",
+        "Fogging is an issue, so [[good ventilation matters]].",
+        "I want to avoid [[bulky designs that clash with helmets]]."
+      ]
+    },
+    {
+      "id": "sunglasses_042",
+      "gender": "female",
+      "background": "Yoga instructor who teaches outdoors and values comfort and calm aesthetics.",
+      "ground_truth_need": "She wants sunglasses that feel barely noticeable during long outdoor sessions, making comfort and lightness the top priority. She prefers soft, calming aesthetics and neutral colors that don\u2019t distract. UV protection is required, but extreme performance features are unnecessary. She targets $80 with a hard maximum of $120. Durability should be reasonable, but she\u2019s willing to trade ruggedness for comfort. She dislikes tight nose pads, aggressive sport styling, and overly dark lenses.",
+      "context_trail": [
+        "I need sunglasses.",
+        "The most important thing is [[lightweight, comfortable all-day wear]].",
+        "I want [[a calm, minimal aesthetic]].",
+        "My budget is [[around $80, max $120]].",
+        "UV protection is [[a must for teaching outdoors]].",
+        "I prefer [[soft nose pads without pressure]].",
+        "I don\u2019t need [[extreme sport performance features]].",
+        "I want to avoid [[overly dark or harsh lenses]]."
+      ]
+    },
+    {
+      "id": "sunglasses_043",
+      "gender": "unspecified",
+      "background": "Night-shift worker who drives home in early morning glare after long hours indoors.",
+      "ground_truth_need": "They need sunglasses that reduce early morning glare without making visibility worse when already tired. Brightness preservation is the key requirement, followed by glare control. Lenses must not distort colors or dim surroundings excessively. Comfort matters for short drives, but fit issues are tolerable. Budget is limited, targeting $45 with a hard maximum of $70. They dislike heavy frames and lenses marketed as \u2018HD\u2019 that still darken everything.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My main priority is [[reducing glare without dimming my vision]].",
+        "I need [[bright, clear lenses for tired eyes]].",
+        "My budget is [[around $45, max $70]].",
+        "Color accuracy is [[important to me]].",
+        "I prefer [[lightweight frames]].",
+        "Comfort matters, but [[only for short drives]].",
+        "I want to avoid [[overhyped \u201cHD\u201d marketing]]."
+      ]
+    },
+    {
+      "id": "sunglasses_044",
+      "gender": "male",
+      "background": "Warehouse manager who spends part of the day outdoors supervising loading operations.",
+      "ground_truth_need": "He wants durable sunglasses that can handle dust, impacts, and frequent on-off use. Build quality is the top priority, followed by lens toughness and scratch resistance. He prefers a straightforward, professional look. Budget is practical, targeting $100 with a hard maximum of $150. He dislikes flimsy hinges, mirrored lenses, and frames that feel disposable after a few months.",
+      "context_trail": [
+        "I need sunglasses.",
+        "The most important thing is [[overall durability for work environments]].",
+        "I need [[scratch-resistant lenses]].",
+        "My budget is [[around $100, max $150]].",
+        "I prefer [[a simple, professional look]].",
+        "I want [[hinges that hold up to frequent use]].",
+        "UV protection is [[important for outdoor supervision]].",
+        "I want to avoid [[flashy mirrored finishes]]."
+      ]
+    },
+    {
+      "id": "sunglasses_045",
+      "gender": "female",
+      "background": "Festival-goer who spends long summer days outdoors and wants stylish but reliable eyewear.",
+      "ground_truth_need": "She wants sunglasses that balance style and durability for crowded outdoor events. Aesthetic appeal is the primary driver, but they must survive being tossed in bags and bumped in crowds. She prefers fun shapes and colors but still wants proper UV protection. Budget is moderate, targeting $90 with a hard maximum of $140. She dislikes fragile arms and lenses that scratch after a single festival.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[a stylish look that stands out]].",
+        "I still need [[enough durability for crowded festivals]].",
+        "My budget is [[around $90, max $140]].",
+        "UV protection is [[non-negotiable outdoors]].",
+        "I want [[fun shapes or colors]].",
+        "Comfort matters for [[wearing them all day]].",
+        "I want to avoid [[arms that feel flimsy]]."
+      ]
+    },
+    {
+      "id": "sunglasses_046",
+      "gender": "male",
+      "background": "Truck driver who spends many hours on the road in varying sunlight conditions.",
+      "ground_truth_need": "He needs sunglasses optimized for long-haul driving, prioritizing glare reduction and comfort over style. Lenses must reduce eye strain during extended use without overly darkening the road. Fit and comfort are critical since he wears them for hours at a time. Budget is moderate, targeting $120 with a hard maximum of $180. He dislikes tight frames, pressure points, and lenses that distort dashboard displays.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[reducing eye strain during long drives]].",
+        "I need [[effective glare reduction without heavy tint]].",
+        "My budget is [[around $120, max $180]].",
+        "Comfort is critical for [[wearing them for hours]].",
+        "I want [[frames that don\u2019t pinch or squeeze]].",
+        "Lens clarity matters for [[reading road signs]].",
+        "I want to avoid [[distortion on digital displays]]."
+      ]
+    },
+    {
+      "id": "sunglasses_047",
+      "gender": "unspecified",
+      "background": "Environmentally conscious buyer who prefers fewer, longer-lasting purchases.",
+      "ground_truth_need": "They want sunglasses built to last with minimal waste, prioritizing longevity and repairability. Sustainable materials are a plus but secondary to durability. They prefer classic styling that won\u2019t feel outdated. Budget is flexible, targeting $140 with a hard maximum of $210. They dislike disposable fashion cycles and brands that offer no replacement parts or service options.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[long-term durability over short-term trends]].",
+        "I want [[the ability to repair or replace parts]].",
+        "My budget is [[around $140, max $210]].",
+        "I prefer [[timeless, classic designs]].",
+        "Sustainability matters, but [[only if durability is solid]].",
+        "I want [[brands that support long-term use]].",
+        "I want to avoid [[disposable fashion eyewear]]."
+      ]
+    },
+    {
+      "id": "sunglasses_048",
+      "gender": "male",
+      "background": "College athlete who wears sunglasses between practices and casual outings.",
+      "ground_truth_need": "He wants durable sunglasses that can handle being thrown into gym bags while still looking good enough for daily wear. Durability is the top concern, followed by a sporty but not overly aggressive look. Lenses should provide decent glare reduction outdoors. Budget is limited, targeting $70 with a hard maximum of $100. He dislikes fragile frames and overly technical designs that look out of place off the field.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My main priority is [[durability for being tossed in gym bags]].",
+        "I want [[a sporty look that still works casually]].",
+        "My budget is [[around $70, max $100]].",
+        "Glare reduction is [[important for outdoor use]].",
+        "I prefer [[lightweight frames]].",
+        "Comfort matters for [[wearing them between activities]].",
+        "I want to avoid [[overly technical racing styles]]."
+      ]
+    },
+    {
+      "id": "sunglasses_049",
+      "gender": "female",
+      "background": "Pet owner who walks dogs daily and wants sunglasses that stay secure and comfortable.",
+      "ground_truth_need": "She wants sunglasses that stay put during frequent walks and bending down, prioritizing secure fit and comfort. Lenses need to provide good UV protection and decent clarity. Durability matters because they often get knocked around. Budget is moderate, targeting $85 with a hard maximum of $130. She dislikes slippery frames, heavy lenses, and anything that requires constant adjustment.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[a secure fit that doesn\u2019t slip when moving]].",
+        "Comfort matters for [[daily walks]].",
+        "My budget is [[around $85, max $130]].",
+        "UV protection is [[important for being outside a lot]].",
+        "I want [[durability for occasional bumps]].",
+        "I prefer [[lightweight designs]].",
+        "I want to avoid [[constant readjustment]]."
+      ]
+    },
+    {
+      "id": "sunglasses_050",
+      "gender": "male",
+      "background": "DIY hobbyist who works outdoors on home projects and needs reliable eye comfort.",
+      "ground_truth_need": "He wants sunglasses that provide reliable eye protection during outdoor DIY work, prioritizing durability and lens toughness. Comfort is important for extended wear, but style is secondary. He prefers a straightforward design that can handle dust and occasional impacts. Budget is practical, targeting $90 with a hard maximum of $140. He dislikes flimsy arms, lenses that scratch easily, and designs that feel purely decorative.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[durability for outdoor DIY work]].",
+        "I need [[tough lenses that resist scratches]].",
+        "My budget is [[around $90, max $140]].",
+        "Comfort matters for [[wearing them for long projects]].",
+        "I prefer [[simple, no-nonsense designs]].",
+        "UV protection is [[important for outdoor tasks]].",
+        "I want to avoid [[decorative, fragile frames]]."
+      ]
+    },
+    {
+      "id": "sunglasses_051",
+      "gender": "unspecified",
+      "background": "Minimalist traveler who wants one dependable pair for daily life and vacations.",
+      "ground_truth_need": "They want a single versatile pair of sunglasses that works for daily errands, travel, and light outdoor activity. Balance is the key priority: decent durability, comfort, and style without extremes. Budget is moderate, targeting $100 with a hard maximum of $150. They prefer neutral styling and dependable lens quality. They dislike specialized designs that only work in narrow contexts.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[one versatile pair for many situations]].",
+        "I want [[balanced comfort and durability]].",
+        "My budget is [[around $100, max $150]].",
+        "Lens quality should be [[reliable for daily use]].",
+        "I prefer [[neutral, understated styling]].",
+        "UV protection is [[important but expected]].",
+        "I want to avoid [[highly specialized designs]]."
+      ]
+    },
+    {
+      "id": "sunglasses_052",
+      "gender": "male",
+      "background": "Angler on a budget who fishes occasionally and wants better performance than cheap sunglasses.",
+      "ground_truth_need": "He wants polarized sunglasses for fishing without paying premium prices. Glare reduction is the main driver, followed by acceptable durability for occasional trips. Lens clarity should be good enough to see into the water. Budget is tight, targeting $60 with a hard maximum of $90. He dislikes fragile frames and overly dark tints that reduce visibility.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[polarized lenses for fishing glare]].",
+        "I want [[clear enough optics to see into the water]].",
+        "My budget is [[around $60, max $90]].",
+        "Durability matters for [[occasional outdoor trips]].",
+        "I prefer [[simple, functional designs]].",
+        "Comfort matters, but [[only for a few hours]].",
+        "I want to avoid [[overly dark lenses]]."
+      ]
+    },
+    {
+      "id": "sunglasses_053",
+      "gender": "female",
+      "background": "Office professional who wants a refined pair for lunch walks and commuting.",
+      "ground_truth_need": "She wants sunglasses that look polished and professional while still offering real eye protection. A refined appearance is the primary driver, followed by comfort for short daily wear. Lens quality should be reliable but doesn\u2019t need to be extreme. Budget is mid-range, targeting $130 with a hard maximum of $190. She dislikes sporty aesthetics, bulky frames, and loud branding.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[a polished, professional appearance]].",
+        "Comfort matters for [[daily commuting and lunch walks]].",
+        "My budget is [[around $130, max $190]].",
+        "UV protection is [[important for regular outdoor time]].",
+        "I prefer [[slim, refined frames]].",
+        "Lens clarity should be [[good but not extreme]].",
+        "I want to avoid [[sporty or bulky designs]]."
+      ]
+    },
+    {
+      "id": "sunglasses_054",
+      "gender": "male",
+      "background": "Surfer who spends hours in bright sun and salty water.",
+      "ground_truth_need": "He needs sunglasses that can handle saltwater exposure and intense glare, prioritizing secure fit and water performance. They must stay on in active conditions and provide strong polarization. Durability is critical, but comfort matters for long sessions. Budget is higher for performance, targeting $170 with a hard maximum of $250. He dislikes heavy frames and lenses that smear easily when wet.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[staying secure during active water use]].",
+        "I need [[strong polarization for ocean glare]].",
+        "My budget is [[around $170, max $250]].",
+        "Durability matters for [[saltwater exposure]].",
+        "Comfort matters for [[long sessions in the sun]].",
+        "I prefer [[lightweight frames]].",
+        "I want to avoid [[lenses that smear when wet]]."
+      ]
+    },
+    {
+      "id": "sunglasses_055",
+      "gender": "unspecified",
+      "background": "Library worker who is sensitive to pressure and headaches from tight eyewear.",
+      "ground_truth_need": "They want sunglasses that feel gentle on the face, prioritizing comfort and low pressure above all else. Lenses should provide standard UV protection, but performance needs are modest. They prefer lightweight frames with soft contact points. Budget is limited, targeting $55 with a hard maximum of $85. They dislike stiff arms, tight nose bridges, and heavy materials.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[minimal pressure and all-day comfort]].",
+        "I need [[lightweight frames that don\u2019t cause headaches]].",
+        "My budget is [[around $55, max $85]].",
+        "UV protection is [[important but standard is fine]].",
+        "I prefer [[soft contact points on the nose and ears]].",
+        "Style is secondary to [[physical comfort]].",
+        "I want to avoid [[stiff or heavy materials]]."
+      ]
+    },
+    {
+      "id": "sunglasses_056",
+      "gender": "male",
+      "background": "Car enthusiast who enjoys long scenic drives and values optical clarity.",
+      "ground_truth_need": "He wants sunglasses that enhance the driving experience by improving clarity and reducing glare without muting colors. Optical quality is the top priority, followed by comfort for extended wear. He prefers classic styles that suit casual and dressed-up driving. Budget is moderate-high, targeting $150 with a hard maximum of $220. He dislikes overly dark lenses, distortion, and cheap-feeling frames.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[excellent optical clarity for driving]].",
+        "I want [[glare reduction without color dulling]].",
+        "My budget is [[around $150, max $220]].",
+        "Comfort matters for [[long scenic drives]].",
+        "I prefer [[classic, timeless styles]].",
+        "Build quality should feel [[solid and premium]].",
+        "I want to avoid [[overly dark or distorted lenses]]."
+      ]
+    },
+    {
+      "id": "sunglasses_057",
+      "gender": "female",
+      "background": "High school teacher who supervises outdoor activities and wants reliable sun protection.",
+      "ground_truth_need": "She wants dependable sunglasses for daily outdoor supervision, prioritizing durability and ease of wear. Lenses must provide consistent UV protection and reasonable clarity. Comfort matters for repeated on-off use throughout the day. Budget is conservative, targeting $75 with a hard maximum of $120. She dislikes fragile frames and styles that feel too trendy or distracting.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My main priority is [[durability for daily outdoor supervision]].",
+        "UV protection is [[essential for being outside often]].",
+        "My budget is [[around $75, max $120]].",
+        "Comfort matters for [[frequent on-off wear]].",
+        "I prefer [[simple, practical styles]].",
+        "Lens clarity should be [[consistent and reliable]].",
+        "I want to avoid [[overly trendy designs]]."
+      ]
+    },
+    {
+      "id": "sunglasses_058",
+      "gender": "unspecified",
+      "background": "Artist who works outdoors and indoors and wants neutral color perception.",
+      "ground_truth_need": "They need sunglasses that protect eyes without altering color perception too much, making color neutrality the top priority. Glare reduction is important but secondary to accurate colors. Comfort and lightweight design matter for intermittent wear. Budget is moderate, targeting $95 with a hard maximum of $140. They dislike strong color casts, mirrored lenses, and heavy frames.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My biggest priority is [[minimal color distortion]].",
+        "I want [[natural-looking colors through the lenses]].",
+        "My budget is [[around $95, max $140]].",
+        "Glare reduction is [[important but secondary]].",
+        "Comfort matters for [[switching between indoor and outdoor]].",
+        "I prefer [[lightweight designs]].",
+        "I want to avoid [[mirrored or heavily tinted lenses]]."
+      ]
+    },
+    {
+      "id": "sunglasses_059",
+      "gender": "male",
+      "background": "Retiree who spends time gardening and walking outdoors daily.",
+      "ground_truth_need": "He wants comfortable, easy-to-wear sunglasses for everyday outdoor activities, prioritizing comfort and ease of use. Lenses should provide standard UV protection and decent glare reduction. Durability matters but he\u2019s gentle with his belongings. Budget is modest, targeting $60 with a hard maximum of $100. He dislikes tight fits, heavy frames, and complicated adjustments.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[easy, comfortable everyday wear]].",
+        "I need [[a fit that doesn\u2019t feel tight]].",
+        "My budget is [[around $60, max $100]].",
+        "UV protection is [[important for daily outdoor time]].",
+        "I prefer [[lightweight frames]].",
+        "Glare reduction should be [[good enough for gardening]].",
+        "I want to avoid [[complicated adjustments]]."
+      ]
+    },
+    {
+      "id": "sunglasses_060",
+      "gender": "unspecified",
+      "background": "Careful buyer replacing a long-used pair and hoping the next one lasts just as long.",
+      "ground_truth_need": "They want sunglasses with proven longevity, prioritizing build quality and reliable materials. They value consistency over novelty and prefer designs that won\u2019t change much year to year. Lens replacement options are a bonus but not mandatory. Budget is planned, targeting $140 with a hard maximum of $200. They dislike flimsy hinges, trendy shapes, and anything that feels designed to be replaced quickly.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My top priority is [[long-term build quality]].",
+        "I want [[materials that hold up over years]].",
+        "My budget is [[around $140, max $200]].",
+        "I prefer [[consistent designs over trends]].",
+        "Lens replacement is [[nice but not required]].",
+        "Comfort matters for [[regular daily wear]].",
+        "I want to avoid [[products meant to be disposable]]."
+      ]
+    },
+    {
+      "id": "sunglasses_061",
+      "gender": "male",
+      "background": "Startup founder who works long hours and frequently moves between indoor meetings and outdoor errands.",
+      "ground_truth_need": "He wants sunglasses that transition smoothly between indoor and outdoor environments, prioritizing visual comfort and reduced eye strain. Lenses that are too dark are a dealbreaker because he often keeps them on briefly indoors. Comfort and lightweight feel matter for long days. He prefers a clean, professional look rather than sporty designs. Budget is moderate-high, targeting $140 with a hard maximum of $200. He dislikes bulky frames, aggressive tints, and anything that feels flashy or distracting in meetings.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My top priority is [[lenses that don\u2019t feel too dark when stepping indoors]].",
+        "I want [[reduced eye strain over long days]].",
+        "My budget is [[around $140, max $200]].",
+        "Comfort matters for [[wearing them on and off all day]].",
+        "I prefer [[a professional, understated look]].",
+        "I want [[lightweight frames]].",
+        "I want to avoid [[sporty or flashy designs]]."
+      ]
+    },
+    {
+      "id": "sunglasses_062",
+      "gender": "female",
+      "background": "Outdoor wedding photographer who spends full days shooting in bright, unpredictable light.",
+      "ground_truth_need": "She needs sunglasses that provide reliable UV protection and glare reduction without interfering with seeing true colors while shooting. Color accuracy is the primary requirement, followed by comfort for all-day wear. She prefers a flattering but neutral style that won\u2019t distract clients. Budget is higher due to professional use, targeting $180 with a hard maximum of $260. She dislikes mirrored lenses, heavy frames, and strong color casts that affect editing decisions later.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[accurate color perception while shooting]].",
+        "I need [[good glare reduction in harsh sunlight]].",
+        "My budget is [[around $180, max $260]].",
+        "Comfort matters for [[wearing them all day at events]].",
+        "I prefer [[a neutral, flattering style]].",
+        "UV protection is [[non-negotiable for outdoor work]].",
+        "I want to avoid [[mirrored or color-shifting lenses]]."
+      ]
+    },
+    {
+      "id": "sunglasses_063",
+      "gender": "unspecified",
+      "background": "Frequent public transit user who walks long distances in the city.",
+      "ground_truth_need": "They want sunglasses that stay comfortable and stable during long urban walks, prioritizing fit and lightness. Lens quality should handle reflections off buildings without causing eye fatigue. Style should be simple and versatile for daily wear. Budget is modest, targeting $75 with a hard maximum of $115. They dislike frames that slide down when sweating and lenses that feel overly dark in shaded streets.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[a stable fit for long city walks]].",
+        "I want [[lenses that handle urban glare]].",
+        "My budget is [[around $75, max $115]].",
+        "Comfort matters for [[walking long distances]].",
+        "I prefer [[a simple, everyday look]].",
+        "I don\u2019t want [[overly dark lenses in shaded areas]].",
+        "I want to avoid [[frames that slide when I sweat]]."
+      ]
+    },
+    {
+      "id": "sunglasses_064",
+      "gender": "male",
+      "background": "Mechanical engineer who values precision and consistency in tools and accessories.",
+      "ground_truth_need": "He wants sunglasses with consistent optical performance and solid mechanical construction. Lens distortion is a dealbreaker, and hinge quality is almost as important as optics. He prefers understated designs and cares little about brand prestige. Budget is moderate, targeting $160 with a hard maximum of $230. He dislikes loose tolerances, squeaky hinges, and coatings that degrade unevenly over time.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My top priority is [[distortion-free, consistent optics]].",
+        "I need [[precise, durable hinge construction]].",
+        "My budget is [[around $160, max $230]].",
+        "I prefer [[understated, functional designs]].",
+        "Brand matters less than [[engineering quality]].",
+        "I want [[coatings that wear evenly]].",
+        "I want to avoid [[anything that feels loosely built]]."
+      ]
+    },
+    {
+      "id": "sunglasses_065",
+      "gender": "female",
+      "background": "Daily runner who trains on sunny suburban streets and parks.",
+      "ground_truth_need": "She needs sunglasses that stay put during runs, prioritizing non-slip fit above all else. Lenses should provide enough contrast to see uneven pavement clearly. Lightweight construction and breathability matter to reduce sweat buildup. Budget is moderate, targeting $95 with a hard maximum of $140. She dislikes heavy frames, nose pads that slip when sweaty, and lenses that fog easily.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My biggest priority is [[a non-slip fit for running]].",
+        "I want [[clear contrast for seeing pavement]].",
+        "My budget is [[around $95, max $140]].",
+        "Lightweight feel matters for [[long runs]].",
+        "I need [[frames that handle sweat well]].",
+        "UV protection is [[important for training outdoors]].",
+        "I want to avoid [[fogging during workouts]]."
+      ]
+    },
+    {
+      "id": "sunglasses_066",
+      "gender": "unspecified",
+      "background": "Minimalist professional who prefers owning very few but high-quality accessories.",
+      "ground_truth_need": "They want one premium pair of sunglasses that can handle daily use for years, prioritizing durability and timeless design. Repairability and lens replacement options are a strong preference. Style should be classic and versatile. Budget is intentionally high, targeting $200 with a hard maximum of $300. They dislike trend-driven designs and anything that feels disposable or cheaply finished.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My top priority is [[long-term durability over trends]].",
+        "I want [[a timeless design that won\u2019t age quickly]].",
+        "My budget is [[around $200, max $300]].",
+        "I\u2019d like [[options for lens replacement or repair]].",
+        "Comfort matters for [[daily wear]].",
+        "I prefer [[high-quality materials and finishes]].",
+        "I want to avoid [[fast-fashion eyewear]]."
+      ]
+    },
+    {
+      "id": "sunglasses_067",
+      "gender": "male",
+      "background": "Weekend golfer who spends several hours under direct sun.",
+      "ground_truth_need": "He wants sunglasses that reduce glare on the course while maintaining depth perception for tracking the ball. Optical clarity and contrast are the main drivers, followed by comfort for long rounds. He prefers a sporty but not aggressive look. Budget is moderate-high, targeting $150 with a hard maximum of $220. He dislikes lenses that flatten contrast and frames that press uncomfortably under hats.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[good contrast and depth perception]].",
+        "I need [[glare reduction for bright fairways]].",
+        "My budget is [[around $150, max $220]].",
+        "Comfort matters for [[long rounds of golf]].",
+        "I prefer [[a sporty but clean look]].",
+        "I want [[frames that work well with hats]].",
+        "I want to avoid [[flat-looking lenses]]."
+      ]
+    },
+    {
+      "id": "sunglasses_068",
+      "gender": "female",
+      "background": "Museum guide who moves between indoor galleries and outdoor courtyards.",
+      "ground_truth_need": "She wants sunglasses that don\u2019t require constant removal when transitioning between indoor and outdoor spaces. Moderate tint and visual comfort are the top priorities. Style should be subtle and professional. Budget is moderate, targeting $90 with a hard maximum of $140. She dislikes overly dark lenses, reflective coatings, and frames that feel too casual for work.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My main priority is [[not needing to take them off constantly indoors]].",
+        "I want [[a moderate tint that stays comfortable]].",
+        "My budget is [[around $90, max $140]].",
+        "Style should be [[professional and subtle]].",
+        "Comfort matters for [[frequent transitions]].",
+        "UV protection is [[important outdoors]].",
+        "I want to avoid [[highly reflective lenses]]."
+      ]
+    },
+    {
+      "id": "sunglasses_069",
+      "gender": "male",
+      "background": "Outdoor handyman who works on different sites and needs dependable eye comfort.",
+      "ground_truth_need": "He wants sunglasses that can handle daily outdoor work, prioritizing durability and lens toughness. Fit needs to be secure without squeezing. Style is secondary to function. Budget is practical, targeting $80 with a hard maximum of $120. He dislikes fragile arms, lenses that scratch easily, and designs that feel like fashion accessories rather than tools.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My top priority is [[durability for daily outdoor work]].",
+        "I need [[tough lenses that resist scratches]].",
+        "My budget is [[around $80, max $120]].",
+        "Fit should be [[secure without squeezing]].",
+        "UV protection is [[important for long days outside]].",
+        "I prefer [[simple, tool-like designs]].",
+        "I want to avoid [[fashion-first frames]]."
+      ]
+    },
+    {
+      "id": "sunglasses_070",
+      "gender": "unspecified",
+      "background": "Occasional hiker who wants one reliable pair for weekend trails.",
+      "ground_truth_need": "They want sunglasses suitable for hiking that provide decent glare reduction and stay comfortable during movement. Durability is important but expectations are moderate. They prefer a neutral look that also works casually. Budget is modest, targeting $65 with a hard maximum of $100. They dislike heavy frames, poor grip on the nose, and lenses that wash out contrast on trails.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My main priority is [[comfort and stability while hiking]].",
+        "I want [[decent glare reduction on trails]].",
+        "My budget is [[around $65, max $100]].",
+        "I prefer [[a neutral look for casual wear]].",
+        "Durability matters, but [[not extreme ruggedness]].",
+        "I want [[good contrast for uneven terrain]].",
+        "I want to avoid [[heavy or slippery frames]]."
+      ]
+    },
+    {
+      "id": "sunglasses_071",
+      "gender": "female",
+      "background": "Interior designer who values aesthetics and subtle luxury.",
+      "ground_truth_need": "She wants sunglasses that feel refined and elegant, with design and materials as the top priority. Comfort and lens quality must still meet daily-use standards. She prefers understated luxury over loud branding. Budget is high, targeting $220 with a hard maximum of $320. She dislikes cheap-feeling finishes, bulky shapes, and overly sporty elements.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[refined, elegant design]].",
+        "I want [[high-quality materials and finish]].",
+        "My budget is [[around $220, max $320]].",
+        "Comfort matters for [[regular daily use]].",
+        "I prefer [[subtle luxury over bold branding]].",
+        "Lens quality should be [[good but discreet]].",
+        "I want to avoid [[sporty or bulky styles]]."
+      ]
+    },
+    {
+      "id": "sunglasses_072",
+      "gender": "male",
+      "background": "Early-morning commuter who drives east into the rising sun.",
+      "ground_truth_need": "He needs sunglasses that specifically handle low-angle morning glare, prioritizing glare reduction without crushing brightness. Driving visibility is the key dealbreaker. Comfort matters for daily use, but style is secondary. Budget is moderate, targeting $90 with a hard maximum of $140. He dislikes overly dark lenses, strong color casts, and frames that pinch behind the ears.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[reducing low-angle morning glare]].",
+        "I want [[clear visibility without heavy darkening]].",
+        "My budget is [[around $90, max $140]].",
+        "Comfort matters for [[daily commuting]].",
+        "UV protection is [[important but expected]].",
+        "I prefer [[neutral color tones]].",
+        "I want to avoid [[frames that pinch my ears]]."
+      ]
+    },
+    {
+      "id": "sunglasses_073",
+      "gender": "unspecified",
+      "background": "Student photographer experimenting with outdoor portrait shoots.",
+      "ground_truth_need": "They want sunglasses that protect eyes while allowing them to accurately judge lighting during shoots. Color accuracy and moderate glare reduction are the main drivers. Budget is limited, targeting $70 with a hard maximum of $110. Comfort matters for intermittent wear. They dislike strong tints, mirrored lenses, and anything that makes scenes look dramatically different from reality.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[accurate color and lighting perception]].",
+        "I want [[moderate glare reduction, not extreme tint]].",
+        "My budget is [[around $70, max $110]].",
+        "Comfort matters for [[on-and-off shooting]].",
+        "UV protection is [[important outdoors]].",
+        "I prefer [[simple, unobtrusive frames]].",
+        "I want to avoid [[mirrored or dramatic lenses]]."
+      ]
+    },
+    {
+      "id": "sunglasses_074",
+      "gender": "male",
+      "background": "Warehouse cyclist who rides short distances between job sites.",
+      "ground_truth_need": "He wants sunglasses that provide basic protection from sun and debris during short bike rides. Fit stability is important, but performance expectations are moderate. Budget is tight, targeting $50 with a hard maximum of $80. He prefers simple designs that can be replaced if lost. He dislikes fragile frames and lenses that scratch immediately.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My main priority is [[staying secure during short bike rides]].",
+        "I want [[basic protection from wind and debris]].",
+        "My budget is [[around $50, max $80]].",
+        "Durability matters for [[daily commuting]].",
+        "I prefer [[simple, replaceable designs]].",
+        "Comfort matters, but [[rides are short]].",
+        "I want to avoid [[lenses that scratch instantly]]."
+      ]
+    },
+    {
+      "id": "sunglasses_075",
+      "gender": "female",
+      "background": "Suburban parent who watches kids\u2019 sports outdoors on weekends.",
+      "ground_truth_need": "She wants sunglasses that are comfortable for sitting and standing outdoors for hours, prioritizing comfort and glare reduction. Lenses should handle bright fields without making everything too dark. Budget is moderate, targeting $85 with a hard maximum of $130. Style should be casual and friendly. She dislikes tight fits, heavy frames, and harsh mirrored lenses.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[comfortable wear for long games]].",
+        "I need [[glare reduction on bright fields]].",
+        "My budget is [[around $85, max $130]].",
+        "I want [[lenses that aren\u2019t overly dark]].",
+        "Style should be [[casual and approachable]].",
+        "UV protection is [[important outdoors]].",
+        "I want to avoid [[harsh mirrored finishes]]."
+      ]
+    },
+    {
+      "id": "sunglasses_076",
+      "gender": "unspecified",
+      "background": "Data analyst who is sensitive to eye fatigue from bright reflections.",
+      "ground_truth_need": "They want sunglasses that reduce glare and eye fatigue without distorting colors, prioritizing visual comfort. Lenses should be gentle on the eyes during walks and short drives. Budget is moderate, targeting $100 with a hard maximum of $150. They dislike strong color casts, heavy frames, and lenses that feel too dark too quickly.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[reducing eye fatigue from glare]].",
+        "I want [[natural color perception]].",
+        "My budget is [[around $100, max $150]].",
+        "Comfort matters for [[short daily use]].",
+        "I prefer [[lightweight frames]].",
+        "UV protection is [[important but standard is fine]].",
+        "I want to avoid [[heavy tint or distortion]]."
+      ]
+    },
+    {
+      "id": "sunglasses_077",
+      "gender": "male",
+      "background": "Road trip enthusiast who drives long distances across varied landscapes.",
+      "ground_truth_need": "He wants sunglasses that enhance long drives by reducing glare and keeping vision sharp across changing scenery. Optical clarity is the top priority, followed by comfort for hours of wear. Style should be classic. Budget is moderate-high, targeting $160 with a hard maximum of $230. He dislikes overly dark lenses, visual distortion, and frames that cause pressure points.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[clear, sharp vision on long drives]].",
+        "I need [[glare reduction across varied landscapes]].",
+        "My budget is [[around $160, max $230]].",
+        "Comfort matters for [[wearing them for hours]].",
+        "I prefer [[classic, timeless styling]].",
+        "Build quality should feel [[solid and dependable]].",
+        "I want to avoid [[pressure points or distortion]]."
+      ]
+    },
+    {
+      "id": "sunglasses_078",
+      "gender": "female",
+      "background": "Marketing consultant who attends outdoor client events and presentations.",
+      "ground_truth_need": "She wants sunglasses that look professional and polished while offering real eye protection at outdoor events. Appearance is the top driver, followed by comfort and lens clarity. Budget is mid-to-high, targeting $170 with a hard maximum of $240. She dislikes sporty designs, loud branding, and lenses that reflect too much light in conversations.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[a polished, professional look]].",
+        "I need [[lens clarity that doesn\u2019t distract in conversation]].",
+        "My budget is [[around $170, max $240]].",
+        "Comfort matters for [[wearing them at events]].",
+        "UV protection is [[important for outdoor work]].",
+        "I prefer [[subtle branding]].",
+        "I want to avoid [[sporty or flashy styles]]."
+      ]
+    },
+    {
+      "id": "sunglasses_079",
+      "gender": "unspecified",
+      "background": "Value-focused shopper replacing multiple broken cheap pairs.",
+      "ground_truth_need": "They want sunglasses that finally last longer than a season, prioritizing durability over price alone. Budget still matters, but they\u2019re willing to spend more than before if it pays off. Target budget is $95 with a hard maximum of $140. Lens quality should be decent for everyday use. They dislike flimsy frames, weak hinges, and lenses that scratch within weeks.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[not having them break after one season]].",
+        "I\u2019m willing to spend more, but [[only if durability improves]].",
+        "My budget is [[around $95, max $140]].",
+        "Lens quality should be [[good for daily wear]].",
+        "Comfort matters for [[regular use]].",
+        "I want [[solid hinge construction]].",
+        "I want to avoid [[cheap-feeling materials]]."
+      ]
+    },
+    {
+      "id": "sunglasses_080",
+      "gender": "male",
+      "background": "Former cheap-sunglasses buyer upgrading for the first time.",
+      "ground_truth_need": "He wants his first \u2018real\u2019 pair of sunglasses, prioritizing noticeable quality improvement and durability. He wants something that feels solid and protects his eyes better than gas-station pairs. Budget is cautious but flexible, targeting $100 with a hard maximum of $150. Style should be familiar and not intimidating. He dislikes overly technical features, confusing marketing, and extreme prices.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[a clear step up in quality from cheap pairs]].",
+        "I want [[better durability and eye protection]].",
+        "My budget is [[around $100, max $150]].",
+        "I prefer [[a familiar, easygoing style]].",
+        "Comfort matters for [[everyday wear]].",
+        "Lens quality should be [[noticeably better]].",
+        "I want to avoid [[overly technical or confusing features]]."
+      ]
+    },
+    {
+      "id": "sunglasses_081",
+      "gender": "female",
+      "background": "Newly promoted manager who wants one dependable pair of sunglasses that looks polished in professional settings.",
+      "ground_truth_need": "She wants sunglasses that read as professional and refined for commuting and outdoor lunches, prioritizing a clean, sophisticated look. Comfort is important for regular wear, and lens clarity must be good enough for driving without excessive dimming. She prefers subtle branding and classic shapes rather than sporty styles. Budget is mid-range, targeting $150 with a hard maximum of $220, and she\u2019s willing to pay for better materials and finish. She dislikes flashy logos, overly mirrored lenses, and frames that feel cheap or squeaky.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[a polished, professional look]].",
+        "I need [[comfortable fit for regular commuting]].",
+        "My budget is [[around $150, max $220]].",
+        "I want [[good driving clarity without extreme dark tint]].",
+        "I prefer [[subtle branding rather than big logos]].",
+        "I like [[classic shapes over sporty frames]].",
+        "I want to avoid [[mirrored lenses that feel flashy]]."
+      ]
+    },
+    {
+      "id": "sunglasses_082",
+      "gender": "male",
+      "background": "Beach lifeguard who\u2019s constantly in sun and salt spray and wants gear that survives daily abuse.",
+      "ground_truth_need": "He needs sunglasses that can take harsh conditions: salt spray, sweat, sand, and drops. Durability is the top dealbreaker, followed closely by secure fit so they don\u2019t fall off while moving. Polarization is strongly preferred for glare off water. Budget is moderate because he might still lose them, targeting $110 with a hard maximum of $160. He dislikes slippery nose pieces, lenses that scratch quickly from sand, and frames that feel fragile at the hinges.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[durability in salt, sand, and sweat]].",
+        "I need [[a secure fit that won\u2019t fall off while moving]].",
+        "My budget is [[around $110, max $160]].",
+        "Polarization is [[important for water glare]].",
+        "I want [[lenses that resist scratches from sand]].",
+        "Comfort matters for [[wearing them all shift]].",
+        "I want to avoid [[weak hinges that loosen fast]]."
+      ]
+    },
+    {
+      "id": "sunglasses_083",
+      "gender": "unspecified",
+      "background": "Graduate student on a tight budget who keeps breaking cheap sunglasses in backpacks and jacket pockets.",
+      "ground_truth_need": "They want sunglasses that can handle rough daily handling without bending or snapping, making durability the primary driver. Budget is highly constrained, so they need strong value and low regret if lost, targeting $40 with a hard maximum of $70. UV protection is required, while polarization is optional. They prefer simple, neutral styling for campus. They dislike flimsy plastic, coatings that peel, and lenses that scratch within days.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[a frame that won\u2019t bend or snap in my bag]].",
+        "My budget is [[around $40, max $70]].",
+        "UV protection is [[non-negotiable for me]].",
+        "I want [[good value since I might lose them]].",
+        "Polarization is [[nice but not required]].",
+        "I prefer [[neutral styling for everyday campus wear]].",
+        "I want to avoid [[coatings that peel or wear off]]."
+      ]
+    },
+    {
+      "id": "sunglasses_084",
+      "gender": "male",
+      "background": "Motorcycle commuter who needs eyewear that works under a helmet and stays stable at speed.",
+      "ground_truth_need": "He needs sunglasses compatible with a motorcycle helmet, prioritizing thin arms that don\u2019t break the helmet seal and a stable fit at speed. Lenses should protect from wind and debris while keeping road visibility clear. Budget is moderate-high because this is daily gear, targeting $140 with a hard maximum of $210. He prefers wrap coverage but not painful clamping. He dislikes thick temples, fogging, and lenses that scratch easily from frequent cleaning.",
+      "context_trail": [
+        "I need sunglasses.",
+        "The main requirement is [[helmet compatibility without thick arms]].",
+        "I need [[stability at speed so they don\u2019t shift]].",
+        "My budget is [[around $140, max $210]].",
+        "I want [[protection from wind and debris]].",
+        "I prefer [[wrap coverage without painful pressure]].",
+        "Fogging is an issue, so [[anti-fog behavior matters]].",
+        "I want to avoid [[lenses that scratch from cleaning]]."
+      ]
+    },
+    {
+      "id": "sunglasses_085",
+      "gender": "female",
+      "background": "Frequent flyer who wants compact sunglasses that pack well and won\u2019t fail at the hinges.",
+      "ground_truth_need": "She wants compact or foldable sunglasses for travel, prioritizing hinge reliability and overall sturdiness so the folding design isn\u2019t a weak point. Lens quality and UV protection must still be solid for sightseeing. Style should be classic and versatile across outfits. Budget is higher for a travel staple, targeting $190 with a hard maximum of $280. She dislikes gimmicky folding mechanisms, wobbly arms, and frames that loosen after a few trips.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[a compact or folding pair that\u2019s truly sturdy]].",
+        "I need [[hinges that won\u2019t loosen over time]].",
+        "My budget is [[around $190, max $280]].",
+        "UV protection is [[important for travel days]].",
+        "I want [[lens quality good enough for sightseeing]].",
+        "I prefer [[a classic style that works with everything]].",
+        "I want to avoid [[anything that feels like a gimmick]]."
+      ]
+    },
+    {
+      "id": "sunglasses_086",
+      "gender": "unspecified",
+      "background": "Office worker with prescription glasses who wants comfortable fit-over sunglasses for commuting and errands.",
+      "ground_truth_need": "They need sunglasses that fit over prescription frames comfortably, making fit-over compatibility the top dealbreaker. They want good coverage to block side light and a stable feel when walking. Distortion-free optics are important so the layered lenses don\u2019t cause visual weirdness. Budget is modest, targeting $75 with a hard maximum of $120. They dislike pinching at the temples, bulky overshields that look awkward, and lenses that warp vision.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My main requirement is [[they must fit comfortably over my glasses]].",
+        "I want [[good coverage that blocks side light]].",
+        "My budget is [[around $75, max $120]].",
+        "I need [[distortion-free optics]].",
+        "Comfort matters, especially [[no pinching at the temples]].",
+        "I prefer [[a look that isn\u2019t overly bulky]].",
+        "I want to avoid [[overshields that wobble when walking]]."
+      ]
+    },
+    {
+      "id": "sunglasses_087",
+      "gender": "male",
+      "background": "Outdoor guide who spends long days in bright conditions and wants easy maintenance and serviceability.",
+      "ground_truth_need": "He needs sunglasses for heavy outdoor use, prioritizing longevity and the ability to replace lenses rather than trashing the whole frame. Glare reduction and UV protection must be reliable for guiding. Fit should be secure during activity. Budget is planned, targeting $160 with a hard maximum of $240, and he\u2019ll pay more if service and parts availability are strong. He dislikes disposable builds, proprietary dead-end parts, and hinges that loosen mid-season.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My top priority is [[being able to replace lenses instead of replacing the whole pair]].",
+        "I need [[reliable durability for constant outdoor use]].",
+        "My budget is [[around $160, max $240]].",
+        "UV protection is [[essential for guiding]].",
+        "I want [[strong glare reduction in bright conditions]].",
+        "Fit should be [[secure during activity]].",
+        "I want to avoid [[hinges that loosen quickly]]."
+      ]
+    },
+    {
+      "id": "sunglasses_088",
+      "gender": "female",
+      "background": "Style-conscious buyer who wants a designer statement piece but hates fragile luxury items.",
+      "ground_truth_need": "She wants designer sunglasses with noticeable style impact, prioritizing aesthetics and premium finish. However, durability is a close second because she\u2019s had expensive frames break before. She prefers recognizable branding but not obnoxious logos. Budget is high, targeting $300 with a hard maximum of $450. Comfort matters for long brunches and events. She dislikes flimsy arms, cheap-feeling acetate, and lenses that scratch easily despite the price.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[a designer look that makes a statement]].",
+        "I still need [[durability that matches the luxury price]].",
+        "My budget is [[around $300, max $450]].",
+        "I want [[premium materials and finish]].",
+        "I prefer [[recognizable branding without huge logos]].",
+        "Comfort matters for [[wearing them at events]].",
+        "I want to avoid [[lenses that scratch easily]]."
+      ]
+    },
+    {
+      "id": "sunglasses_089",
+      "gender": "male",
+      "background": "Budget driver who tried cheap polarized aviators online and hated how dark they made everything look.",
+      "ground_truth_need": "He wants driving sunglasses that keep the world bright and clear while still cutting glare, making brightness preservation the key dealbreaker. Polarization is welcome only if it doesn\u2019t make scenes gloomy. He prefers aviator styling but prioritizes lens performance over aesthetics. Budget is strict, targeting $60 with a hard maximum of $85. He dislikes heavy tints, distortion, and weak nose supports that break or dig into the face.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[keeping vision bright and clear while driving]].",
+        "I can\u2019t deal with [[lenses that make everything feel gloomy]].",
+        "My budget is [[around $60, max $85]].",
+        "I want [[glare reduction that actually helps]].",
+        "Polarization is [[only good if it doesn\u2019t darken too much]].",
+        "I prefer [[aviator styling]].",
+        "I want to avoid [[nose supports that break or pinch]]."
+      ]
+    },
+    {
+      "id": "sunglasses_090",
+      "gender": "unspecified",
+      "background": "Camper and paddler who wants sunglasses that survive sand, water, and being shoved into dry bags.",
+      "ground_truth_need": "They need rugged sunglasses for camping and canoe trips, prioritizing durability and scratch resistance due to sand and grit. Lens quality should be decent for open-water glare, and UV protection is required. Budget is moderate, targeting $100 with a hard maximum of $150. They prefer a versatile look that works in town too. They dislike delicate frames, lenses that scratch immediately, and hinges that loosen when wet.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[rugged durability for camping and paddling]].",
+        "I really need [[scratch resistance because sand destroys lenses]].",
+        "My budget is [[around $100, max $150]].",
+        "UV protection is [[important for long days outside]].",
+        "I want [[good glare handling on open water]].",
+        "I prefer [[a versatile look for town too]].",
+        "I want to avoid [[hinges that loosen after getting wet]]."
+      ]
+    },
+    {
+      "id": "sunglasses_091",
+      "gender": "male",
+      "background": "Big-headed buyer who struggles with tight frames and wants durable aviators without paying for brand hype.",
+      "ground_truth_need": "He needs sunglasses that fit a larger head comfortably, making sizing and comfort the top priority. Durability is next because he\u2019s rough on glasses and has broken many. He prefers aviator or oversized styles and wants decent lens quality for driving. Budget is value-focused, targeting $55 with a hard maximum of $80, and he actively avoids paying for inflated brand names. He dislikes tight temples, flimsy hinges, and lenses that scratch quickly.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[a comfortable fit for a larger head]].",
+        "I need [[durability because I\u2019m rough on my glasses]].",
+        "My budget is [[around $55, max $80]].",
+        "I prefer [[aviator or oversized styles]].",
+        "I want [[decent clarity for driving]].",
+        "I\u2019m trying to avoid [[paying for brand hype]].",
+        "I want to avoid [[tight temples and flimsy hinges]]."
+      ]
+    },
+    {
+      "id": "sunglasses_092",
+      "gender": "female",
+      "background": "Ski trip planner replacing broken sunglasses and wanting something that handles cold weather and bright snow glare.",
+      "ground_truth_need": "She wants sunglasses that survive winter conditions, prioritizing durability in cold weather and strong glare reduction on snow. Fit should be secure under hats or helmets without pressure. She prefers smaller frames that don\u2019t feel bulky. Budget is moderate-high, targeting $140 with a hard maximum of $210. She dislikes plastic that becomes brittle in the cold, lenses that wash out contrast on snow, and hinges that loosen after freezing temperatures.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[durability in cold winter conditions]].",
+        "I need [[strong glare reduction on snow]].",
+        "My budget is [[around $140, max $210]].",
+        "I prefer [[a smaller frame that isn\u2019t bulky]].",
+        "Fit should be [[secure under hats or helmets]].",
+        "I want [[good contrast, not washed-out snow vision]].",
+        "I want to avoid [[brittle plastic frames]]."
+      ]
+    },
+    {
+      "id": "sunglasses_093",
+      "gender": "unspecified",
+      "background": "Practical buyer who wants \u201cbuy once\u201d eyewear and is tired of peeling coatings and loose hinges.",
+      "ground_truth_need": "They want sunglasses that truly last, prioritizing overall build quality and durable coatings that don\u2019t peel or haze. Lens quality should be reliable with proper UV protection. Repairability and warranty support are important secondary factors. Budget is planned, targeting $150 with a hard maximum of $230. They prefer classic styling and dislike trendy shapes, flimsy hinges, and coatings that degrade after a year.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[long-lasting build quality]].",
+        "I need [[coatings that won\u2019t peel or haze]].",
+        "My budget is [[around $150, max $230]].",
+        "UV protection is [[non-negotiable]].",
+        "I\u2019d like [[good warranty or support]].",
+        "I prefer [[classic styling]].",
+        "I want to avoid [[hinges that loosen quickly]]."
+      ]
+    },
+    {
+      "id": "sunglasses_094",
+      "gender": "male",
+      "background": "Fitness coach who spends time outdoors and wants sporty sunglasses that still look normal off the clock.",
+      "ground_truth_need": "He wants sunglasses that stay secure during active movement, prioritizing fit and grip. Lens protection and glare reduction matter for coaching outdoors. He prefers a sporty silhouette that doesn\u2019t look overly extreme for casual wear. Budget is moderate, targeting $120 with a hard maximum of $170. He dislikes frames that slip with sweat, heavy designs, and overly mirrored lenses.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[a secure fit that handles sweat and movement]].",
+        "I need [[good glare reduction outdoors]].",
+        "My budget is [[around $120, max $170]].",
+        "I want [[a sporty look that still feels casual]].",
+        "Comfort matters for [[wearing them between sessions]].",
+        "UV protection is [[important for outdoor coaching]].",
+        "I want to avoid [[heavy or super mirrored frames]]."
+      ]
+    },
+    {
+      "id": "sunglasses_095",
+      "gender": "female",
+      "background": "Freelance writer who sits in parks and cafes and wants sunglasses that don\u2019t distort phone screens.",
+      "ground_truth_need": "She wants comfortable sunglasses for reading and writing outdoors, prioritizing compatibility with phone and laptop screens. She\u2019s sensitive to weird rainbow effects and blackout patterns caused by some polarized lenses. Comfort and moderate tint matter for long sessions. Budget is mid-range, targeting $95 with a hard maximum of $140. She prefers understated frames and dislikes aggressive sporty looks, overly dark lenses, and pressure points behind the ears.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[not messing up visibility on phone or laptop screens]].",
+        "I want [[comfortable wear for long park sessions]].",
+        "My budget is [[around $95, max $140]].",
+        "I prefer [[a moderate tint, not super dark]].",
+        "I like [[understated, simple frames]].",
+        "UV protection is [[important for being outside often]].",
+        "I want to avoid [[pressure points behind the ears]]."
+      ]
+    },
+    {
+      "id": "sunglasses_096",
+      "gender": "unspecified",
+      "background": "Delivery driver who hops in and out of vehicles all day and needs tough, practical sunglasses.",
+      "ground_truth_need": "They need sunglasses that withstand constant handling, drops, and being shoved into cupholders. Durability is the main dealbreaker, and lenses must stay clear enough for safe driving. Budget is pragmatic because replacements happen, targeting $70 with a hard maximum of $110. They prefer simple styles and decent scratch resistance. They dislike flimsy frames, loose hinges, and lenses that rapidly collect scratches.",
+      "context_trail": [
+        "I need sunglasses.",
+        "My top priority is [[durability for constant on-and-off driving use]].",
+        "I need [[clear visibility for safe driving]].",
+        "My budget is [[around $70, max $110]].",
+        "I want [[lenses that resist scratches]].",
+        "I prefer [[simple, practical styling]].",
+        "Comfort matters for [[wearing them many times a day]].",
+        "I want to avoid [[hinges that loosen quickly]]."
+      ]
+    },
+    {
+      "id": "sunglasses_097",
+      "gender": "male",
+      "background": "Ocean worker who spends days at sea and needs polarized lenses and durable frames that can be serviced.",
+      "ground_truth_need": "He needs sunglasses for heavy marine use, prioritizing strong polarization and durability in salty, bright conditions. He prefers blue-toned lenses for water glare and wants frames that can be repaired rather than replaced. Budget is higher due to constant exposure, targeting $200 with a hard maximum of $300. He dislikes fragile frames, poor warranty support, and lenses that delaminate or degrade despite careful cleaning.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[strong polarization for constant sea glare]].",
+        "I need [[durability in saltwater conditions]].",
+        "My budget is [[around $200, max $300]].",
+        "I prefer [[blue-toned lenses for water use]].",
+        "I want [[repairable frames instead of disposable ones]].",
+        "Warranty support is [[important to me]].",
+        "I want to avoid [[lenses that delaminate over time]]."
+      ]
+    },
+    {
+      "id": "sunglasses_098",
+      "gender": "female",
+      "background": "Budget-minded shopper who wants an upgrade from drugstore sunglasses but still worries about losing them.",
+      "ground_truth_need": "She wants a noticeable quality upgrade without stepping into luxury pricing, prioritizing value and durability. She has broken and scratched many cheap pairs and wants lenses that stay clear longer. Budget is the key constraint, targeting $60 with a hard maximum of $100. She prefers a flattering everyday style and reliable UV protection. She dislikes flimsy frames, lenses that scratch instantly, and paying extra just for a logo.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[getting better value than drugstore pairs]].",
+        "My budget is [[around $60, max $100]].",
+        "I need [[durability so they don\u2019t break quickly]].",
+        "I want [[lenses that resist scratching]].",
+        "UV protection is [[non-negotiable]].",
+        "I prefer [[a flattering everyday style]].",
+        "I want to avoid [[paying extra just for branding]]."
+      ]
+    },
+    {
+      "id": "sunglasses_099",
+      "gender": "unspecified",
+      "background": "Tech worker who wants discreet camera sunglasses for documentation but won\u2019t spend much because they\u2019re easy to lose.",
+      "ground_truth_need": "They want sunglasses with integrated video recording for occasional documentation during commutes and public interactions. Affordability is the top driver due to risk of loss or theft. Target budget is $80 with a hard maximum of $120. They prefer simple file transfer, acceptable audio/video, and a normal-looking frame. UV protection is desirable but secondary. They dislike bulky designs, complicated apps, and short battery life that makes recording unreliable.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My top priority is [[built-in video recording]].",
+        "I need [[a low price because I might lose them]].",
+        "My budget is [[around $80, max $120]].",
+        "I want [[simple file transfer without hassle]].",
+        "I prefer [[a normal-looking, discreet frame]].",
+        "Battery life should be [[enough for a commute]].",
+        "I want to avoid [[bulky designs that draw attention]]."
+      ]
+    },
+    {
+      "id": "sunglasses_100",
+      "gender": "male",
+      "background": "Collector of classic accessories who wants a long-lasting metal-framed pair that feels substantial and premium.",
+      "ground_truth_need": "He wants metal-frame sunglasses with excellent construction, prioritizing the feel and durability of the metal build. Optical clarity is important, but the frame material and hinge quality are the main dealbreakers. He prefers classic shapes and expects serviceability over time. Budget is high for a keeper piece, targeting $220 with a hard maximum of $320. He dislikes lightweight plastic, squeaky joints, and coatings that chip or peel after regular use.",
+      "context_trail": [
+        "I\u2019m looking for sunglasses.",
+        "My biggest priority is [[a high-quality metal frame with a substantial feel]].",
+        "I need [[hinges that stay tight and precise]].",
+        "My budget is [[around $220, max $320]].",
+        "I prefer [[classic shapes over trendy designs]].",
+        "Optical clarity should be [[excellent for everyday use]].",
+        "I want [[materials and finish that age well]].",
+        "I want to avoid [[plastic frames or peeling coatings]]."
+      ]
+    }
+  ]
+}

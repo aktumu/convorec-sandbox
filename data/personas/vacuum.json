@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "vacuum_001",
+      "gender": "female",
+      "background": "Lives in a small city apartment, cooks daily, and wants quick cleanups without dragging bulky equipment around furniture.",
+      "ground_truth_need": "Needs a compact vacuum for a 650 sq ft apartment with mostly hardwood/tile and a few low rugs. The top priority is grab-and-go convenience for frequent kitchen spills, so a lightweight cordless stick that can stand on its own matters most. It must have strong suction for rice and grit and decent edge cleaning for baseboards. Battery should reliably cover 15\u201320 minutes; replaceable battery preferred. Noise should be moderate. Target budget is $280, with a hard max of $400 if it\u2019s clearly more durable. Secondary: easy bin emptying and washable filters. :contentReference[oaicite:0]{index=0}",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[something compact and easy to grab for quick cleanups]].",
+        "I also need [[corded-free use so I can move room to room fast]].",
+        "It should have [[strong suction for gritty kitchen debris]].",
+        "I want [[a reliable 15\u201320 minute runtime per charge]].",
+        "I prefer [[a budget around $280 with a hard cap at $400]].",
+        "I\u2019d like [[easy, low-mess emptying and simple filter maintenance]].",
+        "If possible, include [[good edge and corner pickup for baseboards]]."
+      ]
+    },
+    {
+      "id": "vacuum_002",
+      "gender": "male",
+      "background": "Rents an older apartment with worn carpet, doesn\u2019t own pets, and is trying to avoid replacing cheap appliances every year.",
+      "ground_truth_need": "Wants a durable everyday vacuum for an old studio with mostly worn wall-to-wall carpet and small linoleum areas. The dealbreaker is consistent suction on carpet without frequent clogging, and it should include a brushroll that agitates carpet effectively. Prefers bagless for convenience but will accept bagged if it reduces dust blowback and improves filtration. Needs a compact footprint and easy storage. Target budget is $180 with a hard max of $300; value and longevity are more important than premium extras. Secondary preferences: easy-to-find filters/belts, straightforward repairs, and no fragile plastic latches.",
+      "context_trail": [
+        "Need a vacuum.",
+        "The most important thing is [[it must clean worn carpet well without losing suction]].",
+        "I also need [[a brushroll that actually agitates carpet fibers]].",
+        "I want [[something compact enough for a small studio]].",
+        "I\u2019d prefer [[less dust blowback with decent filtration]].",
+        "My budget is [[ideally $180 and absolutely no more than $300]].",
+        "I care about [[parts like belts and filters being easy to replace]].",
+        "Please avoid [[flimsy plastic clips that snap quickly]]."
+      ]
+    },
+    {
+      "id": "vacuum_003",
+      "gender": "female",
+      "background": "Shares a house with two cats and seasonal allergies, and cleans frequently to keep dander under control.",
+      "ground_truth_need": "Seeks a primary vacuum for a mixed-floor home: hardwood in common areas, carpet in bedrooms, and tile bathrooms. The key requirement is high filtration to reduce allergy triggers\u2014sealed system and fine filtration are strongly preferred. Must handle cat hair and dander without tangling constantly and should not produce a dusty smell while running. Will accept bagged if it keeps allergens contained during disposal. Target budget is $450 with a hard max of $650 for a model known to last. Secondary: smooth maneuvering around furniture, effective upholstery tool, and quiet-ish operation.",
+      "context_trail": [
+        "I want to buy a vacuum.",
+        "My top dealbreaker is [[excellent filtration so it doesn\u2019t blow dust and allergens back out]].",
+        "It also needs [[strong pet-hair pickup without constant clogs]].",
+        "I want [[something that works on both hardwood and carpet]].",
+        "I\u2019d prefer [[a disposal method that keeps dander contained]].",
+        "Budget-wise I\u2019m aiming for [[about $450, with a hard ceiling at $650]].",
+        "I need [[an upholstery tool that actually pulls hair off furniture]].",
+        "If possible, I\u2019d like [[quieter operation so I don\u2019t dread using it]]."
+      ]
+    },
+    {
+      "id": "vacuum_004",
+      "gender": "male",
+      "background": "Lives with two large shedding dogs in a small apartment and wants something that won\u2019t dominate storage space.",
+      "ground_truth_need": "Needs an apartment-friendly vacuum for mostly hardwood/tile with a few low rugs, used frequently for heavy dog shedding. The primary requirement is pet-hair performance on hard floors, especially along edges and under furniture. It must be compact to store in a closet and maneuver in tight rooms. Prefers a lightweight upright or nimble canister; not interested in a robot as the main cleaner. Target budget is $220 with a hard max of $400 if it\u2019s clearly more durable and easier to maintain. Secondary: tangle-resistant floorhead, easy bin/bag changes, and minimal scuffing on hardwood.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "The biggest thing is [[it has to handle lots of dog hair on hard floors]].",
+        "I also need [[a compact size that stores easily in a small apartment]].",
+        "It should be [[easy to maneuver around furniture and tight corners]].",
+        "I\u2019d like [[good edge cleaning for hair along baseboards]].",
+        "My budget is [[around $220, maxing out at $400]].",
+        "Please prioritize [[tangle resistance so hair doesn\u2019t wrap the brush constantly]].",
+        "I want [[a floorhead that won\u2019t scratch or scuff hardwood]]."
+      ]
+    },
+    {
+      "id": "vacuum_005",
+      "gender": "female",
+      "background": "Cares for an older relative in a small home and wants chores to be simple, predictable, and low-maintenance.",
+      "ground_truth_need": "Looking for a robotic vacuum to reduce daily workload in a 700 sq ft home with laminate/tile and a single low-pile rug. The top priority is trouble-free reliability for years with minimal tinkering, since the user can\u2019t constantly troubleshoot. Must have scheduled cleaning and logical navigation rather than random bumping, with decent pickup of dust and occasional pet hair. Needs easy-to-empty bin and readily available consumables (filters/brushes). Target budget is $350, but will go up to a hard max of $900 if reliability and support are notably better. Secondary: quiet operation and avoiding getting stuck on thresholds.",
+      "context_trail": [
+        "I want a robot vacuum.",
+        "My main priority is [[low-maintenance reliability that won\u2019t require constant troubleshooting]].",
+        "I specifically want [[mapping or logical navigation instead of random bouncing]].",
+        "It needs [[scheduled runs at set times]].",
+        "I care about [[easy emptying and simple upkeep for brushes and filters]].",
+        "I\u2019m aiming for [[about $350, but I can stretch up to $900 if it\u2019s truly dependable]].",
+        "It should be [[good at picking up everyday dust and grit on hard floors]].",
+        "Please ensure [[it doesn\u2019t get stuck on small thresholds or transitions]]."
+      ]
+    },
+    {
+      "id": "vacuum_006",
+      "gender": "male",
+      "background": "Has very long hair and a shedding dog, and cleans stairs often in a carpeted multi-level home.",
+      "ground_truth_need": "Needs a primary vacuum for mostly carpet with stairs and a few hard-floor areas. The dealbreaker is hair handling: long human hair and dog fur cannot constantly wrap the brush or choke airflow. Strong carpet agitation is important, but it must remain maneuverable on stairs with a useful hose or handheld mode. Prefers durable construction and serviceable parts because prior vacuums failed within two years. Target budget is $500 with a hard max of $800 for a model known to last. Secondary: sealed filtration to reduce dust, and attachments that don\u2019t feel flimsy.",
+      "context_trail": [
+        "I need a vacuum.",
+        "The biggest dealbreaker is [[it must handle lots of hair without tangling or clogging]].",
+        "It also has to be [[strong on wall-to-wall carpet with real agitation]].",
+        "I need [[something that works well on stairs]].",
+        "I want [[durable build quality because my past vacuums died fast]].",
+        "My budget is [[around $500, with a hard cap at $800]].",
+        "I\u2019d like [[good dust filtration so the air doesn\u2019t feel gritty afterward]].",
+        "Please include [[solid attachments that don\u2019t pop off or crack easily]]."
+      ]
+    },
+    {
+      "id": "vacuum_007",
+      "gender": "non-binary",
+      "background": "Lives in a small walk-up and does all cleaning alone, so weight and carrying comfort matter a lot.",
+      "ground_truth_need": "Wants a lightweight vacuum for a multi-floor walk-up with mostly hard floors and some low-pile carpet. The primary need is easy carrying up stairs\u2014current full-size upright is too heavy. Prefers a stick or compact canister that still feels powerful for daily crumbs, dust, and light pet hair. Must be comfortable to hold and not require awkward posture. Target budget is $250 with a hard max of $400 due to reduced household income, but they still want something that won\u2019t feel disposable. Secondary: quick charging, easy storage, and no confusing maintenance steps.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[something lightweight that I can carry up stairs easily]].",
+        "I\u2019d also like [[a design that\u2019s comfortable to use without straining my wrist]].",
+        "It needs [[enough power for daily crumbs and dust]].",
+        "I prefer [[a compact form factor that stores neatly]].",
+        "My budget is [[$250-ish and I can\u2019t go over $400]].",
+        "I\u2019d like [[simple upkeep with no fussy steps]].",
+        "If it\u2019s cordless, I want [[charging that fits into a normal routine]]."
+      ]
+    },
+    {
+      "id": "vacuum_008",
+      "gender": "female",
+      "background": "Runs a small guesthouse and vacuums multiple rooms daily, so downtime and fatigue quickly become a problem.",
+      "ground_truth_need": "Needs a workhorse vacuum for frequent daily cleaning in a small hospitality setting with mixed surfaces (carpet runners and hard floors). The key requirement is durability under heavy use\u2014motor and hose must hold up\u2014while still being light enough for repeated carrying and quick room turnovers. Maneuverability around beds and tight hallways matters. Prefers readily available parts and service support. Target budget is $450 with a hard max of $700, viewing it as an operational investment. Secondary: large-enough capacity to avoid constant emptying, strong edge cleaning, and a cord length that reduces outlet swapping.",
+      "context_trail": [
+        "I need a vacuum.",
+        "The most important thing is [[it has to survive heavy daily use without breaking down]].",
+        "I also need [[something lightweight enough to carry room to room]].",
+        "It should be [[easy to maneuver in tight spaces around furniture]].",
+        "I want [[parts and servicing to be straightforward]].",
+        "Budget is [[around $450, with a hard maximum of $700]].",
+        "I\u2019d like [[enough capacity so I\u2019m not emptying it constantly]].",
+        "Please prioritize [[strong edge pickup along walls and baseboards]]."
+      ]
+    },
+    {
+      "id": "vacuum_009",
+      "gender": "male",
+      "background": "Lives in a carpeted apartment temporarily and values practicality over lifelong ownership for this stage of life.",
+      "ground_truth_need": "Looking for a small vacuum that should last about five years, not necessarily decades, for an all-carpet apartment. The dealbreaker is effective carpet cleaning with a powered brush head; weak suction or no agitation won\u2019t work. Must be compact for storage and reasonably light. Prefers simple, sturdy design and acceptable noise. Target budget is $80 with a hard max of $120, since the living situation may change. Secondary: easy-to-clear clogs, inexpensive consumables, and decent build quality that won\u2019t feel like brittle plastic.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main requirement is [[a powered brush head for carpet cleaning]].",
+        "It also needs [[solid suction so it doesn\u2019t feel weak]].",
+        "I want [[a small footprint for easy storage]].",
+        "I\u2019d prefer [[a simple design that\u2019s easy to unclog]].",
+        "My budget is [[under $100, with $120 as the absolute max]].",
+        "I care about [[cheap, easy-to-find filters or bags if needed]].",
+        "Please avoid [[super flimsy plastics that crack quickly]]."
+      ]
+    },
+    {
+      "id": "vacuum_010",
+      "gender": "female",
+      "background": "Recently moved into a larger home with mixed flooring and wants to stop buying replacements every couple of years.",
+      "ground_truth_need": "Wants a long-lasting primary vacuum for a home that\u2019s roughly 70% carpet and 30% hardwood. The top priority is durability and consistent performance over time\u2014no rapid loss of suction or broken mechanisms. Must transition well between carpet and hardwood without scattering debris. Bagless is preferred for convenience, but a bagged model is acceptable if it improves filtration and cleanliness during disposal. Target budget is $500 with a hard max of $800 for a true \u201cbuy once\u201d purchase. Secondary: self-maintenance access (brush roll, belts), good warranty support, and comfortable handling.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My biggest priority is [[something durable that keeps working year after year]].",
+        "It also needs [[consistent suction that doesn\u2019t fade quickly]].",
+        "I want [[good performance on both carpet and hardwood]].",
+        "I\u2019d prefer [[a cleaner emptying experience with minimal dust mess]].",
+        "My budget is [[around $500, with an absolute maximum of $800]].",
+        "I\u2019d like [[easy access for basic maintenance like cleaning the brush roll]].",
+        "Please consider [[strong support or warranty service if something fails]]."
+      ]
+    },
+    {
+      "id": "vacuum_011",
+      "gender": "unspecified",
+      "background": "Has thick, plush carpeting in a new apartment and is frustrated that their current vacuum can\u2019t reach deep debris.",
+      "ground_truth_need": "Needs a vacuum specifically for ultra-plush, shag-like carpet in bedrooms, with some dog hair embedded. The primary requirement is a floorhead that can operate on high-pile without bogging down or failing to groom the carpet, ideally with adjustable height or suction control to avoid sticking. Must pull hair from deep pile efficiently. Prefers something sturdy and repairable. Target budget is $300 with a hard max of $500 if performance on plush carpet is clearly superior. Secondary: not excessively heavy, decent attachments for edges, and minimal hair wrap issues.",
+      "context_trail": [
+        "I need a vacuum.",
+        "The most important thing is [[excellent performance on ultra-plush/high-pile carpet]].",
+        "I also need [[adjustability so it doesn\u2019t bog down or stick to the carpet]].",
+        "It must be [[good at pulling dog hair from deep pile]].",
+        "I want [[a sturdy build that won\u2019t feel disposable]].",
+        "My budget is [[under $300, but I can go up to $500 if it\u2019s truly better]].",
+        "I\u2019d prefer [[not-too-heavy handling for regular use]].",
+        "Please prioritize [[less hair wrap around brushes]]."
+      ]
+    },
+    {
+      "id": "vacuum_012",
+      "gender": "male",
+      "background": "Works long hours and dislikes household chores, so automation matters more than perfection in cleaning results.",
+      "ground_truth_need": "Seeking a robotic vacuum for a small apartment with laminate and tile. The main goal is reducing effort; it should run reliably with minimal maintenance and handle daily dust, crumbs, and hair. Cleaning doesn\u2019t need to be flawless, but it must not require frequent babysitting. Wants decent navigation to cover rooms efficiently and return to dock consistently. Consumables should be affordable and easy to buy. Target budget is $250 with a hard max of $450 if the upgrade clearly improves reliability. Secondary: quieter operation during calls and compact dock placement.",
+      "context_trail": [
+        "I\u2019m looking for a robot vacuum.",
+        "My main priority is [[minimal maintenance and hassle-free operation]].",
+        "I want [[navigation that covers rooms efficiently]].",
+        "It should [[dock and recharge reliably without me intervening]].",
+        "I need [[solid pickup for everyday dust and crumbs]].",
+        "My budget is [[around $250, with $450 as the hard max]].",
+        "Please keep [[replacement parts and consumables reasonably priced]].",
+        "I\u2019d like [[quieter running so it\u2019s not distracting at home]]."
+      ]
+    },
+    {
+      "id": "vacuum_013",
+      "gender": "female",
+      "background": "Lives in Canada, prefers cordless convenience, and is wary of paying for branding over real reliability.",
+      "ground_truth_need": "Needs a handheld or convertible cordless vacuum for a condo, used for quick pickups on vinyl/tile and for cleaning a car. The dealbreaker is battery system quality\u2014runtime must be consistent and the battery should be replaceable from a brand likely to keep selling parts. Must feel powerful enough for dust and grit, not a weak mini-vac. Target budget is $250 CAD with a hard max of $350 CAD, prioritizing longevity and parts availability over flashy features. Secondary: easy filter cleaning, compact charging/storage, and comfortable grip.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My top priority is [[a dependable cordless battery system with replaceable packs]].",
+        "I also need [[a handheld mode for cleaning my car]].",
+        "It should feel [[strong enough that it\u2019s not underpowered]].",
+        "I want [[a brand with long-term parts availability]].",
+        "My budget is [[about $250 CAD, with $350 CAD as the absolute max]].",
+        "I\u2019d like [[filters that are easy to clean without fuss]].",
+        "Please keep [[the form factor compact for storage in a condo]]."
+      ]
+    },
+    {
+      "id": "vacuum_014",
+      "gender": "male",
+      "background": "Lives with roommates in a tiled house and wants a simpler cleaning routine because nobody reliably mops after sweeping.",
+      "ground_truth_need": "Looking for a vacuum-and-mop combo for mostly tile floors to reduce the friction of doing two separate steps. The key requirement is that it genuinely picks up dry debris first and then wet-cleans without leaving grime streaks. Must be easy to maintain (dirty-water tank, brush cleaning) or it won\u2019t get used. Should handle everyday kitchen mess and tracked-in dirt. Target budget is $250 with a hard max of $450 if the unit is clearly more reliable and easier to clean. Secondary: compact storage, acceptable noise, and not requiring proprietary expensive consumables.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "The biggest thing is [[a true vacuum-and-mop combo so we don\u2019t skip one step]].",
+        "It needs [[good pickup of dry debris before mopping]].",
+        "I want [[wet cleaning that doesn\u2019t leave streaky residue]].",
+        "It must be [[easy to clean and maintain or nobody will use it]].",
+        "Budget-wise, I\u2019m aiming for [[around $250, with $450 as the hard cap]].",
+        "I\u2019d like [[compact storage so it doesn\u2019t clutter the house]].",
+        "Please avoid [[expensive proprietary refills that add up fast]]."
+      ]
+    },
+    {
+      "id": "vacuum_015",
+      "gender": "female",
+      "background": "Has no pets but sheds a lot of long hair and wants a cleaner-feeling home without dusty smells after vacuuming.",
+      "ground_truth_need": "Needs a primary vacuum for a mixed-floor home, mainly carpet with some hardwood. The dealbreaker is filtration and odor control: it should not smell dusty while running and should trap fine particles well. Must handle long hair without constant brush jams. Prefers a sealed system and is open to bagged if it keeps disposal cleaner. Target budget is $400 with a hard max of $600 for strong filtration and durability. Secondary: smooth maneuvering, gentle on hardwood, and attachments for corners and upholstery.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[strong filtration so it doesn\u2019t smell dusty while running]].",
+        "I also need [[good performance on both carpet and hardwood]].",
+        "It should [[handle long hair without constant brush jams]].",
+        "I prefer [[a cleaner disposal method that doesn\u2019t puff dust into the air]].",
+        "My budget is [[about $400, and I won\u2019t go over $600]].",
+        "I\u2019d like [[easy maneuvering around furniture]].",
+        "Please include [[useful tools for corners and upholstery]]."
+      ]
+    },
+    {
+      "id": "vacuum_016",
+      "gender": "male",
+      "background": "Owns a mostly hard-floor home and deals with seasonal allergies, so indoor air quality is a constant concern.",
+      "ground_truth_need": "Wants a durable vacuum for mostly hard floors with some area rugs, replacing a failed midrange unit. The dealbreaker is filtration: it must capture fine dust well and avoid blowing allergens back into the room. Durability is also important\u2014no frequent breakdowns. Bagged or bagless is acceptable if it stays clean during emptying and doesn\u2019t leak. Target budget is $350 with a hard max of $500. Secondary: gentle hard-floor tool to avoid scratching, decent rug performance, and easy routine maintenance with readily available filters.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[filtration that keeps dust and allergens from recirculating]].",
+        "I also need [[something durable that won\u2019t break after a short time]].",
+        "It must be [[excellent on hard floors without scattering debris]].",
+        "I want [[reasonable performance on area rugs too]].",
+        "My budget is [[around $350, with $500 as the absolute max]].",
+        "Please prioritize [[a floor tool that won\u2019t scratch wood or tile]].",
+        "I\u2019d like [[easy routine maintenance with common replacement filters]]."
+      ]
+    },
+    {
+      "id": "vacuum_017",
+      "gender": "female",
+      "background": "Has four kids and a cat, and cleans daily, so ergonomic comfort and durability matter more than fancy features.",
+      "ground_truth_need": "Needs a daily-use stick vacuum for quick cleanups and fuller passes on mixed floors. The primary requirement is durability in high-frequency use: trigger/button, joints, and plastic parts must not fail quickly. Battery must be replaceable and reasonably priced, since cordless convenience is important. Must have strong pickup for crumbs, litter tracking, and cat hair. Target budget is $350 with a hard max of $450, focusing on repairability and parts availability. Secondary: easy emptying without dust clouds, comfortable grip, and a docking/charging system that\u2019s not finicky.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My biggest priority is [[durability for daily use without buttons or joints breaking]].",
+        "I also want [[a replaceable battery that won\u2019t cost a fortune]].",
+        "It needs [[strong pickup for crumbs and pet hair]].",
+        "I prefer [[cordless convenience for quick cleanups]].",
+        "My budget is [[around $350, with $450 as the hard maximum]].",
+        "I\u2019d like [[easy emptying that doesn\u2019t create a dust cloud]].",
+        "Please ensure [[charging and docking are simple and reliable]]."
+      ]
+    },
+    {
+      "id": "vacuum_018",
+      "gender": "male",
+      "background": "Owns a home with an older central vacuum system and prefers replacing only what\u2019s necessary rather than the whole setup.",
+      "ground_truth_need": "Needs a replacement powerhead/brush head for an existing central vacuum system after the prior head failed. The dealbreaker is safety and build quality: it must be robust, avoid overheating, and have durable wiring and motor components. Compatibility matters\u2014standard central vac wands/hoses and electrical connection should fit common setups. Wants strong carpet agitation and good hard-floor performance if a switchable head is available. Target budget is $180 with a hard max of $350 depending on compatibility and quality. Secondary: readily available replacement belts/brush strips and good warranty support.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "The main requirement is [[a safe, durable replacement powerhead for a central vacuum]].",
+        "It must be [[compatible with standard central-vac wands and connections]].",
+        "I need [[strong carpet agitation from the brushroll]].",
+        "I\u2019d like [[switchable performance for hard floors when needed]].",
+        "Budget-wise I\u2019m targeting [[about $180, with a hard cap of $350]].",
+        "Please prioritize [[easy-to-find replacement belts and brush strips]].",
+        "I want [[a decent warranty and support if something fails]]."
+      ]
+    },
+    {
+      "id": "vacuum_019",
+      "gender": "female",
+      "background": "Lives in a small apartment with hard floors and wants a canister vacuum that doesn\u2019t feel awkward to maneuver.",
+      "ground_truth_need": "Wants a canister vacuum under a moderate budget that works well on hard floors and also handles rugs/low-pile carpet without feeling useless. The dealbreaker is versatile floor performance: strong suction with appropriate floorhead design, ideally with a powered or turbo brush option for rugs. Prefers bagged for cleaner disposal and better filtration, but usability matters\u2014hose/wand should be comfortable and not constantly tip over. Target budget is $250 with a hard max of $320. Secondary: compact storage, smooth rolling canister wheels, and quiet-ish operation.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My top priority is [[a canister that works well on hard floors and rugs]].",
+        "I also need [[good suction that doesn\u2019t feel weak on carpeted areas]].",
+        "I\u2019d prefer [[a bagged setup for cleaner disposal]].",
+        "It should be [[comfortable to maneuver without tipping constantly]].",
+        "My budget is [[around $250, with $320 as the absolute max]].",
+        "I want [[compact storage for an apartment closet]].",
+        "If possible, I\u2019d like [[quieter operation than typical budget vacuums]]."
+      ]
+    },
+    {
+      "id": "vacuum_020",
+      "gender": "unspecified",
+      "background": "New to buying home appliances and wants a straightforward, reliable purchase rather than getting lost in brand hype.",
+      "ground_truth_need": "Needs a first \u201cserious\u201d vacuum for a small apartment with a mix of hardwood and carpet, no pets, and frequent dust buildup. The dealbreaker is overall reliability: it should last several years without losing suction or breaking common parts. Should transition between surfaces without scattering debris and be easy to store. Open to upright or canister; bagged or bagless depending on cleanliness and upkeep. Target budget is $200 with a hard max of $350 if it clearly improves durability and filtration. Secondary: lightweight handling, simple controls, and readily available filters.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[reliability so I\u2019m not replacing it in a year or two]].",
+        "It should work [[well on both carpet and hardwood]].",
+        "I want [[consistent suction that doesn\u2019t drop off quickly]].",
+        "I need [[something easy to store in a small space]].",
+        "My budget is [[around $200, with $350 as the hard max]].",
+        "I\u2019d prefer [[lightweight handling that\u2019s not a workout]].",
+        "Please keep [[filter replacements easy to find and maintain]]."
+      ]
+    },
+    {
+      "id": "vacuum_021",
+      "gender": "male",
+      "background": "Lives in a suburban house with a basement workshop and tracks in fine dust and debris regularly.",
+      "ground_truth_need": "Needs a versatile vacuum that can handle fine dust from light woodworking and general household cleaning. The primary requirement is strong suction with good filtration so fine particles aren\u2019t blown back into the room. It should work on concrete, hardwood, and low-pile rugs without clogging. A hose and attachments for corners and shelves are important. Target budget is $300 with a hard max of $500 if filtration and motor quality are clearly superior. Secondary preferences include sturdy construction, decent cord length, and easy filter cleaning or replacement.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[strong suction that can handle fine dust]].",
+        "I also need [[filtration that keeps dust from blowing back out]].",
+        "It should work [[well on concrete and hard floors]].",
+        "I want [[useful attachments for corners and shelves]].",
+        "My budget is [[around $300, with $500 as the absolute max]].",
+        "I\u2019d like [[sturdy construction that won\u2019t crack easily]].",
+        "Please prioritize [[filters that are easy to clean or replace]]."
+      ]
+    },
+    {
+      "id": "vacuum_022",
+      "gender": "female",
+      "background": "Lives in a dorm-style apartment and wants something cheap but functional for basic weekly cleaning.",
+      "ground_truth_need": "Looking for a very budget-friendly vacuum for a small dorm apartment with thin carpet and tile. The main priority is low cost while still being functional enough for crumbs, dust, and light hair. Doesn\u2019t expect premium durability but wants it to last at least a couple of years. Must be lightweight and easy to store. Target budget is $60 with a hard max of $100. Secondary preferences include simple maintenance, acceptable noise levels, and not taking up much closet space.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My biggest concern is [[keeping the price as low as possible]].",
+        "It still needs [[basic cleaning power for dust and crumbs]].",
+        "I want [[something lightweight and easy to carry]].",
+        "It should be [[small enough to store in a dorm closet]].",
+        "My budget is [[around $60, and I can\u2019t go over $100]].",
+        "I\u2019d prefer [[simple upkeep without complicated parts]].",
+        "Please keep [[noise at a tolerable level]]."
+      ]
+    },
+    {
+      "id": "vacuum_023",
+      "gender": "female",
+      "background": "Owns a long-haired dog and a mix of rugs and hardwood floors in a medium-sized home.",
+      "ground_truth_need": "Needs a vacuum that excels at pet hair removal across rugs and hard floors. The top priority is hair pickup without constant brush roll cleaning, especially for long dog hair. Strong suction and an effective floorhead are essential. Must transition smoothly between surfaces. Target budget is $400 with a hard max of $650 if hair performance is significantly better. Secondary needs include good filtration, easy emptying, and attachments for upholstery and stairs.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[excellent pet hair pickup without constant tangles]].",
+        "It also needs [[strong suction on both rugs and hard floors]].",
+        "I want [[smooth transitions between different floor types]].",
+        "I\u2019d like [[good filtration so hair and dust stay contained]].",
+        "My budget is [[around $400, with $650 as the hard cap]].",
+        "Please include [[easy emptying that doesn\u2019t make a mess]].",
+        "I need [[useful tools for furniture and stairs]]."
+      ]
+    },
+    {
+      "id": "vacuum_024",
+      "gender": "male",
+      "background": "Lives alone in a minimalist apartment and prefers appliances that look clean and unobtrusive.",
+      "ground_truth_need": "Wants a vacuum that performs well but also fits a minimalist aesthetic. The primary requirement is compact design with clean lines that can be left visible without looking cluttered. Must still handle daily dust and debris on hardwood and area rugs. Cordless is preferred for visual simplicity. Target budget is $300 with a hard max of $500 if design and build quality are notably better. Secondary preferences include wall-mount storage, easy emptying, and reasonable battery life.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My top priority is [[a clean, minimalist design that doesn\u2019t look bulky]].",
+        "I\u2019d prefer [[cordless use for a clutter-free setup]].",
+        "It should still [[clean hardwood and area rugs effectively]].",
+        "I want [[simple wall-mounted storage]].",
+        "My budget is [[around $300, with $500 as the max]].",
+        "I\u2019d like [[easy emptying with minimal mess]].",
+        "Please ensure [[battery life is enough for a full apartment pass]]."
+      ]
+    },
+    {
+      "id": "vacuum_025",
+      "gender": "female",
+      "background": "Cleans a multi-level townhouse and dislikes lugging heavy machines up and down stairs.",
+      "ground_truth_need": "Needs a vacuum that is easy to move between floors without sacrificing cleaning power. The dealbreaker is manageable weight and good balance when carried on stairs. Must handle carpeted bedrooms and hard-floor living areas. Cordless or compact corded models are acceptable if weight stays low. Target budget is $350 with a hard max of $550. Secondary preferences include decent runtime or cord length, comfortable handle design, and attachments for edges and stairs.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My biggest priority is [[something light enough to carry up and down stairs]].",
+        "It also needs [[good cleaning on both carpet and hard floors]].",
+        "I want [[a balanced design that\u2019s easy to hold]].",
+        "I\u2019d like [[useful tools for stairs and edges]].",
+        "My budget is [[around $350, with $550 as the hard max]].",
+        "I care about [[reasonable runtime or cord length]].",
+        "Please keep [[controls simple and intuitive]]."
+      ]
+    },
+    {
+      "id": "vacuum_026",
+      "gender": "male",
+      "background": "Runs a small auto-detailing side business and needs strong interior cleaning tools.",
+      "ground_truth_need": "Looking for a vacuum primarily for car interiors, with enough power for embedded dirt and debris. The top priority is strong suction paired with narrow attachments for crevices and upholstery. Portability matters since it\u2019s moved frequently. Corded power is fine if suction is better. Target budget is $250 with a hard max of $450. Secondary preferences include durable hoses, long cord reach, and filters that can handle fine dust without clogging.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main requirement is [[strong suction for deep car interior cleaning]].",
+        "I also need [[narrow attachments for tight crevices]].",
+        "It should be [[portable enough to move around easily]].",
+        "I want [[durable hoses that won\u2019t split]].",
+        "My budget is [[around $250, with $450 as the max]].",
+        "Please include [[a long cord or good reach]].",
+        "I need [[filters that won\u2019t clog with fine dust]]."
+      ]
+    },
+    {
+      "id": "vacuum_027",
+      "gender": "female",
+      "background": "Lives with a partner and baby, so cleaning often happens during naps or early mornings.",
+      "ground_truth_need": "Needs a quiet vacuum for a small home with mixed flooring. The dealbreaker is low operating noise to avoid waking a sleeping baby. Must still provide adequate suction for daily dust and crumbs. Compact size is preferred for storage. Target budget is $300 with a hard max of $450 if noise reduction is significantly better. Secondary preferences include smooth maneuverability, sealed filtration, and gentle performance on hardwood.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[very quiet operation so it won\u2019t wake the baby]].",
+        "It still needs [[enough suction for everyday messes]].",
+        "I want [[a compact size for easy storage]].",
+        "I\u2019d like [[smooth maneuvering around furniture]].",
+        "My budget is [[around $300, with $450 as the hard cap]].",
+        "Please prioritize [[sealed filtration for cleaner air]].",
+        "It should be [[gentle on hardwood floors]]."
+      ]
+    },
+    {
+      "id": "vacuum_028",
+      "gender": "male",
+      "background": "Has a vacation cabin that\u2019s used occasionally and wants a simple, reliable cleaning tool there.",
+      "ground_truth_need": "Needs a no-frills vacuum for a seasonal cabin with mostly hard floors and some dirt tracked in. The main priority is reliability after long periods of non-use. It should start easily and not require special upkeep. Doesn\u2019t need premium features. Target budget is $150 with a hard max of $250. Secondary preferences include decent suction, easy storage, and parts that don\u2019t degrade quickly over time.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My biggest priority is [[reliability even after sitting unused for months]].",
+        "It should have [[simple, no-fuss operation]].",
+        "I want [[adequate suction for dirt and debris]].",
+        "It needs [[easy storage in a small cabin]].",
+        "My budget is [[around $150, with $250 as the max]].",
+        "I\u2019d like [[parts that won\u2019t degrade quickly]].",
+        "Please keep [[maintenance requirements minimal]]."
+      ]
+    },
+    {
+      "id": "vacuum_029",
+      "gender": "female",
+      "background": "Works as a cleaner for short-term rentals and needs efficiency to turn over units quickly.",
+      "ground_truth_need": "Needs a vacuum that balances speed, durability, and cleaning effectiveness across different apartments. The dealbreaker is fast, effective pickup that reduces the number of passes needed. It must handle both carpet and hard floors without adjustments taking too long. Target budget is $400 with a hard max of $650, viewed as a professional tool. Secondary preferences include large capacity, easy cord management, and attachments for upholstery and tight corners.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[fast, effective cleaning that saves time]].",
+        "It also needs [[strong performance on both carpet and hard floors]].",
+        "I want [[minimal adjustments between surfaces]].",
+        "I\u2019d like [[a capacity that doesn\u2019t need constant emptying]].",
+        "My budget is [[around $400, with $650 as the hard max]].",
+        "Please prioritize [[durability for frequent daily use]].",
+        "I need [[attachments for upholstery and tight spaces]]."
+      ]
+    },
+    {
+      "id": "vacuum_030",
+      "gender": "male",
+      "background": "Lives in a high-rise apartment and is concerned about appliance safety and electrical reliability.",
+      "ground_truth_need": "Wants a vacuum that feels electrically safe and well-built, especially given older apartment wiring. The primary requirement is solid electrical design and safety certifications, with no overheating issues. Must handle carpet and hard floors adequately. Compact size preferred. Target budget is $300 with a hard max of $500. Secondary preferences include reasonable noise, good cord management, and parts that won\u2019t fail prematurely.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[electrical safety and solid build quality]].",
+        "It also needs [[reliable performance without overheating]].",
+        "I want [[good cleaning on carpet and hard floors]].",
+        "I\u2019d prefer [[a compact footprint for apartment living]].",
+        "My budget is [[around $300, with $500 as the max]].",
+        "Please include [[reasonable noise levels]].",
+        "I want [[durable parts that won\u2019t fail early]]."
+      ]
+    },
+    {
+      "id": "vacuum_031",
+      "gender": "female",
+      "background": "Has arthritis and finds stiff controls and heavy appliances painful to use.",
+      "ground_truth_need": "Needs a vacuum designed for ease of use with minimal strain. The dealbreaker is ergonomic comfort: light push force, smooth swiveling, and easy-to-press controls. Must still clean mixed flooring effectively. Cordless is preferred but not required if weight stays low. Target budget is $350 with a hard max of $500. Secondary preferences include simple emptying, low vibration, and attachments that connect without force.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[ergonomic design that\u2019s easy on my joints]].",
+        "It should have [[smooth steering with little push effort]].",
+        "I need [[effective cleaning on mixed flooring]].",
+        "I want [[controls that are easy to press]].",
+        "My budget is [[around $350, with $500 as the hard cap]].",
+        "I\u2019d like [[low vibration during use]].",
+        "Please ensure [[attachments connect and release easily]]."
+      ]
+    },
+    {
+      "id": "vacuum_032",
+      "gender": "male",
+      "background": "Lives with roommates and wants a shared vacuum that won\u2019t be abused or broken easily.",
+      "ground_truth_need": "Needs a tough, forgiving vacuum for shared use where people may not be gentle. The primary requirement is durability: hoses, latches, and wheels must survive rough handling. Must clean both carpet and hard floors reasonably well. Price matters since it\u2019s a shared purchase. Target budget is $200 with a hard max of $350. Secondary preferences include simple operation, easy maintenance, and not being overly loud.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[durability for shared, rough use]].",
+        "It also needs [[decent cleaning on carpet and hard floors]].",
+        "I want [[simple operation anyone can use]].",
+        "I\u2019d like [[easy maintenance without special tools]].",
+        "My budget is [[around $200, with $350 as the max]].",
+        "Please avoid [[fragile hoses or clips]].",
+        "I\u2019d prefer [[noise that\u2019s not overly loud]]."
+      ]
+    },
+    {
+      "id": "vacuum_033",
+      "gender": "female",
+      "background": "Has a mix of antique rugs and hardwood floors and worries about damage from aggressive brushes.",
+      "ground_truth_need": "Needs a vacuum that is gentle on delicate rugs and hardwood. The dealbreaker is controllable brush action or suction to avoid damaging fibers or scratching floors. Must still remove dust effectively. Prefers a canister or upright with adjustable settings. Target budget is $400 with a hard max of $600. Secondary preferences include good filtration, smooth wheels, and attachments designed for delicate surfaces.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[gentle cleaning that won\u2019t damage delicate rugs]].",
+        "I also need [[safe performance on hardwood floors]].",
+        "It should have [[adjustable brush or suction settings]].",
+        "I want [[effective dust pickup despite gentle action]].",
+        "My budget is [[around $400, with $600 as the hard max]].",
+        "Please prioritize [[smooth wheels that won\u2019t scratch floors]].",
+        "I\u2019d like [[tools designed for delicate surfaces]]."
+      ]
+    },
+    {
+      "id": "vacuum_034",
+      "gender": "male",
+      "background": "Works in IT and values long-term support, documentation, and predictable performance.",
+      "ground_truth_need": "Wants a vacuum from a brand known for long-term support and documentation. The main priority is reliability backed by good warranty and service access. Performance should be solid on carpet and hard floors without being finicky. Target budget is $350 with a hard max of $550. Secondary preferences include modular parts, consistent suction, and availability of official replacement components.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My biggest priority is [[strong warranty and long-term brand support]].",
+        "It also needs [[reliable performance without constant tuning]].",
+        "I want [[good cleaning on both carpet and hard floors]].",
+        "I\u2019d prefer [[modular parts that can be replaced]].",
+        "My budget is [[around $350, with $550 as the hard cap]].",
+        "Please ensure [[consistent suction over time]].",
+        "I need [[official replacement parts readily available]]."
+      ]
+    },
+    {
+      "id": "vacuum_035",
+      "gender": "female",
+      "background": "Recently downsized and wants to replace a bulky old vacuum with something more manageable.",
+      "ground_truth_need": "Needs a smaller, lighter vacuum that still feels like a full replacement, not a downgrade. The primary requirement is reduced size and weight with adequate cleaning power. Must work on mixed floors. Target budget is $300 with a hard max of $450. Secondary preferences include easy storage, intuitive controls, and attachments that don\u2019t feel like afterthoughts.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[a smaller, lighter machine that\u2019s still powerful]].",
+        "It needs [[good cleaning on both carpet and hard floors]].",
+        "I want [[easy storage in a smaller home]].",
+        "I\u2019d like [[simple, intuitive controls]].",
+        "My budget is [[around $300, with $450 as the max]].",
+        "Please include [[useful attachments that feel well-made]].",
+        "I prefer [[a balanced feel that\u2019s not awkward to use]]."
+      ]
+    },
+    {
+      "id": "vacuum_036",
+      "gender": "male",
+      "background": "Has asthma and is sensitive to airborne dust during cleaning.",
+      "ground_truth_need": "Needs a vacuum that prioritizes air quality during and after use. The dealbreaker is excellent filtration and sealing to prevent dust from escaping. Performance should be solid on carpet and hard floors. Bagged is preferred for cleaner disposal. Target budget is $450 with a hard max of $700 for health-related reasons. Secondary preferences include quiet operation, smooth maneuvering, and filters that are easy to source.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[excellent filtration to protect my breathing]].",
+        "I also need [[a sealed system that doesn\u2019t leak dust]].",
+        "It should [[clean both carpet and hard floors well]].",
+        "I\u2019d prefer [[bagged disposal for less mess]].",
+        "My budget is [[around $450, with $700 as the hard max]].",
+        "Please keep [[noise levels on the lower side]].",
+        "I want [[filters that are easy to replace regularly]]."
+      ]
+    },
+    {
+      "id": "vacuum_037",
+      "gender": "female",
+      "background": "Lives in a small house with narrow hallways and lots of furniture.",
+      "ground_truth_need": "Needs a highly maneuverable vacuum that can navigate tight spaces easily. The dealbreaker is agility: tight turning radius, good swivel, and easy handling around furniture. Must still clean effectively on mixed floors. Target budget is $300 with a hard max of $500. Secondary preferences include compact storage, decent suction, and attachments for edges and crevices.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[easy maneuverability in tight spaces]].",
+        "It also needs [[good swivel and steering]].",
+        "I want [[effective cleaning on mixed floors]].",
+        "I\u2019d like [[a compact design for storage]].",
+        "My budget is [[around $300, with $500 as the max]].",
+        "Please include [[strong enough suction for daily dirt]].",
+        "I need [[attachments for edges and corners]]."
+      ]
+    },
+    {
+      "id": "vacuum_038",
+      "gender": "male",
+      "background": "Owns a rental property and wants a dependable vacuum for tenant turnover cleaning.",
+      "ground_truth_need": "Needs a vacuum that can handle heavy cleaning during tenant turnovers. The primary requirement is durability and strong cleaning performance on carpet and hard floors. It doesn\u2019t need to be pretty, just reliable. Target budget is $300 with a hard max of $500. Secondary preferences include large capacity, easy maintenance, and parts that can be replaced without hassle.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[durability for heavy turnover cleaning]].",
+        "It also needs [[strong cleaning on carpet and hard floors]].",
+        "I want [[a large capacity to reduce emptying]].",
+        "I\u2019d like [[easy maintenance and repairs]].",
+        "My budget is [[around $300, with $500 as the max]].",
+        "Please prioritize [[simple, rugged construction]].",
+        "I need [[replacement parts that are easy to source]]."
+      ]
+    },
+    {
+      "id": "vacuum_039",
+      "gender": "female",
+      "background": "Lives in a loft with exposed concrete floors and lots of fine dust.",
+      "ground_truth_need": "Needs a vacuum that excels on hard, dusty surfaces like concrete. The dealbreaker is strong fine-dust pickup without scratching or scattering debris. Filtration is important to keep dust contained. Target budget is $350 with a hard max of $550. Secondary preferences include wide hard-floor tools, easy emptying, and good maneuverability in open spaces.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[excellent fine-dust pickup on hard floors]].",
+        "It also needs [[good filtration to keep dust contained]].",
+        "I want [[a floor tool designed for concrete or hard surfaces]].",
+        "I\u2019d like [[easy emptying without dust clouds]].",
+        "My budget is [[around $350, with $550 as the max]].",
+        "Please include [[smooth maneuvering in open spaces]].",
+        "I prefer [[gentle contact that won\u2019t scratch floors]]."
+      ]
+    },
+    {
+      "id": "vacuum_040",
+      "gender": "unspecified",
+      "background": "Looking for a dependable household appliance and prefers to buy once rather than upgrade frequently.",
+      "ground_truth_need": "Wants a vacuum that balances performance, durability, and cost for long-term household use. The primary requirement is overall value: it should clean well, last several years, and not feel disposable. Must handle mixed flooring competently. Target budget is $300 with a hard max of $500. Secondary preferences include reasonable noise, easy maintenance, and availability of replacement filters and parts.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[long-term value without feeling disposable]].",
+        "It should [[clean both carpet and hard floors effectively]].",
+        "I want [[durability that supports several years of use]].",
+        "I\u2019d like [[reasonable noise levels]].",
+        "My budget is [[around $300, with $500 as the hard cap]].",
+        "Please prioritize [[easy maintenance and upkeep]].",
+        "I need [[replacement parts that are easy to find]]."
+      ]
+    },
+    {
+      "id": "vacuum_041",
+      "gender": "female",
+      "background": "Lives in a busy two-person household with kids and a dog, maintaining mixed hardwood and carpet floors.",
+      "ground_truth_need": "Wants a reliable vacuum that can tackle daily family messes, including dog hair, crumbs, and tracked. The top priority is strong suction and a brush head that handles both carpet and hard floors well without frequent clogging. Must be durable because frequent use has worn out previous models. Prefers bagless for convenience but is open to bagged if filtration and mess control are noticeably better. Target budget is $350 with a hard max of $550 for a quality machine. Secondary preferences include easy disposal, smooth maneuvering around furniture, and long cord or cordless runtime.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My biggest priority is [[strong suction that handles both carpet and hardwood well]].",
+        "I also need [[a brush head that doesn\u2019t clog with hair or debris easily]].",
+        "It should be [[durable enough for daily heavy use]].",
+        "I prefer [[easy, low-mess disposal and good filtration]].",
+        "My budget is [[around $350, with $550 as the absolute max]].",
+        "I\u2019d like [[smooth maneuvering around furniture]].",
+        "Please ensure [[long reach or runtime, so I\u2019m not constantly recharging]]."
+      ]
+    },
+    {
+      "id": "vacuum_042",
+      "gender": "male",
+      "background": "Shares a small apartment with a roommate and dislikes bulky devices that occupy space.",
+      "ground_truth_need": "Needs a space-efficient vacuum for mixed flooring in a shared apartment. The primary requirement is a small, lightweight design that stores easily in a closet or corner. Must still deliver reliable suction for dust, sand, and occasional pet hair. Prefers cordless for storage simplicity, but battery runtime should be at least 15 minutes. Target budget is $200 with a hard max of $350. Secondary needs include maneuverability around furniture, rechargeable battery convenience, and simple maintenance.",
+      "context_trail": [
+        "I need a vacuum.",
+        "The biggest thing is [[a compact, space-saving design]].",
+        "I also need [[reliable suction for dust and sand]].",
+        "It should be [[cordless with at least 15-minute runtime]].",
+        "I want [[easy maneuvering around furniture]].",
+        "My budget is [[around $200, with $350 as the max]].",
+        "I\u2019d like [[simple maintenance and upkeep]].",
+        "Please prioritize [[lightweight handling, so it\u2019s not awkward]]."
+      ]
+    },
+    {
+      "id": "vacuum_043",
+      "gender": "female",
+      "background": "Pet owner in a townhome with carpeted stairs and hardwood main floors.",
+      "ground_truth_need": "Needs a vacuum that excels at pet hair on stairs and main floors, especially tackling long hair on carpeted steps and hardwood. The dealbreaker is a reliable stair cleaning capability (lightweight, attachments designed for steps). Must still perform well on hardwood. Prefers a combination of strong suction and effective brush tools. Target budget is $300 with a hard max of $500. Secondary preferences include easy storage and durable parts.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My top requirement is [[excellent pet hair pickup on both stairs and hardwood]].",
+        "I also need [[good suction and brush performance on carpet steps]].",
+        "It should be [[easy to carry for stair cleaning]].",
+        "I want [[reliable performance without constant clogging]].",
+        "My budget is [[around $300, with $500 as the absolute max]].",
+        "I\u2019d like [[easy storage in limited space]].",
+        "Please ensure [[durable parts that won\u2019t fail fast]]."
+      ]
+    },
+    {
+      "id": "vacuum_044",
+      "gender": "male",
+      "background": "Lives in a duplex and has a hobby workshop that generates sawdust and debris near the living space.",
+      "ground_truth_need": "Needs a vacuum with strong fine debris pickup that also works around living spaces on hardwood and tiles. The primary requirement is robust suction and filtration that handles sawdust and fine particles without frequent clogging. A hose and crevice tools are important for corners and workbench cleanup. Target budget is $300 with a hard max of $500. Secondary preferences include large dust capacity, durable construction, and easy maintenance.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My biggest priority is [[robust suction for fine debris and sawdust]].",
+        "I also need [[filtration that doesn\u2019t clog frequently]].",
+        "It should include [[useful hose and crevice tools]].",
+        "I want [[good performance on hardwood and tile floors]].",
+        "My budget is [[around $300, with $500 as the max]].",
+        "I\u2019d like [[large dust capacity so I empty less often]].",
+        "Please keep [[durable construction for rough use]]."
+      ]
+    },
+    {
+      "id": "vacuum_045",
+      "gender": "female",
+      "background": "Lives in a large family home with kids and pets, doing deep cleaning weekly.",
+      "ground_truth_need": "Needs a high-performance vacuum for weekly deep cleaning tasks across carpets and hardwood. The top priority is maximum suction power with advanced brush heads for embedded dirt. Filtration quality should be high to contain allergens. A large capacity container/bag is preferred to reduce frequent emptying. Target budget is $500 with a hard max of $800. Secondary preferences include smooth switching between surfaces, robust attachments, and comfortable handling.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[maximum suction power for deep cleaning]].",
+        "I also need [[high-quality filtration for allergens]].",
+        "It should have [[a large capacity for less emptying]].",
+        "I want [[smooth transitions between floors]].",
+        "My budget is [[around $500, but I can go up to $800]].",
+        "I\u2019d like [[robust attachments for detailed cleaning]].",
+        "Please ensure [[comfortable handling for extended sessions]]."
+      ]
+    },
+    {
+      "id": "vacuum_046",
+      "gender": "male",
+      "background": "Lives alone and wants a cordless stick vacuum for quick daily use.",
+      "ground_truth_need": "Needs a lightweight cordless stick vacuum for quick daily sweeps on hardwood and low-pile rugs. The primary requirement is ease of use and quick pickup capability. Battery should last at least 20 minutes on a single charge. Compact storage is desired. Target budget is $250 with a hard max of $400. Secondary preferences include minimal noise, easy emptying, and decent edge cleaning.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My top priority is [[a lightweight cordless stick for quick daily use]].",
+        "It also needs [[a battery with at least 20-minute runtime]].",
+        "I want [[effective cleaning on hardwood and low rugs]].",
+        "I\u2019d like [[compact storage that fits easily in closet]].",
+        "My budget is [[around $250, with $400 as the max]].",
+        "Please keep [[noise levels minimal]].",
+        "I want [[good edge cleaning along baseboards]]."
+      ]
+    },
+    {
+      "id": "vacuum_047",
+      "gender": "female",
+      "background": "Has limited mobility and values effortless cleaning tools.",
+      "ground_truth_need": "Needs a vacuum that is extremely easy to operate with minimal physical effort due to limited mobility. The dealbreaker is low push/pull force and ergonomic design that doesn\u2019t strain wrists or arms. Must still clean mixed floors reliably. Target budget is $300 with a hard max of $450. Secondary preferences include simple controls, easy emptying, and light weight.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[very easy operation with minimal effort]].",
+        "It also needs [[good cleaning across mixed surfaces]].",
+        "I want [[ergonomic design that\u2019s gentle on wrists]].",
+        "I\u2019d prefer [[simple, intuitive controls]].",
+        "My budget is [[around $300, with $450 as the max]].",
+        "Please include [[easy emptying with minimal mess]].",
+        "I want [[lightweight handling overall]]."
+      ]
+    },
+    {
+      "id": "vacuum_048",
+      "gender": "male",
+      "background": "Has a hardwood-only home with heavy dust accumulation from nearby construction work.",
+      "ground_truth_need": "Needs a vacuum with powerful dust pickup for hardwood floors affected by construction dust. The top priority is strong fine dust suction without scratching the wood. Filtration should be effective to trap fine particles. Target budget is $300 with a hard max of $450. Secondary preferences include wide hard-floor tools, easy maintenance, and minimal noise.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My biggest priority is [[strong fine-dust pickup for hardwood]].",
+        "It also needs [[effective filtration for fine particles]].",
+        "I want [[a wide tool designed for hard floors]].",
+        "I\u2019d prefer [[easy maintenance and upkeep]].",
+        "My budget is [[around $300, with $450 as the max]].",
+        "Please keep [[noise levels reasonable]].",
+        "I want [[smooth maneuvering across open space]]."
+      ]
+    },
+    {
+      "id": "vacuum_049",
+      "gender": "female",
+      "background": "Lives in a small apartment and wants a robot vacuum to assist with quick daily tidying.",
+      "ground_truth_need": "Looks for a robot vacuum that handles daily dust and crumbs in a small apartment with hardwood floors. The primary requirement is consistent daily cleaning with minimal intervention. Navigation and bump avoidance matter. Target budget is $250 with a hard max of $450 if navigation and reliability are significantly better. Secondary preferences include quiet operation, easy emptying, and scheduling features.",
+      "context_trail": [
+        "I want a robot vacuum.",
+        "My main priority is [[consistent daily cleaning with minimal intervention]].",
+        "I also need [[good navigation and bump avoidance]].",
+        "It should have [[scheduling for regular runs]].",
+        "I\u2019d like [[quiet operation that\u2019s not distracting]].",
+        "My budget is [[around $250, with $450 as the max]].",
+        "Please ensure [[easy emptying and upkeep]].",
+        "I want [[solid pickup of dust and crumbs]]."
+      ]
+    },
+    {
+      "id": "vacuum_050",
+      "gender": "unspecified",
+      "background": "Works from home and needs a quieter vacuum to avoid disrupting calls.",
+      "ground_truth_need": "Needs a vacuum prioritizing low noise to avoid interrupting work calls while still cleaning effectively across hardwood and low-pile carpet. The top priority is quiet operation. Suction should be sufficient for daily dust and debris. Target budget is $300 with a hard max of $500. Secondary preferences include good maneuverability, filtration, and cordless convenience with decent runtime.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My biggest priority is [[very quiet operation]].",
+        "It also needs [[good suction for daily dust and debris]].",
+        "I want [[smooth maneuverability across floors]].",
+        "I\u2019d prefer [[cordless convenience with decent runtime]].",
+        "My budget is [[around $300, with $500 as the max]].",
+        "Please prioritize [[effective filtration]].",
+        "I want [[simple maintenance and upkeep]]."
+      ]
+    },
+    {
+      "id": "vacuum_051",
+      "gender": "female",
+      "background": "Lives in a small rental with a toddler and needs quick, safe cleanups for crumbs without cords becoming hazards.",
+      "ground_truth_need": "Needs a cordless stick vacuum for a 900 sq ft rental with laminate floors and a couple of thin rugs. The top priority is safety and convenience around a toddler\u2014no cords to trip on and quick grab-and-go use. It must pick up cereal, sand, and everyday dust without scattering on hard floors. Runtime should cover 20 minutes for spot cleaning; a wall dock is strongly preferred. Target budget is $220 with a hard max of $350, prioritizing reliability over extra modes. Secondary: easy emptying, washable filter, and decent edge pickup.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[cordless convenience so there aren\u2019t cords around my toddler]].",
+        "It needs [[strong pickup on hard floors without scattering debris]].",
+        "I want [[at least about 20 minutes of usable runtime]].",
+        "I\u2019d like [[a wall dock for simple storage and charging]].",
+        "My budget is [[around $220 with a hard cap at $350]].",
+        "Please include [[easy emptying that won\u2019t puff dust everywhere]].",
+        "I care about [[good edge cleaning along baseboards]]."
+      ]
+    },
+    {
+      "id": "vacuum_052",
+      "gender": "male",
+      "background": "Lives with a husky in a medium home and is tired of brushes jamming and needing constant hair cutting.",
+      "ground_truth_need": "Needs a primary vacuum for mixed floors, with heavy shedding and tumbleweeds of fur. The dealbreaker is hair management: the floorhead should resist tangles and avoid frequent brush roll maintenance. It must handle carpeted bedrooms and hard-floor living spaces, with strong suction for embedded hair. Filtration should be decent to reduce dander. Target budget is $450 with a hard max of $700 if durability and pet performance are clearly better. Secondary: large capacity, sturdy hose, and a usable upholstery tool.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My biggest dealbreaker is [[tangle-resistant hair handling so I\u2019m not cutting fur off the brush]].",
+        "It also needs [[strong suction for pet hair on carpet]].",
+        "I want [[good performance on hard floors too]].",
+        "I\u2019d like [[decent filtration to keep dander contained]].",
+        "My budget is [[around $450, with $700 as the absolute max]].",
+        "I prefer [[a larger capacity so I\u2019m not emptying constantly]].",
+        "Please include [[a solid upholstery tool for furniture hair]]."
+      ]
+    },
+    {
+      "id": "vacuum_053",
+      "gender": "non-binary",
+      "background": "Lives in an older building with narrow closets and wants something that won\u2019t smell musty after use.",
+      "ground_truth_need": "Needs a compact vacuum for a small apartment with hardwood, some area rugs, and frequent dust. The primary requirement is clean operation\u2014no dusty smell while running and minimal dust leakage during emptying. Prefers a sealed airflow path and is open to bagged if it helps. Size matters for storage in a narrow closet. Target budget is $300 with a hard max of $450, prioritizing clean air and usability over premium branding. Secondary: quiet-ish performance, easy filter maintenance, and good corner reach.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[clean operation that doesn\u2019t smell dusty while I vacuum]].",
+        "I also need [[minimal dust leakage during emptying]].",
+        "It should be [[compact enough for a narrow closet]].",
+        "I want [[good pickup on both hardwood and area rugs]].",
+        "My budget is [[around $300, with a hard maximum of $450]].",
+        "I\u2019d like [[filters that are easy to clean or replace]].",
+        "Please include [[good corner and edge reach]]."
+      ]
+    },
+    {
+      "id": "vacuum_054",
+      "gender": "female",
+      "background": "Runs a small daycare at home and needs floors clean quickly between pickups and drop-offs.",
+      "ground_truth_need": "Needs a robust vacuum for frequent daily cleaning on vinyl, tile, and low carpet mats. The dealbreaker is speed and reliability: it must pick up quickly in one or two passes and hold up to constant use. Maneuverability matters around toys and tables. Prefers simple controls and a hose/tool for crumbs in corners. Target budget is $400 with a hard max of $650 as a business expense. Secondary: larger capacity, reasonable noise, and easy maintenance without fragile latches.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[fast pickup that lets me clean in as few passes as possible]].",
+        "It also needs [[durability for frequent daily use]].",
+        "I want [[easy maneuvering around toys and furniture]].",
+        "Please include [[a hose or tools for corners and crumb traps]].",
+        "My budget is [[around $400, with $650 as the hard cap]].",
+        "I\u2019d like [[a bigger capacity to avoid constant emptying]].",
+        "I prefer [[simple maintenance with sturdy clips and parts]]."
+      ]
+    },
+    {
+      "id": "vacuum_055",
+      "gender": "male",
+      "background": "Owns mostly carpeted floors and hates that his current vacuum bogs down and feels hard to push.",
+      "ground_truth_need": "Needs a carpet-focused vacuum for a home with medium-to-thick carpet throughout. The dealbreaker is deep carpet cleaning without bogging down, ideally with adjustable height or suction control to improve pushability. Must maintain strong agitation and consistent suction to lift embedded grit. Prefers corded for sustained power. Target budget is $300 with a hard max of $500 if it clearly improves carpet performance and durability. Secondary: a usable hose for edges, easy-to-replace belts/brush strips, and not excessively loud.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My biggest priority is [[deep carpet cleaning without the vacuum bogging down]].",
+        "I also need [[adjustability so it\u2019s easier to push on thick carpet]].",
+        "It should have [[strong agitation to lift embedded grit]].",
+        "I prefer [[corded power for consistent performance]].",
+        "My budget is [[around $300, with $500 as the hard max]].",
+        "I\u2019d like [[parts like belts and brush strips to be easy to replace]].",
+        "Please keep [[noise to a reasonable level]]."
+      ]
+    },
+    {
+      "id": "vacuum_056",
+      "gender": "female",
+      "background": "Has a small dog and wants a robot vacuum that can run daily without getting stuck or needing babysitting.",
+      "ground_truth_need": "Needs a robot vacuum for a 750 sq ft apartment with hardwood and a low rug. The dealbreaker is hands-off reliability: it must navigate predictably, avoid common getting-stuck situations, and return to dock consistently. Should handle daily dog hair and crumbs with decent edge coverage. Scheduling is required. Target budget is $300 with a hard max of $600 if reliability, support, and mapping are meaningfully better. Secondary: quiet running, easy bin access, and affordable consumables.",
+      "context_trail": [
+        "I want a robot vacuum.",
+        "My main priority is [[reliable navigation so it doesn\u2019t get stuck and need rescuing]].",
+        "It also needs [[consistent docking and recharging on its own]].",
+        "I want [[daily pickup for dog hair and crumbs]].",
+        "Scheduling should be [[built-in for automatic runs]].",
+        "My budget is [[around $300, with a hard cap of $600]].",
+        "I\u2019d like [[quiet operation for apartment living]].",
+        "Please keep [[consumables like filters and brushes easy to buy]]."
+      ]
+    },
+    {
+      "id": "vacuum_057",
+      "gender": "male",
+      "background": "Lives in a tiny studio and mainly needs a handheld vacuum for desk crumbs and occasional car cleanouts.",
+      "ground_truth_need": "Needs a compact handheld vacuum for small messes: keyboard crumbs, couch creases, and car seats. The dealbreaker is strong suction in a small form factor, not a weak novelty device. Battery should be stable and not degrade quickly; USB-C charging is a plus. Target budget is $80 with a hard max of $150. Secondary: a crevice tool that fits tight gaps, easy-to-clean filter, and low noise for late-night use.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[strong handheld suction for small messes]].",
+        "I also need [[a good crevice tool for tight gaps]].",
+        "It should have [[battery performance that doesn\u2019t fade quickly]].",
+        "I\u2019d like [[easy filter cleaning so it stays effective]].",
+        "My budget is [[around $80, with $150 as the absolute max]].",
+        "USB charging would be [[a big convenience]].",
+        "Please keep [[noise low enough for late-night use]]."
+      ]
+    },
+    {
+      "id": "vacuum_058",
+      "gender": "female",
+      "background": "Owns a bungalow with mostly hardwood and is particular about not scratching floors or dragging grit around.",
+      "ground_truth_need": "Needs a vacuum optimized for hardwood with a few area rugs. The dealbreaker is floor safety: it must not scratch, scuff, or fling debris, so a soft roller or dedicated hard-floor head is strongly preferred. Suction must handle fine dust and grit along edges. Filtration should be decent. Target budget is $350 with a hard max of $550. Secondary: quiet operation, lightweight handling, and easy maintenance with washable filters.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My biggest priority is [[a hard-floor head that won\u2019t scratch or scatter debris]].",
+        "It also needs [[strong pickup for fine dust and grit]].",
+        "I want [[good edge cleaning along baseboards]].",
+        "Please prioritize [[smooth movement that doesn\u2019t drag dirt across wood]].",
+        "My budget is [[around $350, with $550 as the hard cap]].",
+        "I\u2019d like [[quieter operation than typical vacuums]].",
+        "I prefer [[washable filters for easy upkeep]]."
+      ]
+    },
+    {
+      "id": "vacuum_059",
+      "gender": "male",
+      "background": "Has severe allergies and wants the cleanest possible disposal, even if it means buying bags regularly.",
+      "ground_truth_need": "Needs a primary vacuum for mixed floors with a strong emphasis on allergy control. The dealbreaker is a sealed, high-filtration system that keeps fine dust contained during use and disposal. A bagged vacuum is preferred to minimize dust clouds. Must still clean carpet effectively and handle hard floors without scattering. Target budget is $500 with a hard max of $850 because health outcomes matter more than cost. Secondary: quiet-ish operation, sturdy hose and tools, and readily available bags/filters.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top dealbreaker is [[a sealed high-filtration setup that keeps allergens contained]].",
+        "I prefer [[bagged disposal to avoid dust clouds]].",
+        "It needs [[strong carpet cleaning performance]].",
+        "I want [[good hard-floor pickup without scattering]].",
+        "My budget is [[around $500, with $850 as the absolute max]].",
+        "Please include [[sturdy attachments that don\u2019t leak or pop off]].",
+        "I need [[bags and filters that are easy to source]]."
+      ]
+    },
+    {
+      "id": "vacuum_060",
+      "gender": "female",
+      "background": "Lives in a shared house and wants a wet/dry solution for kitchen spills and muddy footprints near the entry.",
+      "ground_truth_need": "Needs a vacuum that can handle both dry debris and occasional wet messes in high-traffic areas. The dealbreaker is true wet/dry capability for kitchen splashes and muddy footprints without damaging the machine. It should still vacuum dry crumbs efficiently on tile and laminate. Maintenance must be simple\u2014if cleaning the unit is gross or complicated, it won\u2019t get used. Target budget is $250 with a hard max of $450. Secondary: compact storage, decent edge reach, and not overly loud.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[real wet/dry capability for spills and muddy footprints]].",
+        "It also needs [[strong dry pickup for crumbs on tile]].",
+        "I want [[simple cleanup of the machine after using it]].",
+        "It should be [[compact enough for shared storage space]].",
+        "My budget is [[around $250, with $450 as the max]].",
+        "Please include [[good edge cleaning near baseboards]].",
+        "I\u2019d prefer [[noise that won\u2019t annoy housemates]]."
+      ]
+    },
+    {
+      "id": "vacuum_061",
+      "gender": "male",
+      "background": "Moves frequently for work and wants a vacuum that packs easily and won\u2019t be a hassle in new apartments.",
+      "ground_truth_need": "Needs a portable vacuum suitable for frequent moves, used on mixed flooring with no pets. The dealbreaker is portability: it must be compact, lightweight, and easy to store, yet still effective enough for weekly cleaning. Prefers cordless to avoid cord hassles in new layouts, with at least 15\u201320 minutes usable runtime. Target budget is $200 with a hard max of $350. Secondary: durable enough for repeated packing, easy maintenance, and a wall mount or small charging footprint.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[easy portability for frequent moves]].",
+        "I also want [[a compact size that stores in small closets]].",
+        "Cordless would be [[a big help in different apartments]].",
+        "I need [[enough runtime for a quick weekly clean]].",
+        "My budget is [[around $200, with $350 as the hard max]].",
+        "Please prioritize [[durability so it survives packing and travel]].",
+        "I\u2019d like [[simple maintenance without special tools]]."
+      ]
+    },
+    {
+      "id": "vacuum_062",
+      "gender": "female",
+      "background": "Owns a small boutique and wants floors spotless for customers without a loud, disruptive machine.",
+      "ground_truth_need": "Needs a vacuum for a small retail space with hard floors and entry mats. The dealbreaker is low noise while still providing strong pickup for lint, tracked-in dirt, and dust along edges. It must be reliable for frequent quick cleanups during open hours, and maneuverable around racks. Target budget is $350 with a hard max of $600 as a business purchase. Secondary: easy emptying, good cord management or stable runtime if cordless, and a professional, tidy appearance.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[quiet operation so I can clean while customers are around]].",
+        "It also needs [[strong pickup for lint and tracked-in dirt]].",
+        "I want [[good edge cleaning along walls and corners]].",
+        "It should be [[easy to maneuver around racks and displays]].",
+        "My budget is [[around $350, with $600 as the max]].",
+        "Please include [[easy emptying so cleanup stays quick]].",
+        "I prefer [[a tidy-looking machine that fits a retail environment]]."
+      ]
+    },
+    {
+      "id": "vacuum_063",
+      "gender": "unspecified",
+      "background": "Has a small condo and is replacing a vacuum that constantly tipped over and felt awkward to pull around.",
+      "ground_truth_need": "Needs a vacuum that is stable and easy to handle in a tight condo with mixed floors. The dealbreaker is maneuverability and stability\u2014no constant tipping, snagging, or fighting the machine. Must clean hardwood and low-pile rugs effectively and reach under furniture. Prefers a canister or compact upright with good steering and a comfortable handle. Target budget is $280 with a hard max of $450. Secondary: easy maintenance, decent filtration, and a long enough reach to reduce outlet switching.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My biggest priority is [[a stable design that doesn\u2019t tip or snag constantly]].",
+        "It also needs [[easy maneuvering in tight spaces]].",
+        "I want [[good cleaning on hardwood and low rugs]].",
+        "It should [[reach under furniture without a struggle]].",
+        "My budget is [[around $280, with $450 as the hard max]].",
+        "I\u2019d like [[decent filtration so dust stays contained]].",
+        "Please include [[enough reach to avoid frequent outlet swapping]]."
+      ]
+    },
+    {
+      "id": "vacuum_064",
+      "gender": "male",
+      "background": "Owns a large dog and a long staircase, and wants something that can convert for stairs without being clunky.",
+      "ground_truth_need": "Needs a vacuum that can handle both floors and extensive stair cleaning, with heavy dog hair. The dealbreaker is stair usability: it should be easy to carry and have effective tools or a powered attachment for carpeted stairs. Must also do well on hard floors and rugs. Prefers strong suction and durable hose connections. Target budget is $350 with a hard max of $600. Secondary: tangle resistance, moderate noise, and easy emptying.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main requirement is [[effective stair cleaning with tools that actually work]].",
+        "It also needs [[strong pet-hair pickup]].",
+        "I want [[easy carrying and handling on stairs]].",
+        "It should be [[good on hard floors and rugs too]].",
+        "My budget is [[around $350, with $600 as the hard cap]].",
+        "Please prioritize [[tangle resistance for long hair]].",
+        "I\u2019d like [[easy emptying without a huge mess]]."
+      ]
+    },
+    {
+      "id": "vacuum_065",
+      "gender": "female",
+      "background": "Lives with roommates who are sensitive to dust, so cleanup needs to be tidy and not leave particles floating.",
+      "ground_truth_need": "Needs a vacuum for a shared apartment with mixed floors, prioritizing cleanliness during emptying and overall dust control. The dealbreaker is low dust release\u2014emptying should not create a visible cloud, and filtration should keep particles contained. Bagged is preferred but not required if the bin design is sealed and easy. Must be compact and straightforward for multiple users. Target budget is $250 with a hard max of $400. Secondary: reasonable noise, decent suction, and easy-to-find filters or bags.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[low dust release when emptying and cleaning the vacuum]].",
+        "It also needs [[filtration that keeps particles contained]].",
+        "I want [[a compact size for shared storage]].",
+        "It should [[have decent suction for everyday dirt]].",
+        "My budget is [[around $250, with $400 as the max]].",
+        "Please keep [[noise at a tolerable level]].",
+        "I\u2019d like [[filters or bags that are easy to buy locally]]."
+      ]
+    },
+    {
+      "id": "vacuum_066",
+      "gender": "male",
+      "background": "Has a small home gym and wants to quickly pick up rubber crumbs, chalk, and dust without dragging a full-size vacuum.",
+      "ground_truth_need": "Needs a compact vacuum for a home gym area with rubber flooring and occasional chalk dust. The dealbreaker is strong pickup for fine powder and small debris, with filtration that prevents chalk from puffing back into the air. Portability matters for quick post-workout cleanups. Corded is fine if it\u2019s compact; handheld-plus-stick is ideal. Target budget is $180 with a hard max of $300. Secondary: easy-to-clean filters, crevice tool for corners, and acceptable noise.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[strong pickup for fine powder like chalk dust]].",
+        "It also needs [[filtration that doesn\u2019t blow powder back out]].",
+        "I want [[a compact, portable form for quick cleanups]].",
+        "Please include [[a crevice tool for edges and corners]].",
+        "My budget is [[around $180, with $300 as the hard max]].",
+        "I\u2019d like [[filters that are easy to clean]].",
+        "Keep [[noise reasonable for indoor use]]."
+      ]
+    },
+    {
+      "id": "vacuum_067",
+      "gender": "female",
+      "background": "Owns a small home with mixed flooring and is focused on getting the best deal, even if it means fewer features.",
+      "ground_truth_need": "Needs a value-focused vacuum for hardwood and low-pile carpet, no pets, typical dust and crumbs. The primary requirement is price-to-performance: it should clean well for the money without paying for brand hype. Durability should be acceptable for a few years, but the user is willing to sacrifice premium materials for a better deal. Target budget is $120 with a hard max of $200. Secondary: easy maintenance, compact storage, and not requiring costly proprietary filters.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My biggest priority is [[getting the best deal for the money]].",
+        "It still needs [[solid cleaning on hardwood and low carpet]].",
+        "I want [[basic reliability for a few years of use]].",
+        "Please avoid [[expensive proprietary filters or refills]].",
+        "My budget is [[about $120, with $200 as the absolute max]].",
+        "I\u2019d like [[easy maintenance without special tools]].",
+        "I prefer [[a compact design that stores easily]]."
+      ]
+    },
+    {
+      "id": "vacuum_068",
+      "gender": "male",
+      "background": "Lives in an older home with lots of thresholds and transitions between rooms that tend to snag wheels and hoses.",
+      "ground_truth_need": "Needs a vacuum that handles frequent floor transitions\u2014threshold strips, uneven doorways, and area rugs\u2014without getting stuck or tipping. The dealbreaker is smooth mobility across transitions with stable wheels and a hose that doesn\u2019t snag. Must clean hardwood and medium rugs effectively. Prefers a canister or upright with good steering and decent reach. Target budget is $300 with a hard max of $500. Secondary: strong edge pickup, easy emptying, and durable parts.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My top priority is [[smooth mobility over thresholds and room transitions]].",
+        "It also needs [[a stable build that doesn\u2019t tip easily]].",
+        "I want [[good cleaning on hardwood and rugs]].",
+        "Please include [[a hose design that doesn\u2019t snag constantly]].",
+        "My budget is [[around $300, with $500 as the max]].",
+        "I\u2019d like [[strong edge pickup along walls]].",
+        "I prefer [[durable parts that don\u2019t feel flimsy]]."
+      ]
+    },
+    {
+      "id": "vacuum_069",
+      "gender": "female",
+      "background": "Lives in a small apartment and wants a vacuum that can be stored out of sight and taken out quickly.",
+      "ground_truth_need": "Needs a compact vacuum for an apartment with hardwood and one rug, focusing on quick access and storage. The dealbreaker is storage friendliness: it should fit in a narrow closet and be easy to set up without assembling multiple pieces. Cordless is preferred if it stores neatly, but corded is acceptable with good cord wrap. Target budget is $250 with a hard max of $400. Secondary: decent suction for crumbs, easy emptying, and light weight.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[easy storage in a small closet without clutter]].",
+        "It also needs [[quick setup so I\u2019ll actually use it]].",
+        "I want [[decent suction for crumbs and dust]].",
+        "Please keep [[overall weight on the lighter side]].",
+        "My budget is [[around $250, with $400 as the hard max]].",
+        "I\u2019d like [[easy emptying with minimal mess]].",
+        "Cord management should be [[simple if it isn\u2019t cordless]]."
+      ]
+    },
+    {
+      "id": "vacuum_070",
+      "gender": "unspecified",
+      "background": "Maintains a small home with a cat and prefers a single machine that feels dependable and easy to service.",
+      "ground_truth_need": "Needs a primary vacuum for mixed floors with moderate cat hair and litter tracking. The dealbreaker is serviceability and ongoing upkeep: parts like filters, belts, and brush rolls should be easy to replace, and the design should allow basic maintenance without frustration. Performance must be solid on both carpet and hard floors. Target budget is $350 with a hard max of $550 if the model is known for longevity. Secondary: decent filtration for dander, low-mess emptying, and good edge pickup.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My top priority is [[easy serviceability with replaceable parts and straightforward maintenance]].",
+        "It also needs [[solid cleaning on both carpet and hard floors]].",
+        "I want [[good pickup for cat hair and litter tracking]].",
+        "Please include [[decent filtration for dander]].",
+        "My budget is [[around $350, with $550 as the absolute max]].",
+        "I\u2019d like [[low-mess emptying]].",
+        "I care about [[strong edge cleaning along walls]]."
+      ]
+    },
+    {
+      "id": "vacuum_071",
+      "gender": "female",
+      "background": "Lives in a compact condo and values appliances that don\u2019t dominate limited storage space.",
+      "ground_truth_need": "Needs a compact vacuum for a small condo with mostly hardwood and one area rug. The top priority is minimal storage footprint while still providing reliable everyday cleaning. It must handle fine dust and crumbs without scattering debris on hard floors. Cordless is preferred, but only if suction is not compromised. Target budget is $260 with a hard max of $400 if build quality and storage design are clearly better. Secondary preferences include easy emptying, wall-mount storage, and quiet operation.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[a very compact design that\u2019s easy to store]].",
+        "It also needs [[good pickup on hardwood without scattering]].",
+        "I\u2019d prefer [[cordless use if suction is still strong]].",
+        "I want [[easy emptying with minimal dust mess]].",
+        "My budget is [[around $260, with $400 as the hard cap]].",
+        "Wall mounting would be [[a big plus for storage]].",
+        "I\u2019d like [[quiet operation for condo living]]."
+      ]
+    },
+    {
+      "id": "vacuum_072",
+      "gender": "male",
+      "background": "Lives in a house with teenagers and wants something that won\u2019t break when used carelessly.",
+      "ground_truth_need": "Needs a family-proof vacuum for mixed floors that can survive rough handling. The dealbreaker is durability: hoses, joints, and wheels must withstand careless use without frequent repairs. Cleaning performance should be solid on carpet and hard floors. Prefers simple controls so anyone can use it. Target budget is $280 with a hard max of $450. Secondary preferences include decent capacity, easy maintenance, and not being excessively loud.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My biggest priority is [[durability that can handle rough family use]].",
+        "It also needs [[good cleaning on carpet and hard floors]].",
+        "I want [[simple controls anyone can figure out]].",
+        "Please include [[a decent capacity to reduce emptying]].",
+        "My budget is [[around $280, with $450 as the max]].",
+        "I\u2019d like [[easy maintenance for quick fixes]].",
+        "Keep [[noise at a reasonable level]]."
+      ]
+    },
+    {
+      "id": "vacuum_073",
+      "gender": "female",
+      "background": "Has a long-haired cat and focuses on keeping upholstery and beds fur-free.",
+      "ground_truth_need": "Needs a vacuum that excels at removing pet hair from upholstery, bedding, and rugs. The dealbreaker is effective pet-hair tools that actually lift hair rather than smear it. Must still clean hard floors adequately. Prefers strong suction and a powered mini brush. Target budget is $300 with a hard max of $500. Secondary preferences include good filtration for dander, easy tool changes, and compact storage.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[effective pet-hair removal from upholstery]].",
+        "It also needs [[a powered tool that actually lifts fur]].",
+        "I want [[solid cleaning on hard floors too]].",
+        "Please include [[filtration that helps with dander]].",
+        "My budget is [[around $300, with $500 as the hard max]].",
+        "I\u2019d like [[quick tool changes without fuss]].",
+        "Compact storage would be [[very helpful]]."
+      ]
+    },
+    {
+      "id": "vacuum_074",
+      "gender": "male",
+      "background": "Works night shifts and cleans during odd hours, so noise tolerance is low.",
+      "ground_truth_need": "Needs a quiet vacuum for a small apartment with mixed flooring. The dealbreaker is low noise output so cleaning won\u2019t disturb neighbors during late hours. Must still provide enough suction for dust, crumbs, and light hair. Compact size preferred. Target budget is $280 with a hard max of $450 if noise reduction is clearly superior. Secondary preferences include smooth maneuvering, decent filtration, and easy emptying.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[very low noise for late-night cleaning]].",
+        "It still needs [[adequate suction for everyday messes]].",
+        "I want [[a compact size for apartment storage]].",
+        "Please include [[smooth maneuvering around furniture]].",
+        "My budget is [[around $280, with $450 as the max]].",
+        "I\u2019d like [[filtration that keeps dust contained]].",
+        "Easy emptying would be [[a big plus]]."
+      ]
+    },
+    {
+      "id": "vacuum_075",
+      "gender": "female",
+      "background": "Owns mostly tile floors and wants something that doesn\u2019t scatter debris everywhere.",
+      "ground_truth_need": "Needs a vacuum optimized for tile floors with frequent crumbs and grit. The dealbreaker is debris control: it must not fling dirt or leave trails behind. A soft roller or suction-focused head is preferred. Must reach edges and grout lines reasonably well. Target budget is $300 with a hard max of $500. Secondary preferences include easy maintenance, quiet operation, and lightweight handling.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My biggest priority is [[no debris scattering on tile floors]].",
+        "It also needs [[strong pickup for grit and crumbs]].",
+        "I want [[good edge and grout-line cleaning]].",
+        "Please include [[lightweight handling for frequent use]].",
+        "My budget is [[around $300, with $500 as the hard cap]].",
+        "I\u2019d like [[quiet operation indoors]].",
+        "Easy maintenance is [[important to me]]."
+      ]
+    },
+    {
+      "id": "vacuum_076",
+      "gender": "male",
+      "background": "Lives in a rental and wants something dependable but not overly expensive.",
+      "ground_truth_need": "Needs a dependable vacuum for a rental unit with mixed floors and no pets. The dealbreaker is reliability for the price\u2014no frequent breakdowns or sudden suction loss. Cleaning performance should be solid but doesn\u2019t need to be premium. Target budget is $180 with a hard max of $300. Secondary preferences include compact storage, easy filter replacement, and acceptable noise levels.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[reliable performance without frequent breakdowns]].",
+        "It also needs [[good enough cleaning on mixed floors]].",
+        "I want [[a compact design for rental storage]].",
+        "Please include [[easy filter replacement]].",
+        "My budget is [[around $180, with $300 as the max]].",
+        "I\u2019d like [[simple controls and operation]].",
+        "Keep [[noise to a tolerable level]]."
+      ]
+    },
+    {
+      "id": "vacuum_077",
+      "gender": "female",
+      "background": "Has chronic back pain and avoids heavy lifting whenever possible.",
+      "ground_truth_need": "Needs a vacuum that minimizes physical strain during use. The dealbreaker is low weight and easy steering so it doesn\u2019t aggravate back pain. Must still clean hardwood and low-pile carpet effectively. Cordless is preferred if balanced well. Target budget is $350 with a hard max of $500. Secondary preferences include ergonomic handles, easy emptying, and compact storage.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[very lightweight handling to avoid back strain]].",
+        "It also needs [[easy steering with minimal push effort]].",
+        "I want [[effective cleaning on hardwood and low carpet]].",
+        "Cordless would be [[much easier for me]].",
+        "My budget is [[around $350, with $500 as the hard max]].",
+        "I\u2019d like [[easy emptying without bending too much]].",
+        "Compact storage is [[helpful in my home]]."
+      ]
+    },
+    {
+      "id": "vacuum_078",
+      "gender": "male",
+      "background": "Lives in a house with an attached garage and frequently tracks in dirt and grit.",
+      "ground_truth_need": "Needs a vacuum that can handle tracked-in dirt and grit near entryways and garages. The dealbreaker is strong suction and durability for abrasive debris. Must work well on tile, concrete, and rugs without clogging. Target budget is $300 with a hard max of $500. Secondary preferences include good edge pickup, large capacity, and easy-to-clean filters.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[strong suction for dirt and grit near entryways]].",
+        "It also needs [[durability for abrasive debris]].",
+        "I want [[good performance on tile, concrete, and rugs]].",
+        "Please include [[strong edge pickup along walls]].",
+        "My budget is [[around $300, with $500 as the max]].",
+        "I\u2019d like [[a larger capacity to avoid frequent emptying]].",
+        "Easy filter cleaning is [[important to me]]."
+      ]
+    },
+    {
+      "id": "vacuum_079",
+      "gender": "female",
+      "background": "Lives alone and wants a single vacuum that feels simple and stress-free to own.",
+      "ground_truth_need": "Needs a straightforward vacuum for mixed floors with no pets. The dealbreaker is simplicity: it should be intuitive, predictable, and not require constant adjustments or learning. Performance should be solid for dust and crumbs. Target budget is $250 with a hard max of $400. Secondary preferences include lightweight handling, easy storage, and low ongoing costs for filters or bags.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My biggest priority is [[simple, stress-free ownership]].",
+        "It also needs [[reliable cleaning for dust and crumbs]].",
+        "I want [[lightweight handling for everyday use]].",
+        "Please include [[easy storage in a small space]].",
+        "My budget is [[around $250, with $400 as the hard max]].",
+        "I\u2019d like [[low ongoing costs for filters or bags]].",
+        "Quiet operation would be [[nice to have]]."
+      ]
+    },
+    {
+      "id": "vacuum_080",
+      "gender": "unspecified",
+      "background": "Is buying a vacuum for an elderly parent and wants something safe and uncomplicated.",
+      "ground_truth_need": "Needs a vacuum for an elderly user with mixed flooring and light messes. The dealbreaker is ease of use and safety\u2014controls must be simple, the unit stable, and not too heavy to maneuver. Suction should be adequate but not aggressive to the point of being hard to push. Target budget is $300 with a hard max of $450. Secondary preferences include clear indicators, easy emptying, and reliable build quality.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[ease of use and safety for an elderly user]].",
+        "It also needs [[lightweight, stable handling]].",
+        "I want [[adequate cleaning without being hard to push]].",
+        "Please include [[simple, clearly labeled controls]].",
+        "My budget is [[around $300, with $450 as the hard max]].",
+        "I\u2019d like [[easy emptying with minimal mess]].",
+        "Reliable build quality is [[very important]]."
+      ]
+    },
+    {
+      "id": "vacuum_081",
+      "gender": "female",
+      "background": "Lives in a modern apartment with floor-to-ceiling windows and is sensitive to visible dust buildup.",
+      "ground_truth_need": "Needs a vacuum that excels at fine dust pickup on hardwood and low-pile rugs, especially visible dust that settles quickly. The dealbreaker is effective fine-particle suction without scattering, so floors look clean longer. Filtration should keep dust contained. Prefers a sleek, modern design that fits the apartment aesthetic. Target budget is $320 with a hard max of $500 if dust performance is clearly better. Secondary preferences include quiet operation, easy emptying, and good edge cleaning.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[excellent fine-dust pickup so floors stay visibly clean]].",
+        "It also needs [[strong performance on hardwood and low rugs]].",
+        "I want [[filtration that keeps dust from escaping]].",
+        "Please include [[good edge cleaning along walls]].",
+        "My budget is [[around $320, with $500 as the hard max]].",
+        "I\u2019d like [[quiet operation for apartment living]].",
+        "A modern look would be [[a nice bonus]]."
+      ]
+    },
+    {
+      "id": "vacuum_082",
+      "gender": "male",
+      "background": "Owns a small woodworking bench at home and needs something stronger than a regular household vacuum.",
+      "ground_truth_need": "Needs a vacuum that can double for light shop use and home cleaning. The dealbreaker is strong suction and airflow that can handle sawdust and small wood chips without clogging. Filtration should prevent fine dust from blowing back. Must still work indoors on hard floors. Target budget is $350 with a hard max of $600. Secondary preferences include a durable hose, good attachments, and easy-to-clean filters.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My biggest priority is [[strong suction for sawdust and wood chips]].",
+        "It also needs [[filtration that keeps fine dust contained]].",
+        "I want [[durable hoses and attachments]].",
+        "It should [[work well indoors on hard floors too]].",
+        "My budget is [[around $350, with $600 as the max]].",
+        "I\u2019d like [[filters that are easy to clean]].",
+        "Please ensure [[the build feels rugged]]."
+      ]
+    },
+    {
+      "id": "vacuum_083",
+      "gender": "female",
+      "background": "Lives in a small apartment and wants a vacuum that can also clean ceiling corners and vents.",
+      "ground_truth_need": "Needs a lightweight vacuum with good reach for high and low areas, including vents and ceiling corners. The dealbreaker is reach and versatility without being heavy or awkward. Must clean hard floors and a small rug adequately. Target budget is $250 with a hard max of $400. Secondary preferences include a flexible hose or extension, easy storage, and manageable noise.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My top priority is [[good reach for ceiling corners and vents]].",
+        "It also needs [[lightweight handling so it\u2019s easy to lift]].",
+        "I want [[decent cleaning on hard floors and a rug]].",
+        "Please include [[a flexible hose or extension]].",
+        "My budget is [[around $250, with $400 as the hard cap]].",
+        "I\u2019d like [[easy storage in a small space]].",
+        "Keep [[noise at a manageable level]]."
+      ]
+    },
+    {
+      "id": "vacuum_084",
+      "gender": "male",
+      "background": "Lives in a rental with thin walls and is cautious about bothering neighbors.",
+      "ground_truth_need": "Needs a vacuum with reduced noise output for a rental with mixed floors. The dealbreaker is quiet operation without sacrificing too much cleaning power. Must handle dust, crumbs, and light hair. Compact storage is important. Target budget is $270 with a hard max of $420. Secondary preferences include smooth maneuvering, decent filtration, and easy emptying.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[quiet operation to avoid disturbing neighbors]].",
+        "It also needs [[enough suction for everyday cleaning]].",
+        "I want [[a compact design for rental storage]].",
+        "Please include [[smooth maneuverability]].",
+        "My budget is [[around $270, with $420 as the max]].",
+        "I\u2019d like [[filtration that keeps dust contained]].",
+        "Easy emptying would be [[very helpful]]."
+      ]
+    },
+    {
+      "id": "vacuum_085",
+      "gender": "female",
+      "background": "Has a long hallway with rugs and dislikes constantly switching outlets.",
+      "ground_truth_need": "Needs a vacuum that can cover long stretches without frequent unplugging. The dealbreaker is long reach, either through a long cord or reliable cordless runtime. Must handle rugs and hardwood effectively. Prefers consistent suction across the whole clean. Target budget is $300 with a hard max of $500. Secondary preferences include good edge pickup, stable handling, and easy cord or battery management.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My biggest priority is [[long reach so I\u2019m not switching outlets constantly]].",
+        "It also needs [[consistent suction from start to finish]].",
+        "I want [[good performance on rugs and hardwood]].",
+        "Please include [[stable handling that doesn\u2019t tip]].",
+        "My budget is [[around $300, with $500 as the hard cap]].",
+        "I\u2019d like [[strong edge pickup]].",
+        "Cord or battery management should be [[simple]]."
+      ]
+    },
+    {
+      "id": "vacuum_086",
+      "gender": "male",
+      "background": "Keeps a tidy home office and wants to quickly clean under desks and cables.",
+      "ground_truth_need": "Needs a vacuum that can easily reach under desks and around cables without getting stuck. The dealbreaker is low-profile reach and flexible movement. Must pick up dust, paper bits, and crumbs effectively. Compact size preferred. Target budget is $220 with a hard max of $350. Secondary preferences include swivel steering, crevice tools, and easy storage.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My top priority is [[easy reach under desks and around cables]].",
+        "It also needs [[flexible movement without snagging]].",
+        "I want [[good pickup for dust and crumbs]].",
+        "Please include [[useful crevice tools]].",
+        "My budget is [[around $220, with $350 as the max]].",
+        "I\u2019d like [[compact storage]].",
+        "Smooth steering is [[important to me]]."
+      ]
+    },
+    {
+      "id": "vacuum_087",
+      "gender": "female",
+      "background": "Owns a pet rabbit and deals with hay, fur, and fine debris daily.",
+      "ground_truth_need": "Needs a vacuum that can handle hay strands, fur, and fine dust without clogging. The dealbreaker is clog resistance and airflow that can handle stringy debris. Must work on hard floors and rugs. Filtration should keep dust contained. Target budget is $300 with a hard max of $500. Secondary preferences include easy bin access, durable brush rolls, and moderate noise.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[clog-resistant handling of hay and fur]].",
+        "It also needs [[strong airflow for stringy debris]].",
+        "I want [[good cleaning on hard floors and rugs]].",
+        "Please include [[filtration that keeps dust contained]].",
+        "My budget is [[around $300, with $500 as the max]].",
+        "I\u2019d like [[easy access to the bin for quick emptying]].",
+        "Keep [[noise at a moderate level]]."
+      ]
+    },
+    {
+      "id": "vacuum_088",
+      "gender": "male",
+      "background": "Lives in a townhouse with multiple levels and limited storage on each floor.",
+      "ground_truth_need": "Needs a vacuum that can be used across multiple floors without hassle. The dealbreaker is portability and ease of carrying between levels. Must clean mixed flooring effectively. Cordless is preferred if runtime is sufficient. Target budget is $350 with a hard max of $550. Secondary preferences include wall mounts on multiple floors, easy emptying, and durable construction.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My top priority is [[easy portability between multiple floors]].",
+        "It also needs [[good cleaning on mixed flooring]].",
+        "Cordless would be [[very convenient if runtime is solid]].",
+        "Please include [[simple emptying without mess]].",
+        "My budget is [[around $350, with $550 as the hard cap]].",
+        "I\u2019d like [[durable construction]].",
+        "Wall mounting would be [[a plus on each floor]]."
+      ]
+    },
+    {
+      "id": "vacuum_089",
+      "gender": "female",
+      "background": "Lives near a busy road and notices soot and dust settling indoors quickly.",
+      "ground_truth_need": "Needs a vacuum that effectively captures fine soot and urban dust particles. The dealbreaker is filtration and sealing to prevent re-release of fine particles. Must clean hard floors and rugs well. Target budget is $400 with a hard max of $650. Secondary preferences include quiet operation, easy filter replacement, and good edge cleaning.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[high filtration for fine soot and urban dust]].",
+        "It also needs [[a well-sealed system to prevent leaks]].",
+        "I want [[effective cleaning on hard floors and rugs]].",
+        "Please include [[strong edge pickup]].",
+        "My budget is [[around $400, with $650 as the max]].",
+        "I\u2019d like [[easy filter replacement]].",
+        "Quiet operation would be [[important to me]]."
+      ]
+    },
+    {
+      "id": "vacuum_090",
+      "gender": "male",
+      "background": "Is furnishing a short-term rental and wants a vacuum that guests won\u2019t misuse easily.",
+      "ground_truth_need": "Needs a guest-proof vacuum for a short-term rental with mixed floors. The dealbreaker is simplicity and durability\u2014controls should be obvious and the machine should tolerate misuse. Cleaning performance must be adequate but doesn\u2019t need to be premium. Target budget is $250 with a hard max of $400. Secondary preferences include compact storage, easy maintenance, and not being overly loud.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My biggest priority is [[simple, guest-proof operation]].",
+        "It also needs [[durable construction for misuse]].",
+        "I want [[adequate cleaning on mixed floors]].",
+        "Please include [[compact storage for the unit]].",
+        "My budget is [[around $250, with $400 as the max]].",
+        "I\u2019d like [[easy maintenance between guests]].",
+        "Keep [[noise at a reasonable level]]."
+      ]
+    },
+    {
+      "id": "vacuum_091",
+      "gender": "female",
+      "background": "Has a home with wide open spaces and wants cleaning to feel smooth and uninterrupted.",
+      "ground_truth_need": "Needs a vacuum that glides smoothly across large open rooms without constant stopping. The dealbreaker is uninterrupted cleaning flow\u2014long reach, stable handling, and no constant adjustments. Must work on hardwood and rugs. Target budget is $350 with a hard max of $550. Secondary preferences include strong suction, good edge pickup, and comfortable handling.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[smooth, uninterrupted cleaning across large rooms]].",
+        "It also needs [[long reach without frequent stops]].",
+        "I want [[good cleaning on hardwood and rugs]].",
+        "Please include [[stable handling that glides easily]].",
+        "My budget is [[around $350, with $550 as the hard cap]].",
+        "I\u2019d like [[strong suction for embedded dirt]].",
+        "Edge pickup should be [[solid along walls]]."
+      ]
+    },
+    {
+      "id": "vacuum_092",
+      "gender": "male",
+      "background": "Lives in a compact studio and only cleans occasionally but wants decent results when he does.",
+      "ground_truth_need": "Needs a simple vacuum for infrequent use in a studio apartment. The dealbreaker is ease of use without setup hassle\u2014something that works immediately when needed. Cleaning performance should be decent for dust and crumbs. Compact size preferred. Target budget is $150 with a hard max of $250. Secondary preferences include easy storage, low maintenance, and tolerable noise.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My top priority is [[instant usability without setup hassle]].",
+        "It also needs [[decent cleaning for dust and crumbs]].",
+        "I want [[a compact size for studio living]].",
+        "Please include [[low maintenance requirements]].",
+        "My budget is [[around $150, with $250 as the max]].",
+        "I\u2019d like [[easy storage out of the way]].",
+        "Keep [[noise reasonable]]."
+      ]
+    },
+    {
+      "id": "vacuum_093",
+      "gender": "female",
+      "background": "Has a mix of tile and thick bath mats that trap lint and hair.",
+      "ground_truth_need": "Needs a vacuum that can handle both tile and thick bath mats without struggling. The dealbreaker is adaptability\u2014strong suction with a floorhead that won\u2019t bog down on thicker mats. Must also clean tile without scattering. Target budget is $280 with a hard max of $450. Secondary preferences include easy emptying, decent filtration, and lightweight handling.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[adaptable cleaning for both tile and thick mats]].",
+        "It also needs [[strong suction without bogging down]].",
+        "I want [[no debris scattering on tile]].",
+        "Please include [[lightweight handling]].",
+        "My budget is [[around $280, with $450 as the max]].",
+        "I\u2019d like [[easy emptying]].",
+        "Filtration should be [[decent for everyday dust]]."
+      ]
+    },
+    {
+      "id": "vacuum_094",
+      "gender": "male",
+      "background": "Keeps aquariums at home and needs to clean up sand and fine substrate spills.",
+      "ground_truth_need": "Needs a vacuum that can safely pick up aquarium sand and fine substrate spills. The dealbreaker is suction strong enough for heavy grains without damaging the machine or clogging. Filtration should prevent fine particles from escaping. Must work on tile and hard floors. Target budget is $300 with a hard max of $500. Secondary preferences include easy bin access, durable internal components, and good edge pickup.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My top priority is [[safe pickup of heavy sand and substrate]].",
+        "It also needs [[clog-resistant airflow]].",
+        "I want [[good performance on tile and hard floors]].",
+        "Please include [[filtration that traps fine particles]].",
+        "My budget is [[around $300, with $500 as the hard cap]].",
+        "I\u2019d like [[easy access to the bin]].",
+        "Durable internals are [[important to me]]."
+      ]
+    },
+    {
+      "id": "vacuum_095",
+      "gender": "female",
+      "background": "Lives in a shared space and prefers appliances that look neutral and unobtrusive.",
+      "ground_truth_need": "Needs a vacuum that blends visually into a shared living space while still performing well. The dealbreaker is neutral design and compact storage so it doesn\u2019t stand out. Must clean mixed floors adequately. Target budget is $250 with a hard max of $400. Secondary preferences include easy operation, decent suction, and low-maintenance filters.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[a neutral, unobtrusive design]].",
+        "It also needs [[compact storage for shared spaces]].",
+        "I want [[good cleaning on mixed floors]].",
+        "Please include [[easy operation for anyone]].",
+        "My budget is [[around $250, with $400 as the max]].",
+        "I\u2019d like [[low-maintenance filters]].",
+        "Decent suction is [[important]]."
+      ]
+    },
+    {
+      "id": "vacuum_096",
+      "gender": "male",
+      "background": "Lives in a coastal area and deals with fine sand being tracked inside frequently.",
+      "ground_truth_need": "Needs a vacuum that can handle fine sand without damaging floors or clogging. The dealbreaker is effective sand pickup on hard floors and rugs with minimal scatter. Filtration should keep sand dust contained. Target budget is $350 with a hard max of $550. Secondary preferences include durable floorheads, easy emptying, and good edge cleaning.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My top priority is [[effective pickup of fine sand without scattering]].",
+        "It also needs [[clog-resistant airflow]].",
+        "I want [[safe performance on hard floors and rugs]].",
+        "Please include [[filtration that contains sand dust]].",
+        "My budget is [[around $350, with $550 as the hard max]].",
+        "I\u2019d like [[durable floorheads]].",
+        "Easy emptying is [[important]]."
+      ]
+    },
+    {
+      "id": "vacuum_097",
+      "gender": "female",
+      "background": "Has a home with many corners and alcoves that are hard to reach with standard vacuums.",
+      "ground_truth_need": "Needs a vacuum that excels at reaching tight corners, alcoves, and awkward angles. The dealbreaker is reach and flexibility\u2014attachments and hose must make these areas accessible. Must still clean floors well. Target budget is $300 with a hard max of $500. Secondary preferences include strong suction, easy attachment swapping, and compact storage.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[excellent reach for tight corners and alcoves]].",
+        "It also needs [[flexible attachments that actually fit]].",
+        "I want [[strong suction for dirt in corners]].",
+        "Please include [[easy attachment swapping]].",
+        "My budget is [[around $300, with $500 as the max]].",
+        "I\u2019d like [[compact storage]].",
+        "Good floor cleaning is [[still important]]."
+      ]
+    },
+    {
+      "id": "vacuum_098",
+      "gender": "male",
+      "background": "Lives with elderly relatives and wants to minimize bending and lifting during cleaning.",
+      "ground_truth_need": "Needs a vacuum that minimizes bending and lifting, suitable for shared use with elderly family members. The dealbreaker is ergonomic design with upright posture and easy controls. Must clean mixed floors adequately. Target budget is $350 with a hard max of $550. Secondary preferences include stable handling, easy emptying, and clear indicators.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My top priority is [[ergonomic design that minimizes bending and lifting]].",
+        "It also needs [[simple controls that are easy to understand]].",
+        "I want [[stable handling without tipping]].",
+        "Please include [[adequate cleaning on mixed floors]].",
+        "My budget is [[around $350, with $550 as the hard cap]].",
+        "I\u2019d like [[easy emptying]].",
+        "Clear indicators are [[important]]."
+      ]
+    },
+    {
+      "id": "vacuum_099",
+      "gender": "female",
+      "background": "Maintains a minimalist lifestyle and prefers owning fewer, well-functioning items.",
+      "ground_truth_need": "Needs a single, dependable vacuum that covers all basic needs without extra complexity. The dealbreaker is overall reliability and versatility\u2014one machine that handles hardwood, rugs, and upholstery reasonably well. Avoids feature overload. Target budget is $300 with a hard max of $500. Secondary preferences include easy maintenance, compact storage, and quiet operation.",
+      "context_trail": [
+        "I\u2019m looking for a vacuum.",
+        "My main priority is [[one reliable machine that covers all basics]].",
+        "It also needs [[versatile cleaning for floors and upholstery]].",
+        "I want [[no unnecessary features or complexity]].",
+        "Please include [[easy maintenance]].",
+        "My budget is [[around $300, with $500 as the max]].",
+        "I\u2019d like [[compact storage]].",
+        "Quiet operation is [[preferred]]."
+      ]
+    },
+    {
+      "id": "vacuum_100",
+      "gender": "unspecified",
+      "background": "Buying a vacuum as a housewarming gift and wants a safe, broadly useful choice.",
+      "ground_truth_need": "Needs a vacuum that works well for most households, suitable as a housewarming gift. The dealbreaker is broad usability\u2014intuitive operation, decent performance on mixed floors, and good reliability. Avoids niche or overly specialized designs. Target budget is $300 with a hard max of $450. Secondary preferences include compact storage, easy maintenance, and a neutral appearance.",
+      "context_trail": [
+        "I need a vacuum.",
+        "My main priority is [[broad, intuitive usability for most households]].",
+        "It also needs [[reliable cleaning on mixed floors]].",
+        "I want [[simple operation without a learning curve]].",
+        "Please include [[compact storage]].",
+        "My budget is [[around $300, with $450 as the hard cap]].",
+        "I\u2019d like [[easy maintenance]].",
+        "A neutral look is [[important for a gift]]."
+      ]
+    }
+  ]
+}

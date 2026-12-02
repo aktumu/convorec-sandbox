@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "razor_001",
+      "gender": "male",
+      "background": "Remote worker who travels frequently and values low-maintenance gear that works reliably in different countries and outlets.",
+      "ground_truth_need": "This user needs a durable electric razor suitable for frequent travel, prioritizing long-term reliability over extra features. The razor must work corded or cordless, since outlets and charging habits vary while abroad. Minimal maintenance is a dealbreaker; they want to avoid cleaning stations and replacement parts that are hard to find internationally. Performance should be consistent without snagging hair, even after months of use. Comfort matters but is secondary to reliability. The target budget is around $120, with a hard maximum of $180 if it clearly lasts several years. They dislike gimmicky accessories and prefer a simple, robust design.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main concern is [[long-term durability that won\u2019t degrade after a year of regular use]].",
+        "I really need [[the option to use it both plugged in and cordless]] because I travel a lot.",
+        "I want [[very minimal maintenance with no special cleaning stations]] since I\u2019ll be abroad.",
+        "I have a budget where [[I\u2019m aiming around $120 and won\u2019t go over $180]] unless it\u2019s truly worth it.",
+        "I prefer [[simple designs without lots of attachments or gimmicks]].",
+        "I\u2019d like [[consistent performance without hair pulling]] even as it ages.",
+        "Comfort matters, but [[avoiding skin irritation is a lower priority than reliability]]."
+      ]
+    },
+    {
+      "id": "razor_002",
+      "gender": "female",
+      "background": "Active professional who shaves multiple body areas weekly and has sensitive skin prone to irritation.",
+      "ground_truth_need": "This user wants a razor that is gentle enough for sensitive skin while still being durable for frequent use on legs, underarms, and intimate areas. Skin comfort is the top priority; any razor that causes bumps or irritation is unacceptable. Longevity matters, as they want something that lasts years rather than months. They prefer straightforward upkeep and widely available replacement parts. The target budget is $30\u2013$40, with a hard cap at $60 if durability is clearly better. Aesthetics are unimportant, but grip and control in wet conditions are appreciated.",
+      "context_trail": [
+        "I want to buy a razor.",
+        "The most important thing for me is [[avoiding irritation and bumps on sensitive skin]].",
+        "I need [[something durable enough for frequent full-body shaving]].",
+        "I\u2019m watching my spending, so [[I want to stay under about $40 if possible]].",
+        "I don\u2019t want [[complicated maintenance or hard-to-find replacement parts]].",
+        "It helps if [[the handle has good grip in the shower]].",
+        "I prefer [[a design that works well on multiple body areas]].",
+        "Looks don\u2019t matter much, but [[I slightly prefer a lightweight feel]]."
+      ]
+    },
+    {
+      "id": "razor_003",
+      "gender": "male",
+      "background": "Student with a tight budget who shaves quickly between classes and part-time work.",
+      "ground_truth_need": "This user is highly budget-conscious and wants the cheapest razor that still performs reliably. The primary requirement is low ongoing cost, especially avoiding expensive cartridge replacements. Durability should be reasonable, but they accept that it may not last decades. Shave closeness is less important than speed and convenience. They are open to manual or electric options as long as upkeep costs stay low. The target budget is $15\u2013$20, with a strict maximum of $30. Comfort matters somewhat, but they tolerate minor drawbacks if the price is right.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My biggest priority is [[keeping the price as low as possible]].",
+        "I want [[to avoid expensive replacement cartridges or parts]].",
+        "I\u2019m okay if [[it\u2019s not the closest shave as long as it\u2019s quick]].",
+        "Ideally [[it should last at least a year or two without breaking]].",
+        "I don\u2019t mind [[manual or electric as long as upkeep is cheap]].",
+        "I\u2019d like [[something that\u2019s fast to use between classes]].",
+        "Comfort is nice, but [[minor irritation isn\u2019t a dealbreaker]]."
+      ]
+    },
+    {
+      "id": "razor_004",
+      "gender": "male",
+      "background": "Grooming-focused professional who maintains a short beard and clean neckline year-round.",
+      "ground_truth_need": "This user needs an electric razor that excels at beard shaping rather than ultra-close shaving. Power and precision are more important than smoothness on bare skin. Attachments for trimming and edging are essential, while full shaving performance is secondary. They want a device that holds up under frequent detailing use. The target budget is $80, with a hard maximum of $130. Battery life should support multiple sessions per charge, and the razor must not snag coarse beard hair. Portability is useful but not critical.",
+      "context_trail": [
+        "I need a razor.",
+        "My top priority is [[strong cutting power for trimming and shaping a beard]].",
+        "I really want [[useful attachments for edging and detail work]].",
+        "I expect [[solid durability with frequent grooming use]].",
+        "My budget is [[around $80, with a hard cap near $130]].",
+        "I need [[a battery that lasts several grooming sessions]].",
+        "I can\u2019t stand [[hair snagging or uneven cutting]].",
+        "Portability is nice, but [[travel features are not very important]]."
+      ]
+    },
+    {
+      "id": "razor_005",
+      "gender": "unspecified",
+      "background": "Minimalist homeowner replacing disposables to reduce waste and ongoing costs.",
+      "ground_truth_need": "This user is moving away from disposable razors and wants a long-lasting alternative that minimizes waste. Longevity and reusability are critical, outweighing convenience features. They prefer simple mechanical designs that can be cleaned easily and don\u2019t rely on proprietary parts. Shave quality should be consistent but doesn\u2019t need to be salon-level. The target budget is $40\u2013$60, with a hard max of $80 if it truly lasts many years. They dislike planned obsolescence and prefer products with a reputation for durability.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main goal is [[getting something that will last for many years]].",
+        "I want [[to avoid disposable systems and constant replacements]].",
+        "I prefer [[simple designs without electronics or gimmicks]].",
+        "I\u2019m planning to spend [[around $40\u2013$60, maxing out at $80]].",
+        "I\u2019m fine if [[the shave isn\u2019t ultra-close every time]].",
+        "I like [[easy cleaning with basic tools]].",
+        "Brand doesn\u2019t matter as long as [[it\u2019s known for durability]]."
+      ]
+    },
+    {
+      "id": "razor_006",
+      "gender": "male",
+      "background": "Middle-aged professional with coarse facial hair and a history of razor burn.",
+      "ground_truth_need": "This user needs an electric razor that can handle coarse hair without causing pain or irritation. Comfort during shaving is the primary driver, followed closely by consistent cutting performance. The razor should not sting or pull, even on sensitive areas of the face. Durability matters, but they are willing to replace parts occasionally if comfort is superior. The target budget is $100, with a hard maximum of $160. They prefer mid-range models without unnecessary smart features or bulky cleaning docks.",
+      "context_trail": [
+        "I want to buy a razor.",
+        "My biggest concern is [[avoiding pain, stinging, and razor burn]].",
+        "I need [[strong performance on coarse facial hair]].",
+        "I expect [[smooth cutting without pulling or snagging]].",
+        "My budget is [[about $100, with a hard limit near $160]].",
+        "I don\u2019t want [[bulky cleaning or charging stations]].",
+        "I\u2019m okay with [[occasional part replacement if comfort is better]].",
+        "Extra features don\u2019t matter much, but [[simplicity is preferred]]."
+      ]
+    },
+    {
+      "id": "razor_007",
+      "gender": "female",
+      "background": "Busy parent who needs quick, reliable grooming tools with minimal fuss.",
+      "ground_truth_need": "This user wants a razor that works quickly and reliably with little setup or maintenance. Time efficiency is critical, as grooming happens in short windows. The razor should be safe and comfortable for regular use, but perfection isn\u2019t required. Durability is important to avoid frequent replacements. The target budget is $25\u2013$35, with a hard cap of $50. They prefer products that are easy to rinse and store, and they dislike fragile designs or accessories that clutter the bathroom.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "The most important thing is [[being quick and easy to use]].",
+        "I need [[something reliable that won\u2019t break easily]].",
+        "I\u2019m trying to keep costs down, so [[I want to stay under about $35]].",
+        "I want [[simple cleaning without lots of parts]].",
+        "Comfort matters, but [[it doesn\u2019t have to be a perfect shave]].",
+        "I prefer [[a compact design that\u2019s easy to store]].",
+        "I don\u2019t care about brands, just [[consistent everyday performance]]."
+      ]
+    },
+    {
+      "id": "razor_008",
+      "gender": "male",
+      "background": "Frequent gym-goer who shaves often and values performance over price.",
+      "ground_truth_need": "This user shaves frequently and wants a high-performing electric razor that delivers a very close shave. Performance and closeness are the top priorities, even if it costs more. The razor must hold up under daily or near-daily use without losing cutting efficiency. Battery life should support multiple shaves per charge. The target budget is $150, with a hard maximum of $220 for top-tier performance. Comfort matters, but they will tolerate some maintenance if the shave quality is excellent.",
+      "context_trail": [
+        "I need a razor.",
+        "My main priority is [[getting the closest possible electric shave]].",
+        "I need [[high performance that holds up with frequent use]].",
+        "I expect [[strong battery life for multiple shaves per charge]].",
+        "My budget is [[around $150, maxing out near $220]].",
+        "I\u2019m fine with [[some maintenance if performance is top-tier]].",
+        "I want [[consistent results without missed hairs]].",
+        "Comfort is important, but [[performance still comes first]]."
+      ]
+    },
+    {
+      "id": "razor_009",
+      "gender": "non-binary",
+      "background": "Creative freelancer who values versatile grooming tools for different looks.",
+      "ground_truth_need": "This user wants a versatile razor that supports multiple grooming styles, from clean shaves to light trimming. Flexibility is more important than extreme specialization. They value gentle performance to avoid irritation when switching styles frequently. Durability should be solid, but not at the expense of adaptability. The target budget is $70\u2013$90, with a hard cap of $120. They appreciate thoughtful design and dislike tools that only do one thing well.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top need is [[versatility for different grooming styles]].",
+        "I want [[gentle performance that won\u2019t irritate my skin]].",
+        "I expect [[decent durability with regular use]].",
+        "My budget is [[around $70\u2013$90, with a max of $120]].",
+        "I like [[attachments or settings for different looks]].",
+        "I don\u2019t want [[a tool that only does one thing well]].",
+        "Aesthetic design is a bonus, but [[function matters more]]."
+      ]
+    },
+    {
+      "id": "razor_010",
+      "gender": "male",
+      "background": "Homeowner who prefers traditional tools and dislikes disposable consumer products.",
+      "ground_truth_need": "This user wants a classic, durable razor that can last decades with proper care. Build quality and materials are the top priority, outweighing convenience or speed. They prefer non-electric or very simple designs that can be maintained manually. Ongoing costs should be low, with inexpensive and widely available blades. The target budget is $50\u2013$70, with a hard maximum of $100 if quality is exceptional. They value proven designs and are skeptical of modern gimmicks.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "The most important thing is [[long-term build quality that lasts decades]].",
+        "I prefer [[simple, traditional designs over modern gadgets]].",
+        "I want [[low ongoing costs for blades or parts]].",
+        "My budget is [[around $50\u2013$70, maxing out near $100]].",
+        "I don\u2019t need [[electric features or batteries]].",
+        "I value [[materials like metal over plastic]].",
+        "Speed isn\u2019t critical, but [[consistency and reliability are]]."
+      ]
+    },
+    {
+      "id": "razor_011",
+      "gender": "female",
+      "background": "College student balancing self-care with a strict monthly budget.",
+      "ground_truth_need": "This user needs an affordable razor that still performs decently and doesn\u2019t cause excessive irritation. Price sensitivity is very high, but they don\u2019t want something that feels disposable after a few uses. They are open to basic electric or manual options as long as the cost stays low. Durability is important only to the extent that it avoids frequent repurchases. The target budget is $20, with a hard maximum of $35. Ease of use and availability matter more than premium features.",
+      "context_trail": [
+        "I want to buy a razor.",
+        "My biggest concern is [[keeping the cost really low]].",
+        "I still want [[decent performance that doesn\u2019t feel disposable]].",
+        "I need [[something easy to use without a learning curve]].",
+        "My budget is [[around $20, with a hard cap at $35]].",
+        "I\u2019m okay with [[basic features and simple designs]].",
+        "I want [[to avoid irritation as much as possible]].",
+        "Longevity is nice, but [[price matters more overall]]."
+      ]
+    },
+    {
+      "id": "razor_012",
+      "gender": "male",
+      "background": "Tech-savvy professional who likes efficient tools but avoids unnecessary complexity.",
+      "ground_truth_need": "This user wants a well-balanced electric razor that offers solid performance without overengineering. Reliability and consistent shaving are more important than smart features or flashy design. They want a razor that doesn\u2019t slow down over time. Battery life should be dependable, and maintenance should be straightforward. The target budget is $90\u2013$120, with a hard maximum of $150. They dislike proprietary systems that lock them into expensive replacements.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[reliable, consistent shaving performance]].",
+        "I want [[a design that won\u2019t degrade or slow down over time]].",
+        "I prefer [[straightforward maintenance without proprietary systems]].",
+        "My budget is [[about $90\u2013$120, maxing out near $150]].",
+        "Battery life should be [[dependable for regular use]].",
+        "I don\u2019t care about [[smart features or flashy extras]].",
+        "Overall, I value [[efficiency over novelty]]."
+      ]
+    },
+    {
+      "id": "razor_013",
+      "gender": "unspecified",
+      "background": "Outdoor enthusiast who often shaves while camping or traveling off-grid.",
+      "ground_truth_need": "This user needs a razor that works reliably without constant access to power. Portability and energy flexibility are crucial, even if performance is slightly reduced. Durability matters because gear is often exposed to rough conditions. They want something easy to clean in basic environments. The target budget is $60\u2013$80, with a hard maximum of $110. They accept fewer features in exchange for ruggedness and independence from specialized charging setups.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main need is [[being able to use it without constant power access]].",
+        "I want [[rugged durability for rough travel conditions]].",
+        "I need [[easy cleaning with minimal water and tools]].",
+        "My budget is [[around $60\u2013$80, maxing out near $110]].",
+        "I\u2019m okay if [[performance isn\u2019t ultra-premium]].",
+        "I prefer [[simple charging or battery options]].",
+        "Extra features don\u2019t matter as long as [[it works anywhere]]."
+      ]
+    },
+    {
+      "id": "razor_014",
+      "gender": "male",
+      "background": "Office worker who shaves daily and values comfort during routine grooming.",
+      "ground_truth_need": "This user shaves every day and wants a razor that feels comfortable and predictable. Skin comfort and smooth operation are the main priorities, as daily irritation would be unacceptable. Durability should be solid enough for daily use over several years. They prefer electric razors with stable performance and moderate upkeep. The target budget is $80\u2013$100, with a hard cap of $140. They don\u2019t need the closest shave, just a consistent and pleasant experience.",
+      "context_trail": [
+        "I need a razor.",
+        "My top priority is [[comfort for daily shaving]].",
+        "I want [[smooth operation without pulling or stinging]].",
+        "I expect [[durability that holds up with everyday use]].",
+        "My budget is [[around $80\u2013$100, maxing out near $140]].",
+        "I don\u2019t need [[the absolute closest shave]].",
+        "I prefer [[predictable performance over time]].",
+        "Fancy extras don\u2019t matter as long as [[the experience is pleasant]]."
+      ]
+    },
+    {
+      "id": "razor_015",
+      "gender": "female",
+      "background": "Eco-conscious renter trying to reduce recurring household expenses.",
+      "ground_truth_need": "This user wants a razor that minimizes waste and long-term cost. Reducing recurring purchases is the main driver, even if the upfront cost is slightly higher. They want something durable and easy to maintain without specialized consumables. Performance should be good enough for regular use but doesn\u2019t need to be perfect. The target budget is $35\u2013$50, with a hard maximum of $70. They prefer brands known for sustainability or long-lasting products.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main goal is [[reducing waste and recurring costs]].",
+        "I want [[a durable option that lasts longer than disposables]].",
+        "I prefer [[simple maintenance without special consumables]].",
+        "My budget is [[around $35\u2013$50, maxing out near $70]].",
+        "I\u2019m okay if [[performance is just solid, not perfect]].",
+        "I like [[brands with a reputation for longevity]].",
+        "Aesthetics are minor, but [[sustainability matters]]."
+      ]
+    },
+    {
+      "id": "razor_016",
+      "gender": "male",
+      "background": "First-time electric razor buyer unsure what features actually matter.",
+      "ground_truth_need": "This user is new to electric razors and wants a safe, reliable entry-level option. Ease of use and low risk of discomfort are the most important factors. They want something forgiving that doesn\u2019t require expertise to get good results. Durability should be reasonable, but expectations are modest. The target budget is $50\u2013$70, with a hard cap of $100. They prefer widely recommended models to reduce the chance of a bad purchase.",
+      "context_trail": [
+        "I want to buy a razor.",
+        "My biggest concern is [[ease of use for a beginner]].",
+        "I want [[low risk of cuts or irritation]].",
+        "I\u2019d like [[reliable performance without much setup]].",
+        "My budget is [[around $50\u2013$70, maxing out near $100]].",
+        "I don\u2019t need [[advanced or professional features]].",
+        "I prefer [[models that are widely recommended]].",
+        "Longevity matters, but [[simplicity comes first]]."
+      ]
+    },
+    {
+      "id": "razor_017",
+      "gender": "unspecified",
+      "background": "Shared household where multiple people use the same grooming tools.",
+      "ground_truth_need": "This user needs a razor that can handle use by more than one person without degrading quickly. Durability and hygiene are the main priorities. The razor should be easy to clean between users and maintain consistent performance. Comfort should be acceptable for different skin types. The target budget is $90\u2013$120, with a hard maximum of $160. They value sturdy construction and predictable behavior over specialized features.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[durability for multiple users]].",
+        "I need [[easy cleaning between uses]].",
+        "I want [[consistent performance regardless of who uses it]].",
+        "My budget is [[around $90\u2013$120, maxing out near $160]].",
+        "Comfort should be [[good enough for different skin types]].",
+        "I don\u2019t care about [[specialized personal settings]].",
+        "Build quality matters more than [[extra accessories]]."
+      ]
+    },
+    {
+      "id": "razor_018",
+      "gender": "male",
+      "background": "Urban professional upgrading from a failing older electric razor.",
+      "ground_truth_need": "This user is replacing an aging electric razor that has started to pull and irritate skin. Restoring smooth, pain-free performance is the main goal. They want noticeable improvement over their old model without paying for unnecessary luxury. Durability is expected to be good, matching or exceeding their previous razor\u2019s lifespan. The target budget is $100\u2013$130, with a hard maximum of $180. They prefer familiar brands but are open to alternatives if performance is clearly better.",
+      "context_trail": [
+        "I need a new razor.",
+        "My main issue is [[eliminating pulling and irritation]].",
+        "I want [[a clear performance upgrade from my old razor]].",
+        "I expect [[solid durability for several years]].",
+        "My budget is [[around $100\u2013$130, maxing out near $180]].",
+        "I don\u2019t need [[luxury features or extras]].",
+        "I\u2019m comfortable with [[well-known, reliable brands]].",
+        "Overall, I want [[a smooth, predictable shave again]]."
+      ]
+    },
+    {
+      "id": "razor_019",
+      "gender": "female",
+      "background": "Frequent traveler who packs light and prefers compact personal items.",
+      "ground_truth_need": "This user needs a razor that is compact, lightweight, and travel-friendly. Portability is the top priority, even if it means sacrificing some power or features. The razor should be reliable enough for short trips and quick touch-ups. Maintenance must be simple while on the move. The target budget is $30\u2013$50, with a hard maximum of $70. They prefer designs that fit easily into carry-on luggage without special cases.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[compact size for easy travel]].",
+        "I need [[lightweight design that packs easily]].",
+        "I want [[reliable performance for short trips]].",
+        "My budget is [[around $30\u2013$50, maxing out near $70]].",
+        "I prefer [[simple maintenance on the go]].",
+        "I\u2019m fine if [[power is slightly reduced]].",
+        "Extras don\u2019t matter as long as [[it fits in carry-on luggage]]."
+      ]
+    },
+    {
+      "id": "razor_020",
+      "gender": "male",
+      "background": "Detail-oriented hobbyist who enjoys maintaining tools and values precision.",
+      "ground_truth_need": "This user wants a razor that offers precise control and consistent results. Precision and cutting accuracy are more important than speed or convenience. They enjoy maintaining their tools and don\u2019t mind routine cleaning or blade changes. Durability should be high, supporting long-term ownership. The target budget is $70\u2013$90, with a hard maximum of $120. They prefer designs that reward careful use and technique rather than fully automated systems.",
+      "context_trail": [
+        "I want to buy a razor.",
+        "My top priority is [[precise and accurate cutting]].",
+        "I enjoy [[tools that reward careful technique]].",
+        "I expect [[durable construction for long-term use]].",
+        "My budget is [[around $70\u2013$90, maxing out near $120]].",
+        "I don\u2019t mind [[regular cleaning or maintenance]].",
+        "I prefer [[manual control over automation]].",
+        "Speed is secondary to [[consistency and precision]]."
+      ]
+    },
+    {
+      "id": "razor_021",
+      "gender": "male",
+      "background": "Consultant who shaves in hotels and airports, preferring compact gear that works predictably across hectic travel weeks.",
+      "ground_truth_need": "This user needs a travel-ready electric razor that performs consistently on short stubble and doesn\u2019t depend on a bulky dock. The top requirement is dependable charging and power flexibility so they aren\u2019t stranded mid-shave. They want straightforward upkeep: rinse/brush clean, no proprietary cleaning station. The shave should be comfortable with minimal pulling, and a pop-up trimmer is preferred for sideburns. They target about $90, with a hard maximum of $140 if it\u2019s notably reliable for years. Waterproofing is optional, but portability and simplicity are crucial.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "The most important thing is [[reliable power so it won\u2019t die mid-shave]].",
+        "I specifically want [[charging by cord without a bulky cleaning dock]].",
+        "I need [[a built-in trimmer for quick touch-ups]].",
+        "I\u2019d like [[easy maintenance with simple rinse-and-brush cleaning]].",
+        "My budget is [[around $90 with a hard cap near $140]].",
+        "I want [[minimal pulling or snagging on stubble]].",
+        "Waterproofing is optional, but [[compact portability matters more]]."
+      ]
+    },
+    {
+      "id": "razor_022",
+      "gender": "female",
+      "background": "Runner with sensitive skin who shaves frequently and prioritizes comfort over flashy features or premium branding.",
+      "ground_truth_need": "This user wants a women\u2019s razor system that minimizes irritation while still giving a smooth result on legs and underarms. Comfort on sensitive skin is the primary requirement; bumps and redness are dealbreakers. They also need consistent performance that doesn\u2019t miss hairs easily. Long-term value matters because they\u2019re tired of frequent repurchases, but they won\u2019t pay luxury prices. They aim for $25\u2013$35, with a firm maximum of $50. They prefer easy-to-find refills if needed and a secure grip for shower use.",
+      "context_trail": [
+        "I want to buy a razor.",
+        "My top priority is [[avoiding bumps and irritation on sensitive skin]].",
+        "I need [[a smooth shave that doesn\u2019t miss patches]].",
+        "I want [[something that lasts longer than a few weeks of use]].",
+        "My budget is [[ideally $25\u2013$35, with a hard cap at $50]].",
+        "I prefer [[refills that are easy to find in stores]].",
+        "It\u2019s important to have [[good grip in the shower]].",
+        "Fancy extras don\u2019t matter as long as [[it stays comfortable]]."
+      ]
+    },
+    {
+      "id": "razor_023",
+      "gender": "male",
+      "background": "Busy retail worker who needs quick morning grooming and hates devices that lose cutting power over time.",
+      "ground_truth_need": "This user needs an electric razor for fast daily shaves that remains strong over months without slowing down. The main dealbreaker is performance degradation: they\u2019ve had razors that start snagging even with cleaning. They want consistent cutting, minimal pulling, and easy routine maintenance. Battery convenience is important, but they also want to be able to shave while plugged in if needed. They aim around $70\u2013$100, with a hard maximum of $130. They don\u2019t care about premium accessories and prefer a straightforward, durable model.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main concern is [[strong performance that doesn\u2019t slow down over time]].",
+        "I can\u2019t deal with [[hair snagging or pulling during shaving]].",
+        "I want [[simple maintenance that\u2019s easy to keep up daily]].",
+        "I need [[the option to use it plugged in if the battery is low]].",
+        "My budget is [[around $70\u2013$100, with a hard cap near $130]].",
+        "I don\u2019t need [[extra accessories or fancy stations]].",
+        "Close shave is nice, but [[consistency matters more]]."
+      ]
+    },
+    {
+      "id": "razor_024",
+      "gender": "male",
+      "background": "Grooming enthusiast who keeps a short beard and wants one tool for beard, hairline, and nose trimming.",
+      "ground_truth_need": "This user wants a multifunction grooming razor that prioritizes power and versatility over ultra-close shaving. The key requirement is strong motor performance for cutting thicker hair and maintaining a neat beard without bogging down. They need multiple attachments (beard, hair, nose) that feel sturdy and easy to swap. Battery life should be adequate for routine grooming sessions. They target $60\u2013$90, with a strict maximum of $120. They dislike flimsy plastic attachments and prefer a reliable system with straightforward cleaning.",
+      "context_trail": [
+        "I need a razor.",
+        "My main priority is [[high cutting power for thicker hair]].",
+        "I need [[attachments for beard, hair, and nose trimming]].",
+        "I prefer [[sturdy attachments that don\u2019t feel flimsy]].",
+        "My budget is [[around $60\u2013$90, maxing out near $120]].",
+        "I want [[easy cleaning after grooming sessions]].",
+        "A close shave isn\u2019t critical, but [[consistent trimming length is]].",
+        "I\u2019d like [[battery life that covers multiple uses]]."
+      ]
+    },
+    {
+      "id": "razor_025",
+      "gender": "female",
+      "background": "New homeowner upgrading basics and willing to pay more upfront if it reduces long-term replacement and waste.",
+      "ground_truth_need": "This user wants a durable razor option that feels like a long-term purchase rather than a disposable habit. Longevity is the primary driver, with a preference for designs that don\u2019t force expensive proprietary refills. Comfort matters because they shave legs and underarms regularly, but they\u2019ll trade a tiny bit of closeness for fewer nicks and irritation. They aim around $45, with a hard maximum of $80 if the value is clear. They prefer easy cleaning and storage, and they dislike systems that require frequent cartridge swaps.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main goal is [[a long-lasting option that won\u2019t need frequent replacing]].",
+        "I want [[to avoid pricey proprietary cartridges or constant refills]].",
+        "Comfort matters, so [[I want fewer nicks and irritation]].",
+        "My budget is [[around $45, with a hard cap at $80]].",
+        "I\u2019m okay giving up some closeness if [[it stays reliable and consistent]].",
+        "I prefer [[easy cleaning with no complicated parts]].",
+        "I don\u2019t care about branding as long as [[it feels built well]]."
+      ]
+    },
+    {
+      "id": "razor_026",
+      "gender": "male",
+      "background": "Military reservist who needs dependable grooming tools for field travel and quick compliance shaves.",
+      "ground_truth_need": "This user needs a rugged electric razor that can handle frequent use and occasional rough handling. Reliability is the top requirement: it must start every time and maintain cutting performance. Power flexibility is important, ideally allowing both corded use and battery operation. They want minimal extras and no charging/cleaning station. The shave should be close enough for neat appearance standards without causing significant irritation. They target $100 with a hard maximum of $160 for proven durability. They prefer easy cleaning and widely available replacement heads if needed.",
+      "context_trail": [
+        "I need a razor.",
+        "My top priority is [[rugged reliability that won\u2019t fail under frequent use]].",
+        "I need [[corded and cordless operation for flexibility]].",
+        "I don\u2019t want [[any charging or cleaning station accessories]].",
+        "My budget is [[around $100, with a hard cap near $160]].",
+        "I want [[a close enough shave for a neat appearance]].",
+        "I prefer [[easy cleaning with basic tools]].",
+        "Replacement parts are okay, but [[they should be easy to find]]."
+      ]
+    },
+    {
+      "id": "razor_027",
+      "gender": "unspecified",
+      "background": "Cost-conscious shopper who goes through disposable razors quickly and wants something that lasts longer without complexity.",
+      "ground_truth_need": "This user wants a disposable-style shaving solution that lasts significantly longer than typical throwaways. The main frustration is short lifespan, so durability per unit is the top priority. They still care about reasonable comfort and not missing hair, but they accept that it won\u2019t be premium. They aim for $10\u2013$20 total spend, with a hard maximum of $25. They prefer simple availability at common stores and dislike subscription refill schemes. They want an option that stays sharp longer and doesn\u2019t feel like it degrades after a few uses.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "The biggest issue is [[disposables wearing out too quickly]].",
+        "I want [[something that stays sharp longer per razor]].",
+        "Comfort matters, so [[I don\u2019t want it to feel harsh on skin]].",
+        "My budget is [[ideally $10\u2013$20, with a max around $25]].",
+        "I prefer [[easy availability at regular stores]].",
+        "I don\u2019t want [[subscriptions or complicated refill systems]].",
+        "I can live without premium features if [[it\u2019s dependable]]."
+      ]
+    },
+    {
+      "id": "razor_028",
+      "gender": "male",
+      "background": "Apartment dweller who dislikes clutter and wants a foil shaver setup that\u2019s simple and cord-charged.",
+      "ground_truth_need": "This user wants a foil electric razor specifically, prioritizing a simple charging method and avoiding bulky cleaning stations. The main requirement is a straightforward cord-charging setup with no dock taking up counter space. They want a trimmer included for shaping sideburns and edges. Shave closeness should be good, but they care more about consistency and comfort than chasing the absolute closest result. They target $80\u2013$110, with a hard maximum of $150. Waterproofing is low priority, and they prefer low-maintenance ownership with minimal extra parts.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[a foil shaver that charges by cord without a big station]].",
+        "I need [[a built-in trimmer for edges and sideburns]].",
+        "I want [[low clutter and a simple setup on my counter]].",
+        "My budget is [[around $80\u2013$110, with a hard cap near $150]].",
+        "Waterproofing isn\u2019t important, but [[comfort during shaving is]].",
+        "I prefer [[minimal maintenance without extra gadgets]].",
+        "I want [[consistent performance rather than fancy features]]."
+      ]
+    },
+    {
+      "id": "razor_029",
+      "gender": "female",
+      "background": "Hospital worker on long shifts who needs dependable grooming that doesn\u2019t irritate skin after frequent showers.",
+      "ground_truth_need": "This user needs a razor that performs well on legs and underarms while being gentle on skin that\u2019s often dry from frequent washing. The primary requirement is comfort with minimal irritation, followed by consistent hair removal without leaving bumpy patches. They want something durable enough to last at least a couple years. They target $30\u2013$45, with a hard maximum of $65 if it noticeably reduces irritation. They prefer a secure handle for wet use and easy cleaning. They dislike razors that clog easily or require frequent cartridge changes.",
+      "context_trail": [
+        "I want to buy a razor.",
+        "My main priority is [[minimizing irritation on skin that\u2019s often dry]].",
+        "I want [[a smoother result without leaving bumpy patches]].",
+        "I need [[something durable that lasts at least a couple years]].",
+        "My budget is [[around $30\u2013$45, with a hard cap near $65]].",
+        "I prefer [[a handle that stays secure when wet]].",
+        "I want [[easy cleaning that doesn\u2019t clog up quickly]].",
+        "I\u2019d like [[fewer cartridge changes if possible]]."
+      ]
+    },
+    {
+      "id": "razor_030",
+      "gender": "male",
+      "background": "Gym trainer who manscapes regularly and wants safe, controlled trimming without accidental nicks.",
+      "ground_truth_need": "This user needs an electric grooming razor suitable for both facial hair and body grooming. The primary requirement is safety and skin protection during manscaping, including guards that reduce the risk of nicks. They want versatile trimming lengths and a design that handles sensitive areas comfortably. Durability should be solid for regular use. They target $50\u2013$80, with a hard maximum of $120 for a safer, better-built tool. Battery life should cover a few sessions, and cleaning should be easy. They dislike devices that pull hair or overheat on longer trims.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[safe trimming for manscaping with minimal nick risk]].",
+        "I need [[guards or settings for controlled lengths]].",
+        "I want [[comfort on sensitive areas without irritation]].",
+        "My budget is [[around $50\u2013$80, with a hard cap near $120]].",
+        "I can\u2019t stand [[hair pulling during body grooming]].",
+        "I\u2019d like [[battery life that covers a few sessions]].",
+        "Easy cleanup matters, so [[simple cleaning is preferred]]."
+      ]
+    },
+    {
+      "id": "razor_031",
+      "gender": "male",
+      "background": "Budget-minded professional who wants an electric razor that charges quickly and lasts multiple shaves per charge.",
+      "ground_truth_need": "This user wants an electric razor to replace disposables, prioritizing charging convenience and sufficient runtime. The key requirement is fast charging and enough battery life for at least a few shaves per charge. They also need comfortable shaving without rashes. Durability matters for a couple of years of use, but they won\u2019t pay premium flagship prices. They target $60\u2013$90, with a hard maximum of $120. They prefer a simple kit with no giant base station and straightforward cleaning.",
+      "context_trail": [
+        "I need a razor.",
+        "My main priority is [[fast charging and battery life for a few shaves per charge]].",
+        "I need [[to avoid rashes and irritation]].",
+        "I want [[something that lasts at least a couple years]].",
+        "My budget is [[around $60\u2013$90, with a hard cap near $120]].",
+        "I\u2019d rather not have [[a big cleaning/charging base]].",
+        "I prefer [[easy routine cleaning]].",
+        "I\u2019m okay skipping fancy features if [[performance is steady]]."
+      ]
+    },
+    {
+      "id": "razor_032",
+      "gender": "unspecified",
+      "background": "Minimalist who likes maintainable tools and is exploring traditional wet shaving to cut ongoing costs.",
+      "ground_truth_need": "This user wants a durable double-edge safety razor setup focused on long-term ownership. The top priority is a solid, well-made razor with good fit and finish that won\u2019t corrode easily. They want inexpensive, widely available blades to keep ongoing costs low. Comfort and forgiveness matter because they are not an expert yet, but they are willing to learn. They target $40\u2013$60, with a hard maximum of $90 for exceptional build quality. They prefer a simple three-piece design that\u2019s easy to clean and maintain.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[a durable safety razor that can last for years]].",
+        "I want [[cheap, widely available blades to keep ongoing costs low]].",
+        "I prefer [[a simple three-piece design that\u2019s easy to clean]].",
+        "My budget is [[around $40\u2013$60, with a hard cap near $90]].",
+        "Since I\u2019m newer, [[forgiveness and comfort matter]].",
+        "I\u2019d like [[materials that resist corrosion]].",
+        "Appearance is minor, but [[good fit and finish is nice]]."
+      ]
+    },
+    {
+      "id": "razor_033",
+      "gender": "male",
+      "background": "Corporate commuter who values quiet mornings and dislikes loud grooming tools in a shared apartment.",
+      "ground_truth_need": "This user needs an electric razor that is effective but notably quiet, since they shave early without waking a partner. Noise level is the main requirement, followed by comfortable shaving that doesn\u2019t tug. They want reliable battery performance for routine weekday use and simple cleaning. They target $80\u2013$110, with a hard maximum of $150 if it\u2019s genuinely quieter and durable. They dislike bulky accessories and want a straightforward device that stays consistent over time. They do not require waterproofing, but they prefer a compact form factor.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[a noticeably quiet razor for early mornings]].",
+        "I need [[comfortable shaving without tugging]].",
+        "I want [[reliable battery performance for weekday use]].",
+        "My budget is [[around $80\u2013$110, with a hard cap near $150]].",
+        "I prefer [[simple cleaning without extra stations]].",
+        "I don\u2019t need waterproofing, but [[compact size is helpful]].",
+        "I want [[performance that stays consistent over time]]."
+      ]
+    },
+    {
+      "id": "razor_034",
+      "gender": "female",
+      "background": "Beauty routine enthusiast who wants smoother legs with fewer missed hairs and is frustrated by bumpy results.",
+      "ground_truth_need": "This user wants a razor that reliably removes hair without leaving missed spots or a bumpy, rough feel afterward. The primary requirement is a smooth finish with fewer passes. Comfort matters because repeated passes cause irritation. They also want a reasonable price and don\u2019t want to overpay for branding. They target $20\u2013$30, with a hard maximum of $45. They prefer a design that glides well and rinses clean easily. Durability is a plus but secondary to achieving a smoother result consistently.",
+      "context_trail": [
+        "I want to buy a razor.",
+        "My top priority is [[getting a smooth result without missing hairs]].",
+        "I want [[fewer passes so my skin doesn\u2019t get irritated]].",
+        "I\u2019m price-conscious, so [[I want to avoid overpriced options]].",
+        "My budget is [[around $20\u2013$30, with a hard cap near $45]].",
+        "I like [[a head that glides smoothly on legs]].",
+        "I want [[easy rinsing so it doesn\u2019t clog]].",
+        "Durability is nice, but [[smoothness matters most]]."
+      ]
+    },
+    {
+      "id": "razor_035",
+      "gender": "male",
+      "background": "Recent retiree who prefers simple routines and wants a dependable shaver without frequent part replacements.",
+      "ground_truth_need": "This user needs an electric razor that is dependable and doesn\u2019t require frequent replacement parts to keep working well. The top priority is longevity with minimal ongoing purchases, because they don\u2019t want to chase special heads or cartridges. It should provide a comfortable, consistent shave and be easy to clean. They prefer a straightforward model without complicated stations or apps. They target $90\u2013$120, with a hard maximum of $170 if it clearly reduces maintenance and lasts for years. Battery is fine, but corded capability is a bonus for reliability.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[minimal need for replacement parts over the years]].",
+        "I want [[long-term reliability with consistent shaving performance]].",
+        "I prefer [[simple cleaning and no complicated stations]].",
+        "My budget is [[around $90\u2013$120, with a hard cap near $170]].",
+        "Comfort matters, so [[I want a shave that doesn\u2019t sting]].",
+        "I\u2019d like [[a straightforward design without tech gimmicks]].",
+        "Corded use isn\u2019t required, but [[it\u2019s a nice backup]]."
+      ]
+    },
+    {
+      "id": "razor_036",
+      "gender": "male",
+      "background": "Young professional who keeps a clean shave for work and wants a mid-range upgrade without premium pricing.",
+      "ground_truth_need": "This user wants a quality electric razor that feels like a sensible mid-range purchase: better than cheap models but not a luxury flagship. The top requirement is a solid, comfortable shave with good consistency. They want dependable battery life and easy upkeep, avoiding overly complex accessories. Durability should be strong enough for several years. They target $100, with a hard maximum of $150. They also want predictable results on weekdays and a trimmer for occasional detailing, but extras like cleaning docks are not desired.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[a solid, comfortable shave that feels like a real upgrade]].",
+        "I want [[mid-range value without paying for luxury features]].",
+        "I need [[battery life that\u2019s dependable during the week]].",
+        "My budget is [[around $100, with a hard cap near $150]].",
+        "I prefer [[easy upkeep without complicated accessories]].",
+        "A trimmer would help, so [[built-in detailing is nice]].",
+        "I\u2019d rather skip [[bulky cleaning stations]]."
+      ]
+    },
+    {
+      "id": "razor_037",
+      "gender": "non-binary",
+      "background": "Performer who changes looks frequently and needs skin-friendly grooming for both face and body between events.",
+      "ground_truth_need": "This user needs a versatile grooming razor that can handle both face and body touch-ups while staying gentle on skin. The main requirement is comfort: irritation would interfere with frequent styling changes. They also need adjustable trimming options for different looks and reliable performance without pulling. Portability is helpful for gigs, and cleaning must be quick. They target $70\u2013$100, with a hard maximum of $140 for a truly skin-friendly tool. They prefer flexible attachments over ultra-close specialization and want consistent results across different hair types.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[gentle grooming that won\u2019t irritate my skin]].",
+        "I need [[versatility for both face and body touch-ups]].",
+        "I want [[adjustable trimming options for different looks]].",
+        "My budget is [[around $70\u2013$100, with a hard cap near $140]].",
+        "I can\u2019t stand [[pulling or snagging during trimming]].",
+        "I\u2019d like [[quick cleaning between uses]].",
+        "Portability matters, so [[a travel-friendly size is a plus]]."
+      ]
+    },
+    {
+      "id": "razor_038",
+      "gender": "female",
+      "background": "New parent who wants a dependable razor that\u2019s safe for sensitive areas and doesn\u2019t require lots of time.",
+      "ground_truth_need": "This user needs a razor that is safe and comfortable for shaving multiple areas, including more sensitive zones, while being quick to use. The primary requirement is gentle performance that reduces irritation, followed by a design that\u2019s easy to handle when rushing. They want durability so it doesn\u2019t fall apart after a short period. They target $25\u2013$40, with a hard maximum of $60 if it\u2019s meaningfully safer and more comfortable. They prefer simple upkeep and dislike complicated kits or many small pieces.",
+      "context_trail": [
+        "I need a razor.",
+        "My main priority is [[gentle shaving that\u2019s safe for sensitive areas]].",
+        "I want [[something quick to use when I\u2019m short on time]].",
+        "I need [[a handle that feels easy to control]].",
+        "My budget is [[around $25\u2013$40, with a hard cap near $60]].",
+        "I want [[durability so it doesn\u2019t wear out fast]].",
+        "I prefer [[simple upkeep without lots of small parts]].",
+        "I don\u2019t care about fancy features as long as [[it\u2019s comfortable]]."
+      ]
+    },
+    {
+      "id": "razor_039",
+      "gender": "male",
+      "background": "International graduate student who expects to move countries and wants gear that won\u2019t be hard to maintain abroad.",
+      "ground_truth_need": "This user needs an electric razor that remains usable for several years while living abroad, where replacement parts and special accessories may be difficult to find. The primary requirement is low dependency on proprietary consumables and easy maintenance. They also want power flexibility for different living situations and a consistent shave without snagging. They target $80\u2013$110, with a hard maximum of $150 if it\u2019s clearly durable. They prefer a simple kit with cord charging and a travel-friendly design. They are willing to compromise slightly on closeness for reliability.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[not needing hard-to-find replacement parts while abroad]].",
+        "I want [[low-maintenance cleaning without special stations]].",
+        "I need [[reliable performance that won\u2019t start snagging]].",
+        "My budget is [[around $80\u2013$110, with a hard cap near $150]].",
+        "Power flexibility matters, so [[corded charging is important]].",
+        "I\u2019m okay sacrificing closeness if [[it stays dependable long-term]].",
+        "I prefer [[a travel-friendly size and simple kit]]."
+      ]
+    },
+    {
+      "id": "razor_040",
+      "gender": "unspecified",
+      "background": "Practical shopper who wants the closest possible electric shave but still hates unnecessary add-ons and inflated pricing.",
+      "ground_truth_need": "This user wants an electric razor that prioritizes closeness of shave above all else, aiming to get as near to a blade-like result as possible. Comfort is important but secondary to closeness; they will accept a bit more maintenance if it improves results. They dislike gimmicky bundles, especially bulky cleaning stations, and want a straightforward, high-performing model. They target about $140, with a hard maximum of $220 for top-tier closeness. Battery should last several shaves, and the razor should not miss hairs or require excessive passes.",
+      "context_trail": [
+        "I need a razor.",
+        "My top priority is [[the closest possible electric shave]].",
+        "I want [[strong performance that doesn\u2019t miss hairs]].",
+        "I\u2019d like [[fewer passes to get an even result]].",
+        "My budget is [[around $140, with a hard cap near $220]].",
+        "I don\u2019t want [[bulky cleaning stations or gimmicky bundles]].",
+        "Battery matters, so [[it should last several shaves per charge]].",
+        "Comfort is secondary, but [[it shouldn\u2019t feel painfully harsh]]."
+      ]
+    },
+    {
+      "id": "razor_041",
+      "gender": "male",
+      "background": "Startup founder with long workdays who wants grooming to be fast, predictable, and low-effort.",
+      "ground_truth_need": "This user needs an electric razor that delivers a quick, reliable shave without requiring attention or tinkering. Time efficiency is the primary driver, followed by consistent performance that doesn\u2019t degrade or snag. They want minimal maintenance and no bulky accessories. Battery reliability matters because they shave on irregular schedules. They target $90\u2013$120, with a hard maximum of $160 if it saves time over years. Comfort is important but secondary to speed and predictability. They dislike learning curves and prefer a no-nonsense, durable design.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[fast, predictable shaving with minimal effort]].",
+        "I want [[consistent performance that doesn\u2019t snag over time]].",
+        "I prefer [[very low maintenance without extra accessories]].",
+        "My budget is [[around $90\u2013$120, with a hard cap near $160]].",
+        "Battery reliability matters since [[I shave at irregular times]].",
+        "Comfort is important, but [[speed matters more]].",
+        "I want [[a simple design with no learning curve]]."
+      ]
+    },
+    {
+      "id": "razor_042",
+      "gender": "female",
+      "background": "Yoga instructor who values gentle routines and avoids products that irritate skin or feel harsh.",
+      "ground_truth_need": "This user wants a razor that is exceptionally gentle and suitable for frequent shaving without disrupting sensitive skin. Comfort is the main priority, with smooth glide and minimal friction being essential. They also want a reasonable lifespan so they\u2019re not replacing it often. Performance should be consistent, but ultra-close shaving is not required. They target $30\u2013$45, with a hard maximum of $65 if the comfort difference is clear. They prefer simple upkeep and materials that feel skin-friendly rather than aggressive.",
+      "context_trail": [
+        "I want to buy a razor.",
+        "My main priority is [[very gentle shaving for sensitive skin]].",
+        "I want [[a smooth glide without harsh friction]].",
+        "I need [[consistent performance without irritation]].",
+        "My budget is [[around $30\u2013$45, with a hard cap near $65]].",
+        "I prefer [[simple upkeep and easy rinsing]].",
+        "I don\u2019t need [[an ultra-close or aggressive shave]].",
+        "I like [[materials that feel soft and skin-friendly]]."
+      ]
+    },
+    {
+      "id": "razor_043",
+      "gender": "male",
+      "background": "Sales representative who travels weekly and replaces razors often due to wear and tear.",
+      "ground_truth_need": "This user needs a durable electric razor that can survive frequent packing, unpacking, and daily use. The primary requirement is build quality that doesn\u2019t degrade under travel stress. They also want power flexibility and dependable battery life. Shave quality should be solid and comfortable without pulling. They target $100\u2013$130, with a hard maximum of $180 for a noticeably tougher design. They dislike fragile parts and prefer a compact, sturdy build that doesn\u2019t rely on specialized charging docks.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[durability that holds up to constant travel]].",
+        "I want [[a sturdy build with no fragile parts]].",
+        "I need [[reliable battery life on the road]].",
+        "My budget is [[around $100\u2013$130, with a hard cap near $180]].",
+        "I don\u2019t want [[special charging docks that are easy to lose]].",
+        "Comfort matters, so [[it shouldn\u2019t pull hair]].",
+        "Compact size helps, but [[toughness matters more]]."
+      ]
+    },
+    {
+      "id": "razor_044",
+      "gender": "female",
+      "background": "Apartment renter frustrated with razors clogging easily and leaving uneven results.",
+      "ground_truth_need": "This user wants a razor that rinses clean easily and provides even hair removal without repeated passes. The main requirement is reduced clogging, since buildup ruins the experience and finish. They also want a smoother result that doesn\u2019t leave patchy areas. Price sensitivity is moderate; they want good value but not the cheapest option. They target $25\u2013$40, with a hard maximum of $60. Comfort and ease of use are important, and they dislike designs that feel awkward or overly complex.",
+      "context_trail": [
+        "I want a new razor.",
+        "My main issue is [[razors that clog up too easily]].",
+        "I want [[even hair removal without patchy spots]].",
+        "I prefer [[fewer passes to get smooth results]].",
+        "My budget is [[around $25\u2013$40, with a hard cap near $60]].",
+        "Comfort matters, so [[it shouldn\u2019t feel rough on skin]].",
+        "I want [[a design that rinses clean quickly]].",
+        "I dislike [[overly complicated razor heads]]."
+      ]
+    },
+    {
+      "id": "razor_045",
+      "gender": "male",
+      "background": "DIY-oriented homeowner who enjoys maintaining tools and wants a razor built like durable hardware.",
+      "ground_truth_need": "This user wants a razor that emphasizes materials, durability, and serviceability over convenience. The primary requirement is a robust build that can be cleaned, maintained, and used for many years. They are comfortable with manual or semi-manual systems and don\u2019t need fast results. Ongoing costs should be low and predictable. They target $50\u2013$70, with a hard maximum of $100 if construction quality is exceptional. They dislike disposable plastics and prefer metal-heavy designs.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[a rugged, long-lasting build]].",
+        "I want [[materials that feel solid and not disposable]].",
+        "I\u2019m fine with [[slower shaving if durability is higher]].",
+        "My budget is [[around $50\u2013$70, with a hard cap near $100]].",
+        "I prefer [[low and predictable ongoing costs]].",
+        "I enjoy [[simple maintenance and cleaning]].",
+        "I don\u2019t care about tech features as long as [[it\u2019s built well]]."
+      ]
+    },
+    {
+      "id": "razor_046",
+      "gender": "female",
+      "background": "Office professional who shaves regularly and wants consistent results without needing premium products.",
+      "ground_truth_need": "This user needs a reliable razor that delivers consistent smoothness week after week without special effort. The primary requirement is predictable performance that doesn\u2019t suddenly decline. Comfort matters, especially for regular leg shaving, but they are not extremely sensitive. They want a reasonable price and dislike luxury branding markups. They target $30\u2013$45, with a hard maximum of $65. They prefer easy cleaning and a straightforward handle design.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[consistent performance over time]].",
+        "I want [[smooth results without sudden drop-offs]].",
+        "Comfort matters, but [[I\u2019m not extremely sensitive]].",
+        "My budget is [[around $30\u2013$45, with a hard cap near $65]].",
+        "I prefer [[easy cleaning after each use]].",
+        "I don\u2019t want [[to pay extra just for branding]].",
+        "I like [[simple, no-fuss designs]]."
+      ]
+    },
+    {
+      "id": "razor_047",
+      "gender": "male",
+      "background": "Freelance videographer who often grooms on location and needs dependable gear that packs easily.",
+      "ground_truth_need": "This user wants an electric razor that travels well and performs reliably in varied environments. The main requirement is portability without sacrificing too much performance. They need a comfortable shave that doesn\u2019t irritate skin during frequent touch-ups. Battery reliability and simple charging are important. They target $70\u2013$100, with a hard maximum of $140 if it\u2019s compact and durable. They dislike bulky cases and prefer a clean, minimalist kit.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[easy portability for travel and shoots]].",
+        "I want [[reliable performance in different environments]].",
+        "Comfort matters, so [[it shouldn\u2019t irritate skin]].",
+        "My budget is [[around $70\u2013$100, with a hard cap near $140]].",
+        "I prefer [[simple charging without bulky cases]].",
+        "Battery reliability matters, but [[ultra-long runtime isn\u2019t required]].",
+        "I like [[minimalist kits with fewer accessories]]."
+      ]
+    },
+    {
+      "id": "razor_048",
+      "gender": "female",
+      "background": "Grad student sharing a small bathroom and wanting clutter-free grooming essentials.",
+      "ground_truth_need": "This user needs a razor that performs reliably without taking up much space or requiring extra accessories. The main priority is a compact, easy-to-store design. They also want comfortable shaving and decent durability so it lasts through school years. Price sensitivity is moderate. They target $25\u2013$40, with a hard maximum of $60. They prefer straightforward upkeep and dislike items that add clutter or require special holders.",
+      "context_trail": [
+        "I need a razor.",
+        "My main priority is [[a compact design that doesn\u2019t take up space]].",
+        "I want [[comfortable shaving without irritation]].",
+        "I need [[something durable enough to last a few years]].",
+        "My budget is [[around $25\u2013$40, with a hard cap near $60]].",
+        "I prefer [[simple upkeep with no extra accessories]].",
+        "I don\u2019t want [[bulky holders or stations]].",
+        "I care more about function than [[stylish looks]]."
+      ]
+    },
+    {
+      "id": "razor_049",
+      "gender": "male",
+      "background": "Health-conscious professional with sensitive skin who shaves daily after workouts.",
+      "ground_truth_need": "This user shaves frequently and needs an electric razor that is especially gentle while still effective. The primary requirement is minimizing irritation and redness after daily use. They want consistent cutting that doesn\u2019t require multiple passes. Battery life should handle daily shaving, and maintenance should be easy. They target $100\u2013$130, with a hard maximum of $180 if comfort is significantly better. They prefer a straightforward design and dislike bulky cleaning stations.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[minimizing irritation from daily shaving]].",
+        "I want [[effective cutting without repeated passes]].",
+        "I need [[battery life that supports everyday use]].",
+        "My budget is [[around $100\u2013$130, with a hard cap near $180]].",
+        "I prefer [[simple maintenance without stations]].",
+        "Comfort matters more than [[ultra-close results]].",
+        "I want [[consistent performance day after day]]."
+      ]
+    },
+    {
+      "id": "razor_050",
+      "gender": "unspecified",
+      "background": "Practical shopper who researches purchases carefully and wants balanced value across price, comfort, and durability.",
+      "ground_truth_need": "This user wants a well-rounded razor that balances cost, comfort, and longevity without excelling in only one area. The primary requirement is overall value: it should feel worth the money over time. They want comfortable shaving, decent durability, and reasonable upkeep costs. They don\u2019t want extremes\u2014neither bargain-basement nor luxury-priced. They target $60\u2013$90, with a hard maximum of $130. They prefer proven designs and dislike unnecessary gimmicks or flashy marketing.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[overall value for the money]].",
+        "I want [[a comfortable shave without irritation]].",
+        "I need [[durability that makes it last a few years]].",
+        "My budget is [[around $60\u2013$90, with a hard cap near $130]].",
+        "I prefer [[reasonable upkeep costs]].",
+        "I don\u2019t want [[flashy gimmicks or marketing fluff]].",
+        "I trust [[proven, well-reviewed designs]]."
+      ]
+    },
+    {
+      "id": "razor_051",
+      "gender": "male",
+      "background": "Night-shift worker who shaves at odd hours and wants dependable grooming without waking others.",
+      "ground_truth_need": "This user needs an electric razor that is quiet and reliable for shaving late at night or early morning. Low noise is the primary requirement, followed by smooth cutting that doesn\u2019t tug. They want predictable performance and easy cleaning after long shifts. Battery life should handle several shaves without frequent charging. They target $80\u2013$110, with a hard maximum of $150 if noise reduction and durability are noticeably better. They dislike bulky accessories and want a compact, straightforward design.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[very quiet operation for late-night shaving]].",
+        "I want [[smooth cutting without tugging or pulling]].",
+        "I need [[predictable performance after long work shifts]].",
+        "My budget is [[around $80\u2013$110, with a hard cap near $150]].",
+        "Battery life matters since [[I don\u2019t want to charge it constantly]].",
+        "I prefer [[easy cleaning without extra parts]].",
+        "I don\u2019t want [[bulky accessories or stations]]."
+      ]
+    },
+    {
+      "id": "razor_052",
+      "gender": "female",
+      "background": "Swimmer who shaves frequently and needs tools that perform well on wet skin.",
+      "ground_truth_need": "This user wants a razor that works effectively in wet conditions and remains comfortable on frequently shaved skin. The primary requirement is reliable performance when used in the shower. Comfort is critical because of frequent shaving, followed by durability. They want something that rinses clean easily and doesn\u2019t clog. They target $30\u2013$50, with a hard maximum of $70 if it performs better in wet use. They prefer a secure grip and simple upkeep without fragile parts.",
+      "context_trail": [
+        "I need a razor.",
+        "My main priority is [[reliable shaving performance in wet conditions]].",
+        "I want [[comfort for skin that\u2019s shaved very often]].",
+        "I need [[a design that rinses clean easily]].",
+        "My budget is [[around $30\u2013$50, with a hard cap near $70]].",
+        "I prefer [[a secure grip when my hands are wet]].",
+        "Durability matters, but [[comfort still comes first]].",
+        "I don\u2019t want [[fragile parts that break easily]]."
+      ]
+    },
+    {
+      "id": "razor_053",
+      "gender": "male",
+      "background": "Former disposable-razor user upgrading after repeated skin irritation and poor shave consistency.",
+      "ground_truth_need": "This user wants to move away from disposables due to irritation and inconsistent results. The main requirement is smoother, more comfortable shaving that doesn\u2019t leave redness. They also want better consistency so they don\u2019t have to go over the same area repeatedly. Durability is important, but they won\u2019t overpay for luxury. They target $50\u2013$80, with a hard maximum of $120 if comfort is significantly improved. They prefer easy maintenance and widely available replacements if needed.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[reducing irritation compared to disposables]].",
+        "I want [[more consistent results without multiple passes]].",
+        "I need [[a smoother shaving experience overall]].",
+        "My budget is [[around $50\u2013$80, with a hard cap near $120]].",
+        "I prefer [[easy maintenance routines]].",
+        "Durability matters, but [[comfort matters more]].",
+        "I like [[replacement parts that are easy to find]]."
+      ]
+    },
+    {
+      "id": "razor_054",
+      "gender": "female",
+      "background": "Minimalist renter who prefers buying one good tool instead of replacing cheap ones repeatedly.",
+      "ground_truth_need": "This user wants a single razor that lasts much longer than budget options. Longevity is the primary driver, followed by reasonable comfort for regular leg and underarm shaving. They don\u2019t need luxury features, just consistent performance. Price sensitivity is moderate; they will pay more upfront if it avoids frequent replacement. They target $35\u2013$55, with a hard maximum of $80. They prefer simple cleaning and dislike proprietary refill systems.",
+      "context_trail": [
+        "I need a razor.",
+        "My main goal is [[long-term durability over cheap replacements]].",
+        "I want [[consistent shaving performance]].",
+        "Comfort matters, but [[I don\u2019t need premium features]].",
+        "My budget is [[around $35\u2013$55, with a hard cap near $80]].",
+        "I prefer [[simple cleaning without special tools]].",
+        "I want [[to avoid proprietary refill systems]].",
+        "Looks don\u2019t matter as long as [[it works reliably]]."
+      ]
+    },
+    {
+      "id": "razor_055",
+      "gender": "male",
+      "background": "Detail-focused professional who keeps sharp facial lines and dislikes uneven trimming results.",
+      "ground_truth_need": "This user needs a razor that excels at precision and edge control for maintaining clean facial lines. The top requirement is accuracy, especially around cheeks and neckline. They want consistent cutting that doesn\u2019t drift or miss spots. Durability is important for frequent detailing use. They target $70\u2013$100, with a hard maximum of $140 if precision is clearly better. They prefer a built-in trimmer or edge-friendly design and dislike bulky or imprecise heads.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[precise edge control for clean facial lines]].",
+        "I want [[consistent trimming without uneven spots]].",
+        "I need [[accuracy around cheeks and neckline]].",
+        "My budget is [[around $70\u2013$100, with a hard cap near $140]].",
+        "I prefer [[a trimmer or edge-friendly design]].",
+        "Durability matters for [[frequent detail work]].",
+        "I don\u2019t want [[bulky heads that block visibility]]."
+      ]
+    },
+    {
+      "id": "razor_056",
+      "gender": "unspecified",
+      "background": "Household buyer purchasing a razor as a practical gift focused on reliability and ease of use.",
+      "ground_truth_need": "This user is buying a razor as a gift and wants something broadly appealing and dependable. The main requirement is reliability with minimal learning curve, so the recipient can use it easily. Comfort and safety are important, but not extreme performance. They want a product that feels like a solid, sensible purchase. They target $60\u2013$90, with a hard maximum of $130. They prefer reputable brands and dislike overly specialized or niche designs that could confuse the user.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[reliable performance that\u2019s easy for anyone to use]].",
+        "I want [[a low learning curve with simple operation]].",
+        "Comfort matters, so [[it should feel safe and forgiving]].",
+        "My budget is [[around $60\u2013$90, with a hard cap near $130]].",
+        "I prefer [[a generally well-reviewed, reputable option]].",
+        "I don\u2019t want [[overly specialized or niche designs]].",
+        "Overall, I want [[a solid, sensible gift choice]]."
+      ]
+    },
+    {
+      "id": "razor_057",
+      "gender": "male",
+      "background": "Beard grower who alternates between full beard and clean shave depending on season.",
+      "ground_truth_need": "This user wants a razor that can handle both trimming down a beard and achieving a clean shave when needed. Versatility is the primary requirement, followed by consistent power that works on longer growth. They want attachments or settings that make transitions easy. Durability should be good for seasonal changes. They target $80\u2013$110, with a hard maximum of $150. They dislike weak motors and want easy cleaning after trimming sessions.",
+      "context_trail": [
+        "I need a razor.",
+        "My top priority is [[versatility between beard trimming and clean shaving]].",
+        "I want [[enough power to handle longer growth]].",
+        "I need [[easy switching between different settings or attachments]].",
+        "My budget is [[around $80\u2013$110, with a hard cap near $150]].",
+        "I prefer [[durability for seasonal changes in use]].",
+        "I can\u2019t stand [[weak motors that bog down]].",
+        "I want [[easy cleaning after trimming]]."
+      ]
+    },
+    {
+      "id": "razor_058",
+      "gender": "female",
+      "background": "Busy professional who wants reliable grooming with minimal planning or preparation.",
+      "ground_truth_need": "This user needs a razor that works consistently without requiring special prep or careful technique. The primary requirement is predictability: it should work the same way every time. Comfort matters because they shave regularly, but perfection isn\u2019t necessary. They want durability that lasts a few years. They target $30\u2013$45, with a hard maximum of $65. They prefer a simple design and dislike razors that demand frequent cartridge changes or special storage.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[predictable results without special prep]].",
+        "I want [[a shave that feels comfortable and routine]].",
+        "I need [[reliable performance every time I use it]].",
+        "My budget is [[around $30\u2013$45, with a hard cap near $65]].",
+        "I prefer [[simple designs that don\u2019t need technique]].",
+        "I don\u2019t want [[frequent cartridge changes]].",
+        "Durability matters, but [[ease of use matters more]]."
+      ]
+    },
+    {
+      "id": "razor_059",
+      "gender": "male",
+      "background": "Frequent traveler with coarse hair who struggles with razors that lose effectiveness abroad.",
+      "ground_truth_need": "This user needs a razor that handles coarse hair reliably and doesn\u2019t depend on hard-to-find replacements. The primary requirement is strong cutting performance that doesn\u2019t fade. They also want minimal maintenance while traveling. Comfort matters, but performance on coarse hair is more important. They target $100\u2013$130, with a hard maximum of $180 if it lasts years. They prefer cord charging options and a travel-friendly form factor, and they dislike devices that start pulling after a few months.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[strong cutting performance on coarse hair]].",
+        "I want [[performance that doesn\u2019t fade over time]].",
+        "I need [[low-maintenance use while traveling]].",
+        "My budget is [[around $100\u2013$130, with a hard cap near $180]].",
+        "I prefer [[corded charging options abroad]].",
+        "Comfort matters, but [[power matters more]].",
+        "I can\u2019t stand [[hair pulling after months of use]]."
+      ]
+    },
+    {
+      "id": "razor_060",
+      "gender": "unspecified",
+      "background": "Methodical shopper who reads reviews closely and wants to avoid common failure points in razors.",
+      "ground_truth_need": "This user wants a razor chosen specifically to avoid common problems like snagging, battery failure, and rapid dulling. The primary requirement is reliability across known failure points. They want balanced comfort and performance, and are willing to pay mid-range prices for peace of mind. They target $70\u2013$100, with a hard maximum of $140. They prefer simple systems with fewer things that can break and dislike gimmicks. They want a product with a reputation for lasting longer than average.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[avoiding common failure issues like snagging or battery death]].",
+        "I want [[reliable performance over several years]].",
+        "I need [[a design with fewer parts that can break]].",
+        "My budget is [[around $70\u2013$100, with a hard cap near $140]].",
+        "Comfort matters, but [[reliability matters more]].",
+        "I don\u2019t want [[gimmicks that add failure points]].",
+        "I trust [[products with a strong long-term reputation]]."
+      ]
+    },
+    {
+      "id": "razor_061",
+      "gender": "male",
+      "background": "Early-morning commuter who shaves quickly before work and dislikes tools that require setup or attention.",
+      "ground_truth_need": "This user wants an electric razor that works instantly and predictably every morning. The top priority is zero fuss: no warm-up, no special prep, and no complicated cleaning. It must shave comfortably without pulling and maintain performance over time. Battery reliability matters because mornings are rushed. They target $70\u2013$100, with a hard maximum of $140 if it clearly saves time long-term. They dislike bulky accessories, charging docks, or anything that adds steps to the routine. A built-in trimmer is a minor plus but not essential.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[fast, no-fuss shaving with no setup]].",
+        "I want [[predictable performance every morning]].",
+        "I need [[comfortable shaving without pulling]].",
+        "My budget is [[around $70\u2013$100, with a hard cap near $140]].",
+        "Battery reliability matters since [[mornings are rushed]].",
+        "I don\u2019t want [[bulky docks or extra accessories]].",
+        "A trimmer is nice, but [[simplicity matters more]]."
+      ]
+    },
+    {
+      "id": "razor_062",
+      "gender": "female",
+      "background": "Frequent traveler who packs light and prefers grooming tools that are compact and low-maintenance.",
+      "ground_truth_need": "This user needs a razor that travels easily and performs reliably without taking up space. The primary requirement is compact size and portability, even if power is slightly reduced. Comfort matters because travel shaving can irritate skin. Durability is important so it survives being packed often. They target $30\u2013$50, with a hard maximum of $70 if the design is especially travel-friendly. They prefer easy cleaning and dislike charging bases or large handles that don\u2019t fit toiletry bags.",
+      "context_trail": [
+        "I want to buy a razor.",
+        "My main priority is [[compact size for easy travel]].",
+        "I want [[reliable performance while on the road]].",
+        "Comfort matters, so [[it shouldn\u2019t irritate skin]].",
+        "My budget is [[around $30\u2013$50, with a hard cap near $70]].",
+        "I prefer [[simple cleaning without extra tools]].",
+        "I don\u2019t want [[large handles or charging bases]].",
+        "Power can be lower as long as [[it\u2019s dependable]]."
+      ]
+    },
+    {
+      "id": "razor_063",
+      "gender": "male",
+      "background": "Beard minimalist who keeps short stubble and wants a tool that doesn\u2019t overcomplicate grooming.",
+      "ground_truth_need": "This user wants a razor mainly to keep stubble neat rather than achieve a clean shave. The top priority is even trimming without accidentally shaving too close. They want consistent results with minimal adjustment. Durability should be solid for frequent light use. They target $50\u2013$80, with a hard maximum of $120. They dislike aggressive cutting heads and want easy cleaning. Battery life should be adequate but doesn\u2019t need to be exceptional.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[even stubble trimming without shaving too close]].",
+        "I want [[consistent results with minimal adjustment]].",
+        "I need [[gentle cutting that isn\u2019t aggressive]].",
+        "My budget is [[around $50\u2013$80, with a hard cap near $120]].",
+        "Durability matters for [[frequent light use]].",
+        "I prefer [[easy cleaning routines]].",
+        "Battery life is fine as long as [[it\u2019s sufficient]]."
+      ]
+    },
+    {
+      "id": "razor_064",
+      "gender": "female",
+      "background": "Budget-conscious professional who wants smoother results without paying premium prices.",
+      "ground_truth_need": "This user wants a razor that delivers noticeably smoother results than very cheap options while staying affordable. The primary requirement is smoothness with fewer missed hairs. Comfort matters, but they are not extremely sensitive. Durability should be reasonable for the price. They target $20\u2013$35, with a hard maximum of $50. They dislike razors that clog quickly and want easy rinsing. Brand prestige does not matter.",
+      "context_trail": [
+        "I need a razor.",
+        "My top priority is [[smoother results than cheap razors]].",
+        "I want [[fewer missed hairs per pass]].",
+        "Comfort matters, but [[I\u2019m not overly sensitive]].",
+        "My budget is [[around $20\u2013$35, with a hard cap near $50]].",
+        "I want [[easy rinsing without clogging]].",
+        "Durability should be decent, but [[price still matters more]].",
+        "I don\u2019t care about brands as long as [[it works well]]."
+      ]
+    },
+    {
+      "id": "razor_065",
+      "gender": "male",
+      "background": "Outdoor worker who shaves infrequently and needs a razor that works even after long growth.",
+      "ground_truth_need": "This user shaves only occasionally, often after several days of growth. The top requirement is cutting power that can handle longer hair without pulling. Comfort matters, but they accept a slightly rougher shave if it gets through growth effectively. Durability is important since the razor may sit unused for stretches. They target $60\u2013$90, with a hard maximum of $130. They prefer simple cleaning and dislike weak motors or clog-prone designs.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[cutting power for longer growth]].",
+        "I need [[performance that doesn\u2019t pull on thicker hair]].",
+        "Comfort matters, but [[effectiveness matters more]].",
+        "My budget is [[around $60\u2013$90, with a hard cap near $130]].",
+        "Durability matters since [[I don\u2019t shave every day]].",
+        "I want [[simple cleaning without clogging]].",
+        "I can\u2019t stand [[weak motors]]."
+      ]
+    },
+    {
+      "id": "razor_066",
+      "gender": "unspecified",
+      "background": "Shared apartment resident looking for a simple razor that multiple people can use safely.",
+      "ground_truth_need": "This user wants a razor suitable for shared use, prioritizing hygiene and reliability. The main requirement is easy cleaning between users. Performance should be consistent for different hair types without being aggressive. Durability is important because it will see frequent use. They target $70\u2013$100, with a hard maximum of $140. They prefer a simple, sturdy design and dislike fragile attachments or personal-profile features.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[easy cleaning between multiple users]].",
+        "I want [[consistent performance across hair types]].",
+        "I need [[a sturdy build for frequent use]].",
+        "My budget is [[around $70\u2013$100, with a hard cap near $140]].",
+        "Comfort matters, but [[safety and hygiene matter more]].",
+        "I don\u2019t want [[fragile attachments]].",
+        "I prefer [[simple, no-profile designs]]."
+      ]
+    },
+    {
+      "id": "razor_067",
+      "gender": "male",
+      "background": "Tech minimalist who dislikes gadgets that add complexity without clear benefit.",
+      "ground_truth_need": "This user wants an electric razor that avoids unnecessary features and focuses on core performance. The primary requirement is reliability without software, apps, or complex docks. Shave quality should be solid and comfortable. Durability is expected at the price point. They target $80\u2013$110, with a hard maximum of $150. They dislike proprietary systems and prefer straightforward charging and cleaning.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[simple, no-gimmick reliability]].",
+        "I want [[solid shaving performance without complexity]].",
+        "I prefer [[straightforward charging and cleaning]].",
+        "My budget is [[around $80\u2013$110, with a hard cap near $150]].",
+        "Durability matters for [[long-term ownership]].",
+        "I don\u2019t want [[apps or smart features]].",
+        "I value [[core function over novelty]]."
+      ]
+    },
+    {
+      "id": "razor_068",
+      "gender": "female",
+      "background": "Skin-care focused shopper who wants grooming tools that won\u2019t undermine her routine.",
+      "ground_truth_need": "This user wants a razor that integrates well with a skin-care routine. The top priority is minimizing irritation, razor burn, and micro-cuts. Smooth glide and consistent hair removal are important. Durability matters, but comfort is the deciding factor. They target $30\u2013$50, with a hard maximum of $70 if it\u2019s noticeably gentler. They prefer easy rinsing and dislike harsh-feeling blades.",
+      "context_trail": [
+        "I need a razor.",
+        "My top priority is [[minimizing irritation and razor burn]].",
+        "I want [[smooth glide that feels gentle on skin]].",
+        "I need [[consistent hair removal without roughness]].",
+        "My budget is [[around $30\u2013$50, with a hard cap near $70]].",
+        "Durability matters, but [[comfort matters more]].",
+        "I prefer [[easy rinsing after use]].",
+        "I dislike [[harsh or aggressive blades]]."
+      ]
+    },
+    {
+      "id": "razor_069",
+      "gender": "male",
+      "background": "Remote worker who shaves sporadically and wants a razor that works well even if unused for weeks.",
+      "ground_truth_need": "This user needs a razor that performs reliably even after sitting unused. The main requirement is dependable startup and cutting without battery degradation or stiffness. Comfort matters, but reliability after downtime matters more. Durability should be good. They target $70\u2013$100, with a hard maximum of $140. They prefer simple maintenance and dislike devices that require frequent charging to stay healthy.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[reliable performance after sitting unused]].",
+        "I want [[a battery that doesn\u2019t degrade quickly]].",
+        "Comfort matters, but [[reliability matters more]].",
+        "My budget is [[around $70\u2013$100, with a hard cap near $140]].",
+        "I prefer [[simple maintenance routines]].",
+        "I don\u2019t want [[frequent charging just to keep it healthy]].",
+        "I want [[dependable startup every time]]."
+      ]
+    },
+    {
+      "id": "razor_070",
+      "gender": "female",
+      "background": "Athlete who shaves often and needs tools that hold up under frequent use.",
+      "ground_truth_need": "This user shaves frequently and needs a razor that doesn\u2019t degrade quickly. The top requirement is durability under frequent use. Comfort matters because of repetition, but they prioritize longevity. Performance should be consistent without clogging. They target $35\u2013$55, with a hard maximum of $80. They prefer sturdy construction and dislike flimsy handles or heads.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[durability with frequent shaving]].",
+        "I want [[consistent performance without quick wear]].",
+        "Comfort matters, but [[longevity matters more]].",
+        "My budget is [[around $35\u2013$55, with a hard cap near $80]].",
+        "I want [[easy rinsing that prevents clogging]].",
+        "I prefer [[sturdy construction]].",
+        "I dislike [[flimsy handles or heads]]."
+      ]
+    },
+    {
+      "id": "razor_071",
+      "gender": "male",
+      "background": "First-time safety razor buyer interested in long-term savings and durability.",
+      "ground_truth_need": "This user wants to try a safety razor primarily to reduce ongoing costs. The top requirement is a forgiving design that\u2019s beginner-friendly. Blade availability and low cost are important. Durability should be high so it lasts many years. They target $40\u2013$60, with a hard maximum of $90 for excellent build quality. They prefer a simple three-piece design and dislike overly aggressive razors.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[a beginner-friendly safety razor]].",
+        "I want [[cheap, easy-to-find blades]].",
+        "I prefer [[a forgiving, non-aggressive shave]].",
+        "My budget is [[around $40\u2013$60, with a hard cap near $90]].",
+        "Durability matters for [[long-term savings]].",
+        "I like [[simple three-piece designs]].",
+        "I don\u2019t want [[a steep learning curve]]."
+      ]
+    },
+    {
+      "id": "razor_072",
+      "gender": "female",
+      "background": "Minimalist who wants fewer purchases and prefers items that last years instead of months.",
+      "ground_truth_need": "This user wants a razor that lasts significantly longer than typical options. Longevity is the primary requirement, followed by reasonable comfort. They are willing to pay a bit more upfront to avoid repeat purchases. Performance should be consistent. They target $40\u2013$60, with a hard maximum of $85. They prefer easy cleaning and dislike systems that lock them into expensive refills.",
+      "context_trail": [
+        "I need a razor.",
+        "My main priority is [[long-term durability over short-term savings]].",
+        "I want [[consistent performance over time]].",
+        "Comfort matters, but [[longevity comes first]].",
+        "My budget is [[around $40\u2013$60, with a hard cap near $85]].",
+        "I prefer [[easy cleaning routines]].",
+        "I want [[to avoid expensive refill systems]].",
+        "Looks don\u2019t matter as long as [[it lasts]]."
+      ]
+    },
+    {
+      "id": "razor_073",
+      "gender": "male",
+      "background": "Frequent flier who shaves in hotel bathrooms and wants dependable results away from home.",
+      "ground_truth_need": "This user needs a razor that works reliably in travel settings. The main requirement is consistent power and shaving quality regardless of location. They want a comfortable shave without pulling. Durability is important due to frequent packing. They target $80\u2013$120, with a hard maximum of $160. They prefer cord charging and dislike bulky cases.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[reliable shaving performance while traveling]].",
+        "I want [[consistent power in different locations]].",
+        "Comfort matters, so [[it shouldn\u2019t pull hair]].",
+        "My budget is [[around $80\u2013$120, with a hard cap near $160]].",
+        "Durability matters for [[frequent packing]].",
+        "I prefer [[cord charging over docks]].",
+        "I don\u2019t want [[bulky travel cases]]."
+      ]
+    },
+    {
+      "id": "razor_074",
+      "gender": "female",
+      "background": "Sensitive-skin user replacing a razor that caused frequent redness and discomfort.",
+      "ground_truth_need": "This user wants a razor specifically to reduce redness and discomfort. Comfort is the primary requirement, followed by smoothness. They are willing to compromise slightly on closeness. Durability matters but is secondary. They target $25\u2013$45, with a hard maximum of $65. They prefer gentle designs and dislike aggressive blades.",
+      "context_trail": [
+        "I want to buy a razor.",
+        "My main priority is [[reducing redness and discomfort]].",
+        "I want [[a gentle shave even if it\u2019s less close]].",
+        "I need [[smooth results without irritation]].",
+        "My budget is [[around $25\u2013$45, with a hard cap near $65]].",
+        "Durability matters, but [[comfort matters more]].",
+        "I prefer [[gentle blade designs]].",
+        "I dislike [[aggressive shaving heads]]."
+      ]
+    },
+    {
+      "id": "razor_075",
+      "gender": "male",
+      "background": "Practical buyer replacing a razor that broke prematurely and wants better build quality.",
+      "ground_truth_need": "This user is frustrated by razors that break too soon. The primary requirement is solid build quality that lasts several years. Performance should be consistent and comfortable. They want reasonable upkeep without expensive parts. They target $70\u2013$100, with a hard maximum of $140. They dislike flimsy plastics and want something that feels sturdy.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[better build quality that won\u2019t break early]].",
+        "I want [[consistent shaving performance]].",
+        "Comfort matters, but [[durability comes first]].",
+        "My budget is [[around $70\u2013$100, with a hard cap near $140]].",
+        "I prefer [[reasonable upkeep costs]].",
+        "I dislike [[flimsy plastic parts]].",
+        "I want [[something that feels sturdy]]."
+      ]
+    },
+    {
+      "id": "razor_076",
+      "gender": "unspecified",
+      "background": "Gift buyer who wants a safe, universally acceptable razor without niche features.",
+      "ground_truth_need": "This user wants a razor as a gift that most people would find easy and pleasant to use. The top requirement is broad usability and comfort. They want dependable performance and simple operation. Durability matters, but not at luxury levels. They target $50\u2013$80, with a hard maximum of $120. They prefer well-reviewed options and dislike highly specialized designs.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[broad, easy usability for most people]].",
+        "I want [[comfortable and forgiving shaving]].",
+        "I need [[simple operation without learning curves]].",
+        "My budget is [[around $50\u2013$80, with a hard cap near $120]].",
+        "I prefer [[reliable, well-reviewed models]].",
+        "I don\u2019t want [[niche or specialized features]].",
+        "I want [[a safe gift choice]]."
+      ]
+    },
+    {
+      "id": "razor_077",
+      "gender": "male",
+      "background": "Coarse-beard user frustrated with razors that dull quickly and start tugging.",
+      "ground_truth_need": "This user needs a razor that maintains cutting sharpness on coarse hair. The primary requirement is long-lasting cutting performance without tugging. Comfort matters, but power and sharpness matter more. Durability should be high. They target $90\u2013$120, with a hard maximum of $170. They dislike frequent head replacements and want consistent results.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[long-lasting cutting performance on coarse hair]].",
+        "I want [[to avoid tugging as blades wear]].",
+        "Comfort matters, but [[sharpness matters more]].",
+        "My budget is [[around $90\u2013$120, with a hard cap near $170]].",
+        "Durability matters for [[long-term use]].",
+        "I want [[fewer head replacements]].",
+        "I expect [[consistent results over time]]."
+      ]
+    },
+    {
+      "id": "razor_078",
+      "gender": "female",
+      "background": "Efficiency-minded shopper who wants quick grooming without sacrificing skin comfort.",
+      "ground_truth_need": "This user wants a razor that balances speed and comfort. The primary requirement is efficient hair removal in fewer passes. Comfort is important to avoid irritation. Durability should be reasonable. They target $25\u2013$40, with a hard maximum of $60. They prefer easy cleaning and dislike overly complex designs.",
+      "context_trail": [
+        "I need a razor.",
+        "My top priority is [[efficient shaving with fewer passes]].",
+        "I want [[comfort without irritation]].",
+        "I need [[predictable performance]].",
+        "My budget is [[around $25\u2013$40, with a hard cap near $60]].",
+        "I prefer [[easy cleaning routines]].",
+        "Durability matters, but [[speed matters more]].",
+        "I dislike [[overly complex designs]]."
+      ]
+    },
+    {
+      "id": "razor_079",
+      "gender": "male",
+      "background": "Occasional shaver who wants something simple that works when needed.",
+      "ground_truth_need": "This user shaves infrequently and wants a razor that works reliably without maintenance fuss. The top requirement is dependable performance on demand. Comfort matters, but they are not picky. Durability should be decent. They target $40\u2013$70, with a hard maximum of $100. They prefer simple designs and dislike frequent charging or upkeep.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[reliable performance whenever I need it]].",
+        "I want [[minimal maintenance between uses]].",
+        "Comfort matters, but [[simplicity matters more]].",
+        "My budget is [[around $40\u2013$70, with a hard cap near $100]].",
+        "I prefer [[simple designs without extras]].",
+        "I don\u2019t want [[frequent charging requirements]].",
+        "I just want [[something that works]]."
+      ]
+    },
+    {
+      "id": "razor_080",
+      "gender": "unspecified",
+      "background": "Value-focused buyer comparing options carefully and trying to avoid regret after purchase.",
+      "ground_truth_need": "This user wants a razor that feels like a safe, regret-free purchase. The primary requirement is balanced value across comfort, durability, and price. They want solid performance without obvious weaknesses. They target $60\u2013$90, with a hard maximum of $130. They prefer proven designs and dislike extreme budget or luxury options. They want easy upkeep and predictable ownership costs.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[balanced value with no major downsides]].",
+        "I want [[comfortable and consistent shaving]].",
+        "I need [[durability that avoids early replacement]].",
+        "My budget is [[around $60\u2013$90, with a hard cap near $130]].",
+        "I prefer [[proven, well-reviewed designs]].",
+        "I don\u2019t want [[extreme budget or luxury options]].",
+        "I want [[predictable ownership costs]]."
+      ]
+    },
+    {
+      "id": "razor_081",
+      "gender": "male",
+      "background": "Early-career engineer who wants dependable tools and dislikes replacing everyday items too often.",
+      "ground_truth_need": "This user wants an electric razor that feels dependable and long-lasting, prioritizing reliability over advanced features. The main requirement is consistent shaving performance without snagging or slowing down over time. Comfort matters for regular use, but durability is the deciding factor. They want simple maintenance and no unnecessary accessories. The target budget is $80\u2013$110, with a hard maximum of $150 if the razor clearly lasts longer. They dislike gimmicks and prefer straightforward designs with predictable upkeep costs.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[long-term reliability without performance drop-offs]].",
+        "I want [[consistent shaving that doesn\u2019t snag hair]].",
+        "Comfort matters, but [[durability matters more]].",
+        "My budget is [[around $80\u2013$110, with a hard cap near $150]].",
+        "I prefer [[simple maintenance routines]].",
+        "I don\u2019t want [[gimmicky features or accessories]].",
+        "I value [[predictable ownership costs]]."
+      ]
+    },
+    {
+      "id": "razor_082",
+      "gender": "female",
+      "background": "Fitness instructor who showers multiple times a day and wants tools that work well in wet environments.",
+      "ground_truth_need": "This user needs a razor that performs reliably in wet conditions and remains gentle on skin that\u2019s shaved frequently. The primary requirement is effective wet shaving without clogging. Comfort is crucial to avoid irritation from repeated use. Durability matters because of frequent exposure to water. The target budget is $35\u2013$55, with a hard maximum of $80 if it clearly handles wet use better. They prefer easy rinsing designs and dislike slippery handles.",
+      "context_trail": [
+        "I need a razor.",
+        "My main priority is [[reliable performance during wet shaving]].",
+        "I want [[comfort for skin shaved multiple times a day]].",
+        "I need [[easy rinsing without clogging]].",
+        "My budget is [[around $35\u2013$55, with a hard cap near $80]].",
+        "Durability matters since [[it\u2019s exposed to water often]].",
+        "I prefer [[a non-slip handle]].",
+        "I don\u2019t want [[designs that feel slippery or awkward]]."
+      ]
+    },
+    {
+      "id": "razor_083",
+      "gender": "male",
+      "background": "Home office worker who shaves irregularly and wants a razor that works well after sitting unused.",
+      "ground_truth_need": "This user needs a razor that starts reliably and shaves well even after weeks of no use. The main requirement is dependable startup and battery health over downtime. Performance should be consistent without tugging. Comfort matters, but reliability after storage is more important. The target budget is $70\u2013$100, with a hard maximum of $140. They prefer simple designs and dislike tools that require frequent charging or conditioning.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[reliable startup after long periods of no use]].",
+        "I want [[a battery that holds up during downtime]].",
+        "Comfort matters, but [[reliability comes first]].",
+        "My budget is [[around $70\u2013$100, with a hard cap near $140]].",
+        "I prefer [[simple, low-maintenance designs]].",
+        "I don\u2019t want [[frequent charging requirements]].",
+        "I need [[dependable performance on demand]]."
+      ]
+    },
+    {
+      "id": "razor_084",
+      "gender": "female",
+      "background": "Practical shopper replacing an old razor that recently started causing irritation.",
+      "ground_truth_need": "This user wants a replacement razor that improves comfort compared to their old one. The primary requirement is reduced irritation and smoother shaving. Performance should be consistent without repeated passes. Durability is important but secondary to comfort. They target $25\u2013$45, with a hard maximum of $65. They prefer gentle designs and dislike aggressive blades or heads that scrape skin.",
+      "context_trail": [
+        "I want to buy a razor.",
+        "My main priority is [[less irritation than my old razor]].",
+        "I want [[smoother shaving without repeated passes]].",
+        "I need [[gentle contact with skin]].",
+        "My budget is [[around $25\u2013$45, with a hard cap near $65]].",
+        "Durability matters, but [[comfort matters more]].",
+        "I dislike [[aggressive blade designs]].",
+        "I want [[a noticeable improvement in comfort]]."
+      ]
+    },
+    {
+      "id": "razor_085",
+      "gender": "male",
+      "background": "Value-driven consumer who wants a dependable mid-range razor without paying for premium branding.",
+      "ground_truth_need": "This user wants a razor that delivers solid performance and durability at a sensible price point. The main requirement is good overall value, avoiding both cheap-feeling and overpriced options. Comfort and consistency are important for regular use. Durability should last several years. They target $70\u2013$100, with a hard maximum of $140. They dislike luxury marketing and prefer proven, practical designs.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[strong overall value for the price]].",
+        "I want [[comfortable, consistent shaving]].",
+        "I need [[durability that lasts a few years]].",
+        "My budget is [[around $70\u2013$100, with a hard cap near $140]].",
+        "I prefer [[practical designs over luxury branding]].",
+        "I don\u2019t want [[cheap-feeling construction]].",
+        "I want [[a sensible mid-range option]]."
+      ]
+    },
+    {
+      "id": "razor_086",
+      "gender": "unspecified",
+      "background": "Household manager buying grooming tools that need to work for different users and situations.",
+      "ground_truth_need": "This user wants a razor that can reasonably satisfy multiple people with different preferences. The primary requirement is safe, forgiving performance that works across hair types. Easy cleaning and durability are important for shared use. Comfort should be good but not ultra-specialized. The target budget is $80\u2013$110, with a hard maximum of $150. They prefer simple designs and dislike fragile attachments or highly personalized settings.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[safe, forgiving performance for different users]].",
+        "I want [[consistent results across hair types]].",
+        "I need [[easy cleaning for shared use]].",
+        "My budget is [[around $80\u2013$110, with a hard cap near $150]].",
+        "Durability matters since [[it will be used often]].",
+        "I don\u2019t want [[fragile or niche attachments]].",
+        "I prefer [[simple, universal designs]]."
+      ]
+    },
+    {
+      "id": "razor_087",
+      "gender": "male",
+      "background": "Former cartridge razor user tired of recurring costs and looking for a longer-term solution.",
+      "ground_truth_need": "This user wants to reduce recurring shaving costs by switching away from cartridge systems. The main requirement is low ongoing expense, even if the upfront cost is higher. Performance should be reliable and comfortable enough for regular shaving. Durability is important to justify the switch. They target $50\u2013$80, with a hard maximum of $120. They prefer simple systems with inexpensive replacement parts and dislike proprietary refill models.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[reducing ongoing replacement costs]].",
+        "I want [[reliable shaving without cartridges]].",
+        "Comfort matters, but [[cost savings matter more]].",
+        "My budget is [[around $50\u2013$80, with a hard cap near $120]].",
+        "Durability matters for [[long-term savings]].",
+        "I prefer [[simple systems with cheap parts]].",
+        "I dislike [[proprietary refill schemes]]."
+      ]
+    },
+    {
+      "id": "razor_088",
+      "gender": "female",
+      "background": "Aesthetic-focused shopper who still wants practical performance and reasonable durability.",
+      "ground_truth_need": "This user wants a razor that looks good in the bathroom while still performing well. The primary requirement is comfort and smooth shaving, followed by a design that feels thoughtfully made. Durability should be reasonable, though not extreme. They target $30\u2013$50, with a hard maximum of $70. They prefer sleek designs and dislike bulky or clunky-looking razors, but won\u2019t sacrifice comfort for looks alone.",
+      "context_trail": [
+        "I want to buy a razor.",
+        "My main priority is [[comfortable, smooth shaving]].",
+        "I want [[a clean, sleek design that looks nice]].",
+        "I need [[consistent performance without hassle]].",
+        "My budget is [[around $30\u2013$50, with a hard cap near $70]].",
+        "Durability matters, but [[not at the expense of comfort]].",
+        "I dislike [[bulky or clunky designs]].",
+        "I want [[something practical but attractive]]."
+      ]
+    },
+    {
+      "id": "razor_089",
+      "gender": "male",
+      "background": "Frequent gym user who shaves often and wants something that keeps up without irritation.",
+      "ground_truth_need": "This user shaves frequently and needs a razor that doesn\u2019t cause irritation with repeated use. The primary requirement is comfort during frequent shaving. Performance should be consistent without clogging or pulling. Durability matters due to regular use. They target $80\u2013$110, with a hard maximum of $150. They prefer easy cleaning and dislike razors that feel harsh after multiple passes.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[comfort for frequent shaving]].",
+        "I want [[consistent performance without pulling]].",
+        "I need [[a design that doesn\u2019t clog easily]].",
+        "My budget is [[around $80\u2013$110, with a hard cap near $150]].",
+        "Durability matters for [[regular use]].",
+        "I prefer [[easy cleaning routines]].",
+        "I dislike [[harsh or scratchy shaving feels]]."
+      ]
+    },
+    {
+      "id": "razor_090",
+      "gender": "unspecified",
+      "background": "Careful buyer who replaces items only after long research and wants to avoid buyer\u2019s remorse.",
+      "ground_truth_need": "This user wants a razor that feels like a safe, well-researched purchase. The main requirement is balanced performance without obvious weaknesses. Comfort, durability, and price must all align reasonably. They target $60\u2013$90, with a hard maximum of $130. They prefer well-reviewed, proven designs and dislike extreme budget or luxury options. They want predictable upkeep and ownership experience.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[a balanced option with no glaring flaws]].",
+        "I want [[comfortable and consistent shaving]].",
+        "I need [[durability that avoids early replacement]].",
+        "My budget is [[around $60\u2013$90, with a hard cap near $130]].",
+        "I prefer [[well-reviewed, proven designs]].",
+        "I don\u2019t want [[extreme budget or luxury picks]].",
+        "I want [[predictable ownership costs]]."
+      ]
+    },
+    {
+      "id": "razor_091",
+      "gender": "male",
+      "background": "Side-business owner who values tools that work reliably without needing attention.",
+      "ground_truth_need": "This user wants an electric razor that works reliably with minimal thought. The primary requirement is consistent performance without fiddling or tuning. Comfort matters, but reliability is the key driver. Durability should support long-term use. They target $90\u2013$120, with a hard maximum of $160. They dislike complicated maintenance and prefer simple charging and cleaning.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[hands-off reliability with no fiddling]].",
+        "I want [[consistent shaving every time]].",
+        "Comfort matters, but [[reliability matters more]].",
+        "My budget is [[around $90\u2013$120, with a hard cap near $160]].",
+        "Durability matters for [[long-term ownership]].",
+        "I prefer [[simple charging and cleaning]].",
+        "I dislike [[overly complex designs]]."
+      ]
+    },
+    {
+      "id": "razor_092",
+      "gender": "female",
+      "background": "Sensitive-skin shopper who carefully avoids products that cause irritation or redness.",
+      "ground_truth_need": "This user needs a razor specifically chosen to minimize irritation and redness. Comfort is the top priority, with smooth glide and gentle contact being essential. Performance should be consistent without needing multiple passes. Durability is secondary. They target $25\u2013$45, with a hard maximum of $65. They prefer gentle designs and dislike aggressive blades or heads.",
+      "context_trail": [
+        "I want to buy a razor.",
+        "My main priority is [[avoiding irritation and redness]].",
+        "I want [[a gentle, smooth glide]].",
+        "I need [[consistent results without extra passes]].",
+        "My budget is [[around $25\u2013$45, with a hard cap near $65]].",
+        "Durability matters, but [[comfort comes first]].",
+        "I dislike [[aggressive blade designs]].",
+        "I want [[a noticeably gentler experience]]."
+      ]
+    },
+    {
+      "id": "razor_093",
+      "gender": "male",
+      "background": "Frequent mover who wants gear that remains usable despite changing living situations.",
+      "ground_truth_need": "This user needs a razor that remains practical across different homes and routines. The primary requirement is flexibility and reliability regardless of setup. Performance should be consistent without special accessories. Durability matters for frequent moves. They target $80\u2013$110, with a hard maximum of $150. They prefer cord charging and dislike bulky stations.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[reliable use across changing living setups]].",
+        "I want [[consistent performance without special accessories]].",
+        "I need [[durability for frequent moves]].",
+        "My budget is [[around $80\u2013$110, with a hard cap near $150]].",
+        "I prefer [[corded charging options]].",
+        "I don\u2019t want [[bulky stations or docks]].",
+        "I value [[flexibility over specialization]]."
+      ]
+    },
+    {
+      "id": "razor_094",
+      "gender": "female",
+      "background": "Busy caregiver who wants grooming to be quick, safe, and low-effort.",
+      "ground_truth_need": "This user wants a razor that is quick and safe to use with minimal mental overhead. The main requirement is ease of use without risk of nicks or irritation. Performance should be reliable enough for everyday grooming. Durability is important but secondary. They target $25\u2013$40, with a hard maximum of $60. They prefer simple designs and dislike complicated cleaning or storage.",
+      "context_trail": [
+        "I need a razor.",
+        "My main priority is [[easy, low-effort use]].",
+        "I want [[safe shaving with minimal nick risk]].",
+        "I need [[reliable everyday performance]].",
+        "My budget is [[around $25\u2013$40, with a hard cap near $60]].",
+        "Durability matters, but [[ease matters more]].",
+        "I prefer [[simple cleaning routines]].",
+        "I dislike [[complicated storage or accessories]]."
+      ]
+    },
+    {
+      "id": "razor_095",
+      "gender": "male",
+      "background": "Cost-aware buyer who wants to stop paying premium prices for replacement cartridges.",
+      "ground_truth_need": "This user wants a razor that significantly reduces ongoing costs compared to cartridge systems. The main requirement is low long-term expense. Performance should be good enough for regular shaving, and comfort should be acceptable. Durability is important to justify the switch. They target $50\u2013$80, with a hard maximum of $120. They prefer simple systems and dislike proprietary cartridge ecosystems.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[lower long-term shaving costs]].",
+        "I want [[to avoid expensive cartridge replacements]].",
+        "Comfort matters, but [[cost savings matter more]].",
+        "My budget is [[around $50\u2013$80, with a hard cap near $120]].",
+        "Durability matters for [[long-term value]].",
+        "I prefer [[simple, non-proprietary systems]].",
+        "I want [[predictable ongoing expenses]]."
+      ]
+    },
+    {
+      "id": "razor_096",
+      "gender": "female",
+      "background": "Routine-driven shopper who wants grooming results to be consistent every time.",
+      "ground_truth_need": "This user wants a razor that delivers the same results every use. The primary requirement is consistency, followed by comfort. Durability matters, but only to support consistent outcomes. They target $30\u2013$50, with a hard maximum of $70. They prefer easy cleaning and dislike razors that behave unpredictably as they wear.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My main priority is [[consistent results every time]].",
+        "I want [[comfortable shaving without surprises]].",
+        "I need [[predictable performance as it wears]].",
+        "My budget is [[around $30\u2013$50, with a hard cap near $70]].",
+        "Durability matters to [[support consistency]].",
+        "I prefer [[easy cleaning routines]].",
+        "I dislike [[inconsistent or erratic performance]]."
+      ]
+    },
+    {
+      "id": "razor_097",
+      "gender": "male",
+      "background": "Frequent traveler who wants to minimize luggage space and charging accessories.",
+      "ground_truth_need": "This user wants a razor that is easy to pack and charge without extra gear. The main requirement is compact portability and simple charging. Performance should be adequate and comfortable. Durability matters for travel wear. They target $70\u2013$100, with a hard maximum of $140. They dislike bulky cases and proprietary chargers.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[compact portability for travel]].",
+        "I want [[simple charging without extra accessories]].",
+        "Comfort matters, but [[portability matters more]].",
+        "My budget is [[around $70\u2013$100, with a hard cap near $140]].",
+        "Durability matters for [[frequent packing]].",
+        "I don\u2019t want [[bulky cases or docks]].",
+        "I want [[easy, stress-free travel use]]."
+      ]
+    },
+    {
+      "id": "razor_098",
+      "gender": "female",
+      "background": "Skin-care minimalist who wants grooming tools that won\u2019t disrupt a careful routine.",
+      "ground_truth_need": "This user wants a razor that complements a gentle skin-care routine. The primary requirement is minimal irritation and smooth contact. Performance should be consistent without harshness. Durability is secondary. They target $30\u2013$50, with a hard maximum of $70. They prefer gentle designs and dislike aggressive blades or rough finishes.",
+      "context_trail": [
+        "I need a razor.",
+        "My top priority is [[minimal irritation to protect my skin routine]].",
+        "I want [[smooth, gentle contact on skin]].",
+        "I need [[consistent results without harshness]].",
+        "My budget is [[around $30\u2013$50, with a hard cap near $70]].",
+        "Durability matters, but [[comfort matters more]].",
+        "I dislike [[rough or aggressive designs]].",
+        "I want [[a calming, gentle shaving experience]]."
+      ]
+    },
+    {
+      "id": "razor_099",
+      "gender": "male",
+      "background": "Performance-focused user who wants strong shaving results without stepping into luxury pricing.",
+      "ground_truth_need": "This user wants strong shaving performance that feels clearly better than entry-level options. The primary requirement is effective cutting and smooth results. Comfort matters, but power and performance come first. Durability should be good for regular use. They target $90\u2013$120, with a hard maximum of $160. They prefer practical designs and dislike paying for branding rather than function.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[strong shaving performance]].",
+        "I want [[smooth results without excessive passes]].",
+        "Comfort matters, but [[performance comes first]].",
+        "My budget is [[around $90\u2013$120, with a hard cap near $160]].",
+        "Durability matters for [[regular use]].",
+        "I prefer [[function over branding]].",
+        "I don\u2019t want [[luxury-priced extras]]."
+      ]
+    },
+    {
+      "id": "razor_100",
+      "gender": "unspecified",
+      "background": "Risk-averse buyer who wants a razor that is unlikely to disappoint in any major way.",
+      "ground_truth_need": "This user wants a razor that feels like a safe, conservative choice. The main requirement is avoiding major downsides such as irritation, poor durability, or high costs. Performance should be solid and predictable. They target $60\u2013$90, with a hard maximum of $130. They prefer well-established designs with a track record and dislike experimental features or extreme positioning.",
+      "context_trail": [
+        "I\u2019m looking for a razor.",
+        "My top priority is [[avoiding major downsides or disappointments]].",
+        "I want [[solid, predictable performance]].",
+        "I need [[reasonable comfort without irritation]].",
+        "My budget is [[around $60\u2013$90, with a hard cap near $130]].",
+        "I prefer [[established, proven designs]].",
+        "I don\u2019t want [[experimental or risky features]].",
+        "I want [[a safe, conservative choice]]."
+      ]
+    }
+  ]
+}

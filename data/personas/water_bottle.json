@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "water bottle_001",
+      "gender": "female",
+      "background": "Office worker who commutes daily, exercises after work, and keeps a bottle on her desk and in her gym bag.",
+      "ground_truth_need": "She needs an everyday reusable water bottle that keeps drinks cold for long stretches without sweating on surfaces. The bottle must be durable enough for commuting and gym use, with a secure, leak-proof lid that won\u2019t pop open in a bag. Insulation performance is more important than weight, but it still needs to fit a standard cup holder. She dislikes plastic taste and prefers stainless steel. Budget-wise, she targets around $35\u201340 and will not exceed $50. A clean, professional look matters more than bright colors or sporty styling.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is that it [[keeps drinks cold for most of the day without sweating]].",
+        "I also really need [[a lid that won\u2019t leak or pop open in my bag]].",
+        "I strongly prefer [[stainless steel over plastic because of taste]].",
+        "It\u2019s important that [[it fits in a standard car cup holder]].",
+        "I\u2019d like something with [[a simple, non-sporty design]].",
+        "I want to keep it [[around $35\u201340 if possible]].",
+        "Dishwasher safety would be nice, but [[that\u2019s not a dealbreaker]]."
+      ]
+    },
+    {
+      "id": "water bottle_002",
+      "gender": "male",
+      "background": "University student who carries a backpack all day and refills from campus fountains between classes.",
+      "ground_truth_need": "He wants a durable, affordable water bottle that can survive drops and daily backpack use without denting or leaking. Insulation is helpful but secondary to toughness and reliability. He dislikes complicated lids or bite valves that break easily. The bottle should be lightweight and easy to clean. Budget is very important: he aims for $20\u201325 and will not go over $30. Appearance is secondary, but he prefers something neutral that doesn\u2019t look flashy. He is replacing bottles that cracked or started leaking within a semester.",
+      "context_trail": [
+        "I need a water bottle.",
+        "The most important thing is [[that it doesn\u2019t break or leak when dropped]].",
+        "I really need to [[keep the price under $30]].",
+        "I want [[a simple lid with no bite valve or buttons]].",
+        "Lighter weight matters since [[I carry it all day in a backpack]].",
+        "I\u2019d rather skip insulation than [[deal with dents or cracks]].",
+        "Easy cleaning is a plus, especially [[a wide enough opening]].",
+        "I don\u2019t care much about looks as long as [[it\u2019s not flashy]]."
+      ]
+    },
+    {
+      "id": "water bottle_003",
+      "gender": "unspecified",
+      "background": "Outdoor traveler who visits remote areas and often refills from uncertain water sources.",
+      "ground_truth_need": "They need a refillable water bottle with built-in filtration suitable for travel in remote locations. The filter must remove bad taste and common contaminants while lasting a reasonable number of refills to avoid constant replacement. Durability and reliability are critical, as failure in the field is unacceptable. Weight matters, but filtration effectiveness matters more. They are willing to pay more for safety and convenience, targeting $60 with a hard cap at $80. They prefer widely available replacement filters and dislike gimmicky designs.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main requirement is [[a built-in filter that makes questionable water safe]].",
+        "The filter needs to [[last many refills before replacement]].",
+        "I need something [[reliable enough for remote travel]].",
+        "I\u2019m okay with extra weight if [[filtration performance is solid]].",
+        "I want to spend [[around $60, max $80]].",
+        "It\u2019s important that [[replacement filters are easy to find]].",
+        "I\u2019d rather avoid [[overly complex or gimmicky designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_004",
+      "gender": "female",
+      "background": "UK-based homeowner who keeps water by her bed overnight and is sensitive to taste changes.",
+      "ground_truth_need": "She wants a water bottle specifically for bedside use that does not impart any taste or odor to the water overnight. Glass is strongly preferred over plastic, but durability is still a concern. The bottle should be stable, easy to sip from in the dark, and not prone to spills. Capacity around 500\u2013750 ml is ideal. Budget is moderate; she aims for \u00a320\u201325 and will not exceed \u00a335. Insulation is not required, but ease of cleaning and long-term taste neutrality are essential.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My biggest concern is [[that the water doesn\u2019t taste strange overnight]].",
+        "I strongly prefer [[glass instead of plastic]].",
+        "It needs to [[be stable and not tip easily at night]].",
+        "I don\u2019t need insulation, just [[clean-tasting water]].",
+        "I\u2019m aiming to spend [[around \u00a320\u201325]].",
+        "Easy cleaning matters, especially [[no hard-to-reach crevices]].",
+        "A simple, calm design is preferred, but [[that\u2019s less important]]."
+      ]
+    },
+    {
+      "id": "water bottle_005",
+      "gender": "male",
+      "background": "Manual worker who spends long days outdoors and needs a large volume of water available.",
+      "ground_truth_need": "He needs a very large-capacity water bottle that can hold enough water for most of a workday, ideally around half a gallon. Durability is critical, especially resistance to cracking when left in a hot vehicle. The bottle must be leak-proof and easy to carry or grip with gloves. Insulation is optional, but toughness is non-negotiable. He is price-conscious, targeting $25\u201330 with a hard maximum of $40. He does not care about aesthetics and is replacing bottles that cracked or warped.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The most important thing is [[a large capacity that lasts most of the day]].",
+        "It absolutely needs to [[withstand heat without cracking]].",
+        "A tight seal matters because [[leaks are a dealbreaker]].",
+        "I\u2019m fine skipping insulation if [[the bottle is tough]].",
+        "I want to keep the cost [[around $25\u201330]].",
+        "It should be [[easy to grip even with gloves]].",
+        "Looks don\u2019t matter at all as long as [[it works reliably]]."
+      ]
+    },
+    {
+      "id": "water bottle_006",
+      "gender": "female",
+      "background": "Parent of a young child who brings water to school every day.",
+      "ground_truth_need": "She needs a kid-friendly insulated water bottle that keeps water very cold throughout the school day. The bottle must be durable and safe, without soft silicone or rubber parts that can be chewed apart. A secure, non-screw lid is preferred to reduce spills and lost pieces. Size should be manageable for small hands. Budget is flexible due to health needs: target $35\u201345, maximum $60. She prioritizes safety and durability over style, and is replacing bottles destroyed by chewing or leaks.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The top priority is [[keeping water very cold all day]].",
+        "It must have [[no chewable rubber or silicone parts]].",
+        "I need [[a lid that won\u2019t get lost or cause spills]].",
+        "The bottle has to be [[small enough for a child to hold]].",
+        "I\u2019m willing to spend [[up to about $60]].",
+        "Durability matters because [[it will be used daily at school]].",
+        "Style isn\u2019t important as long as [[it\u2019s safe and reliable]]."
+      ]
+    },
+    {
+      "id": "water bottle_007",
+      "gender": "male",
+      "background": "Urban commuter who drinks frequently during meetings and wants a professional-looking bottle.",
+      "ground_truth_need": "He wants a sleek, minimalist water bottle suitable for office environments that doesn\u2019t look sporty or bulky. A straw lid is preferred for quiet, one-handed drinking, but it must be durable with reliable seals that won\u2019t fail. The bottle should not retain odors over time. Insulation is useful but secondary to design and reliability. Budget target is $30\u201340 with a maximum of $50. He dislikes clunky bottles and is replacing ones with broken o-rings and worn caps.",
+      "context_trail": [
+        "I want a water bottle.",
+        "My main priority is [[a clean, minimalist look for the office]].",
+        "I want [[a straw lid that actually lasts]].",
+        "It needs to [[avoid retaining smells over time]].",
+        "I\u2019d like insulation, but [[it\u2019s not the top concern]].",
+        "I\u2019m aiming for [[$30\u201340, max $50]].",
+        "Quiet, one-handed use matters because [[I drink during meetings]].",
+        "I don\u2019t need flashy colors, just [[something understated]]."
+      ]
+    },
+    {
+      "id": "water bottle_008",
+      "gender": "female",
+      "background": "Fitness enthusiast who trains outdoors in hot weather and drinks iced water frequently.",
+      "ground_truth_need": "She needs a highly insulated water bottle that can keep ice intact during long outdoor workouts in extreme heat. The bottle should not sweat and must be rugged enough for gym bags and outdoor surfaces. Size around 750 ml to 1 liter is ideal, balancing capacity and portability. She prefers stainless steel and a secure lid that\u2019s easy to open while moving. Budget target is $40\u201345, with a hard cap of $60. She is upgrading from bottles that warmed too quickly.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[strong insulation for ice in hot weather]].",
+        "It must [[not sweat on the outside]].",
+        "Durability matters because [[it gets tossed in gym bags]].",
+        "I prefer [[stainless steel construction]].",
+        "The right size is important, ideally [[around 750 ml to 1 L]].",
+        "I\u2019m comfortable spending [[up to about $60]].",
+        "A lid that\u2019s easy to open while moving is nice, but [[not critical]]."
+      ]
+    },
+    {
+      "id": "water bottle_009",
+      "gender": "male",
+      "background": "Secondary school student who carries books daily and frequently drops belongings.",
+      "ground_truth_need": "He wants a tough, school-friendly water bottle that doesn\u2019t dent easily or leak when dropped. The bottle should be simple, with no fragile mechanisms, and reasonably lightweight. Insulation is optional, but durability and spill resistance are essential. He prefers something that can survive years of use rather than needing replacement each term. Budget is tight: target $15\u201320, absolute maximum $25. Appearance is unimportant as long as it\u2019s functional and reliable.",
+      "context_trail": [
+        "I need a water bottle.",
+        "The most important thing is [[that it survives drops without denting]].",
+        "I really need [[it to not leak in my bag]].",
+        "I want [[a very simple design with no fragile parts]].",
+        "Insulation isn\u2019t required if [[it stays intact]].",
+        "I need to keep the price [[under $25]].",
+        "Lighter weight helps since [[I carry books all day]].",
+        "I don\u2019t care about looks at all as long as [[it works]]."
+      ]
+    },
+    {
+      "id": "water bottle_010",
+      "gender": "unspecified",
+      "background": "Environmentally conscious adult trying to reduce single-use plastics in daily life.",
+      "ground_truth_need": "They want a reusable water bottle that is long-lasting, easy to clean, and resistant to developing odors or mold over time. Material safety is important, with a preference for BPA-free stainless steel or glass. The bottle should be comfortable to hold and practical for everyday use. Insulation is helpful but not required. Budget target is $30\u201335 with a maximum of $45. They are replacing bottles that absorbed smells or became unhygienic after a few months.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My biggest issue is [[avoiding smells and buildup over time]].",
+        "I want [[safe materials like stainless steel or glass]].",
+        "Easy cleaning matters because [[I use it every day]].",
+        "It should feel [[comfortable to hold regularly]].",
+        "Insulation is nice, but [[not essential]].",
+        "I\u2019m aiming to spend [[around $30\u201335]].",
+        "A long lifespan matters more than style, so [[looks are secondary]]."
+      ]
+    },
+    {
+      "id": "water bottle_011",
+      "gender": "female",
+      "background": "Teacher working in a special education classroom with frequent spills and rough handling.",
+      "ground_truth_need": "She needs a durable water bottle that can handle being knocked over or taken without becoming a safety hazard. Extremely heavy metal bottles are a concern due to potential injury, so a balance between durability and weight is required. Spill resistance is crucial. Insulation is helpful but secondary. She prefers something replaceable but not disposable. Budget target is $25\u201335, with a maximum of $45. She is replacing a bottle that cracked and leaked under daily classroom use.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top concern is [[spill resistance in a classroom]].",
+        "I need [[something durable but not dangerously heavy]].",
+        "It has to survive being knocked around [[multiple times a day]].",
+        "Insulation would be nice, but [[it\u2019s not the priority]].",
+        "I\u2019m hoping to spend [[around $25\u201335]].",
+        "Simple construction matters because [[complex lids break]].",
+        "I don\u2019t care about branding as long as [[it\u2019s practical]]."
+      ]
+    },
+    {
+      "id": "water bottle_012",
+      "gender": "male",
+      "background": "Frequent traveler who flies often and carries a bottle through airports.",
+      "ground_truth_need": "He wants a lightweight yet durable water bottle that won\u2019t leak in carry-on luggage and can be easily emptied and refilled at security. Size should be around 500\u2013750 ml to avoid bulk. Insulation is optional, but the bottle should not retain flavors. He prefers a slim profile that fits backpack side pockets. Budget target is $30, with a maximum of $45. He is replacing bottles that leaked or smelled after long trips.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The most important thing is [[that it never leaks in my bag]].",
+        "I want [[a lightweight, slim shape for travel]].",
+        "It should [[not retain flavors between refills]].",
+        "Medium size works best, around [[500\u2013750 ml]].",
+        "Insulation is optional, so [[it\u2019s not required]].",
+        "I\u2019d like to keep the cost [[around $30]].",
+        "Easy refilling at airports matters, but [[that\u2019s minor]]."
+      ]
+    },
+    {
+      "id": "water bottle_013",
+      "gender": "female",
+      "background": "Mask-wearing commuter who drinks water frequently during long public transit rides.",
+      "ground_truth_need": "She needs an insulated water bottle with a long straw that allows drinking without removing a mask. The straw must be integrated and leak-proof so the bottle can be tossed into a bag. Capacity of at least 1 liter is preferred for long days out. Insulation is important to keep drinks cold. Budget target is $50\u201360 with a hard maximum of $80. She dislikes tumblers that spill and bottles with short or flimsy straws.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main requirement is [[a long straw I can use under a mask]].",
+        "It has to be [[fully leak-proof in a bag]].",
+        "I need [[at least a 1 liter capacity]].",
+        "Good insulation matters because [[I drink cold water]].",
+        "I\u2019m aiming to stay [[under $80]].",
+        "Integrated straw is important so [[I don\u2019t carry extras]].",
+        "Looks don\u2019t matter much compared to [[functionality]]."
+      ]
+    },
+    {
+      "id": "water bottle_014",
+      "gender": "male",
+      "background": "Car commuter who drinks water while driving long distances daily.",
+      "ground_truth_need": "He wants a reusable water bottle that fits perfectly in a standard car cup holder and can be opened with one hand. The bottle must not leak when tipped and should resist sweating. Insulation is preferred to keep water cool during long drives. Material should be durable and easy to clean. Budget target is $25\u201330, maximum $40. He is replacing bottles that were too wide or leaked when used in the car.",
+      "context_trail": [
+        "I need a water bottle.",
+        "The top priority is [[fitting securely in a car cup holder]].",
+        "One-handed use matters because [[I drink while driving]].",
+        "It must [[not leak if tipped]].",
+        "I\u2019d like [[some insulation to keep water cool]].",
+        "I want something that [[doesn\u2019t sweat]].",
+        "I\u2019m aiming to spend [[around $25\u201330]].",
+        "Style isn\u2019t important as long as [[it\u2019s practical]]."
+      ]
+    },
+    {
+      "id": "water bottle_015",
+      "gender": "female",
+      "background": "Home-based worker who refills often and is sensitive to chemical exposure.",
+      "ground_truth_need": "She wants a water bottle made from materials that are clearly free from BPA, lead, and phthalates. Taste neutrality is critical, as she drinks slowly throughout the day. Insulation is helpful but secondary. The bottle should be easy to clean and not harbor residue. Budget target is $30\u201335, with a hard maximum of $50. She avoids products with unclear safety claims and is replacing bottles that made water taste metallic or plasticky.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My biggest concern is [[avoiding harmful chemicals in materials]].",
+        "I really need [[neutral taste with no metallic or plastic flavor]].",
+        "Easy cleaning matters because [[I refill it many times a day]].",
+        "Insulation is nice, but [[not the main driver]].",
+        "I\u2019m aiming to spend [[around $30\u201335]].",
+        "Clear safety certifications matter more than [[brand names]].",
+        "I don\u2019t care about extra features if [[the basics are solid]]."
+      ]
+    },
+    {
+      "id": "water bottle_016",
+      "gender": "male",
+      "background": "Hiker who carries water on day trips and values reliability over convenience.",
+      "ground_truth_need": "He needs a sturdy, reliable water bottle that can handle outdoor use, bumps, and temperature changes. Simplicity is key: no complex lids or fragile parts. Capacity around 1 liter is ideal. Insulation is optional, but durability and leak resistance are mandatory. Budget target is $30, with a maximum of $45. He dislikes bottles that crack or whose lids fail during trips.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The most important thing is [[overall durability outdoors]].",
+        "I want [[a very simple, reliable lid]].",
+        "Leak resistance matters because [[it goes in my pack]].",
+        "Around [[1 liter capacity]] works best for me.",
+        "Insulation is optional, so [[I don\u2019t require it]].",
+        "I\u2019d like to keep the price [[around $30]].",
+        "I don\u2019t need fancy features as long as [[it\u2019s dependable]]."
+      ]
+    },
+    {
+      "id": "water bottle_017",
+      "gender": "female",
+      "background": "Design-conscious professional who prefers coordinated, minimalist accessories.",
+      "ground_truth_need": "She wants a water bottle that looks elegant and understated, suitable for meetings and travel. The bottle must be durable and not prone to lid failures or broken seals. A straw lid is acceptable only if it\u2019s discreet. Insulation is helpful but secondary to appearance and reliability. Budget target is $40\u201345, with a hard cap of $60. She is replacing bottles that looked bulky or broke at the cap.",
+      "context_trail": [
+        "I want a water bottle.",
+        "My top priority is [[a sleek, minimalist appearance]].",
+        "It still needs [[a durable cap that won\u2019t fail]].",
+        "I want to avoid [[bulky or sporty designs]].",
+        "Insulation is useful, but [[not essential]].",
+        "I\u2019m comfortable spending [[up to about $60]].",
+        "A discreet straw is fine if [[it doesn\u2019t ruin the look]].",
+        "Color options matter less than [[overall design quality]]."
+      ]
+    },
+    {
+      "id": "water bottle_018",
+      "gender": "male",
+      "background": "Budget-focused shopper who buys most items from big-box retail stores.",
+      "ground_truth_need": "He wants an insulated water bottle that is inexpensive, widely available in physical stores, and good enough for everyday use. It must keep drinks cold for several hours and not sweat excessively. Durability is important, but he accepts some trade-offs at a lower price. Budget is the main driver: target under $20, absolute maximum $25. He dislikes specialty brands that are hard to find or overpriced.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The most important thing is [[keeping the price under $25]].",
+        "I still want [[basic insulation for cold drinks]].",
+        "It should [[not sweat too much]].",
+        "I prefer something [[sold at big-box stores]].",
+        "Durability matters, but [[I accept limits at this price]].",
+        "I don\u2019t need premium materials as long as [[it works]].",
+        "Looks aren\u2019t important compared to [[availability and cost]]."
+      ]
+    },
+    {
+      "id": "water bottle_019",
+      "gender": "female",
+      "background": "Apartment resident unsure about tap water quality in her building.",
+      "ground_truth_need": "She needs a water bottle with integrated filtration so she can confidently drink tap water without going to another floor. The filter should last a long time to keep replacement costs down. Capacity around 750 ml to 1 liter is ideal. Durability and ease of use matter more than insulation. Budget target is $40\u201350, maximum $70. She dislikes filters that require constant replacement or complicated maintenance.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main need is [[built-in filtration for tap water]].",
+        "The filter must [[last a long time between changes]].",
+        "I want [[simple, low-maintenance use]].",
+        "Around [[750 ml to 1 L capacity]] works best.",
+        "Insulation isn\u2019t required, so [[that\u2019s secondary]].",
+        "I\u2019m planning to spend [[up to about $70]].",
+        "Durability matters, but [[not more than filtration]]."
+      ]
+    },
+    {
+      "id": "water bottle_020",
+      "gender": "unspecified",
+      "background": "Minimalist commuter who prefers flat or compact items that pack easily.",
+      "ground_truth_need": "They want a compact, possibly flat-profile water bottle that packs efficiently in a bag without bulging. Leak-proof performance is essential, as the bottle will be stored alongside electronics. Capacity around 500\u2013700 ml is sufficient. Insulation is optional, but durability and seal quality are critical. Budget target is $30\u201335, maximum $50. They dislike bulky cylindrical bottles and are replacing ones that wasted space.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[a compact or flat shape for packing]].",
+        "It must be [[completely leak-proof near electronics]].",
+        "Medium capacity works best, around [[500\u2013700 ml]].",
+        "I don\u2019t need insulation if [[it saves space]].",
+        "Durability still matters because [[it\u2019s used daily]].",
+        "I\u2019m aiming to spend [[around $30\u201335]].",
+        "I prefer minimalist design, but [[function comes first]]."
+      ]
+    },
+    {
+      "id": "water bottle_021",
+      "gender": "female",
+      "background": "Lives in a chilly apartment and uses heat therapy at night, often warming up in bed while reading.",
+      "ground_truth_need": "She needs a classic hot water bottle for bed warming that can safely handle near-boiling water without splitting, leaking, or smelling rubbery. A well-fitting threaded stopper is a dealbreaker because she has had caps loosen overnight. A quality cover matters for comfort: it should insulate enough to prevent burns while still feeling warm. Capacity around 2 liters is ideal. She prefers reputable brands sold in Europe but will buy online if necessary. Target budget is \u20ac20\u201330, with a hard maximum of \u20ac40; she\u2019ll pay more for safety and longevity.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main requirement is [[a hot water bottle that won\u2019t leak or split with very hot water]].",
+        "I need [[a stopper that threads securely and stays tight]].",
+        "A good cover matters because [[I want insulation so it\u2019s comfortable to hold]].",
+        "I\u2019m aiming for [[around 2 liters capacity]].",
+        "I\u2019d like to keep it [[around \u20ac20\u201330, max \u20ac40]].",
+        "I prefer [[brands that are easy to buy in Europe]].",
+        "I don\u2019t need anything fancy, just [[a standard hot water bottle design]]."
+      ]
+    },
+    {
+      "id": "water bottle_022",
+      "gender": "male",
+      "background": "Works on a construction site and keeps a bottle in a dusty truck, often forgetting it in the sun.",
+      "ground_truth_need": "He needs a large, rugged water bottle that won\u2019t crack from heat exposure in a vehicle and won\u2019t spring leaks when tossed around. A half-gallon-ish capacity is important so he isn\u2019t constantly refilling. He prefers plastic or Tritan to avoid heavy weight, but it must not retain smells. A dependable, simple lid is required\u2014no fragile flip mechanisms. Budget is a priority: target $20\u201325, hard max $35. Color and branding do not matter; reliability does.",
+      "context_trail": [
+        "I need a water bottle.",
+        "The biggest dealbreaker is [[it can\u2019t crack if it\u2019s left in a hot car]].",
+        "I really need [[a large capacity around half a gallon]].",
+        "Leaks are unacceptable, so [[the lid has to seal reliably]].",
+        "I prefer [[lightweight plastic/Tritan rather than heavy metal]].",
+        "I want to keep it [[under $35]].",
+        "It should avoid [[holding onto odors over time]].",
+        "I don\u2019t care about looks as long as [[it\u2019s tough]]."
+      ]
+    },
+    {
+      "id": "water bottle_023",
+      "gender": "non-binary",
+      "background": "Cycles to work and keeps a bottle in a laptop bag, prioritizing spill prevention above all.",
+      "ground_truth_need": "They need a spill-proof water bottle with a protective mouth cover so the drinking surface stays clean during commuting. The closure must remain shut if dropped, since the bottle rides next to electronics. Capacity around 700\u20131000 ml is fine. They prefer Tritan or stainless steel, but the lid design matters more than material. Easy one-handed opening is a bonus as long as it stays locked. Budget target is $25\u201335 with a hard maximum of $45. They dislike lids that wear out quickly.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[a lid that stays locked so it won\u2019t spill if dropped]].",
+        "I specifically want [[a mouth cover to keep the drinking area clean]].",
+        "It needs to fit my routine, so [[it has to be safe near electronics]].",
+        "I\u2019m fine with different materials, but [[the lid durability matters most]].",
+        "I\u2019m aiming for [[around $25\u201335, max $45]].",
+        "A medium-large size is ideal, around [[700\u20131000 ml]].",
+        "One-handed opening is nice, but [[only if it doesn\u2019t weaken the seal]]."
+      ]
+    },
+    {
+      "id": "water bottle_024",
+      "gender": "female",
+      "background": "Works in healthcare and drinks constantly during shifts, wanting a bottle that stays hygienic and easy to clean.",
+      "ground_truth_need": "She needs a reusable water bottle that is easy to deep-clean\u2014wide enough to fit a hand inside\u2014because she\u2019s had bottles develop funk despite washing. She still prefers a smaller drinking spout for quick sips. The bottle must not retain odor or taste and should handle frequent refills. Insulation is helpful but not essential. She prefers dishwasher-safe components. Budget target is $30\u201340 with a hard cap of $55. She dislikes complicated straw assemblies that trap grime.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[an opening wide enough to really clean the inside]].",
+        "I still want [[a smaller spout for easy sipping]].",
+        "It needs to [[not hold onto smells or tastes]].",
+        "Dishwasher-friendly parts matter since [[I wash it constantly]].",
+        "I\u2019m trying to spend [[around $30\u201340, max $55]].",
+        "Insulation is nice, but [[it\u2019s secondary to hygiene]].",
+        "I want to avoid [[complex straw pieces that trap grime]]."
+      ]
+    },
+    {
+      "id": "water bottle_025",
+      "gender": "male",
+      "background": "Desk worker who prefers room-temperature water and is very sensitive to plastic taste.",
+      "ground_truth_need": "He wants a taste-neutral water bottle for slow sipping throughout the day that won\u2019t add any plastic or metallic flavor after sitting for hours. Glass is preferred, but it must be sturdier than typical fragile options\u2014ideally with a protective sleeve and a stable base. He wants a simple cap with a reliable seal, but leak resistance is less critical since it mostly stays on a desk. Capacity around 500\u2013750 ml. Budget target is $20\u201330 with a hard maximum of $45. He avoids bottles that are hard to clean.",
+      "context_trail": [
+        "I want a water bottle.",
+        "The most important thing is [[no weird taste after the water sits for hours]].",
+        "I\u2019d really like [[glass instead of plastic]].",
+        "It needs to be [[sturdy enough to not break easily]].",
+        "A simple cap is best, so [[no fussy mechanisms]].",
+        "I\u2019m aiming for [[$20\u201330, max $45]].",
+        "A mid size works best, around [[500\u2013750 ml]].",
+        "Easy cleaning is a plus, but [[not above taste neutrality]]."
+      ]
+    },
+    {
+      "id": "water bottle_026",
+      "gender": "female",
+      "background": "Runs errands all day and wants cold water without carrying something oversized or heavy.",
+      "ground_truth_need": "She needs a compact insulated bottle that keeps water cold for hours but doesn\u2019t take up much space on a desk or in a tote. She wants zero exterior condensation. A sturdy lid that won\u2019t dent or fail is important because the bottle gets knocked around. She prefers stainless steel and a wide mouth for ice, but not an excessively wide body. Budget target $35\u201345 with a hard cap of $60. She dislikes bottles that are too bulky for everyday carry.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[insulation that keeps water cold for hours]].",
+        "I really want [[no sweating on the outside]].",
+        "I need [[a size that isn\u2019t bulky for daily carry]].",
+        "The lid has to be solid because [[I knock it around a lot]].",
+        "I prefer [[stainless steel construction]].",
+        "I\u2019m aiming to spend [[around $35\u201345, max $60]].",
+        "A wide mouth for ice is nice, but [[not if it makes the bottle huge]]."
+      ]
+    },
+    {
+      "id": "water bottle_027",
+      "gender": "male",
+      "background": "Long-distance runner who refills from public fountains and hates bad-tasting water.",
+      "ground_truth_need": "He wants a water bottle with built-in filtration primarily to remove unpleasant taste from fountain water. It should be easy to drink from mid-activity and not require frequent filter replacements. Capacity around 700 ml is enough since he refills often. Leak resistance matters for a gym bag, and the bottle should be easy to squeeze or handle one-handed. Budget target is $35\u201345 with a hard maximum of $60. He dislikes filters that slow flow too much.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main need is [[a built-in filter that removes bad-tasting water]].",
+        "I don\u2019t want [[filters that need constant replacement]].",
+        "It should be easy to use while moving, so [[one-handed drinking matters]].",
+        "I need [[a good seal for my gym bag]].",
+        "I\u2019m aiming for [[around $35\u201345, max $60]].",
+        "I\u2019d like [[decent flow without struggling to drink]].",
+        "I don\u2019t need huge capacity since [[I refill often]]."
+      ]
+    },
+    {
+      "id": "water bottle_028",
+      "gender": "female",
+      "background": "Student who carries coffee to class and is tired of dented bottles and flimsy lids spilling in her bag.",
+      "ground_truth_need": "She needs a heavy-duty insulated bottle for hot drinks that resists denting and has a robust lid that won\u2019t accidentally open. Size should be moderate because she carries it all day. Leak-proof reliability is essential, and the bottle should be easy to grip and open without tiny moving parts. A cleanable interior matters since she alternates coffee and tea. Budget target is $30\u201340 with a hard cap of $55. She dislikes bottles that feel bulky or have breakable hinge caps.",
+      "context_trail": [
+        "I want a water bottle.",
+        "The most important thing is [[a lid that won\u2019t pop open and spill in my bag]].",
+        "I need [[a body that doesn\u2019t dent easily]].",
+        "It should keep drinks warm, so [[insulation matters]].",
+        "I want [[a moderate size that isn\u2019t huge to carry]].",
+        "I\u2019m trying to spend [[around $30\u201340, max $55]].",
+        "Cleaning matters because [[I use it for coffee and tea]].",
+        "I\u2019d rather avoid [[tiny hinges or fragile lid parts]]."
+      ]
+    },
+    {
+      "id": "water bottle_029",
+      "gender": "unspecified",
+      "background": "Outdoor enthusiast who uses a hot water bottle for camping warmth and occasional aches.",
+      "ground_truth_need": "They need a durable hot water bottle that can handle repeated filling with very hot water and rough handling without leaking at seams. A secure stopper is crucial, and the rubber should not degrade quickly or smell strongly. Capacity around 1.5\u20132 liters preferred. A cover is optional but should be thick if included. Budget target $20\u201325 with a hard cap of $35. They dislike novelty warmers and want a straightforward, dependable product.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The main priority is [[a hot water bottle that won\u2019t leak at the seams]].",
+        "I need [[it to handle very hot water repeatedly]].",
+        "The stopper must be reliable, so [[a secure threaded cap is important]].",
+        "I prefer a larger size, around [[1.5\u20132 liters]].",
+        "I\u2019m aiming for [[$20\u201325, max $35]].",
+        "I want [[minimal rubber smell over time]].",
+        "I\u2019m not interested in gimmicks, just [[a standard design]]."
+      ]
+    },
+    {
+      "id": "water bottle_030",
+      "gender": "male",
+      "background": "Warranty-focused shopper who wants a straightforward replacement process for everyday gear.",
+      "ground_truth_need": "He wants a stainless steel water bottle that feels durable and comes with a clear warranty and an easy replacement process. The bottle must not sweat and should have a simple lid that won\u2019t break. He prefers something commonly sold so warranty support is practical. Insulation is nice but not required to last days. Budget is important: target $25\u201330, hard maximum $30. He dislikes complicated return shipping requirements and wants predictable support terms.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[a strong warranty with an easy replacement process]].",
+        "I need to keep it [[at $30 or less]].",
+        "I prefer [[stainless steel for durability]].",
+        "I absolutely want [[no sweating/condensation]].",
+        "The lid should be simple, so [[no complicated mechanisms]].",
+        "I\u2019d rather buy something [[widely available for support]].",
+        "Insulation is a plus, but [[not the deciding factor]]."
+      ]
+    },
+    {
+      "id": "water bottle_031",
+      "gender": "female",
+      "background": "Busy parent who wants a bottle that stays fresh between washes when life gets hectic.",
+      "ground_truth_need": "She needs an insulated reusable bottle that won\u2019t start tasting funky if it sits for a couple of days between deep cleanings. Odor resistance is critical. The bottle should be leak-proof for tossing into a diaper bag and easy to open one-handed. Capacity around 600\u2013900 ml is ideal. She prefers stainless steel and minimal small parts. Budget target is $35\u201345 with a hard cap of $65. She is replacing bottles that absorbed smells and were annoying to disassemble.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main requirement is [[no lingering smell or taste after a couple of days]].",
+        "It needs to be [[leak-proof in a bag]].",
+        "I\u2019d like [[insulation for cold drinks]].",
+        "One-handed opening helps since [[I\u2019m often multitasking]].",
+        "I prefer [[stainless steel]].",
+        "I\u2019m aiming for [[around $35\u201345, max $65]].",
+        "I want [[minimal small parts to take apart]]."
+      ]
+    },
+    {
+      "id": "water bottle_032",
+      "gender": "male",
+      "background": "Minimalist who wants one bottle for everything and hates frequent replacements or fiddly maintenance.",
+      "ground_truth_need": "He wants a long-lasting everyday bottle that\u2019s easy to clean and doesn\u2019t develop odor, with a straightforward lid that won\u2019t fail. He\u2019s open to plastic Tritan or stainless steel, but taste neutrality matters. Capacity around 1 liter. He prefers a bottle that can be found easily if he needs replacement parts. Budget target is $25\u201335 with a hard cap of $50. He dislikes bottles that are hard to scrub or have seals that wear out quickly.",
+      "context_trail": [
+        "I need a water bottle.",
+        "The biggest priority is [[longevity without needing frequent replacement]].",
+        "I need [[easy cleaning so it doesn\u2019t get gross]].",
+        "Taste matters, so [[it shouldn\u2019t add plastic or metallic flavor]].",
+        "I want [[a simple lid that won\u2019t wear out fast]].",
+        "Around [[1 liter capacity]] is what I\u2019m after.",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I prefer something common enough that [[parts are easy to find]]."
+      ]
+    },
+    {
+      "id": "water bottle_033",
+      "gender": "female",
+      "background": "Commutes by bus and keeps her bottle in a tote, wanting a slim shape similar to store-bought 1L bottles.",
+      "ground_truth_need": "She wants a reusable bottle with a slim, cylindrical profile that fits in standard cup holders and bag pockets, roughly the shape of a typical 1-liter disposable bottle but sturdier. Capacity around 900\u20131000 ml. It needs a dependable cap that won\u2019t leak and an exterior that\u2019s comfortable to grip. Material preference is Tritan for light weight, as long as it stays taste-neutral. Budget target is $20\u201330 with a hard max of $40. She dislikes wide bottles that don\u2019t fit holders.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[a slim shape that fits a standard cup holder]].",
+        "I want [[around a 1 liter capacity]].",
+        "It needs [[a cap that won\u2019t leak in my bag]].",
+        "I prefer [[lightweight material like Tritan]].",
+        "I want to keep it [[around $20\u201330, max $40]].",
+        "I\u2019d like [[a comfortable grip, not slippery]].",
+        "As long as it fits the shape, [[branding doesn\u2019t matter]]."
+      ]
+    },
+    {
+      "id": "water bottle_034",
+      "gender": "male",
+      "background": "Works in an office and hates condensation rings on desks and tables.",
+      "ground_truth_need": "He needs an insulated bottle that does not sweat at all, leaving no water rings on surfaces, while keeping water cold through the workday. The lid should be simple and reliable, and the bottle should be easy to clean. Capacity around 700\u2013900 ml. He prefers stainless steel and a finish that\u2019s not too flashy. Budget target $30\u201340 with a hard maximum of $55. He\u2019s replacing a plastic bottle that sweats and warms too fast.",
+      "context_trail": [
+        "I want a water bottle.",
+        "My biggest priority is [[no condensation or sweating on the outside]].",
+        "I want [[insulation that keeps water cold through the day]].",
+        "The lid should be dependable, so [[no finicky moving parts]].",
+        "I prefer [[stainless steel]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "Easy cleaning matters because [[I use it daily at work]].",
+        "I\u2019d rather have [[a subtle look than a flashy design]]."
+      ]
+    },
+    {
+      "id": "water bottle_035",
+      "gender": "female",
+      "background": "Lives in a small basement unit and wants extra reassurance about drinking tap water without extra trips.",
+      "ground_truth_need": "She needs a bottle with filtration that gives confidence in tap water safety, prioritizing filter effectiveness and long filter life over aesthetics. It should be convenient for frequent use at home, easy to fill, and not require constant cartridge swaps. Capacity around 700 ml to 1 liter. Durability matters but is secondary to filtration. Budget target is $40\u201350 with a hard cap of $70. She dislikes filters with proprietary expensive refills or unclear performance.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The main thing is [[a filter that makes tap water feel safe to drink]].",
+        "I don\u2019t want [[frequent cartridge replacements]].",
+        "I want [[clear, dependable filtration performance]].",
+        "A practical size is best, around [[700 ml to 1 liter]].",
+        "I\u2019m aiming for [[$40\u201350, max $70]].",
+        "I\u2019d like to avoid [[proprietary refills that are expensive]].",
+        "Looks matter less than [[function and convenience]]."
+      ]
+    },
+    {
+      "id": "water bottle_036",
+      "gender": "non-binary",
+      "background": "Traveler who packs light and wants a compact bottle that won\u2019t waste space or add weight.",
+      "ground_truth_need": "They want a compact bottle that packs efficiently and won\u2019t leak, with a design that\u2019s easy to clean during travel. Capacity around 500\u2013700 ml. They prefer durable plastic/Tritan to keep weight low, as long as it doesn\u2019t retain odors. They want a straightforward cap and no protruding parts that snag. Budget target $15\u201325 with a hard max of $35. They are replacing bottles that were bulky or started smelling after trips.",
+      "context_trail": [
+        "I need a water bottle.",
+        "My main priority is [[a compact, packable size for travel]].",
+        "It must [[not leak in my luggage]].",
+        "I want [[easy cleaning on the road]].",
+        "I prefer [[lightweight Tritan/plastic]].",
+        "I\u2019m trying to spend [[$15\u201325, max $35]].",
+        "I want to avoid [[odor retention after trips]].",
+        "No snaggy parts please, so [[a smooth exterior is better]]."
+      ]
+    },
+    {
+      "id": "water bottle_037",
+      "gender": "male",
+      "background": "Gym-goer who likes drinking through a straw and wants a bottle tough enough for daily use.",
+      "ground_truth_need": "He wants a durable bottle with an integrated straw for easy sipping during workouts, but it must be rugged and the seals must not fail. He prefers a minimalist look rather than sporty branding. Insulation is optional, but the bottle should not retain odors and should be easy to clean. Capacity around 750 ml. Budget target is $25\u201335 with a hard maximum of $50. He is replacing bottles whose o-rings tore and lids started leaking.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[a durable lid and seals that won\u2019t fail]].",
+        "I want [[an integrated straw for gym use]].",
+        "I prefer [[a sleek, non-sporty style]].",
+        "It should [[not hold smells after workouts]].",
+        "Easy cleaning matters, especially [[fewer parts to scrub]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "Insulation is a plus, but [[not required]]."
+      ]
+    },
+    {
+      "id": "water bottle_038",
+      "gender": "female",
+      "background": "Lives in a cold climate and uses a hot water bottle daily for comfort and muscle soreness.",
+      "ground_truth_need": "She needs a dependable hot water bottle that feels safe for daily use, with thick material that won\u2019t degrade and a stopper that never loosens. She wants a soft cover that insulates well and is comfortable against skin. Capacity about 2 liters. She dislikes novelty shapes and wants a standard form. Budget target is $25\u201335 with a hard maximum of $50, and she will pay more for proven safety. She\u2019s replacing a bottle that developed leaks near the seams.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The main priority is [[a hot water bottle that feels safe for daily use]].",
+        "I need [[materials that won\u2019t degrade or weaken over time]].",
+        "The cap has to stay tight, so [[a secure stopper is essential]].",
+        "I want [[a soft, insulating cover for comfort]].",
+        "Around [[2 liters capacity]] is ideal.",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I only want [[a standard shape, not novelty designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_039",
+      "gender": "male",
+      "background": "Water-drinker who refills constantly at work and wants a large bottle that\u2019s still manageable on a desk.",
+      "ground_truth_need": "He wants a large-capacity bottle (around 2 liters) to avoid constant refills, but it can\u2019t be so big that it\u2019s awkward on a desk. Leak resistance is essential because he carries it in a backpack occasionally. He prefers lightweight materials over heavy metal, but he wants better durability than cheap jugs that crack. Budget target is $20\u201330 with a hard cap of $40. He dislikes lids that warp and bottles that become brittle over time.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[a large capacity so I\u2019m not refilling all day]].",
+        "It can\u2019t be awkwardly huge, so [[desk-friendly size matters]].",
+        "I need [[a lid that won\u2019t leak when carried]].",
+        "I prefer [[lightweight material rather than heavy metal]].",
+        "It should resist cracking, so [[better durability than cheap jugs]].",
+        "I\u2019m aiming for [[$20\u201330, max $40]].",
+        "I don\u2019t care about looks as long as [[it\u2019s practical]]."
+      ]
+    },
+    {
+      "id": "water bottle_040",
+      "gender": "female",
+      "background": "Active commuter who drinks outdoors and wants a bottle that stays clean and easy to use on the move.",
+      "ground_truth_need": "She needs a bottle with a protective cap over the mouthpiece to keep it clean during commuting and outdoor use. The closure must be secure and reliable to prevent spills in a bag. She prefers a moderate capacity (600\u2013900 ml) and a bottle that\u2019s easy to open quickly. Insulation is optional. She prefers BPA-free materials and easy cleaning. Budget target is $20\u201330 with a hard maximum of $45. She is replacing a bottle whose mouthpiece got dirty and whose lid wore out.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[a mouthpiece that stays covered and clean]].",
+        "I need [[a closure that won\u2019t spill in my bag]].",
+        "Quick access matters, so [[easy opening on the go is important]].",
+        "A medium size is best, around [[600\u2013900 ml]].",
+        "I prefer [[BPA-free materials]].",
+        "I\u2019m aiming for [[$20\u201330, max $45]].",
+        "Insulation is nice, but [[not essential]]."
+      ]
+    },
+    {
+      "id": "water bottle_041",
+      "gender": "male",
+      "background": "Remote worker who keeps water at his desk all day and refills from the sink frequently.",
+      "ground_truth_need": "He wants a simple, durable everyday water bottle that doesn\u2019t sweat on his desk and doesn\u2019t retain taste after sitting for hours. Insulation is useful but not extreme. The bottle must be easy to clean and comfortable to drink from during long work sessions. Capacity around 800 ml to 1 liter is ideal. He prefers stainless steel but will accept high-quality plastic. Budget target is $25\u201335 with a hard maximum of $45. He dislikes gimmicky lids and bottles that smell over time.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[no sweating on my desk]].",
+        "I really want [[neutral taste even after hours]].",
+        "It should be [[easy to clean without special tools]].",
+        "A comfortable drinking opening matters for [[all-day use]].",
+        "I\u2019m aiming for [[around $25\u201335, max $45]].",
+        "Medium-large size works best, around [[800 ml to 1 liter]].",
+        "I prefer [[simple lids over gimmicks]]."
+      ]
+    },
+    {
+      "id": "water bottle_042",
+      "gender": "female",
+      "background": "Yoga instructor who teaches long classes and sips water quietly between poses.",
+      "ground_truth_need": "She needs a quiet, spill-proof water bottle that can be opened and closed silently during class. A straw lid is preferred, but only if it seals reliably and doesn\u2019t slurp loudly. Insulation is helpful to keep water cool under studio lights. Size around 700\u2013900 ml. She prefers a clean, calming aesthetic. Budget target $30\u201340 with a hard cap of $55. She dislikes loud lids and bottles that clank when set down.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[quiet, spill-free sipping during class]].",
+        "I\u2019d like [[a straw lid that doesn\u2019t make noise]].",
+        "It should keep water cool, so [[some insulation helps]].",
+        "A moderate size is best, around [[700\u2013900 ml]].",
+        "I prefer [[a calm, minimalist look]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want to avoid [[metal clanking sounds]]."
+      ]
+    },
+    {
+      "id": "water bottle_043",
+      "gender": "unspecified",
+      "background": "Lives in a dorm and shares sinks, wanting confidence in refill water quality.",
+      "ground_truth_need": "They want a refillable water bottle with filtration so they don\u2019t have to rely on communal fountains. The filter should improve taste and provide peace of mind without frequent replacements. Durability is important for shared living spaces. Capacity around 750 ml to 1 liter. Insulation is optional. Budget target $35\u201345 with a hard cap of $65. They dislike filters that are expensive to replace or unclear in effectiveness.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main need is [[built-in filtration for shared water sources]].",
+        "I want [[filters that last a long time]].",
+        "It needs to be [[durable for dorm life]].",
+        "Medium-large capacity works best, around [[750 ml to 1 liter]].",
+        "Insulation isn\u2019t critical, so [[it\u2019s optional]].",
+        "I\u2019m aiming for [[$35\u201345, max $65]].",
+        "I want [[clear info on what the filter actually does]]."
+      ]
+    },
+    {
+      "id": "water bottle_044",
+      "gender": "female",
+      "background": "Commutes daily by train and sets her bottle on crowded tables and floors.",
+      "ground_truth_need": "She needs a sturdy, spill-proof bottle that won\u2019t tip easily or leak when bumped. A stable base and reliable lid are critical. Insulation is helpful to keep water cool during long commutes. Capacity around 600\u2013800 ml. She prefers stainless steel but doesn\u2019t want something overly heavy. Budget target $30\u201340 with a hard max of $55. She dislikes tall, narrow bottles that fall over easily.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[not spilling when it gets bumped]].",
+        "I want [[a stable base that doesn\u2019t tip easily]].",
+        "Some insulation helps since [[I commute for hours]].",
+        "A manageable size is best, around [[600\u2013800 ml]].",
+        "I prefer [[stainless steel but not too heavy]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want to avoid [[very tall, narrow designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_045",
+      "gender": "male",
+      "background": "Home gym user who drinks during strength training and drops bottles often.",
+      "ground_truth_need": "He wants a rugged water bottle that can survive being dropped on hard floors without cracking or denting badly. Leak resistance is critical since it\u2019s tossed into a gym bag. Insulation is secondary but useful. Capacity around 1 liter. He prefers simple lids that don\u2019t break. Budget target $25\u201335 with a hard max of $50. He dislikes bottles that dent easily or have flimsy flip caps.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The most important thing is [[surviving drops without breaking]].",
+        "I need [[a lid that won\u2019t leak in my gym bag]].",
+        "Around [[1 liter capacity]] works best for workouts.",
+        "Insulation is helpful, but [[not the top concern]].",
+        "I prefer [[simple, sturdy lid designs]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[bottles that dent easily]]."
+      ]
+    },
+    {
+      "id": "water bottle_046",
+      "gender": "female",
+      "background": "Health-conscious shopper who reads labels carefully and avoids questionable materials.",
+      "ground_truth_need": "She wants a water bottle made from clearly safe materials, with strong assurances of being BPA-free and free of heavy metals. Taste neutrality is critical. The bottle should be easy to clean and comfortable to drink from daily. Insulation is optional. Capacity around 700 ml. Budget target $25\u201335 with a hard cap of $50. She dislikes vague safety claims and poorly documented products.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main concern is [[verified safe, non-toxic materials]].",
+        "I need [[neutral taste with no aftertaste]].",
+        "Easy cleaning matters since [[I use it every day]].",
+        "A moderate size is ideal, around [[700 ml]].",
+        "Insulation isn\u2019t required, so [[it\u2019s optional]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[brands with unclear safety info]]."
+      ]
+    },
+    {
+      "id": "water bottle_047",
+      "gender": "male",
+      "background": "Office worker who drinks sparkling water and wants a bottle that won\u2019t go flat instantly.",
+      "ground_truth_need": "He wants a bottle that seals well enough to keep carbonation for a reasonable time without leaking. The lid must be pressure-safe and reliable. Insulation is a bonus but not required. Capacity around 750 ml. He prefers stainless steel or thick Tritan. Budget target $30\u201340 with a hard max of $55. He dislikes lids that hiss or loosen unexpectedly.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[a seal that holds carbonation]].",
+        "I need [[a pressure-safe, reliable lid]].",
+        "Medium capacity works best, around [[750 ml]].",
+        "Insulation is nice, but [[not essential]].",
+        "I prefer [[stainless steel or thick Tritan]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want to avoid [[lids that loosen on their own]]."
+      ]
+    },
+    {
+      "id": "water bottle_048",
+      "gender": "female",
+      "background": "Works long shifts on her feet and keeps a bottle clipped or tucked nearby.",
+      "ground_truth_need": "She needs a leak-proof bottle that can be trusted when clipped to a bag or stored sideways. A secure cap and durable body are critical. Insulation is helpful to keep water cold during long shifts. Capacity around 800\u20131000 ml. She prefers something not overly heavy. Budget target $30\u201340 with a hard cap of $55. She dislikes bottles with weak attachment points or fragile lids.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The biggest priority is [[zero leaks when stored sideways]].",
+        "I need [[a very secure cap]].",
+        "Insulation helps since [[my shifts are long]].",
+        "A larger size works best, around [[800\u20131000 ml]].",
+        "I prefer [[not overly heavy materials]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want to avoid [[fragile clips or attachment points]]."
+      ]
+    },
+    {
+      "id": "water bottle_049",
+      "gender": "unspecified",
+      "background": "Minimalist home cook who drinks water slowly and leaves bottles sitting out.",
+      "ground_truth_need": "They want a bottle that keeps water tasting fresh even when left out for hours. Material choice is critical: glass or high-quality stainless steel preferred. The bottle should be easy to clean thoroughly and stable on counters. Insulation is not required. Capacity around 500\u2013750 ml. Budget target $20\u201330 with a hard max of $45. They dislike plastic taste and narrow openings that are hard to scrub.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[fresh taste even when water sits out]].",
+        "I prefer [[glass or high-quality stainless steel]].",
+        "Easy cleaning matters, especially [[a scrub-friendly opening]].",
+        "Stability is important so [[it doesn\u2019t tip on counters]].",
+        "I don\u2019t need insulation, so [[that\u2019s unnecessary]].",
+        "I\u2019m aiming for [[$20\u201330, max $45]].",
+        "I want to avoid [[any plastic taste]]."
+      ]
+    },
+    {
+      "id": "water bottle_050",
+      "gender": "male",
+      "background": "Outdoor worker who alternates between hot and cold drinks throughout the day.",
+      "ground_truth_need": "He needs an insulated bottle that handles both hot coffee and cold water without leaking or burning hands. The lid must be secure and easy to open with gloves. Durability matters because it gets banged around. Capacity around 1 liter. Budget target $35\u201345 with a hard max of $60. He dislikes lids that are hard to operate or bottles that get too hot to hold.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[handling both hot and cold drinks safely]].",
+        "I need [[a lid that works easily with gloves]].",
+        "It should be [[comfortable to hold even with hot liquids]].",
+        "Durability matters because [[it gets knocked around]].",
+        "Around [[1 liter capacity]] works best.",
+        "I\u2019m aiming for [[$35\u201345, max $60]].",
+        "I want to avoid [[overly complex lids]]."
+      ]
+    },
+    {
+      "id": "water bottle_051",
+      "gender": "female",
+      "background": "Student who wants a single bottle that can last through several school years.",
+      "ground_truth_need": "She wants a durable, long-lasting water bottle that won\u2019t dent or crack easily and can survive daily backpack use. Leak resistance is essential. Insulation is helpful but secondary. Capacity around 700\u2013900 ml. She prefers neutral colors and simple design. Budget target $25\u201335 with a hard max of $50. She dislikes bottles that fail at the lid within a year.",
+      "context_trail": [
+        "I need a water bottle.",
+        "My top priority is [[long-term durability over years of use]].",
+        "It has to be [[leak-proof in my backpack]].",
+        "A medium size is best, around [[700\u2013900 ml]].",
+        "Insulation is nice, but [[not essential]].",
+        "I prefer [[simple, neutral colors]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[lids that wear out quickly]]."
+      ]
+    },
+    {
+      "id": "water bottle_052",
+      "gender": "male",
+      "background": "Cyclist who needs quick access to water without stopping.",
+      "ground_truth_need": "He needs a bottle that can be opened and closed quickly with one hand and doesn\u2019t leak when mounted or stored sideways. A squeezable body or easy-flow opening is preferred. Insulation is not required. Capacity around 700 ml. Lightweight construction matters more than rugged looks. Budget target $15\u201325 with a hard max of $35. He dislikes stiff caps that require two hands.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The main priority is [[one-handed access while riding]].",
+        "It must [[not leak when sideways or mounted]].",
+        "I prefer [[easy flow without hard squeezing]].",
+        "Around [[700 ml capacity]] is ideal.",
+        "Insulation isn\u2019t needed, so [[it\u2019s unnecessary]].",
+        "I\u2019m aiming for [[$15\u201325, max $35]].",
+        "Lightweight design matters more than [[rugged looks]]."
+      ]
+    },
+    {
+      "id": "water bottle_053",
+      "gender": "female",
+      "background": "Office administrator who wants a professional bottle that won\u2019t clash with formal settings.",
+      "ground_truth_need": "She wants a professional-looking water bottle that\u2019s understated, durable, and quiet to use. Spill resistance is critical since it sits near paperwork. Insulation is helpful but not extreme. Capacity around 600\u2013800 ml. She prefers stainless steel with muted colors. Budget target $30\u201340 with a hard max of $55. She dislikes flashy logos and loud lids.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[a professional, understated appearance]].",
+        "It needs to be [[spill-proof near paperwork]].",
+        "Quiet use matters, so [[no loud lids or clanks]].",
+        "Some insulation helps, but [[not extreme performance]].",
+        "A moderate size is best, around [[600\u2013800 ml]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want to avoid [[flashy logos or colors]]."
+      ]
+    },
+    {
+      "id": "water bottle_054",
+      "gender": "male",
+      "background": "Works outdoors seasonally and wants gear that can handle temperature swings.",
+      "ground_truth_need": "He needs a water bottle that won\u2019t crack or warp when exposed to both cold mornings and hot afternoons. Durability across temperature changes is the key requirement. Leak resistance is essential. Insulation is optional. Capacity around 1 liter. Budget target $25\u201335 with a hard max of $45. He dislikes bottles that become brittle in cold weather.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[handling big temperature swings safely]].",
+        "It must [[not crack or warp over time]].",
+        "Leak resistance matters because [[it\u2019s carried daily]].",
+        "Around [[1 liter capacity]] works best.",
+        "Insulation isn\u2019t required, so [[it\u2019s optional]].",
+        "I\u2019m aiming for [[$25\u201335, max $45]].",
+        "I want to avoid [[materials that get brittle in cold]]."
+      ]
+    },
+    {
+      "id": "water bottle_055",
+      "gender": "female",
+      "background": "Commutes with a stroller and wants quick, safe access to water.",
+      "ground_truth_need": "She needs a leak-proof bottle that can be opened one-handed and won\u2019t spill if knocked by a stroller. Insulation is helpful for keeping water cool during long walks. Capacity around 700\u2013900 ml. The bottle should be lightweight and have a secure cap. Budget target $25\u201335 with a hard max of $50. She dislikes heavy bottles and lids that require two hands.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[reliable one-handed opening]].",
+        "It has to be [[spill-proof if bumped]].",
+        "Insulation helps since [[walks can be long]].",
+        "A moderate size works best, around [[700\u2013900 ml]].",
+        "I prefer [[lightweight designs]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[two-handed lid mechanisms]]."
+      ]
+    },
+    {
+      "id": "water bottle_056",
+      "gender": "unspecified",
+      "background": "Eco-minded renter who wants to replace disposable bottles permanently.",
+      "ground_truth_need": "They want a reusable bottle that feels durable enough to last for years and reduce reliance on disposables. Odor resistance and ease of cleaning are critical. Insulation is optional. Capacity around 750 ml to 1 liter. They prefer stainless steel or glass. Budget target $30\u201340 with a hard max of $55. They dislike products that degrade or become smelly quickly.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The top priority is [[long-term durability to replace disposables]].",
+        "I need [[odor resistance over time]].",
+        "Easy cleaning matters so [[it stays usable]].",
+        "A medium-large size works best, around [[750 ml to 1 liter]].",
+        "Insulation is nice, but [[not required]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I prefer [[stainless steel or glass materials]]."
+      ]
+    },
+    {
+      "id": "water bottle_057",
+      "gender": "male",
+      "background": "Office worker who frequently forgets bottles at work and wants easy replacement.",
+      "ground_truth_need": "He wants a dependable, affordable bottle that\u2019s easy to replace if lost, without feeling flimsy. Leak resistance and simple design are essential. Insulation is helpful but not a dealbreaker. Capacity around 700\u2013900 ml. Budget target $20\u201325 with a hard max of $35. He dislikes expensive niche brands that are hard to find again.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[easy replacement if it gets lost]].",
+        "It still needs [[solid leak resistance]].",
+        "I want [[a simple, no-frills design]].",
+        "A moderate size is ideal, around [[700\u2013900 ml]].",
+        "Insulation is helpful, but [[not critical]].",
+        "I\u2019m aiming for [[$20\u201325, max $35]].",
+        "I want to avoid [[rare or niche brands]]."
+      ]
+    },
+    {
+      "id": "water bottle_058",
+      "gender": "female",
+      "background": "Works in a lab environment where cleanliness and material safety are emphasized.",
+      "ground_truth_need": "She needs a water bottle made from safe, inert materials that won\u2019t leach chemicals or absorb contaminants. Easy sterilization and thorough cleaning are essential. Insulation is not required. Capacity around 600\u2013800 ml. She prefers simple construction with minimal seals. Budget target $30\u201340 with a hard max of $55. She dislikes porous plastics and complex lids.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[chemically inert, lab-safe materials]].",
+        "I need [[easy sterilization and cleaning]].",
+        "Simple construction matters so [[there are fewer seals]].",
+        "A moderate size is best, around [[600\u2013800 ml]].",
+        "Insulation isn\u2019t needed, so [[it\u2019s unnecessary]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want to avoid [[porous or absorbent plastics]]."
+      ]
+    },
+    {
+      "id": "water bottle_059",
+      "gender": "male",
+      "background": "Long-distance driver who wants water to stay cool without fuss during trips.",
+      "ground_truth_need": "He wants an insulated bottle that fits in a car cup holder and keeps water cool for hours. One-handed opening and reliable sealing are essential. Capacity around 700\u2013900 ml. The exterior should not sweat. Budget target $25\u201335 with a hard max of $50. He dislikes wide bottles and lids that require twisting multiple times.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The most important thing is [[fitting properly in a car cup holder]].",
+        "I need [[insulation that keeps water cool on long drives]].",
+        "One-handed opening matters since [[I\u2019m driving]].",
+        "It must [[not sweat on the outside]].",
+        "A medium size works best, around [[700\u2013900 ml]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[wide, bulky designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_060",
+      "gender": "female",
+      "background": "Outdoor walker who wants reliable hydration without carrying excess weight.",
+      "ground_truth_need": "She needs a lightweight, leak-proof bottle that\u2019s comfortable to carry during long walks. Insulation is optional, but the bottle should not retain odors. Capacity around 600\u2013800 ml. She prefers simple lids that are easy to open. Budget target $20\u201330 with a hard max of $45. She dislikes heavy bottles and complicated caps.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[lightweight and comfortable to carry]].",
+        "It needs to be [[leak-proof on long walks]].",
+        "A moderate size works best, around [[600\u2013800 ml]].",
+        "I want [[simple, easy-to-open lids]].",
+        "Insulation isn\u2019t essential, so [[it\u2019s optional]].",
+        "I\u2019m aiming for [[$20\u201330, max $45]].",
+        "I want to avoid [[heavy or bulky designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_061",
+      "gender": "male",
+      "background": "Factory worker who keeps a bottle on machinery and needs it to survive constant vibration.",
+      "ground_truth_need": "He needs a tough, vibration-resistant water bottle that won\u2019t tip over or leak when placed on moving equipment. A stable base and secure lid are dealbreakers. Insulation is helpful but not essential. Capacity around 750 ml to 1 liter. He prefers durable plastic or stainless steel with minimal protrusions. Budget target is $20\u201330 with a hard max of $40. He dislikes tall, narrow bottles that fall easily.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[staying stable and not tipping over]].",
+        "It absolutely needs [[a secure lid that won\u2019t leak]].",
+        "I want something [[durable enough for industrial use]].",
+        "A medium-large size works best, around [[750 ml to 1 liter]].",
+        "Insulation is nice, but [[not required]].",
+        "I\u2019m aiming for [[$20\u201330, max $40]].",
+        "I want to avoid [[tall, narrow designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_062",
+      "gender": "female",
+      "background": "Office worker who dislikes refilling and wants a bottle that lasts most of the day.",
+      "ground_truth_need": "She wants a large-capacity everyday bottle that reduces how often she needs to refill at work, while still fitting comfortably on a desk. Leak resistance is critical, and the bottle must not sweat. Insulation is preferred but secondary to size and reliability. Capacity around 1\u20131.5 liters. She prefers stainless steel. Budget target is $30\u201340 with a hard max of $55. She dislikes oversized jugs that dominate desk space.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The most important thing is [[lasting most of the workday without refilling]].",
+        "It has to [[not sweat on my desk]].",
+        "I need [[a reliable, leak-proof lid]].",
+        "A larger size is fine, around [[1\u20131.5 liters]].",
+        "I prefer [[stainless steel construction]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want to avoid [[huge jug-style bottles]]."
+      ]
+    },
+    {
+      "id": "water bottle_063",
+      "gender": "unspecified",
+      "background": "Lives in a shared apartment and wants a clearly identifiable personal bottle.",
+      "ground_truth_need": "They want a durable bottle that\u2019s easy to distinguish from others in a shared fridge or kitchen. Reliability and leak resistance matter more than insulation. Capacity around 700\u2013900 ml. They want something that cleans easily and doesn\u2019t hold smells. Budget target is $20\u201330 with a hard max of $45. They dislike generic-looking bottles that get mixed up.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[easy identification in shared spaces]].",
+        "It needs [[solid leak resistance]].",
+        "Easy cleaning matters so [[it stays fresh]].",
+        "A moderate size works best, around [[700\u2013900 ml]].",
+        "Insulation isn\u2019t critical, so [[it\u2019s optional]].",
+        "I\u2019m aiming for [[$20\u201330, max $45]].",
+        "I want to avoid [[very generic designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_064",
+      "gender": "female",
+      "background": "Hiker who brings water on short treks and values comfort in hand.",
+      "ground_truth_need": "She needs a comfortable-to-hold bottle that doesn\u2019t slip when hands are sweaty and won\u2019t leak in a pack. Insulation is optional, but durability is important for outdoor use. Capacity around 600\u2013800 ml. She prefers a contoured shape or textured surface. Budget target $25\u201335 with a hard max of $50. She dislikes smooth bottles that are hard to grip.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[a comfortable, non-slip grip]].",
+        "It must [[not leak in my pack]].",
+        "Durability matters since [[it\u2019s used outdoors]].",
+        "A medium size works best, around [[600\u2013800 ml]].",
+        "Insulation is optional, so [[it\u2019s not required]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[smooth, slippery finishes]]."
+      ]
+    },
+    {
+      "id": "water bottle_065",
+      "gender": "male",
+      "background": "Frequent flier who refills at airports and wants hassle-free security checks.",
+      "ground_truth_need": "He wants a bottle that\u2019s easy to empty and refill at airport security and won\u2019t leak in carry-on luggage. Slim profile and moderate capacity are preferred. Insulation is optional. Capacity around 500\u2013700 ml. He wants a simple lid with minimal parts. Budget target $20\u201330 with a hard max of $45. He dislikes bulky bottles that slow him down.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The main priority is [[easy emptying and refilling at airports]].",
+        "It must [[not leak in carry-on bags]].",
+        "A slim profile is important so [[it fits easily in packs]].",
+        "A moderate size works best, around [[500\u2013700 ml]].",
+        "Insulation isn\u2019t required, so [[it\u2019s optional]].",
+        "I\u2019m aiming for [[$20\u201330, max $45]].",
+        "I want to avoid [[bulky or heavy designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_066",
+      "gender": "female",
+      "background": "Office worker who drinks tea and water alternately throughout the day.",
+      "ground_truth_need": "She needs a versatile insulated bottle that handles both hot and cold drinks without retaining flavors. The lid must seal well and be easy to clean. Capacity around 700\u2013900 ml. She prefers stainless steel and a professional look. Budget target $30\u201340 with a hard max of $55. She dislikes bottles that keep coffee smells.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[not retaining flavors between drinks]].",
+        "It should handle both temperatures, so [[hot and cold compatibility matters]].",
+        "A reliable seal is needed to [[prevent leaks]].",
+        "A medium size works best, around [[700\u2013900 ml]].",
+        "I prefer [[stainless steel]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want [[a professional, clean look]]."
+      ]
+    },
+    {
+      "id": "water bottle_067",
+      "gender": "unspecified",
+      "background": "Library worker who wants quiet hydration without disturbing others.",
+      "ground_truth_need": "They want a bottle that opens and closes quietly and doesn\u2019t clang when set down. Spill resistance is critical near books. Insulation is optional. Capacity around 600\u2013800 ml. They prefer muted colors and minimal branding. Budget target $25\u201335 with a hard max of $50. They dislike squeaky lids and loud metal impacts.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[quiet opening and closing]].",
+        "It needs to be [[spill-proof near books]].",
+        "I want to avoid noise, so [[no loud clanking]].",
+        "A moderate size works best, around [[600\u2013800 ml]].",
+        "Insulation isn\u2019t required, so [[it\u2019s optional]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I prefer [[muted colors and minimal branding]]."
+      ]
+    },
+    {
+      "id": "water bottle_068",
+      "gender": "male",
+      "background": "Construction apprentice who wants an affordable but reliable daily bottle.",
+      "ground_truth_need": "He wants a budget-friendly bottle that won\u2019t crack or leak during rough daily use. Insulation is not required. Capacity around 1 liter. He prefers simple plastic or Tritan with a tough lid. Budget is the top concern: target $15\u201320, hard max $25. He dislikes expensive bottles that don\u2019t last longer.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The most important thing is [[keeping the price very low]].",
+        "It still needs [[basic durability for rough use]].",
+        "Leak resistance matters because [[it\u2019s carried daily]].",
+        "A larger size works best, around [[1 liter]].",
+        "Insulation isn\u2019t needed, so [[it\u2019s unnecessary]].",
+        "I want [[simple plastic or Tritan]].",
+        "I want to avoid [[overpaying for branding]]."
+      ]
+    },
+    {
+      "id": "water bottle_069",
+      "gender": "female",
+      "background": "Works in childcare and wants a safe, non-threatening bottle on hand.",
+      "ground_truth_need": "She needs a durable bottle that won\u2019t become a hazard if dropped or thrown. Extremely heavy metal bottles are a concern, so she prefers lighter materials with rounded edges. Spill resistance is critical. Insulation is optional. Capacity around 600\u2013800 ml. Budget target $25\u201335 with a hard max of $50. She dislikes sharp-edged or overly heavy bottles.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[safety if the bottle is dropped or thrown]].",
+        "I prefer [[lighter materials over heavy metal]].",
+        "It needs [[good spill resistance]].",
+        "A moderate size works best, around [[600\u2013800 ml]].",
+        "Insulation isn\u2019t required, so [[it\u2019s optional]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[sharp or hard edges]]."
+      ]
+    },
+    {
+      "id": "water bottle_070",
+      "gender": "male",
+      "background": "Desk worker who drinks flavored water and wants easy cleanup.",
+      "ground_truth_need": "He wants a bottle that cleans easily after flavored drinks and doesn\u2019t trap residue or odors. A wide opening is important, but he still wants controlled sipping. Insulation is helpful but secondary. Capacity around 700\u2013900 ml. Budget target $25\u201335 with a hard max of $50. He dislikes narrow-neck bottles that are hard to scrub.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[easy cleaning after flavored drinks]].",
+        "I need [[a wide opening I can scrub]].",
+        "I still want [[controlled sipping, not a huge mouth]].",
+        "A medium size works best, around [[700\u2013900 ml]].",
+        "Insulation is helpful, but [[not critical]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[hard-to-clean narrow necks]]."
+      ]
+    },
+    {
+      "id": "water bottle_071",
+      "gender": "female",
+      "background": "Outdoor camper who uses a hot water bottle for warmth inside sleeping bags.",
+      "ground_truth_need": "She needs a hot water bottle that can safely hold very hot water overnight without leaking or degrading. A secure stopper and thick material are essential. Capacity around 2 liters. A soft cover is preferred for comfort. Budget target $20\u201330 with a hard max of $45. She dislikes novelty camping warmers.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The most important thing is [[safely holding very hot water overnight]].",
+        "I need [[a secure stopper that won\u2019t loosen]].",
+        "Thick material matters so [[it doesn\u2019t degrade]].",
+        "A larger size is best, around [[2 liters]].",
+        "A cover is nice for [[comfort and insulation]].",
+        "I\u2019m aiming for [[$20\u201330, max $45]].",
+        "I want [[a standard hot water bottle design]]."
+      ]
+    },
+    {
+      "id": "water bottle_072",
+      "gender": "male",
+      "background": "Gym regular who leaves bottles in lockers and wants odor-free storage.",
+      "ground_truth_need": "He wants a bottle that won\u2019t develop odors when left closed in a locker between workouts. Material choice is critical. The bottle must seal well and be easy to clean. Insulation is optional. Capacity around 750 ml. Budget target $25\u201335 with a hard max of $50. He dislikes bottles that smell after a day.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[preventing odor buildup in storage]].",
+        "I want [[materials that don\u2019t absorb smells]].",
+        "A good seal is needed so [[it doesn\u2019t leak]].",
+        "A moderate size works best, around [[750 ml]].",
+        "Insulation isn\u2019t required, so [[it\u2019s optional]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[porous plastics]]."
+      ]
+    },
+    {
+      "id": "water bottle_073",
+      "gender": "female",
+      "background": "Office commuter who drinks water constantly and hates frequent refills.",
+      "ground_truth_need": "She wants a very large water bottle that still feels manageable to carry. Capacity around 1.5\u20132 liters. Leak resistance is critical, and the bottle should not sweat. Insulation is preferred but secondary. Budget target $30\u201340 with a hard max of $60. She dislikes heavy, unwieldy jugs.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[very large capacity to avoid refills]].",
+        "It must [[not leak at all]].",
+        "I want [[no sweating on desks or bags]].",
+        "It still needs to be [[manageable to carry]].",
+        "Insulation is helpful, but [[not the top concern]].",
+        "I\u2019m aiming for [[$30\u201340, max $60]].",
+        "I want to avoid [[awkward jug-style designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_074",
+      "gender": "male",
+      "background": "Rides public transit and needs a bottle that won\u2019t spill when crowded.",
+      "ground_truth_need": "He needs a bottle with excellent leak resistance that stays sealed even when squeezed in a crowded bag. A protective mouth cover is a plus. Insulation is optional. Capacity around 600\u2013800 ml. Budget target $25\u201335 with a hard max of $50. He dislikes lids that pop open under pressure.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The biggest priority is [[not leaking when squeezed in a bag]].",
+        "I want [[a lid that stays firmly closed]].",
+        "A mouth cover helps to [[keep it clean in transit]].",
+        "A moderate size works best, around [[600\u2013800 ml]].",
+        "Insulation isn\u2019t required, so [[it\u2019s optional]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[lids that pop open easily]]."
+      ]
+    },
+    {
+      "id": "water bottle_075",
+      "gender": "female",
+      "background": "Freelancer who works from cafes and wants a subtle, stylish bottle.",
+      "ground_truth_need": "She wants a stylish but understated water bottle that blends into cafe settings without looking sporty. Spill resistance is critical for laptop safety. Insulation is helpful but not extreme. Capacity around 600\u2013800 ml. She prefers stainless steel with muted tones. Budget target $30\u201340 with a hard max of $55. She dislikes loud colors and bulky shapes.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[a subtle, cafe-appropriate look]].",
+        "It needs to be [[spill-proof near electronics]].",
+        "Some insulation helps, but [[not extreme performance]].",
+        "A moderate size works best, around [[600\u2013800 ml]].",
+        "I prefer [[muted colors and stainless steel]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want to avoid [[bulky or sporty designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_076",
+      "gender": "unspecified",
+      "background": "Home exerciser who drinks frequently and wants a bottle that\u2019s easy to grab.",
+      "ground_truth_need": "They need a bottle that\u2019s easy to open quickly and doesn\u2019t leak when tipped. A grippy exterior helps during workouts. Insulation is optional. Capacity around 700\u2013900 ml. Budget target $20\u201330 with a hard max of $45. They dislike slippery bottles.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[quick, easy opening during workouts]].",
+        "It must [[not leak when tipped over]].",
+        "A grippy surface matters so [[it\u2019s easy to grab]].",
+        "A medium size works best, around [[700\u2013900 ml]].",
+        "Insulation isn\u2019t required, so [[it\u2019s optional]].",
+        "I\u2019m aiming for [[$20\u201330, max $45]].",
+        "I want to avoid [[smooth, slippery finishes]]."
+      ]
+    },
+    {
+      "id": "water bottle_077",
+      "gender": "male",
+      "background": "Warehouse worker who wants hydration gear that can take abuse.",
+      "ground_truth_need": "He needs a bottle that can survive drops onto concrete and rough handling without leaking or cracking. Leak-proof sealing is essential. Insulation is optional. Capacity around 1 liter. Budget target $20\u201330 with a hard max of $45. He dislikes bottles that shatter or dent badly.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The top priority is [[surviving drops onto hard floors]].",
+        "It must [[stay sealed and not leak]].",
+        "A larger size works best, around [[1 liter]].",
+        "Insulation is nice, but [[not required]].",
+        "I prefer [[tough, simple construction]].",
+        "I\u2019m aiming for [[$20\u201330, max $45]].",
+        "I want to avoid [[fragile or thin materials]]."
+      ]
+    },
+    {
+      "id": "water bottle_078",
+      "gender": "female",
+      "background": "Office worker sensitive to noise and clutter on her desk.",
+      "ground_truth_need": "She wants a bottle that\u2019s quiet to set down and doesn\u2019t create condensation rings or clutter. A compact footprint matters. Insulation is helpful but secondary. Capacity around 600\u2013800 ml. Budget target $25\u201335 with a hard max of $50. She dislikes noisy metal bottles.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[no noise when setting it down]].",
+        "I want [[no condensation rings on my desk]].",
+        "A compact footprint matters so [[it doesn\u2019t take up space]].",
+        "A moderate size works best, around [[600\u2013800 ml]].",
+        "Insulation is helpful, but [[not essential]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[clanky metal sounds]]."
+      ]
+    },
+    {
+      "id": "water bottle_079",
+      "gender": "male",
+      "background": "Early-morning commuter who drinks coffee first, then water later.",
+      "ground_truth_need": "He needs a bottle that won\u2019t retain coffee taste when switching to water later in the day. Easy cleaning and taste neutrality are critical. Insulation is helpful but not extreme. Capacity around 700\u2013900 ml. Budget target $25\u201335 with a hard max of $50. He dislikes bottles that smell like coffee permanently.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[no lingering coffee taste]].",
+        "Easy cleaning matters so [[flavors don\u2019t stick]].",
+        "A moderate size works best, around [[700\u2013900 ml]].",
+        "Insulation helps, but [[not extreme performance]].",
+        "I prefer [[materials that stay neutral]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[hard-to-clean lid designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_080",
+      "gender": "female",
+      "background": "Walks long distances daily and clips a bottle to her bag.",
+      "ground_truth_need": "She needs a leak-proof bottle that can be safely clipped or attached to a bag without stressing the lid. Attachment durability is critical. Insulation is optional. Capacity around 600\u2013800 ml. Budget target $25\u201335 with a hard max of $50. She dislikes weak loops and flimsy caps.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[secure attachment without stressing the lid]].",
+        "It must [[not leak when clipped to a bag]].",
+        "A moderate size works best, around [[600\u2013800 ml]].",
+        "Insulation isn\u2019t required, so [[it\u2019s optional]].",
+        "I want [[durable attachment points]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[flimsy loops or caps]]."
+      ]
+    },
+    {
+      "id": "water bottle_081",
+      "gender": "female",
+      "background": "Works long shifts in retail and keeps a bottle behind the counter all day.",
+      "ground_truth_need": "She needs a reliable everyday water bottle that won\u2019t leak or sweat when left on a counter for hours. Moderate insulation is helpful to keep water cool, but durability and spill resistance matter more. The bottle should be easy to open quickly between customers. Capacity around 700\u2013900 ml is ideal. She prefers stainless steel with a simple lid. Budget target is $25\u201335 with a hard maximum of $50. She dislikes bottles that require two hands or leave puddles on surfaces.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[not leaking or sweating on the counter]].",
+        "I need [[quick, one-handed opening]].",
+        "Some insulation helps so [[water stays cool during shifts]].",
+        "A medium size works best, around [[700\u2013900 ml]].",
+        "I prefer [[stainless steel]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[two-handed or finicky lids]]."
+      ]
+    },
+    {
+      "id": "water bottle_082",
+      "gender": "male",
+      "background": "Lives in a hot climate and keeps water in his car most of the day.",
+      "ground_truth_need": "He wants a water bottle that can handle high heat without cracking, warping, or leaching taste. Leak resistance is essential since it rolls around in the car. Insulation is secondary, as durability in heat is the main driver. Capacity around 1 liter. He prefers Tritan or stainless steel with proven heat tolerance. Budget target is $20\u201330 with a hard max of $40. He dislikes bottles that degrade after one summer.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The biggest priority is [[surviving extreme heat in a car]].",
+        "It must [[not crack or warp over time]].",
+        "Leak resistance matters since [[it rolls around]].",
+        "Around [[1 liter capacity]] works best.",
+        "Insulation is optional, so [[it\u2019s not required]].",
+        "I\u2019m aiming for [[$20\u201330, max $40]].",
+        "I want to avoid [[cheap plastics that degrade]]."
+      ]
+    },
+    {
+      "id": "water bottle_083",
+      "gender": "unspecified",
+      "background": "Remote student who studies for hours and wants fewer interruptions.",
+      "ground_truth_need": "They want a larger-capacity bottle to minimize refills during long study sessions. Spill resistance is critical since it sits near electronics. Insulation is helpful but secondary. Capacity around 1\u20131.5 liters. They prefer a stable base and simple lid. Budget target is $25\u201335 with a hard maximum of $50. They dislike bulky jugs that take over desk space.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[fewer refills during long study sessions]].",
+        "It has to be [[spill-proof near electronics]].",
+        "A larger size is fine, around [[1\u20131.5 liters]].",
+        "Some insulation helps, but [[it\u2019s not essential]].",
+        "I want [[a stable base on the desk]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[oversized jug-style bottles]]."
+      ]
+    },
+    {
+      "id": "water bottle_084",
+      "gender": "female",
+      "background": "Pilates instructor who prefers calm aesthetics and gentle handling.",
+      "ground_truth_need": "She wants a quiet, aesthetically calm water bottle that won\u2019t clatter or distract in a studio. Spill resistance is critical, and the lid should open smoothly without noise. Insulation is helpful but not extreme. Capacity around 600\u2013800 ml. She prefers matte finishes and muted colors. Budget target is $30\u201340 with a hard max of $55. She dislikes glossy, noisy bottles.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[quiet, non-distracting use]].",
+        "It needs to be [[spill-proof during movement]].",
+        "Some insulation helps, but [[not extreme performance]].",
+        "A moderate size works best, around [[600\u2013800 ml]].",
+        "I prefer [[matte finishes and muted colors]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want to avoid [[glossy or clanky designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_085",
+      "gender": "male",
+      "background": "Weekend camper who wants one bottle for hiking and car trips.",
+      "ground_truth_need": "He needs a versatile bottle that can handle outdoor use and being tossed in a car. Leak resistance and durability are key. Insulation is optional, but the bottle should not retain odors after trips. Capacity around 1 liter. He prefers simple construction without delicate parts. Budget target is $25\u201335 with a hard max of $50. He dislikes bottles that smell after camping.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[durability for outdoor and car use]].",
+        "It must [[not leak when tossed around]].",
+        "I want [[no odor retention after trips]].",
+        "Around [[1 liter capacity]] works best.",
+        "Insulation is optional, so [[it\u2019s not required]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[delicate lids or parts]]."
+      ]
+    },
+    {
+      "id": "water bottle_086",
+      "gender": "female",
+      "background": "Office worker with small hands who finds many bottles uncomfortable.",
+      "ground_truth_need": "She wants a bottle that\u2019s comfortable to grip with smaller hands and not overly wide. Spill resistance is critical for desk use. Insulation is helpful but secondary. Capacity around 600\u2013750 ml. She prefers lightweight materials and a simple lid. Budget target is $20\u201330 with a hard max of $45. She dislikes wide, bulky bottles.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[a comfortable grip for small hands]].",
+        "It needs to be [[spill-proof on a desk]].",
+        "A slightly smaller size works best, around [[600\u2013750 ml]].",
+        "Some insulation helps, but [[not the main concern]].",
+        "I prefer [[lightweight materials]].",
+        "I\u2019m aiming for [[$20\u201330, max $45]].",
+        "I want to avoid [[wide, bulky designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_087",
+      "gender": "male",
+      "background": "Works in IT support and moves between offices throughout the day.",
+      "ground_truth_need": "He needs a bottle that won\u2019t leak while moving between locations and can handle frequent setting down and picking up. Insulation is helpful but not critical. Capacity around 700\u2013900 ml. He prefers stainless steel with a durable finish. Budget target is $25\u201335 with a hard max of $50. He dislikes lids that loosen with repeated use.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[reliable leak resistance on the move]].",
+        "It should [[handle frequent handling without loosening]].",
+        "A medium size works best, around [[700\u2013900 ml]].",
+        "Insulation is helpful, but [[not essential]].",
+        "I prefer [[stainless steel with a durable finish]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[lids that loosen over time]]."
+      ]
+    },
+    {
+      "id": "water bottle_088",
+      "gender": "female",
+      "background": "Health coach who drinks water constantly during client sessions.",
+      "ground_truth_need": "She wants a bottle that\u2019s easy to sip frequently without spilling and stays hygienic. A straw lid is acceptable if it\u2019s durable and easy to clean. Insulation is helpful but secondary. Capacity around 600\u2013800 ml. She prefers neutral aesthetics. Budget target is $30\u201340 with a hard max of $55. She dislikes straws that are hard to clean.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[easy, frequent sipping without spills]].",
+        "I\u2019m open to [[a straw lid if it\u2019s easy to clean]].",
+        "Hygiene matters, so [[simple cleaning is important]].",
+        "A moderate size works best, around [[600\u2013800 ml]].",
+        "Insulation is helpful, but [[not critical]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want to avoid [[complex straw assemblies]]."
+      ]
+    },
+    {
+      "id": "water bottle_089",
+      "gender": "unspecified",
+      "background": "Lives in a shared office and wants to avoid bottle mix-ups.",
+      "ground_truth_need": "They want a bottle that\u2019s easy to identify and doesn\u2019t get confused with others, while still being durable and leak-proof. Insulation is optional. Capacity around 700\u2013900 ml. They prefer something with subtle but distinctive design elements. Budget target is $20\u201330 with a hard max of $45. They dislike plain, generic-looking bottles.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[being easy to distinguish from others]].",
+        "It needs [[solid leak resistance]].",
+        "A moderate size works best, around [[700\u2013900 ml]].",
+        "Insulation isn\u2019t required, so [[it\u2019s optional]].",
+        "I want [[durable everyday construction]].",
+        "I\u2019m aiming for [[$20\u201330, max $45]].",
+        "I want to avoid [[plain, generic designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_090",
+      "gender": "male",
+      "background": "Early riser who brings water on long morning walks.",
+      "ground_truth_need": "He needs a lightweight bottle that\u2019s comfortable to carry for long walks and doesn\u2019t leak when swinging at his side. Insulation is optional. Capacity around 600\u2013800 ml. He prefers a slim profile and easy-open lid. Budget target is $15\u201325 with a hard max of $35. He dislikes heavy or awkward bottles.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[lightweight comfort during long walks]].",
+        "It must [[not leak when carried at my side]].",
+        "A moderate size works best, around [[600\u2013800 ml]].",
+        "I prefer [[a slim, easy-to-carry profile]].",
+        "Insulation isn\u2019t needed, so [[it\u2019s optional]].",
+        "I\u2019m aiming for [[$15\u201325, max $35]].",
+        "I want to avoid [[heavy, bulky bottles]]."
+      ]
+    },
+    {
+      "id": "water bottle_091",
+      "gender": "female",
+      "background": "Works in education administration and keeps water near paperwork.",
+      "ground_truth_need": "She wants a spill-proof bottle that\u2019s safe to keep near documents and electronics. Quiet operation is a plus. Insulation is helpful but not extreme. Capacity around 600\u2013800 ml. She prefers understated design. Budget target is $30\u201340 with a hard max of $55. She dislikes lids that pop open.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[spill-proof safety near paperwork]].",
+        "Quiet use matters, so [[no loud opening or closing]].",
+        "Some insulation helps, but [[not extreme performance]].",
+        "A moderate size works best, around [[600\u2013800 ml]].",
+        "I prefer [[an understated look]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want to avoid [[lids that pop open easily]]."
+      ]
+    },
+    {
+      "id": "water bottle_092",
+      "gender": "male",
+      "background": "Manual laborer who needs hydration without worrying about gear failure.",
+      "ground_truth_need": "He needs a no-nonsense bottle that won\u2019t crack, leak, or fail under rough use. Insulation is optional. Capacity around 1 liter. He prefers thick plastic or rugged stainless steel. Budget is critical: target $15\u201325 with a hard max of $30. He dislikes paying extra for features he doesn\u2019t need.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The most important thing is [[basic toughness with no failures]].",
+        "It has to [[stay sealed and not leak]].",
+        "A larger size works best, around [[1 liter]].",
+        "Insulation isn\u2019t required, so [[it\u2019s unnecessary]].",
+        "I prefer [[thick plastic or rugged steel]].",
+        "I\u2019m aiming for [[$15\u201325, max $30]].",
+        "I want to avoid [[paying for extra features]]."
+      ]
+    },
+    {
+      "id": "water bottle_093",
+      "gender": "female",
+      "background": "Commutes with a laptop bag and wants to protect electronics.",
+      "ground_truth_need": "She wants a highly reliable, leak-proof bottle that can be trusted around electronics. Insulation is helpful but secondary. Capacity around 700\u2013900 ml. She prefers a bottle with a reputation for strong seals. Budget target is $30\u201340 with a hard max of $55. She dislikes experimental lid designs.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[absolute leak-proof reliability]].",
+        "It has to be safe around electronics, so [[strong seals matter]].",
+        "A medium size works best, around [[700\u2013900 ml]].",
+        "Insulation is helpful, but [[not the main driver]].",
+        "I prefer [[proven, well-reviewed designs]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want to avoid [[experimental or gimmicky lids]]."
+      ]
+    },
+    {
+      "id": "water bottle_094",
+      "gender": "male",
+      "background": "Outdoor photographer who hikes with gear and needs reliable hydration.",
+      "ground_truth_need": "He needs a bottle that won\u2019t leak in a camera backpack and can handle outdoor bumps. Insulation is optional. Capacity around 750 ml. He prefers a low-profile shape and durable materials. Budget target is $25\u201335 with a hard max of $50. He dislikes bulky bottles that crowd gear.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[not leaking in a camera backpack]].",
+        "It needs [[durability for outdoor bumps]].",
+        "A moderate size works best, around [[750 ml]].",
+        "Insulation isn\u2019t required, so [[it\u2019s optional]].",
+        "I prefer [[a low-profile shape]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[bulky designs that crowd gear]]."
+      ]
+    },
+    {
+      "id": "water bottle_095",
+      "gender": "female",
+      "background": "Long-distance commuter who wants water to stay cool during crowded rides.",
+      "ground_truth_need": "She wants an insulated bottle that keeps water cool for hours and doesn\u2019t sweat in a bag. Leak resistance is essential. Capacity around 600\u2013800 ml. She prefers a slim profile for crowded transit. Budget target is $30\u201340 with a hard max of $55. She dislikes wide bottles.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[keeping water cool for long commutes]].",
+        "It must [[not sweat in my bag]].",
+        "Leak resistance matters because [[it\u2019s carried daily]].",
+        "A moderate size works best, around [[600\u2013800 ml]].",
+        "I prefer [[a slim profile]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want to avoid [[wide, bulky bottles]]."
+      ]
+    },
+    {
+      "id": "water bottle_096",
+      "gender": "male",
+      "background": "Warehouse supervisor who drinks water constantly while walking the floor.",
+      "ground_truth_need": "He needs a bottle that\u2019s easy to open frequently and doesn\u2019t leak when set down quickly. Insulation is optional. Capacity around 700\u2013900 ml. He prefers durable materials and a simple lid. Budget target is $20\u201330 with a hard max of $45. He dislikes stiff or slow-opening caps.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[fast, easy opening for frequent drinks]].",
+        "It must [[not leak when set down quickly]].",
+        "A medium size works best, around [[700\u2013900 ml]].",
+        "Insulation isn\u2019t required, so [[it\u2019s optional]].",
+        "I prefer [[durable, no-frills construction]].",
+        "I\u2019m aiming for [[$20\u201330, max $45]].",
+        "I want to avoid [[stiff or slow lids]]."
+      ]
+    },
+    {
+      "id": "water bottle_097",
+      "gender": "female",
+      "background": "Yoga student who practices outdoors and wants gentle handling.",
+      "ground_truth_need": "She wants a bottle that\u2019s pleasant to use outdoors and won\u2019t get too hot to touch in the sun. Insulation or heat-resistant materials matter. Spill resistance is important. Capacity around 600\u2013800 ml. Budget target is $25\u201335 with a hard max of $50. She dislikes bottles that become uncomfortable to hold.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[staying comfortable to hold in the sun]].",
+        "It needs [[good spill resistance]].",
+        "Some insulation or protection helps so [[it doesn\u2019t overheat]].",
+        "A moderate size works best, around [[600\u2013800 ml]].",
+        "I prefer [[soft-touch or insulated exteriors]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[bare metal that gets too hot]]."
+      ]
+    },
+    {
+      "id": "water bottle_098",
+      "gender": "male",
+      "background": "College athlete who hydrates constantly and refills from fountains.",
+      "ground_truth_need": "He wants a bottle that can be refilled quickly and doesn\u2019t restrict flow. Leak resistance is still important for bags. Insulation is optional. Capacity around 1 liter. He prefers simple lids and durable plastic. Budget target is $15\u201325 with a hard max of $35. He dislikes slow-flow designs.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My main priority is [[fast refilling and good flow]].",
+        "It still needs [[solid leak resistance]].",
+        "A larger size works best, around [[1 liter]].",
+        "Insulation isn\u2019t required, so [[it\u2019s optional]].",
+        "I prefer [[simple, durable plastic]].",
+        "I\u2019m aiming for [[$15\u201325, max $35]].",
+        "I want to avoid [[slow or restrictive lids]]."
+      ]
+    },
+    {
+      "id": "water bottle_099",
+      "gender": "female",
+      "background": "Works in a quiet coworking space and values subtle gear.",
+      "ground_truth_need": "She wants a bottle that\u2019s subtle, quiet, and reliable, with no condensation or noise when set down. Spill resistance is essential. Insulation is helpful but not extreme. Capacity around 600\u2013800 ml. Budget target is $30\u201340 with a hard max of $55. She dislikes loud or flashy bottles.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "My top priority is [[quiet, unobtrusive use]].",
+        "It must [[not sweat or leave rings]].",
+        "Spill resistance matters since [[it\u2019s near laptops]].",
+        "A moderate size works best, around [[600\u2013800 ml]].",
+        "Insulation is helpful, but [[not extreme]].",
+        "I\u2019m aiming for [[$30\u201340, max $55]].",
+        "I want to avoid [[flashy or noisy designs]]."
+      ]
+    },
+    {
+      "id": "water bottle_100",
+      "gender": "unspecified",
+      "background": "Minimalist who wants one dependable bottle for daily life.",
+      "ground_truth_need": "They want a single, dependable bottle that covers everyday needs without fuss. Leak resistance, durability, and easy cleaning are the core priorities. Insulation is optional but welcome. Capacity around 750\u2013900 ml. They prefer simple, widely available designs. Budget target is $25\u201335 with a hard max of $50. They dislike overly specialized bottles.",
+      "context_trail": [
+        "I\u2019m looking for a water bottle.",
+        "The main priority is [[overall reliability for everyday use]].",
+        "It must [[not leak under normal conditions]].",
+        "Easy cleaning matters so [[maintenance stays simple]].",
+        "A medium size works best, around [[750\u2013900 ml]].",
+        "Insulation is nice, but [[not required]].",
+        "I\u2019m aiming for [[$25\u201335, max $50]].",
+        "I want to avoid [[overly specialized designs]]."
+      ]
+    }
+  ]
+}

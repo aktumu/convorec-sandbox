@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "bed_001",
+      "gender": "female",
+      "background": "Lives in a small city apartment and hosts out-of-town family a few times a year.",
+      "ground_truth_need": "She wants a queen-size bed primarily for guests, prioritizing durability and stability over everyday luxury since it will be used intermittently. The bed must not squeak or wobble and should be easy to assemble and disassemble for storage. Longevity matters because she is tired of replacing cheap options, but she accepts it may not last forever. Her target budget is around $600 with a hard cap of $800. Secondary preferences include neutral aesthetics and compatibility with standard mattresses, while brand prestige and premium finishes are unimportant.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main concern is [[that it feels sturdy and doesn\u2019t wobble or squeak]].",
+        "I really want [[something that holds up over years of occasional use without breaking]].",
+        "I need [[a queen size that fits a standard mattress]].",
+        "I\u2019d like [[a budget around $600, with $800 as an absolute max]].",
+        "I prefer [[a simple, neutral design that doesn\u2019t dominate the room]].",
+        "It should be [[easy to assemble and take apart when I store it]].",
+        "I don\u2019t really care about [[brand names or luxury finishes]]."
+      ]
+    },
+    {
+      "id": "bed_002",
+      "gender": "male",
+      "background": "Recently moved into his first unfurnished apartment after graduating college.",
+      "ground_truth_need": "He needs an affordable but reliable bed for everyday use, with price being the dominant factor due to many simultaneous expenses. The bed must support daily sleeping without creaking and survive multiple moves over the next few years. His target budget is $400, with a strict maximum of $500. Durability and basic comfort are more important than aesthetics. He prefers a platform bed to avoid buying a box spring and dislikes overly bulky frames. Storage and premium materials are nice-to-haves but not required.",
+      "context_trail": [
+        "I need a bed.",
+        "My top priority is [[keeping the price under $500]].",
+        "It still needs to be [[durable enough for daily use without breaking]].",
+        "I want [[a platform style so I don\u2019t need a box spring]].",
+        "I\u2019d rather avoid [[frames that creak or shift when I move]].",
+        "I prefer [[something lightweight enough to move apartments easily]].",
+        "The look should be [[simple and not too bulky]].",
+        "I don\u2019t need [[extra features like storage or headboards]]."
+      ]
+    },
+    {
+      "id": "bed_003",
+      "gender": "unspecified",
+      "background": "Works remotely and spends a lot of time at home resting and sleeping.",
+      "ground_truth_need": "They are looking for a high-quality bed frame to pair with an existing premium mattress, emphasizing comfort stability and long-term reliability. The bed must not flex or sag and should support restful sleep every night. Budget is flexible, with a target of $1,200 and a hard cap of $1,800 if quality justifies it. They strongly dislike squeaks and visible wear over time. Secondary preferences include modern aesthetics and solid wood or metal construction, while portability and compactness are low priority.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "What matters most is [[a solid, stable frame that supports my mattress properly]].",
+        "I really need [[something that won\u2019t squeak or flex over time]].",
+        "I\u2019m comfortable spending [[around $1,200, up to $1,800 for the right quality]].",
+        "I prefer [[materials like solid wood or heavy-duty metal]].",
+        "I like [[a clean, modern look rather than ornate styles]].",
+        "It should be [[suitable for nightly, long-term use]].",
+        "I don\u2019t care much about [[easy portability or compact design]]."
+      ]
+    },
+    {
+      "id": "bed_004",
+      "gender": "female",
+      "background": "Parent furnishing a shared bedroom for two young children.",
+      "ground_truth_need": "She needs a bunk-style bed that maximizes space while remaining safe and durable for kids. Safety and stability are absolute dealbreakers, especially guardrails and a sturdy ladder. The bed must withstand years of active use. Her target budget is $900 with a hard cap of $1,200. Storage integration is highly desirable due to limited space. She prefers wood over metal for warmth but will accept metal if safety ratings are strong. Aesthetics matter less than function and safety certifications.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My biggest concern is [[child safety and overall stability]].",
+        "I need [[a design that can handle years of rough kid use]].",
+        "I\u2019m aiming for [[a budget around $900, maxing out at $1,200]].",
+        "Extra points if it has [[built-in storage to save space]].",
+        "I prefer [[wood construction, though safety matters more]].",
+        "The ladder and rails must be [[secure and well-designed]].",
+        "Style is [[far less important than function]]."
+      ]
+    },
+    {
+      "id": "bed_005",
+      "gender": "male",
+      "background": "Moves frequently for short-term work assignments and rentals.",
+      "ground_truth_need": "He wants a bed that is easy to transport and store while still being comfortable enough for nightly sleep. Portability and compact storage are the top priorities. The bed must set up quickly and not feel flimsy. His target budget is $700 with a hard limit of $1,000. Durability matters, but he accepts some tradeoffs for lighter weight. He dislikes bulky frames and prefers minimalist designs. Long-term aesthetics are secondary to ease of moving and reassembly.",
+      "context_trail": [
+        "I need a bed.",
+        "The most important thing is [[that it\u2019s easy to move and store]].",
+        "It still has to be [[comfortable enough for sleeping every night]].",
+        "I\u2019m trying to stay [[around $700, with $1,000 as the max]].",
+        "I want [[fast setup and teardown without tools]].",
+        "I prefer [[lightweight materials over heavy solid wood]].",
+        "A minimalist look helps since [[it fits any temporary space]].",
+        "I\u2019m okay sacrificing [[some long-term durability for portability]]."
+      ]
+    },
+    {
+      "id": "bed_006",
+      "gender": "female",
+      "background": "Lives in a suburban home and is upgrading from an old squeaky frame.",
+      "ground_truth_need": "She wants a quiet, rock-solid bed frame that completely eliminates noise during movement. Noise-free performance is the primary driver due to past frustration. The bed should last at least a decade. Her target budget is $1,000 with a hard cap of $1,400. She prefers a classic look that blends with existing furniture and values strong joinery. Storage and adjustability are unimportant. She dislikes cheaply finished surfaces and anything that feels flimsy.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[absolutely no squeaking or movement]].",
+        "I need [[something built to last for many years]].",
+        "I\u2019m planning to spend [[about $1,000, up to $1,400]].",
+        "I prefer [[solid construction with strong joints]].",
+        "The style should be [[classic and understated]].",
+        "I don\u2019t need [[storage or adjustable features]].",
+        "I want to avoid [[cheap finishes or flimsy materials]]."
+      ]
+    },
+    {
+      "id": "bed_007",
+      "gender": "male",
+      "background": "Tall individual sharing a bed with a partner in a rental apartment.",
+      "ground_truth_need": "He needs a high-profile queen bed that feels sturdy and accommodates taller sleepers comfortably. Height and support are critical so the bed doesn\u2019t feel low or cramped. The frame must not creak under movement. His target budget is $750 with a firm maximum at $900. Compatibility with a box spring is preferred to add height. Aesthetics are secondary to structural strength. He wants something that will last at least five years without issues.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The biggest thing for me is [[a sturdy, high-profile frame]].",
+        "It must be [[strong enough not to creak under movement]].",
+        "I\u2019m budgeting [[around $750, max $900]].",
+        "I\u2019d like [[compatibility with a box spring]].",
+        "Longevity matters since [[I want at least five years of use]].",
+        "The look can be [[pretty basic as long as it\u2019s solid]].",
+        "I don\u2019t need [[extra storage or decorative details]]."
+      ]
+    },
+    {
+      "id": "bed_008",
+      "gender": "female",
+      "background": "Design-conscious homeowner refreshing her bedroom aesthetic.",
+      "ground_truth_need": "She wants a visually striking bed frame that anchors the room while still being well-built and stable. Aesthetics are the primary driver, but quality cannot be compromised. Her target budget is $1,500 with a hard cap of $2,000. The bed must support a queen mattress without squeaking. She prefers upholstered or tufted designs and dislikes overly rustic looks. Storage is optional, and she is willing to pay more for craftsmanship and cohesive design.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a design that looks beautiful and cohesive]].",
+        "It still needs to be [[well-built and stable]].",
+        "I\u2019m comfortable spending [[around $1,500, up to $2,000]].",
+        "I prefer [[upholstered or tufted styles]].",
+        "I want to avoid [[anything overly rustic or plain]].",
+        "It should be [[quiet and supportive for nightly sleep]].",
+        "Storage is [[nice but not essential]]."
+      ]
+    },
+    {
+      "id": "bed_009",
+      "gender": "unspecified",
+      "background": "Cares for an elderly family member with mobility challenges.",
+      "ground_truth_need": "They are seeking an adjustable bed base that improves comfort and mobility for an older adult. Adjustability and reliability are the top priorities, especially head and foot elevation. The bed must be easy to operate and durable to avoid costly repairs. Target budget is $2,000 with a hard maximum of $3,000. Customer service and warranty support are important secondary factors. Aesthetics are largely irrelevant compared to function and dependability.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The most important feature is [[adjustable head and foot support]].",
+        "It needs to be [[reliable and not prone to breaking]].",
+        "I\u2019m aiming for [[a budget around $2,000, max $3,000]].",
+        "Ease of use matters since [[it\u2019s for an elderly person]].",
+        "I care about [[good warranty and customer service]].",
+        "Comfort features like massage are [[nice but secondary]].",
+        "I don\u2019t care about [[the visual style of the frame]]."
+      ]
+    },
+    {
+      "id": "bed_010",
+      "gender": "male",
+      "background": "Lives with a partner and prioritizes durability due to active lifestyle.",
+      "ground_truth_need": "He wants an extremely sturdy bed frame that can handle frequent movement without loosening or making noise. Structural strength is the top concern due to past failures. The bed should be suitable for a queen mattress and last many years. Budget is flexible, with a target of $1,000 and no strict upper limit if quality is proven. He prefers heavy-duty metal or solid wood. Visual design is a low priority.",
+      "context_trail": [
+        "I need a bed.",
+        "My biggest concern is [[maximum sturdiness with no flex]].",
+        "It has to be [[quiet even with lots of movement]].",
+        "I\u2019m planning on [[around $1,000, flexible for real quality]].",
+        "I prefer [[heavy-duty metal or solid wood construction]].",
+        "It should be [[built to last many years]].",
+        "I don\u2019t really care about [[stylish or trendy designs]].",
+        "I just want [[something that won\u2019t fail again]]."
+      ]
+    },
+    {
+      "id": "bed_011",
+      "gender": "female",
+      "background": "Lives in a studio apartment with very limited floor space.",
+      "ground_truth_need": "She needs a space-saving bed solution that can be folded or stored away during the day. Space efficiency is the primary requirement. The bed must still be comfortable enough for regular sleep. Her target budget is $900 with a hard cap of $1,200. Ease of setup and safety during folding are important. She prefers neutral aesthetics that don\u2019t look industrial. Long-term durability is secondary to space optimization.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The most important thing is [[saving space when it\u2019s not in use]].",
+        "I still need [[a comfortable sleeping surface]].",
+        "I\u2019m budgeting [[around $900, max $1,200]].",
+        "It should be [[easy and safe to fold or store]].",
+        "I prefer [[a design that looks subtle, not industrial]].",
+        "It will be used [[regularly, not just occasionally]].",
+        "Extreme durability is [[less important than space savings]]."
+      ]
+    },
+    {
+      "id": "bed_012",
+      "gender": "male",
+      "background": "Rents an apartment and is sensitive to neighbor noise complaints.",
+      "ground_truth_need": "He wants a bed frame that is completely silent to avoid disturbing neighbors. Noise elimination is the top priority. The frame must be sturdy and compatible with his existing mattress. His target budget is $600 with a maximum of $900. He prefers simple assembly and a low-profile design. Storage and visual flair are unimportant. He is willing to pay more for proven quiet performance.",
+      "context_trail": [
+        "I need a bed.",
+        "My main priority is [[zero noise or squeaking]].",
+        "It also needs to be [[solid and stable]].",
+        "I\u2019m looking to spend [[around $600, up to $900]].",
+        "I want [[easy assembly without complex tools]].",
+        "A low-profile frame works since [[I already have a thick mattress]].",
+        "Storage isn\u2019t needed because [[space isn\u2019t my issue]].",
+        "I don\u2019t care about [[decorative details]]."
+      ]
+    },
+    {
+      "id": "bed_013",
+      "gender": "female",
+      "background": "Furnishing a guest room in a suburban family home.",
+      "ground_truth_need": "She wants a comfortable, presentable bed for guests that balances cost and quality. Guest comfort is the top priority, followed closely by reasonable pricing. The bed will be used occasionally but should feel solid. Target budget is $800 with a hard cap of $1,100. She prefers a neutral, welcoming style and standard sizing. Durability matters, but not at professional-grade levels. She dislikes overly trendy or flashy designs.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My biggest priority is [[making guests comfortable]].",
+        "I also need [[a reasonable price that fits my budget]].",
+        "I\u2019m aiming for [[around $800, max $1,100]].",
+        "It should feel [[solid even if it\u2019s used occasionally]].",
+        "I prefer [[a neutral, welcoming style]].",
+        "Standard sizing is important since [[I don\u2019t want custom bedding]].",
+        "I want to avoid [[flashy or overly trendy looks]]."
+      ]
+    },
+    {
+      "id": "bed_014",
+      "gender": "unspecified",
+      "background": "Lives in Europe and prefers hotel-like sleep experiences.",
+      "ground_truth_need": "They are searching for a premium bed that closely matches high-end hotel comfort and construction. Sleep quality is the main driver, with a strong emphasis on support and stability. Target budget is \u20ac3,000 with a hard cap of \u20ac5,000. They want something proven and consistent, even if information is limited. Aesthetics matter less than comfort. They are willing to test before buying and value reputable manufacturing standards.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[exceptional sleep comfort like a hotel bed]].",
+        "It must be [[stable and supportive for two people]].",
+        "I\u2019m budgeting [[between \u20ac3,000 and \u20ac5,000]].",
+        "I want [[a proven design with consistent quality]].",
+        "I\u2019m okay with [[limited online info if the product is reputable]].",
+        "Aesthetics are secondary since [[comfort matters most]].",
+        "I plan to [[test it before committing if possible]]."
+      ]
+    },
+    {
+      "id": "bed_015",
+      "gender": "male",
+      "background": "DIY-inclined homeowner upgrading from a basic frame.",
+      "ground_truth_need": "He wants a solid wood bed frame that feels well-made without paying for brand markup. Build quality is the top priority. The bed should support a king mattress and optionally include storage. His target budget is $1,200 with a hard max of $1,500. He is open to assembling but not building from scratch. He prefers natural wood aesthetics and dislikes veneer-heavy construction.",
+      "context_trail": [
+        "I need a bed.",
+        "My main priority is [[solid, high-quality construction]].",
+        "I want [[real wood rather than flimsy materials]].",
+        "I\u2019m trying to stay [[around $1,200, max $1,500]].",
+        "King size support is important since [[that\u2019s my mattress]].",
+        "Storage would be [[nice but not mandatory]].",
+        "I\u2019m fine assembling it but [[not building from scratch]].",
+        "I want to avoid [[paying just for a brand name]]."
+      ]
+    },
+    {
+      "id": "bed_016",
+      "gender": "female",
+      "background": "Lives in a cold climate and prioritizes warmth and coziness.",
+      "ground_truth_need": "She wants a bed setup that feels cozy and substantial, pairing well with heavy bedding. The frame should feel sturdy and grounded. Budget is moderate, targeting $900 with a hard cap of $1,200. She prefers upholstered or wood frames that add warmth visually. Noise and wobble are unacceptable. Storage is optional. She dislikes minimalist metal designs that feel cold or sparse.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[a cozy, substantial feel]].",
+        "It must be [[sturdy with no wobble or noise]].",
+        "I\u2019m budgeting [[around $900, max $1,200]].",
+        "I prefer [[wood or upholstered frames]].",
+        "It should pair well with [[heavy bedding]].",
+        "Storage is [[nice but optional]].",
+        "I dislike [[minimalist metal designs]]."
+      ]
+    },
+    {
+      "id": "bed_017",
+      "gender": "male",
+      "background": "Owns a small home and needs under-bed storage space.",
+      "ground_truth_need": "He wants a platform bed that provides significant under-bed storage while remaining extremely sturdy. Storage capacity is the top priority due to limited closet space. The bed must support daily use without sagging. His target budget is $1,000 with a hard cap of $1,300. He prefers simple designs and solid materials. He dislikes low-clearance frames that waste space.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The most important thing is [[ample under-bed storage]].",
+        "It still needs to be [[very sturdy for daily use]].",
+        "I\u2019m aiming for [[around $1,000, max $1,300]].",
+        "I want [[a platform style without a box spring]].",
+        "Solid materials matter since [[I don\u2019t want sagging]].",
+        "Simple design works because [[function matters more]].",
+        "I want to avoid [[low-clearance frames]]."
+      ]
+    },
+    {
+      "id": "bed_018",
+      "gender": "unspecified",
+      "background": "Has severe allergies and is sensitive to materials and dust.",
+      "ground_truth_need": "They need a bed frame made from allergy-safe materials that minimizes dust accumulation. Material safety is the top priority. The bed should be easy to clean and resistant to allergens. Budget target is $1,100 with a maximum of $1,500. Stability and quiet performance are also important. They prefer simple designs without excessive fabric or crevices.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[allergy-safe, low-dust materials]].",
+        "It should be [[easy to clean thoroughly]].",
+        "I\u2019m budgeting [[around $1,100, max $1,500]].",
+        "Stability matters since [[movement can stir dust]].",
+        "I prefer [[simple designs without lots of fabric]].",
+        "Quiet performance is important for [[restful sleep]].",
+        "I want to avoid [[deep crevices that trap allergens]]."
+      ]
+    },
+    {
+      "id": "bed_019",
+      "gender": "female",
+      "background": "Recently married and furnishing a shared master bedroom.",
+      "ground_truth_need": "She wants a durable, attractive bed that supports two sleepers comfortably and quietly. Joint comfort is the primary concern. The bed should not transfer movement or make noise. Her target budget is $1,400 with a hard cap of $1,800. She prefers a balanced design that feels neither too modern nor too traditional. Storage is optional but welcome.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[comfortable, quiet sleep for two people]].",
+        "It needs to be [[stable with minimal motion transfer]].",
+        "I\u2019m planning to spend [[around $1,400, max $1,800]].",
+        "I want [[a durable frame for long-term use]].",
+        "The style should be [[balanced, not too trendy]].",
+        "Storage would be [[a bonus but not required]].",
+        "I want to avoid [[anything flimsy or lightweight]]."
+      ]
+    },
+    {
+      "id": "bed_020",
+      "gender": "male",
+      "background": "Owns multiple rental properties and furnishes units himself.",
+      "ground_truth_need": "He is looking for a bed frame that offers the best balance of durability and cost across multiple purchases. Value for money is the top priority. The bed must withstand frequent tenant turnover without breaking. Target budget is $500 per unit with a hard cap of $700. Assembly should be straightforward. Aesthetics should be neutral and broadly appealing. Premium features are unnecessary.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[strong value for the price]].",
+        "It needs to be [[durable enough for repeated tenant use]].",
+        "I want to keep it [[around $500, max $700]].",
+        "Easy assembly matters since [[I set up many units]].",
+        "Neutral styling is important for [[broad appeal]].",
+        "It should be [[reliable across multiple moves]].",
+        "I don\u2019t need [[premium or luxury features]]."
+      ]
+    },
+    {
+      "id": "bed_021",
+      "gender": "female",
+      "background": "Shares a rental with roommates and needs a dependable setup that won\u2019t annoy others through noise.",
+      "ground_truth_need": "She needs a queen bed frame that stays silent and rigid because prior frames creaked and embarrassed her with roommates nearby. The top priority is eliminating squeaks and motion, followed by strong center support to prevent sagging with a foam mattress. She wants straightforward assembly and a headboard-attachable design. Her target budget is $550 with a hard cap of $800, and she\u2019ll pay toward the cap only if it\u2019s clearly sturdier. Secondary preferences include a simple black finish and good hardware quality. Reference: :contentReference[oaicite:0]{index=0}",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a frame that stays totally quiet with no squeaks]].",
+        "I also need [[strong center support so the mattress doesn\u2019t sag]].",
+        "I\u2019m trying to keep it [[around $550 and absolutely under $800]].",
+        "It should be [[easy to assemble without complicated steps]].",
+        "I want [[a frame that lets me attach a headboard]].",
+        "I prefer [[a simple black finish]].",
+        "I\u2019d like [[quality bolts and hardware that won\u2019t loosen]]."
+      ]
+    },
+    {
+      "id": "bed_022",
+      "gender": "male",
+      "background": "Lives in a tiny guest room setup and frequently hosts friends who crash overnight.",
+      "ground_truth_need": "He wants a queen airbed-style bed for house guests, prioritizing leak resistance and long usable life since he is tired of frequent replacements. The main requirement is durability against slow leaks and seam failures, followed by a comfortable, taller \u201creal bed\u201d feel for guests. He values an easy inflation system and stable edges. His budget target is $180 with a hard max of $300, and he cares about a hassle-free return policy if it fails early. Secondary preferences include quiet pump operation and compact storage.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The most important thing is [[that it holds air reliably and doesn\u2019t leak quickly]].",
+        "I want [[a taller, bed-like feel that\u2019s comfortable for guests]].",
+        "I\u2019m aiming for [[about $180 and no more than $300]].",
+        "I\u2019d like [[a simple built-in inflation setup]].",
+        "Edge support matters because [[guests hate rolling off the sides]].",
+        "If it fails, I want [[a retailer with an easy exchange policy]].",
+        "It should [[store compactly when not in use]]."
+      ]
+    },
+    {
+      "id": "bed_023",
+      "gender": "non-binary",
+      "background": "Frequent traveler who sometimes needs a sleep solution that fits in a car and sets up fast.",
+      "ground_truth_need": "They need a portable bed/cot that prioritizes quick setup and long-term durability for repeated trips. The top priority is a sturdy frame that won\u2019t bend or wobble, followed by packability for transport. Comfort matters but can be improved with a topper, so it\u2019s secondary. Their target budget is $250 with a hard cap of $450. They prefer materials that resist rust and fabrics that don\u2019t tear easily. A nice-to-have is a carry bag and a design that doesn\u2019t pinch fingers during folding.",
+      "context_trail": [
+        "I need a bed.",
+        "My top priority is [[a frame that\u2019s sturdy and won\u2019t wobble or bend]].",
+        "I also need [[something that packs down for easy transport]].",
+        "I\u2019m trying to stay [[around $250, max $450]].",
+        "I\u2019d like [[a quick setup that doesn\u2019t require tools]].",
+        "I prefer [[materials that resist rust and wear]].",
+        "I want [[a fold design that won\u2019t pinch my fingers]].",
+        "A carry bag would be [[a helpful bonus]]."
+      ]
+    },
+    {
+      "id": "bed_024",
+      "gender": "female",
+      "background": "New parent reorganizing a tight home to fit both a toddler and a growing child.",
+      "ground_truth_need": "She wants a loft-style bunk configuration that maximizes floor space and adds storage while remaining safe for kids. The top priority is safety and stability, including guardrails and a secure ladder. Next is integrated storage because the room is cramped. She needs flexibility to keep a toddler bed or open space underneath at first. Target budget is $1,100 with a hard cap of $1,600. She prefers solid wood or reputable metal construction and wants finishes that are easy to wipe clean. Aesthetics are secondary to safety certifications and structural integrity.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My biggest priority is [[a safe, stable loft/bunk setup for kids]].",
+        "I really want [[built-in storage because the room is cramped]].",
+        "I\u2019m budgeting [[around $1,100, with $1,600 as the max]].",
+        "I need [[an open or flexible lower area at first]].",
+        "I prefer [[materials that feel solid, not flimsy]].",
+        "I\u2019d like [[finishes that wipe clean easily]].",
+        "Looks matter less than [[good safety rails and ladder design]]."
+      ]
+    },
+    {
+      "id": "bed_025",
+      "gender": "male",
+      "background": "Couple setting up a master bedroom and trying to avoid paying extra for brand markup.",
+      "ground_truth_need": "He needs a real-wood bed frame with under-bed storage drawers, prioritizing sturdiness and fit-and-finish because he dislikes wobbly frames. The top requirement is a solid wood build with strong joinery, followed by storage capacity. He wants a king size and prefers a full-frame look but is open to a heavy-duty metal frame plus separate headboard if it\u2019s sturdier. Target budget is $1,400 with a hard cap of $1,800. Secondary preferences include quiet performance during movement and drawer slides that don\u2019t jam.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The main thing is [[a solid wood build that feels truly sturdy]].",
+        "I really want [[storage drawers underneath]].",
+        "I\u2019m trying to spend [[around $1,400 and cap it at $1,800]].",
+        "It needs to be [[king size compatible]].",
+        "I\u2019m open to [[metal frame plus headboard if it\u2019s sturdier]].",
+        "I need [[no squeaks during normal movement]].",
+        "The drawers should have [[smooth slides that won\u2019t stick]]."
+      ]
+    },
+    {
+      "id": "bed_026",
+      "gender": "female",
+      "background": "Lives in Canada and is furnishing a new place while worrying about quality control and pests.",
+      "ground_truth_need": "She needs a queen bed frame that feels safe and trustworthy to purchase online, with the top priority being clean delivery and confidence in retailer reliability. Next is structural stability so the frame doesn\u2019t shake or squeak. She is sensitive to stories about pests and wants sealed packaging or reputable fulfillment. Target budget is $700 CAD with a hard cap of $900 CAD. She prefers a modern platform style and neutral colors. Secondary preferences include easy returns and a headboard option.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My biggest concern is [[buying from a retailer I can trust for clean delivery]].",
+        "I also need [[a frame that won\u2019t shake or squeak]].",
+        "I\u2019m budgeting [[around $700 CAD, max $900 CAD]].",
+        "I prefer [[a modern platform style]].",
+        "Easy returns matter because [[I\u2019m nervous about online furniture]].",
+        "I\u2019d like [[a headboard option]].",
+        "I prefer [[neutral colors that fit most decor]]."
+      ]
+    },
+    {
+      "id": "bed_027",
+      "gender": "unspecified",
+      "background": "Sleeps hot and is replacing a sagging frame that made their mattress feel uneven.",
+      "ground_truth_need": "They want a platform bed frame that provides proper mattress support via closely spaced slats, because wide slat gaps caused premature mattress wear. The top priority is slat spacing and support, followed by sturdiness and no creaking. Target budget is $250 with a hard cap of $350. They prefer a simple design and easy assembly. Secondary preferences include good airflow under the mattress and a frame that sits low enough for a minimalist look.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[closely spaced slats for proper mattress support]].",
+        "I also need [[a sturdy frame that won\u2019t creak]].",
+        "I\u2019m trying to keep it [[around $250, max $350]].",
+        "I\u2019d like [[simple assembly without extra parts]].",
+        "Airflow matters since [[I sleep hot]].",
+        "I prefer [[a clean, minimalist look]].",
+        "I\u2019d like [[a lower profile height]]."
+      ]
+    },
+    {
+      "id": "bed_028",
+      "gender": "male",
+      "background": "Heavier sleeper who has broken multiple frames and is done with flimsy construction.",
+      "ground_truth_need": "He needs a heavy-duty platform bed that supports higher weight without bending, with the primary requirement being structural load capacity and reinforced center support. Next is long-term durability so it won\u2019t buckle within a year. Budget is flexible, targeting $1,200 with a hard cap of $2,000 if it\u2019s genuinely overbuilt. He prefers steel construction or thick solid wood with robust joinery. Secondary preferences include no squeaks, ample under-bed clearance, and straightforward assembly instructions.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The most important thing is [[heavy-duty support that won\u2019t bend under weight]].",
+        "I need [[something that won\u2019t buckle within a year]].",
+        "I\u2019m expecting [[around $1,200, up to $2,000 for truly overbuilt]].",
+        "I prefer [[reinforced center support and extra legs]].",
+        "It should be [[quiet with no squeaks]].",
+        "I\u2019d like [[enough clearance for storage bins]].",
+        "Assembly should be [[clear and not a puzzle]]."
+      ]
+    },
+    {
+      "id": "bed_029",
+      "gender": "female",
+      "background": "Entertains often and wants a sofa bed that doesn\u2019t feel like a compromise for daily lounging.",
+      "ground_truth_need": "She needs a sofa bed that functions as the main couch, prioritizing seated comfort and sturdy construction first since it\u2019s used every day. Sleeping comfort matters second for occasional guests, but she accepts it won\u2019t match a dedicated mattress. Target budget is $1,800 with a hard cap of $2,600. She prefers a mechanism that feels smooth and durable and wants upholstery that holds up to spills. Secondary preferences include neutral styling and a full/double sleeping size.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The main priority is [[a sofa bed that\u2019s comfortable for sitting every day]].",
+        "I also need [[solid build quality that won\u2019t wobble or loosen]].",
+        "I\u2019m budgeting [[around $1,800, max $2,600]].",
+        "It should be [[reasonably comfortable for occasional sleepovers]].",
+        "I want [[a smooth, durable pull-out mechanism]].",
+        "Upholstery should be [[durable and easy to clean]].",
+        "I prefer [[a neutral style and a double-size sleeper]]."
+      ]
+    },
+    {
+      "id": "bed_030",
+      "gender": "non-binary",
+      "background": "Minimalist decorator who hates stubbed toes and wants a clean-lined bedroom.",
+      "ground_truth_need": "They want a minimalist solid-wood platform bed that stays quiet and has recessed or hidden legs to avoid toe stubs. The top priority is a structurally sound, no-creak frame; second is the \u201chidden feet\u201d safety and look. They also need at least 6 inches of under-bed clearance for storage. Target budget is $1,000 without a headboard and $1,400 with one, with a hard cap of $1,600 total. Secondary preferences include a flush platform edge and avoiding MDF.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[a structurally sound frame that doesn\u2019t creak]].",
+        "I really want [[recessed or hidden legs to avoid toe stubs]].",
+        "I need [[at least 6 inches of under-bed storage space]].",
+        "I\u2019m aiming for [[$1,000 without a headboard, $1,600 max total]].",
+        "I prefer [[solid wood over MDF or particleboard]].",
+        "I like [[a flush platform edge rather than a recessed mattress]].",
+        "The style should be [[minimal and not bulky]]."
+      ]
+    },
+    {
+      "id": "bed_031",
+      "gender": "male",
+      "background": "Lives in a humid climate and wants to elevate his bed for airflow and cleaning.",
+      "ground_truth_need": "He wants durable bed risers that won\u2019t crack, with the top requirement being strength and stability under daily load. Next is non-slip performance so the bed doesn\u2019t shift on hardwood floors. Target budget is $60 with a hard cap of $120, since he considers risers a small accessory but refuses brittle plastic. He prefers metal or dense wood risers and wants enough height (6\u20138 inches) for airflow and storage. Secondary preferences include protecting floors and fitting standard bed legs.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The main thing is [[risers that are strong and won\u2019t crack over time]].",
+        "They also need [[non-slip stability so the bed doesn\u2019t shift]].",
+        "I\u2019m trying to stay [[around $60, max $120]].",
+        "I\u2019d like [[6\u20138 inches of lift]].",
+        "I prefer [[metal or dense wood instead of plastic]].",
+        "They should [[protect the floor from dents]].",
+        "I need [[a fit that works with standard bed legs]]."
+      ]
+    },
+    {
+      "id": "bed_032",
+      "gender": "female",
+      "background": "Caring for a partner with snoring and reflux issues and wants better sleep ergonomics.",
+      "ground_truth_need": "She needs an adjustable bed base compatible with an existing mattress, with the top priority being smooth head elevation to reduce reflux and improve breathing. Next is durability and a dependable warranty to avoid costly repairs. Target budget is $1,500 with a hard cap of $2,200. She wants a reliable remote and quiet motors. Secondary preferences include under-bed lighting and a base that fits within a standard bedroom aesthetic, but appearance is less important than function.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a base that raises the head smoothly for reflux relief]].",
+        "I need [[reliable durability and a warranty I can trust]].",
+        "I\u2019m aiming for [[about $1,500, max $2,200]].",
+        "I want [[quiet motors at night]].",
+        "The remote should be [[simple and dependable]].",
+        "I\u2019d like [[compatibility with my current mattress]].",
+        "Extras like lighting are [[nice but not required]]."
+      ]
+    },
+    {
+      "id": "bed_033",
+      "gender": "male",
+      "background": "Lives in a walk-up building and wants furniture that survives moves without damage.",
+      "ground_truth_need": "He wants a metal bed frame that is rugged, fits correctly, and allows headboard attachment, because he has had sizing issues with cheap online frames. The top priority is accurate fit and strong construction; second is no squeaking. Target budget is $300 with a hard cap of $500. He prefers a simple, non-wood design and wants good customer support in case parts are missing. Secondary preferences include quick shipping and a finish that doesn\u2019t scratch easily.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[a frame that fits properly and isn\u2019t cheaply made]].",
+        "It must also be [[quiet with no squeaks]].",
+        "I\u2019m trying to spend [[around $300, max $500]].",
+        "I need [[a metal frame rather than wood]].",
+        "It should [[support attaching a headboard]].",
+        "Good support matters in case [[parts are missing or wrong]].",
+        "I\u2019d like [[a finish that won\u2019t scratch easily]]."
+      ]
+    },
+    {
+      "id": "bed_034",
+      "gender": "unspecified",
+      "background": "Lives abroad and prefers evaluating craftsmanship locally rather than relying on US-only brands.",
+      "ground_truth_need": "They want a wooden bed frame where the main goal is craftsmanship and material quality, since local options vary widely. The top priority is solid joinery and sturdy construction that won\u2019t rack or creak. Next is wood quality\u2014avoiding soft, poorly dried lumber that warps. Target budget is $900 with a hard cap of $1,400 depending on local pricing. They prefer a simple platform silhouette and a finish that won\u2019t chip. Secondary preferences include easy disassembly for moves and clear information about materials.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The main priority is [[good craftsmanship and sturdy joinery]].",
+        "I also care about [[real wood quality that won\u2019t warp easily]].",
+        "I\u2019m aiming for [[around $900, up to $1,400]].",
+        "I prefer [[a simple platform style]].",
+        "I want [[a finish that won\u2019t chip quickly]].",
+        "Being able to disassemble matters since [[I may move again]].",
+        "I\u2019d like [[clear info on materials, not vague descriptions]]."
+      ]
+    },
+    {
+      "id": "bed_035",
+      "gender": "female",
+      "background": "Lives in a pet-friendly home and wants a bed that won\u2019t trap dust, fur, or odors.",
+      "ground_truth_need": "She wants a bed frame that is easy to clean and doesn\u2019t trap pet hair, with the top priority being minimal fabric and accessible surfaces. Next is stability and quietness, since a shaky frame annoys her at night. Target budget is $650 with a hard cap of $950. She prefers a platform bed with under-bed clearance for vacuuming and storage. Secondary preferences include rounded corners to avoid bruised shins and a neutral wood tone.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a design that\u2019s easy to clean and doesn\u2019t trap pet hair]].",
+        "It also needs [[stable, quiet support with no wobble]].",
+        "I\u2019m budgeting [[around $650, max $950]].",
+        "I want [[enough clearance to vacuum underneath]].",
+        "I prefer [[a platform frame]].",
+        "Rounded edges matter because [[I bruise my shins easily]].",
+        "I\u2019d like [[a neutral wood tone]]."
+      ]
+    },
+    {
+      "id": "bed_036",
+      "gender": "male",
+      "background": "Couple expecting guests and wants a bed that converts without feeling flimsy.",
+      "ground_truth_need": "He needs a modern sofa bed that converts into a double bed for visitors, with the top priority being a durable frame and mechanism that won\u2019t loosen. Next is guest sleep comfort, aiming for a flatter sleeping surface than typical pull-outs. Target budget is $2,200 with a hard cap of $3,200. He prefers a three-seater size and a style that fits a contemporary living room. Secondary preferences include easy-clean upholstery and a conversion process that one person can manage.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The main priority is [[a sturdy convertible sofa bed that won\u2019t feel flimsy]].",
+        "I also need [[a sleeping surface that\u2019s comfortable for guests]].",
+        "I\u2019m targeting [[around $2,200, max $3,200]].",
+        "I prefer [[a three-seater size]].",
+        "I want [[a contemporary look]].",
+        "Upholstery should be [[easy to clean]].",
+        "Conversion should be [[simple enough for one person]]."
+      ]
+    },
+    {
+      "id": "bed_037",
+      "gender": "female",
+      "background": "Organizes small-space living and wants storage without buying extra furniture pieces.",
+      "ground_truth_need": "She wants a king platform bed with high under-bed clearance (at least ~14 inches) for storage bins, with storage clearance being the top priority. Next is stability and no squeaks, since she dislikes shaking frames. Target budget is $1,100 with a hard cap of $1,700. She prefers a minimalist frame that doesn\u2019t add bulk. Secondary preferences include a strong slat system for a foam mattress and a finish that doesn\u2019t scuff.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My biggest priority is [[at least 14 inches of under-bed clearance for storage]].",
+        "It needs to be [[very stable with no squeaks]].",
+        "I\u2019m aiming for [[around $1,100, max $1,700]].",
+        "I prefer [[a minimalist frame that isn\u2019t bulky]].",
+        "I need [[solid slats suitable for a foam mattress]].",
+        "It must be [[king size]].",
+        "I\u2019d like [[a finish that won\u2019t scuff easily]]."
+      ]
+    },
+    {
+      "id": "bed_038",
+      "gender": "unspecified",
+      "background": "Shopping for a bed frame as a long-term purchase and is tired of disposable furniture cycles.",
+      "ground_truth_need": "They want a buy-it-for-life style queen bed frame with the main requirement being long-term durability and structural integrity. Next is zero movement and no squeaks, since they\u2019ve had noisy frames. Their target budget is $900 with a hard cap of $1,500, and they are willing to spend closer to the cap if the materials and construction are truly robust. They prefer either heavy steel or solid hardwood and want replaceable hardware if something loosens. Secondary preferences include a timeless design and good warranty coverage.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The most important thing is [[a frame built for long-term durability]].",
+        "I also need [[no movement and no squeaking]].",
+        "I\u2019m aiming for [[about $900, with $1,500 as the hard max]].",
+        "I prefer [[heavy steel or solid hardwood materials]].",
+        "I\u2019d like [[hardware that can be tightened or replaced]].",
+        "A timeless look matters since [[I won\u2019t replace it soon]].",
+        "A solid warranty is [[a nice safety net]]."
+      ]
+    },
+    {
+      "id": "bed_039",
+      "gender": "male",
+      "background": "Two-person household trying to optimize sleep quality while controlling upgrade costs.",
+      "ground_truth_need": "He wants a king bed setup with adjustability but is cost-sensitive about the base, prioritizing compatibility and savings. The top requirement is an adjustable base that can raise head and feet and works reliably with his chosen mattress. Next is keeping the total upgrade cost reasonable compared to branded add-ons. Target budget is $1,200 for the base with a hard cap of $1,800. He values straightforward controls and quiet motors. Secondary preferences include a stable platform, decent warranty, and avoiding overly complex \u201csmart\u201d features.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[an adjustable base that raises head and feet reliably]].",
+        "I need [[compatibility with the mattress I\u2019m buying]].",
+        "I want to keep it [[around $1,200, max $1,800 for the base]].",
+        "Quiet operation matters because [[we\u2019re light sleepers]].",
+        "I prefer [[simple controls rather than complicated smart features]].",
+        "It should feel [[stable with no shifting]].",
+        "A decent warranty is [[important for peace of mind]]."
+      ]
+    },
+    {
+      "id": "bed_040",
+      "gender": "female",
+      "background": "Lives in a shared home and wants a guest-friendly solution that doesn\u2019t look like temporary furniture.",
+      "ground_truth_need": "She wants a rollaway-style bed that can be tucked away but still feels comfortable for overnight visitors, with the top priority being real sleep comfort rather than a thin pad. Next is compact storage and an appearance that isn\u2019t an eyesore when folded. Target budget is $500 with a hard cap of $900. She wants an easy, safe setup and a frame that won\u2019t wobble. Secondary preferences include a washable cover and wheels that don\u2019t damage floors.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a rollaway that\u2019s genuinely comfortable to sleep on]].",
+        "I also need [[compact storage when it\u2019s folded away]].",
+        "I\u2019m trying to spend [[around $500, max $900]].",
+        "It should look [[not too ugly when stored in the corner]].",
+        "Setup must be [[easy and safe without strain]].",
+        "The frame should be [[stable and not wobbly]].",
+        "I\u2019d like [[wheels that won\u2019t scratch the floor]]."
+      ]
+    },
+    {
+      "id": "bed_041",
+      "gender": "male",
+      "background": "Recently divorced and setting up a new bedroom with limited furniture and budget discipline.",
+      "ground_truth_need": "He needs a reliable queen bed frame for everyday use, prioritizing sturdiness and silence after years of dealing with creaky frames. The bed must support a heavier foam mattress without bowing. Budget discipline matters because of recent life changes: his target is $500 with a firm hard cap at $700. He prefers a simple, masculine design in metal or dark wood and wants something easy to assemble alone. Storage and brand prestige are low priorities compared to durability and price.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[a sturdy frame that doesn\u2019t creak at all]].",
+        "It needs to [[support a heavy foam mattress without sagging]].",
+        "I\u2019m trying to keep it [[around $500 and no more than $700]].",
+        "I prefer [[simple metal or dark wood designs]].",
+        "It should be [[easy to assemble by myself]].",
+        "I don\u2019t really need [[built-in storage features]].",
+        "Brand names aren\u2019t important as long as [[it\u2019s durable]]."
+      ]
+    },
+    {
+      "id": "bed_042",
+      "gender": "female",
+      "background": "Runs a small guesthouse and needs furnishings that hold up to frequent turnover.",
+      "ground_truth_need": "She is sourcing multiple queen bed frames for guest rooms, prioritizing durability under frequent use and ease of maintenance. The most important factor is long-term structural integrity with minimal squeaks. Cost matters at scale, so her target budget is $450 per bed with a hard cap of $650. She prefers neutral designs that suit many styles and frames that are quick to assemble or repair. Secondary concerns include replaceable parts and availability from consistent suppliers.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[durability with frequent guest use]].",
+        "It also needs [[to stay quiet and not loosen over time]].",
+        "I\u2019m budgeting [[around $450 per bed, max $650]].",
+        "Neutral styling matters since [[it has to suit many rooms]].",
+        "I want [[fast assembly and simple repairs]].",
+        "Replaceable parts are important for [[long-term maintenance]].",
+        "I prefer [[suppliers that can reliably restock the same model]]."
+      ]
+    },
+    {
+      "id": "bed_043",
+      "gender": "unspecified",
+      "background": "Lives in a micro-apartment and values multifunctional furniture.",
+      "ground_truth_need": "They need a bed that integrates storage and maximizes usable space, with storage capacity being the primary driver. The frame must still be solid and quiet despite extra drawers. Target budget is $1,000 with a hard cap of $1,400. They prefer a platform bed that eliminates the need for a box spring and want smooth drawer operation. Secondary preferences include a modern look and a footprint that doesn\u2019t feel oversized.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The most important thing is [[lots of built-in storage space]].",
+        "It still needs [[a sturdy, quiet frame]].",
+        "I\u2019m aiming for [[around $1,000, max $1,400]].",
+        "I want [[a platform design without a box spring]].",
+        "Drawers should have [[smooth, reliable slides]].",
+        "I prefer [[a modern, clean look]].",
+        "I don\u2019t want [[an oversized or bulky footprint]]."
+      ]
+    },
+    {
+      "id": "bed_044",
+      "gender": "male",
+      "background": "Tall athlete sharing a bed with a partner and moving often between rentals.",
+      "ground_truth_need": "He wants a king-size bed frame that can be disassembled repeatedly without degrading, prioritizing structural strength and joint integrity. Height and support are critical so the bed doesn\u2019t feel cramped or low. Target budget is $900 with a hard cap of $1,300. He prefers metal frames for resilience and wants something that won\u2019t squeak during movement. Secondary preferences include compatibility with box springs and relatively compact packaging for moves.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[strong joints that survive repeated moves]].",
+        "It needs to [[feel solid and supportive for tall sleepers]].",
+        "I\u2019m budgeting [[around $900, max $1,300]].",
+        "I prefer [[metal construction for durability]].",
+        "It should [[stay quiet even with movement]].",
+        "Box spring compatibility matters because [[I like extra height]].",
+        "I want [[packaging that\u2019s manageable for moving]]."
+      ]
+    },
+    {
+      "id": "bed_045",
+      "gender": "female",
+      "background": "Eco-conscious homeowner upgrading from MDF furniture.",
+      "ground_truth_need": "She wants a bed frame made from responsibly sourced solid wood, with material quality as the top priority. Durability and craftsmanship matter more than brand. Her target budget is $1,200 with a hard cap of $1,800 if sustainability credentials are strong. She prefers a timeless design that won\u2019t feel dated and wants finishes that are low-VOC. Secondary preferences include quiet performance and moderate under-bed clearance.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[solid wood from responsible sources]].",
+        "I care a lot about [[good craftsmanship and longevity]].",
+        "I\u2019m aiming for [[around $1,200, max $1,800]].",
+        "I want [[finishes with low chemical odor]].",
+        "It should [[stay quiet during normal movement]].",
+        "I prefer [[a timeless, not trendy design]].",
+        "Some under-bed space is [[nice but not essential]]."
+      ]
+    },
+    {
+      "id": "bed_046",
+      "gender": "male",
+      "background": "Lives alone and works night shifts, sleeping during the day.",
+      "ground_truth_need": "He needs a bed frame that stays completely silent and stable to protect sleep quality during daytime rest. Noise elimination is the top priority. The frame must support a thick memory foam mattress. Target budget is $650 with a hard cap of $900. He prefers a low-profile platform bed and wants minimal motion transfer. Secondary preferences include simple aesthetics and quick assembly.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My biggest priority is [[absolute silence with no squeaks]].",
+        "It must [[support a heavy memory foam mattress]].",
+        "I\u2019m budgeting [[around $650, max $900]].",
+        "I prefer [[a low-profile platform style]].",
+        "Motion transfer should be [[as minimal as possible]].",
+        "I like [[simple, no-frills design]].",
+        "It should be [[quick to assemble]]."
+      ]
+    },
+    {
+      "id": "bed_047",
+      "gender": "female",
+      "background": "Furnishing a teen\u2019s bedroom with growth and durability in mind.",
+      "ground_truth_need": "She wants a twin or full bed frame that can handle years of use as her child grows, prioritizing durability and safety. The bed must feel stable and not loosen over time. Target budget is $400 with a hard cap of $600. She prefers rounded edges and a design that can transition into adulthood. Secondary preferences include easy assembly and neutral finishes.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[durability for years of use]].",
+        "Safety matters so [[the frame needs to feel very stable]].",
+        "I\u2019m trying to stay [[around $400, max $600]].",
+        "I prefer [[rounded edges for safety]].",
+        "It should [[work for both teen and adult styles]].",
+        "Assembly needs to be [[simple and straightforward]].",
+        "Neutral colors are [[easier to grow with]]."
+      ]
+    },
+    {
+      "id": "bed_048",
+      "gender": "unspecified",
+      "background": "Lives in a humid coastal area and worries about material degradation.",
+      "ground_truth_need": "They want a bed frame resistant to humidity and corrosion, with material resilience as the primary driver. Stability and longevity are next, since moisture has ruined past furniture. Target budget is $700 with a hard cap of $1,100. They prefer treated metal or well-sealed hardwood and want minimal fabric components. Secondary preferences include easy cleaning and decent under-bed airflow.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The most important thing is [[materials that resist humidity and corrosion]].",
+        "It also needs [[long-term stability and strength]].",
+        "I\u2019m budgeting [[around $700, max $1,100]].",
+        "I prefer [[metal or well-sealed hardwood]].",
+        "I want [[minimal fabric parts]].",
+        "Easy cleaning matters because [[moisture causes issues]].",
+        "Good airflow underneath is [[a plus]]."
+      ]
+    },
+    {
+      "id": "bed_049",
+      "gender": "male",
+      "background": "Apartment dweller sensitive to noise complaints and neighbor proximity.",
+      "ground_truth_need": "He needs a bed frame that completely eliminates squeaks and shifting, with silence as the primary requirement. The frame must be rigid and suitable for a queen mattress. Target budget is $750 with a hard cap of $1,000. He prefers a heavy frame that doesn\u2019t rely on thin slats. Secondary preferences include compatibility with headboards and a design that doesn\u2019t amplify floor vibrations.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[a frame that makes absolutely no noise]].",
+        "It needs to [[stay rigid without shifting]].",
+        "I\u2019m aiming for [[around $750, max $1,000]].",
+        "I prefer [[thick slats or solid support]].",
+        "Headboard compatibility matters because [[I already own one]].",
+        "It should [[not amplify vibrations through the floor]].",
+        "Style is [[secondary to silence]]."
+      ]
+    },
+    {
+      "id": "bed_050",
+      "gender": "female",
+      "background": "Recently relocated internationally and rebuilding a home from scratch.",
+      "ground_truth_need": "She wants a versatile queen bed frame that balances quality, price, and ease of sourcing in a new country. The top priority is reliable construction that doesn\u2019t feel disposable. Target budget is $900 with a hard cap of $1,300 depending on availability. She prefers a neutral style and materials that are easy to evaluate locally. Secondary preferences include standard sizing, easy assembly, and decent resale value.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[reliable build quality that won\u2019t feel disposable]].",
+        "I need [[something easy to source and evaluate locally]].",
+        "I\u2019m budgeting [[around $900, max $1,300]].",
+        "I prefer [[neutral, versatile design]].",
+        "Standard sizing matters because [[it simplifies bedding]].",
+        "Assembly should be [[straightforward without special tools]].",
+        "I\u2019d like [[decent resale value if I move again]]."
+      ]
+    },
+    {
+      "id": "bed_051",
+      "gender": "male",
+      "background": "Sleeps hot and wants a bed that improves airflow and comfort.",
+      "ground_truth_need": "He wants a platform bed designed for airflow, with ventilation as the primary driver to reduce heat retention. Structural stability is second so the slatted design doesn\u2019t flex. Target budget is $600 with a hard cap of $900. He prefers wood slats over solid panels and a lower profile look. Secondary preferences include easy assembly and compatibility with a latex mattress.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[good airflow to sleep cooler]].",
+        "It still needs [[a stable frame that doesn\u2019t flex]].",
+        "I\u2019m aiming for [[around $600, max $900]].",
+        "I prefer [[wood slats instead of solid panels]].",
+        "A low-profile design works since [[I like minimalist rooms]].",
+        "It should [[assemble easily]].",
+        "Compatibility with [[latex mattresses]] matters."
+      ]
+    },
+    {
+      "id": "bed_052",
+      "gender": "female",
+      "background": "Works in healthcare and values rest after long physical shifts.",
+      "ground_truth_need": "She needs a bed frame that feels exceptionally stable and supportive to aid recovery after demanding workdays. Stability and support are the top priorities. The frame must eliminate motion transfer and noise. Target budget is $1,100 with a hard cap of $1,500. She prefers a solid, grounded feel and doesn\u2019t care much about aesthetics. Secondary preferences include long warranty coverage and easy maintenance.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a stable, supportive frame for real rest]].",
+        "It must [[eliminate motion transfer and noise]].",
+        "I\u2019m budgeting [[around $1,100, max $1,500]].",
+        "I want [[a solid, grounded feel]].",
+        "Looks matter less than [[comfort and support]].",
+        "A long warranty is [[important for peace of mind]].",
+        "Easy upkeep is [[a plus]]."
+      ]
+    },
+    {
+      "id": "bed_053",
+      "gender": "unspecified",
+      "background": "Lives in shared housing and wants furniture that doesn\u2019t look temporary.",
+      "ground_truth_need": "They want a presentable yet affordable bed frame that feels adult and durable. The top priority is appearance that doesn\u2019t scream temporary furniture, followed by adequate sturdiness. Target budget is $550 with a hard cap of $800. They prefer a simple wood look and standard sizing. Secondary preferences include quiet performance and a headboard-ready design.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a frame that looks grown-up and not temporary]].",
+        "It still needs [[solid everyday sturdiness]].",
+        "I\u2019m trying to stay [[around $550, max $800]].",
+        "I prefer [[a simple wood aesthetic]].",
+        "Standard sizing matters since [[I don\u2019t want custom parts]].",
+        "I want [[quiet performance]].",
+        "Headboard compatibility would be [[useful]]."
+      ]
+    },
+    {
+      "id": "bed_054",
+      "gender": "male",
+      "background": "Lives with chronic back pain and is sensitive to poor support.",
+      "ground_truth_need": "He needs a bed frame that provides even, consistent support across the mattress to avoid aggravating back pain. Support uniformity is the top priority. The frame must not sag or flex. Target budget is $1,000 with a hard cap of $1,400. He prefers platform designs with closely spaced slats. Secondary preferences include quiet operation and durable materials.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[even support that won\u2019t worsen back pain]].",
+        "It must [[not sag or flex over time]].",
+        "I\u2019m aiming for [[around $1,000, max $1,400]].",
+        "I prefer [[closely spaced slats]].",
+        "Quiet performance matters for [[uninterrupted sleep]].",
+        "I want [[durable materials]].",
+        "Style is [[secondary to support]]."
+      ]
+    },
+    {
+      "id": "bed_055",
+      "gender": "female",
+      "background": "Lives in a rental with strict rules about floor damage.",
+      "ground_truth_need": "She needs a bed frame that distributes weight evenly and doesn\u2019t dent or scratch floors, with floor protection as the primary driver. The frame must also be stable and quiet. Target budget is $600 with a hard cap of $900. She prefers wider legs or protective feet and a moderate height. Secondary preferences include neutral styling and easy assembly.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[protecting the floor from dents or scratches]].",
+        "It also needs [[stable, quiet support]].",
+        "I\u2019m budgeting [[around $600, max $900]].",
+        "I want [[wide legs or protective feet]].",
+        "Moderate height matters because [[very low frames are awkward]].",
+        "Neutral styling helps since [[it\u2019s a rental]].",
+        "Easy assembly is [[important]]."
+      ]
+    },
+    {
+      "id": "bed_056",
+      "gender": "male",
+      "background": "Works in construction and values overbuilt, utilitarian furniture.",
+      "ground_truth_need": "He wants an extremely overbuilt bed frame that prioritizes strength over looks, with structural overengineering as the top priority. The bed must not move, creak, or flex under any circumstances. Budget is flexible, targeting $1,500 with no strict cap if quality is unquestionable. He prefers thick steel or heavy timber construction. Secondary preferences include simple assembly and parts that can be tightened or replaced.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[maximum overbuilt strength]].",
+        "It must [[not creak or flex at all]].",
+        "I\u2019m expecting [[around $1,500 and flexible if it\u2019s truly solid]].",
+        "I prefer [[thick steel or heavy timber]].",
+        "I want [[a design that\u2019s purely functional]].",
+        "Assembly should allow [[retightening over time]].",
+        "I don\u2019t care about [[decorative finishes]]."
+      ]
+    },
+    {
+      "id": "bed_057",
+      "gender": "unspecified",
+      "background": "Lives in student housing and balances comfort with tight finances.",
+      "ground_truth_need": "They need a basic but dependable bed frame that won\u2019t collapse under daily use, prioritizing affordability first. Target budget is $250 with a hard cap of $350. It must still be stable and reasonably quiet. They prefer a platform bed to avoid extra purchases. Secondary preferences include quick assembly and a lightweight frame for moves.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[keeping the cost as low as possible]].",
+        "It still needs [[basic stability for daily sleep]].",
+        "I\u2019m trying to stay [[around $250, max $350]].",
+        "I want [[a platform style to skip a box spring]].",
+        "Quick assembly matters since [[I don\u2019t have tools]].",
+        "Lightweight design helps with [[moving dorms]].",
+        "I\u2019m okay with [[simple looks]]."
+      ]
+    },
+    {
+      "id": "bed_058",
+      "gender": "female",
+      "background": "Hosts family holidays and wants a dependable extra sleeping option.",
+      "ground_truth_need": "She wants a folding or rollaway bed that guests can sleep on comfortably for several nights, prioritizing mattress comfort over extreme compactness. The frame must be stable and safe to set up. Target budget is $650 with a hard cap of $1,000. She prefers a design that stores neatly and doesn\u2019t look cheap. Secondary preferences include washable covers and smooth-rolling wheels.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[real comfort for guests sleeping multiple nights]].",
+        "It needs [[a stable, safe folding frame]].",
+        "I\u2019m budgeting [[around $650, max $1,000]].",
+        "I want [[neat storage when it\u2019s folded]].",
+        "It shouldn\u2019t [[look cheap or flimsy]].",
+        "Washable covers are [[important for guests]].",
+        "Wheels should be [[smooth and easy to roll]]."
+      ]
+    },
+    {
+      "id": "bed_059",
+      "gender": "male",
+      "background": "Couple redecorating and aligning furniture with a cohesive interior style.",
+      "ground_truth_need": "He wants a bed frame that matches a modern-contemporary aesthetic while still being structurally sound. Visual cohesion is the top driver, followed by sturdiness and quietness. Target budget is $1,300 with a hard cap of $1,900. He prefers clean lines, darker finishes, and a low-profile silhouette. Secondary preferences include solid materials and good slat support.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a modern, contemporary look]].",
+        "It still needs [[solid, quiet construction]].",
+        "I\u2019m aiming for [[around $1,300, max $1,900]].",
+        "I prefer [[clean lines and darker finishes]].",
+        "A low-profile silhouette fits since [[that\u2019s our style]].",
+        "Solid materials matter for [[long-term use]].",
+        "Good slat support is [[important]]."
+      ]
+    },
+    {
+      "id": "bed_060",
+      "gender": "female",
+      "background": "Downsizing after children moved out and simplifying possessions.",
+      "ground_truth_need": "She wants a high-quality bed frame that will last the rest of her time in the home, prioritizing longevity and ease of use. Stability and quietness are critical. Target budget is $1,200 with a hard cap of $1,700. She prefers classic designs and doesn\u2019t want anything trendy. Secondary preferences include moderate height for ease of getting in and out and minimal maintenance.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[long-term durability for the years ahead]].",
+        "It needs [[stable, quiet performance]].",
+        "I\u2019m budgeting [[around $1,200, max $1,700]].",
+        "I prefer [[classic, timeless designs]].",
+        "Moderate height matters for [[ease of getting in and out]].",
+        "I want [[minimal maintenance]].",
+        "Trendy styles are [[not important to me]]."
+      ]
+    },
+    {
+      "id": "bed_061",
+      "gender": "male",
+      "background": "Lives in a rental townhouse and wants furniture that won\u2019t cause complaints or damage.",
+      "ground_truth_need": "He needs a queen bed frame that stays completely silent and doesn\u2019t shift, because past frames caused neighbor complaints through shared walls. Noise-free stability is the top priority, followed by solid center support for a hybrid mattress. His target budget is $700 with a hard cap of $1,000, and he is willing to pay more for proven quiet performance. He prefers a low-profile platform design and simple assembly. Aesthetics matter little compared to peace of mind.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[a frame that stays totally silent]].",
+        "I also need [[strong center support for my mattress]].",
+        "I\u2019m aiming for [[around $700, max $1,000]].",
+        "I prefer [[a low-profile platform design]].",
+        "Assembly should be [[straightforward without extra tools]].",
+        "It needs to [[stay put and not shift]].",
+        "Looks are [[far less important than quietness]]."
+      ]
+    },
+    {
+      "id": "bed_062",
+      "gender": "female",
+      "background": "Lives in a small condo and hosts her parents for extended visits.",
+      "ground_truth_need": "She wants a comfortable sofa bed that functions as a daily couch and a decent bed for week-long visits. Seating comfort is the top priority since it\u2019s used daily, followed by sleeping comfort that won\u2019t cause complaints. Her target budget is $2,000 with a hard cap of $2,800. She prefers durable upholstery and a smooth conversion mechanism. Secondary preferences include neutral colors and a full-size sleeping surface.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "The main priority is [[everyday seating comfort]].",
+        "I also need [[a sleep surface guests won\u2019t complain about]].",
+        "I\u2019m budgeting [[around $2,000, max $2,800]].",
+        "I want [[durable upholstery for daily use]].",
+        "The mechanism should be [[smooth and reliable]].",
+        "Neutral colors matter since [[it\u2019s in the living room]].",
+        "A full-size sleeper is [[ideal for guests]]."
+      ]
+    },
+    {
+      "id": "bed_063",
+      "gender": "unspecified",
+      "background": "Works remotely and wants a bed that supports long recovery sleep.",
+      "ground_truth_need": "They want a bed frame that provides rock-solid support to pair with a premium mattress, prioritizing stability and even support. The frame must not flex or squeak. Target budget is $1,300 with a hard cap of $1,900. They prefer solid wood or heavy steel construction and want a timeless look. Secondary preferences include minimal motion transfer and a frame height that allows easy cleaning underneath.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[rock-solid stability with no flex]].",
+        "I need [[even support across the mattress]].",
+        "I\u2019m aiming for [[around $1,300, max $1,900]].",
+        "I prefer [[solid wood or heavy steel materials]].",
+        "Motion transfer should be [[minimal]].",
+        "I want [[a timeless, non-trendy design]].",
+        "Enough height for [[easy cleaning underneath]] matters."
+      ]
+    },
+    {
+      "id": "bed_064",
+      "gender": "male",
+      "background": "Frequently relocates for contract work and assembles furniture repeatedly.",
+      "ground_truth_need": "He needs a bed frame that can be taken apart and reassembled many times without loosening, prioritizing joint durability. Portability and manageable weight are next so moves are less painful. His target budget is $600 with a hard cap of $900. He prefers metal frames with simple fasteners and wants something that won\u2019t squeak after reassembly. Secondary preferences include compact packaging and no-frills styling.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[joints that survive repeated disassembly]].",
+        "It also needs [[manageable weight for moving]].",
+        "I\u2019m budgeting [[around $600, max $900]].",
+        "I prefer [[metal construction with simple fasteners]].",
+        "It should [[stay quiet after reassembly]].",
+        "Compact packaging helps with [[transport]].",
+        "I\u2019m fine with [[plain, utilitarian looks]]."
+      ]
+    },
+    {
+      "id": "bed_065",
+      "gender": "female",
+      "background": "Lives in a humid basement apartment and struggles with mold issues.",
+      "ground_truth_need": "She wants a bed frame that keeps the mattress well-ventilated, with airflow being the top priority to prevent moisture buildup. Stability and quietness are next. Her target budget is $750 with a hard cap of $1,100. She prefers raised frames with slats and materials that resist moisture. Secondary preferences include easy cleaning and a neutral finish.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[good airflow to prevent moisture and mold]].",
+        "It also needs [[stable, quiet support]].",
+        "I\u2019m aiming for [[around $750, max $1,100]].",
+        "I prefer [[a raised frame with slats]].",
+        "Materials should [[handle humidity well]].",
+        "Easy cleaning matters since [[dust builds up quickly]].",
+        "Neutral finishes are [[easier to live with]]."
+      ]
+    },
+    {
+      "id": "bed_066",
+      "gender": "male",
+      "background": "Furnishing a vacation rental and optimizing for durability and replacement ease.",
+      "ground_truth_need": "He needs a queen bed frame that balances durability and cost, with value-for-money as the top priority. The frame must handle frequent guest turnover without loosening or squeaking. Target budget is $500 with a hard cap of $700. He prefers neutral, widely appealing designs and easy-to-source replacement parts. Secondary preferences include fast assembly and consistent availability.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[strong durability for the price]].",
+        "It needs [[to stay solid with frequent guest use]].",
+        "I\u2019m budgeting [[around $500, max $700]].",
+        "Neutral styling helps with [[broad guest appeal]].",
+        "Easy assembly matters since [[I set up multiple units]].",
+        "I want [[replacement parts to be easy to get]].",
+        "Consistent availability is [[important for matching rooms]]."
+      ]
+    },
+    {
+      "id": "bed_067",
+      "gender": "unspecified",
+      "background": "Lives in a shared flat and wants a quiet, adult-looking bedroom.",
+      "ground_truth_need": "They want a bed frame that looks mature and stays quiet, prioritizing appearance first to avoid a temporary feel. Stability and no squeaks are next. Target budget is $650 with a hard cap of $950. They prefer wood tones over metal and a standard queen size. Secondary preferences include headboard compatibility and simple assembly.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[a grown-up look that doesn\u2019t feel temporary]].",
+        "It also needs [[quiet, stable performance]].",
+        "I\u2019m aiming for [[around $650, max $950]].",
+        "I prefer [[wood finishes over metal]].",
+        "Queen size is [[what I need]].",
+        "Headboard compatibility would be [[useful]].",
+        "Assembly should be [[simple]]."
+      ]
+    },
+    {
+      "id": "bed_068",
+      "gender": "female",
+      "background": "Pregnant and seeking a bed that feels safe and easy to get in and out of.",
+      "ground_truth_need": "She wants a bed frame that feels extremely stable and sits at a comfortable height for easy entry and exit. Stability is the top priority, followed by moderate height. Her target budget is $1,100 with a hard cap of $1,500. She prefers solid construction and quiet performance. Secondary preferences include rounded edges and a supportive slat system.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[rock-solid stability for safety]].",
+        "I need [[a comfortable height to get in and out easily]].",
+        "I\u2019m budgeting [[around $1,100, max $1,500]].",
+        "Quiet performance matters because [[sleep is precious]].",
+        "I prefer [[solid construction]].",
+        "Rounded edges are [[nice for safety]].",
+        "Good slat support is [[important]]."
+      ]
+    },
+    {
+      "id": "bed_069",
+      "gender": "male",
+      "background": "Lives in a minimalist home and dislikes visual clutter.",
+      "ground_truth_need": "He wants a low-profile platform bed that visually disappears, with minimalism as the primary driver. The frame must still be sturdy and quiet. Target budget is $900 with a hard cap of $1,300. He prefers solid wood or steel with clean lines. Secondary preferences include no headboard and hidden legs.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[a minimalist, low-profile look]].",
+        "It still needs [[solid, quiet support]].",
+        "I\u2019m aiming for [[around $900, max $1,300]].",
+        "I prefer [[clean lines and simple materials]].",
+        "No headboard fits since [[I like visual simplicity]].",
+        "Hidden legs help with [[the floating look]].",
+        "I don\u2019t want [[ornate details]]."
+      ]
+    },
+    {
+      "id": "bed_070",
+      "gender": "female",
+      "background": "Hosts relatives for long holiday stays and wants hotel-like comfort.",
+      "ground_truth_need": "She wants a guest bed that feels comparable to a hotel setup, prioritizing comfort and stability. The frame must support a premium mattress without motion or noise. Target budget is $1,500 with a hard cap of $2,200. She prefers classic styling and durable materials. Secondary preferences include easy linen changes and moderate height.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[hotel-like comfort for guests]].",
+        "It also needs [[stable, quiet support]].",
+        "I\u2019m budgeting [[around $1,500, max $2,200]].",
+        "I prefer [[classic styling]].",
+        "Durable materials matter for [[repeated use]].",
+        "Moderate height helps with [[easy linen changes]].",
+        "I don\u2019t need [[extra storage features]]."
+      ]
+    },
+    {
+      "id": "bed_071",
+      "gender": "unspecified",
+      "background": "Lives in a shared house and needs a bed that doesn\u2019t transmit movement.",
+      "ground_truth_need": "They want a bed frame that minimizes motion transfer so partners aren\u2019t disturbed, with motion isolation as the top priority. Structural stability is next. Target budget is $1,000 with a hard cap of $1,400. They prefer solid slat systems and heavy frames. Secondary preferences include quiet operation and a neutral appearance.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[minimizing motion transfer]].",
+        "It needs [[a stable, heavy frame]].",
+        "I\u2019m aiming for [[around $1,000, max $1,400]].",
+        "I prefer [[solid slat systems]].",
+        "Quiet operation matters for [[undisturbed sleep]].",
+        "Neutral looks help since [[it\u2019s a shared space]].",
+        "I don\u2019t need [[decorative extras]]."
+      ]
+    },
+    {
+      "id": "bed_072",
+      "gender": "male",
+      "background": "Setting up a first home and prioritizing long-term purchases.",
+      "ground_truth_need": "He wants a bed frame that will last at least a decade, with longevity as the primary driver. Stability and quietness are critical. Target budget is $1,200 with a hard cap of $1,700. He prefers solid materials and a timeless design. Secondary preferences include ease of maintenance and standard sizing.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[long-term durability over many years]].",
+        "It also needs [[stable, quiet performance]].",
+        "I\u2019m budgeting [[around $1,200, max $1,700]].",
+        "I prefer [[solid, proven materials]].",
+        "Timeless design matters since [[I won\u2019t replace it soon]].",
+        "Maintenance should be [[minimal]].",
+        "Standard sizing is [[important]]."
+      ]
+    },
+    {
+      "id": "bed_073",
+      "gender": "female",
+      "background": "Lives in a high-rise and is cautious about furniture delivery logistics.",
+      "ground_truth_need": "She wants a bed frame that can be delivered and assembled in a high-rise without hassle, prioritizing manageable package sizes. Structural stability is next. Target budget is $800 with a hard cap of $1,100. She prefers platform beds with bolt-together designs and wants quiet performance. Secondary preferences include neutral styling and headboard compatibility.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[delivery and assembly that works in a high-rise]].",
+        "It also needs [[solid, quiet construction]].",
+        "I\u2019m aiming for [[around $800, max $1,100]].",
+        "I prefer [[bolt-together platform designs]].",
+        "Neutral styling matters since [[space is visible]].",
+        "Headboard compatibility is [[useful]].",
+        "I want [[no oversized single-piece parts]]."
+      ]
+    },
+    {
+      "id": "bed_074",
+      "gender": "male",
+      "background": "Lives with pets and wants furniture that survives claws and fur.",
+      "ground_truth_need": "He wants a bed frame that resists scratches and pet wear, with surface durability as the top priority. Structural stability is next. Target budget is $700 with a hard cap of $1,000. He prefers metal or hard-finished wood and wants minimal fabric. Secondary preferences include easy cleaning and under-bed clearance.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[resistance to scratches and pet wear]].",
+        "It also needs [[solid, stable support]].",
+        "I\u2019m budgeting [[around $700, max $1,000]].",
+        "I prefer [[metal or hard-finished wood]].",
+        "Minimal fabric helps since [[pet hair sticks to everything]].",
+        "Easy cleaning is [[important]].",
+        "Under-bed clearance is [[useful]]."
+      ]
+    },
+    {
+      "id": "bed_075",
+      "gender": "unspecified",
+      "background": "Lives in a small urban apartment and wants to reduce clutter.",
+      "ground_truth_need": "They want a bed frame with integrated storage that replaces a dresser, with storage capacity as the top priority. The frame must still feel sturdy and quiet. Target budget is $1,300 with a hard cap of $1,800. They prefer smooth-operating drawers and a modern aesthetic. Secondary preferences include standard mattress compatibility and durable drawer hardware.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[integrated storage that replaces other furniture]].",
+        "It still needs [[stable, quiet support]].",
+        "I\u2019m aiming for [[around $1,300, max $1,800]].",
+        "I want [[smooth, reliable drawer operation]].",
+        "Modern styling fits since [[space is limited]].",
+        "Standard mattress sizing is [[important]].",
+        "Durable drawer hardware is [[a must]]."
+      ]
+    },
+    {
+      "id": "bed_076",
+      "gender": "female",
+      "background": "Recovering from surgery and needs extra stability and ease of movement.",
+      "ground_truth_need": "She wants a bed frame that feels extremely stable and sits at an easy-to-access height, prioritizing safety and support. Noise and movement are unacceptable. Target budget is $1,200 with a hard cap of $1,600. She prefers solid construction and a simple design. Secondary preferences include rounded corners and minimal maintenance.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[maximum stability for safe movement]].",
+        "It must [[stay completely quiet]].",
+        "I\u2019m budgeting [[around $1,200, max $1,600]].",
+        "I need [[a comfortable height for getting in and out]].",
+        "Solid construction matters more than [[appearance]].",
+        "Rounded corners are [[safer]].",
+        "I want [[low maintenance]]."
+      ]
+    },
+    {
+      "id": "bed_077",
+      "gender": "male",
+      "background": "Designs his own furniture and dislikes paying for unnecessary branding.",
+      "ground_truth_need": "He wants a bed frame with excellent structural design and honest materials, prioritizing engineering over branding. Stability and joinery quality are top priorities. Target budget is $900 with a hard cap of $1,300. He prefers exposed construction details and solid materials. Secondary preferences include modular parts and the ability to retighten joints.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[sound structural engineering over branding]].",
+        "I need [[high-quality joints and connections]].",
+        "I\u2019m aiming for [[around $900, max $1,300]].",
+        "I prefer [[honest, solid materials]].",
+        "Exposed construction details appeal since [[I like seeing how it\u2019s built]].",
+        "Modular parts would be [[useful]].",
+        "I want [[the ability to retighten joints]]."
+      ]
+    },
+    {
+      "id": "bed_078",
+      "gender": "female",
+      "background": "Lives in a cold climate and wants a bed that feels warm and substantial.",
+      "ground_truth_need": "She wants a bed frame that visually and physically feels substantial and cozy, prioritizing warmth and solidity. Stability is next. Target budget is $1,000 with a hard cap of $1,400. She prefers upholstered or solid wood frames and dislikes thin metal designs. Secondary preferences include quiet performance and moderate height.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a warm, substantial feel]].",
+        "It also needs [[solid, stable support]].",
+        "I\u2019m budgeting [[around $1,000, max $1,400]].",
+        "I prefer [[upholstered or solid wood frames]].",
+        "Quiet performance matters since [[the house is silent at night]].",
+        "Moderate height is [[comfortable]].",
+        "I dislike [[thin, cold-looking metal frames]]."
+      ]
+    },
+    {
+      "id": "bed_079",
+      "gender": "unspecified",
+      "background": "Shares a bedroom and is sensitive to partner movement.",
+      "ground_truth_need": "They want a bed frame that minimizes movement transfer, with isolation as the top priority. Structural stability is next to avoid flexing. Target budget is $1,100 with a hard cap of $1,500. They prefer heavy frames with solid slats. Secondary preferences include quiet performance and a neutral look.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[reducing movement transfer between sleepers]].",
+        "It also needs [[a rigid, stable frame]].",
+        "I\u2019m aiming for [[around $1,100, max $1,500]].",
+        "I prefer [[heavy frames with solid slats]].",
+        "Quiet operation is [[important at night]].",
+        "Neutral design works since [[it\u2019s a shared space]].",
+        "I don\u2019t care about [[extra features]]."
+      ]
+    },
+    {
+      "id": "bed_080",
+      "gender": "male",
+      "background": "Retired and investing in comfort and long-term reliability.",
+      "ground_truth_need": "He wants a bed frame that will last the rest of his life, prioritizing durability and ease of use. Stability and quietness are critical. Target budget is $1,400 with a hard cap of $2,000. He prefers classic designs and solid materials. Secondary preferences include moderate height for mobility and minimal maintenance.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a frame that will last for decades]].",
+        "It needs [[stable, quiet performance]].",
+        "I\u2019m budgeting [[around $1,400, max $2,000]].",
+        "I prefer [[classic, proven designs]].",
+        "Solid materials matter for [[longevity]].",
+        "Moderate height helps with [[mobility]].",
+        "I want [[very little ongoing maintenance]]."
+      ]
+    },
+    {
+      "id": "bed_081",
+      "gender": "female",
+      "background": "Lives in a shared apartment and is replacing a frame that constantly loosens and squeaks.",
+      "ground_truth_need": "She needs a queen bed frame that stays tight and silent, with no squeaks as the top priority because she\u2019s embarrassed by noise in a shared apartment. Next is hardware quality so bolts don\u2019t loosen over time. Her target budget is $600 with a hard cap of $900, and she\u2019ll only spend near the cap if it\u2019s clearly better-built. She prefers a simple platform style and wants it to be easy to assemble. Secondary preferences include headboard compatibility and a finish that doesn\u2019t chip easily.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[a frame that stays silent with no squeaks]].",
+        "I need [[hardware that won\u2019t loosen over time]].",
+        "I\u2019m aiming for [[around $600, max $900]].",
+        "I prefer [[a simple platform design]].",
+        "Assembly should be [[easy and not confusing]].",
+        "Headboard compatibility would be [[nice]].",
+        "I want [[a finish that won\u2019t chip easily]]."
+      ]
+    },
+    {
+      "id": "bed_082",
+      "gender": "male",
+      "background": "Lives in a tiny room and wants a bed that can disappear during the day.",
+      "ground_truth_need": "He needs a folding bed that saves space, with compact storage as the top priority since his room is small. Next is safe, easy setup without strain or finger-pinching. He still wants decent comfort for regular sleep, but can add a topper if needed. Target budget is $500 with a hard cap of $900. He prefers a frame that looks tidy when folded and wheels that roll smoothly. Secondary preferences include a washable cover and minimal noise during use.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a bed that folds away to save space]].",
+        "It needs [[safe, easy setup without pinching or strain]].",
+        "I\u2019m budgeting [[around $500, max $900]].",
+        "I still want [[comfortable sleep for regular use]].",
+        "I\u2019d like [[a tidy look when it\u2019s folded]].",
+        "Smooth wheels are [[important]].",
+        "A washable cover would be [[a bonus]]."
+      ]
+    },
+    {
+      "id": "bed_083",
+      "gender": "unspecified",
+      "background": "Couple furnishing their first place together and trying to avoid costly mistakes.",
+      "ground_truth_need": "They want a queen bed frame that is sturdy and quiet, with stability as the top priority because they plan to keep it for several years. Budget matters but is secondary to avoiding another flimsy purchase. Target budget is $750 with a hard cap of $1,100. They prefer a higher bed height and box spring compatibility to get the mattress up off the ground. Secondary preferences include simple assembly, a neutral look, and no sharp corners.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "Our top priority is [[a sturdy frame with no wobble]].",
+        "We need [[quiet performance with no squeaks]].",
+        "We\u2019re budgeting [[around $750, max $1,100]].",
+        "We prefer [[a higher setup with box spring compatibility]].",
+        "Assembly should be [[straightforward]].",
+        "We want [[a neutral style]].",
+        "We\u2019d like [[no sharp corners]]."
+      ]
+    },
+    {
+      "id": "bed_084",
+      "gender": "female",
+      "background": "Lives in Canada and is shopping for a quality upholstered frame without paying luxury markups.",
+      "ground_truth_need": "She wants a queen upholstered/tufted bed frame that balances style and build quality, with durability of the frame as the top priority because she distrusts mid-market upholstery furniture. Next is value\u2014she wants to avoid paying mostly for a brand name. Her target budget is $1,600 CAD with a hard cap of $2,100 CAD. She prefers a modern look with neutral fabric and wants a sturdy headboard that doesn\u2019t wobble. Secondary preferences include easy-clean fabric and solid slat support.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a tufted upholstered frame that\u2019s actually well-built]].",
+        "I\u2019m trying to avoid [[paying mostly for a brand name]].",
+        "I\u2019m aiming for [[about $1,600 CAD, max $2,100 CAD]].",
+        "I prefer [[neutral fabric and a modern look]].",
+        "The headboard needs to be [[sturdy and not wobbly]].",
+        "Easy-clean fabric is [[important]].",
+        "I need [[solid slat support]]."
+      ]
+    },
+    {
+      "id": "bed_085",
+      "gender": "male",
+      "background": "Moves between furnished rentals and wants a reliable inflatable option for comfort and convenience.",
+      "ground_truth_need": "He wants a queen air mattress for occasional use that feels bed-like, with reliability against leaks as the top priority after repeated failures. Next is ease of setup with a built-in pump since he uses it when traveling or hosting. Target budget is $200 with a hard cap of $350. He prefers a higher profile for easier entry and a stable surface that doesn\u2019t feel like camping gear. Secondary preferences include good warranty/return policy and compact storage.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[an airbed that won\u2019t develop leaks quickly]].",
+        "I need [[a built-in pump for quick setup]].",
+        "I\u2019m budgeting [[around $200, max $350]].",
+        "I prefer [[a higher profile that feels bed-like]].",
+        "I want [[a stable surface that doesn\u2019t wobble]].",
+        "A good return policy is [[important]].",
+        "It should [[store compactly]]."
+      ]
+    },
+    {
+      "id": "bed_086",
+      "gender": "unspecified",
+      "background": "Has gone through several frames and is tired of replacements and wasted money.",
+      "ground_truth_need": "They need a bed frame that will not buckle within a year, with long-term durability as the top priority due to repeated past failures. Next is structural design that resists bending and racking, especially at corners and center support. Budget is flexible, targeting $1,300 with a hard cap of $2,200, because they\u2019d rather pay once than keep replacing. They prefer heavy-duty steel or thick solid wood with robust joinery. Secondary preferences include no squeaks, strong warranty coverage, and clear assembly instructions.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a frame that won\u2019t buckle within a year]].",
+        "I need [[reinforced structure that resists bending and racking]].",
+        "I\u2019m expecting [[around $1,300, max $2,200]].",
+        "I prefer [[heavy-duty steel or thick solid wood]].",
+        "It should be [[quiet with no squeaks]].",
+        "A strong warranty is [[important]].",
+        "Assembly instructions should be [[clear]]."
+      ]
+    },
+    {
+      "id": "bed_087",
+      "gender": "female",
+      "background": "Setting up a guest room and wants a solid wood platform bed that looks warm and lasts.",
+      "ground_truth_need": "She wants a solid wood platform bed for a queen mattress, with material quality as the top priority because she dislikes veneer-heavy furniture that chips. Next is sturdy construction that stays quiet for guests. Target budget is $1,200 with a hard cap of $1,800. She prefers a classic wood tone and a clean platform silhouette. Secondary preferences include under-bed clearance for occasional storage and slats suitable for a foam or hybrid mattress.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[solid wood quality that doesn\u2019t feel cheap]].",
+        "It needs [[sturdy, quiet construction]].",
+        "I\u2019m aiming for [[around $1,200, max $1,800]].",
+        "I prefer [[a simple platform silhouette]].",
+        "A warm wood tone is [[important]].",
+        "Some under-bed space is [[nice]].",
+        "I need [[good slats for my mattress type]]."
+      ]
+    },
+    {
+      "id": "bed_088",
+      "gender": "male",
+      "background": "Apartment dweller who wants a bed frame that can handle vigorous movement without noise.",
+      "ground_truth_need": "He wants an extremely sturdy bed frame that won\u2019t squeak or shift during vigorous movement, with rigidity and stability as the top priority. Next is noise elimination because he has neighbors close by. Target budget is $1,000 with a hard cap of $1,600, and he\u2019ll spend more for proven heavy-duty designs. He prefers steel frames or very robust wood joinery, and he wants something not too hard to move if he relocates. Secondary preferences include strong center support and retightenable hardware.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a frame that won\u2019t move or wobble during vigorous activity]].",
+        "It must also be [[quiet with no squeaks]].",
+        "I\u2019m budgeting [[around $1,000, max $1,600]].",
+        "I prefer [[heavy-duty steel or very robust joinery]].",
+        "Strong center support is [[important]].",
+        "I want [[hardware that can be retightened]].",
+        "I\u2019d like [[reasonable move-friendliness]]."
+      ]
+    },
+    {
+      "id": "bed_089",
+      "gender": "unspecified",
+      "background": "Sleeps on a foam mattress and wants a frame that supports it correctly without a box spring.",
+      "ground_truth_need": "They need an affordable platform bed frame with slats that properly support a foam mattress, with slat spacing/support as the top priority to prevent sagging. Next is overall sturdiness so the frame doesn\u2019t flex. Target budget is $280 with a hard cap of $400. They prefer simple assembly and a lightweight design for moving. Secondary preferences include quiet performance and a neutral look.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[slats that properly support a foam mattress]].",
+        "It also needs [[a sturdy frame that doesn\u2019t flex]].",
+        "I\u2019m aiming for [[around $280, max $400]].",
+        "I want [[simple assembly]].",
+        "Lightweight design helps with [[moving]].",
+        "Quiet performance is [[important]].",
+        "I prefer [[a neutral look]]."
+      ]
+    },
+    {
+      "id": "bed_090",
+      "gender": "female",
+      "background": "Lives in a small home and wants to maximize storage without making the room feel crowded.",
+      "ground_truth_need": "She wants a queen storage bed that provides meaningful drawer space, with storage as the top priority due to limited closets. Next is a sturdy frame that doesn\u2019t shake, since drawers add stress to construction. Target budget is $1,400 with a hard cap of $1,900. She prefers a wood look and wants drawers that open smoothly and don\u2019t derail. Secondary preferences include a headboard option and easy-to-clean surfaces.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a frame with real storage drawers]].",
+        "It needs [[sturdy construction that won\u2019t shake]].",
+        "I\u2019m budgeting [[around $1,400, max $1,900]].",
+        "I prefer [[a wood look]].",
+        "Drawers should [[open smoothly without sticking]].",
+        "A headboard option is [[nice]].",
+        "I want [[easy-to-clean surfaces]]."
+      ]
+    },
+    {
+      "id": "bed_091",
+      "gender": "male",
+      "background": "Relocating to a new apartment and trying to keep big purchases under control.",
+      "ground_truth_need": "He needs a queen bed frame that is sturdy but budget-conscious, with price as the top priority due to multiple simultaneous purchases. Next is avoiding squeaks and wobble so he doesn\u2019t regret the cheaper choice. Target budget is $400 with a hard cap of $550. He prefers metal frames for value and wants quick assembly. Secondary preferences include under-bed storage clearance and headboard compatibility.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[keeping the price under $550]].",
+        "It still needs [[no wobble and no squeaks]].",
+        "I\u2019m aiming for [[around $400, max $550]].",
+        "I prefer [[a metal frame for value]].",
+        "I want [[quick assembly]].",
+        "Some under-bed space is [[useful]].",
+        "Headboard compatibility would be [[nice]]."
+      ]
+    },
+    {
+      "id": "bed_092",
+      "gender": "female",
+      "background": "Has limited mobility and wants an adjustable base to improve comfort and independence.",
+      "ground_truth_need": "She needs an adjustable bed base that reliably raises head and feet to help with comfort and getting out of bed, with dependable adjustability as the top priority. Next is durability and good service support to avoid disruptive repairs. Target budget is $1,900 with a hard cap of $2,800. She prefers quiet motors and a simple remote. Secondary preferences include a stable feel, decent warranty, and compatibility with her current mattress.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[reliable head and foot adjustability]].",
+        "I need [[durability and good service support]].",
+        "I\u2019m budgeting [[around $1,900, max $2,800]].",
+        "Quiet motors are [[important]].",
+        "I prefer [[a simple remote]].",
+        "It should feel [[stable and secure]].",
+        "Compatibility with my mattress is [[important]]."
+      ]
+    },
+    {
+      "id": "bed_093",
+      "gender": "unspecified",
+      "background": "Minimalist renter who wants under-bed storage but hates bulky frames and sharp edges.",
+      "ground_truth_need": "They want a minimalist platform bed that provides at least a few inches of under-bed storage, with structural soundness as the top priority because creaks drive them crazy. Next is a footprint that avoids toe-stubbing and sharp corners. Target budget is $900 with a hard cap of $1,500 depending on materials. They prefer solid wood or well-built veneer (not MDF) and want a flush platform edge. Secondary preferences include quiet hardware and moderate clearance for bins.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a structurally sound frame that won\u2019t creak]].",
+        "I need [[a design that avoids toe-stubbing and sharp corners]].",
+        "I\u2019m aiming for [[around $900, max $1,500]].",
+        "I want [[some under-bed storage clearance]].",
+        "I prefer [[solid wood or good veneer, not MDF]].",
+        "A flush platform edge is [[important]].",
+        "I\u2019d like [[hardware that stays tight and quiet]]."
+      ]
+    },
+    {
+      "id": "bed_094",
+      "gender": "male",
+      "background": "Lives in a suburban home and is upgrading to a king bed with storage needs.",
+      "ground_truth_need": "He needs a king platform bed frame that is extremely sturdy and provides substantial under-bed storage clearance, with strength as the top priority because he has had frames fail before. Next is storage clearance for bins (around a foot or more). Target budget is $1,200 with a hard cap of $1,800. He prefers heavy-duty metal construction and wants no squeaks or shifting. Secondary preferences include easy assembly and slats that support a foam mattress.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[an extremely sturdy king frame]].",
+        "I also need [[significant under-bed clearance for storage]].",
+        "I\u2019m budgeting [[around $1,200, max $1,800]].",
+        "I prefer [[heavy-duty metal construction]].",
+        "It must be [[quiet with no shifting]].",
+        "Assembly should be [[straightforward]].",
+        "I need [[slats that support a foam mattress]]."
+      ]
+    },
+    {
+      "id": "bed_095",
+      "gender": "female",
+      "background": "Lives in a small house and wants a bed solution for a kid\u2019s room that will last.",
+      "ground_truth_need": "She needs a bunk bed for two children, with safety and durability as the top priorities. The frame must be stable, have secure guardrails, and a ladder that\u2019s safe for kids. Target budget is $900 with a hard cap of $1,400. She prefers easy-to-clean finishes and a design that can convert later if needed. Secondary preferences include built-in storage and a neutral look.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[kid safety with strong rails and ladder]].",
+        "It needs [[durable construction for years of use]].",
+        "I\u2019m budgeting [[around $900, max $1,400]].",
+        "I want [[a stable frame with minimal wobble]].",
+        "Easy-to-clean finishes are [[important]].",
+        "Conversion flexibility would be [[nice]].",
+        "Built-in storage is [[a bonus]]."
+      ]
+    },
+    {
+      "id": "bed_096",
+      "gender": "unspecified",
+      "background": "Suffers from insomnia and is prioritizing any setup improvements that reduce sleep disruptions.",
+      "ground_truth_need": "They want a bed frame that reduces disturbances, with motion stability as the top priority so the bed doesn\u2019t shake when they toss and turn. Next is eliminating squeaks and rattles. Target budget is $1,100 with a hard cap of $1,600. They prefer heavy frames with solid slats and want a clean, calming aesthetic. Secondary preferences include easy assembly and compatibility with a thicker mattress.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[a frame that stays steady when I move a lot]].",
+        "I need [[no squeaks or rattles]].",
+        "I\u2019m aiming for [[around $1,100, max $1,600]].",
+        "I prefer [[a heavier frame with solid slats]].",
+        "A calming look is [[important]].",
+        "Easy assembly helps because [[I don\u2019t want a project]].",
+        "It should work well with [[a thicker mattress]]."
+      ]
+    },
+    {
+      "id": "bed_097",
+      "gender": "male",
+      "background": "Furnishing a new bedroom and wants a simple metal frame that fits correctly and lasts.",
+      "ground_truth_need": "He needs a straightforward metal bed frame for an existing mattress and foundation, with correct fit and compatibility as the top priority after bad experiences with mismatched frames. Next is durability and stability so it doesn\u2019t flex. Target budget is $250 with a hard cap of $450. He wants a frame that allows headboard attachment and doesn\u2019t require special parts. Secondary preferences include easy returns and clear sizing specs.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[a metal frame that fits correctly with my foundation]].",
+        "I need [[durability and stability]].",
+        "I\u2019m budgeting [[around $250, max $450]].",
+        "It should [[allow headboard attachment]].",
+        "I want [[clear sizing specs before I buy]].",
+        "Easy returns are [[important]].",
+        "I prefer [[a simple, no-frills design]]."
+      ]
+    },
+    {
+      "id": "bed_098",
+      "gender": "female",
+      "background": "Lives in a shared home and wants to upgrade from a mattress-on-the-floor setup.",
+      "ground_truth_need": "She wants a wooden bed frame that feels adult and presentable, with aesthetics and social comfort as the top priority because she\u2019s tired of the mattress-on-the-floor vibe. Next is solid construction so it doesn\u2019t creak. Target budget is $800 with a hard cap of $1,200. She prefers a warm wood look and simple craftsmanship. Secondary preferences include easy evaluation of wood quality, moderate under-bed clearance, and minimal sharp corners.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My main priority is [[a wooden frame that looks adult and presentable]].",
+        "It also needs [[solid construction that doesn\u2019t creak]].",
+        "I\u2019m aiming for [[around $800, max $1,200]].",
+        "I prefer [[a warm, natural wood look]].",
+        "I want [[craftsmanship that feels well-made]].",
+        "Some under-bed space is [[nice]].",
+        "I\u2019d like [[no sharp corners]]."
+      ]
+    },
+    {
+      "id": "bed_099",
+      "gender": "unspecified",
+      "background": "Budgeting carefully while upgrading a full-bedroom setup for better sleep and durability.",
+      "ground_truth_need": "They want a complete bed setup mindset but are focusing first on the frame, with value and durability as the top priorities. The frame must be sturdy, not squeak, and support a queen mattress well. Target budget is $650 with a hard cap of $1,000. They prefer a platform frame to avoid extra components and want something that can last 5\u201310 years. Secondary preferences include neutral styling, easy assembly, and good warranty coverage.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[strong value without sacrificing durability]].",
+        "It needs [[sturdy, no-squeak performance]].",
+        "I\u2019m budgeting [[around $650, max $1,000]].",
+        "I prefer [[a platform frame to avoid extra pieces]].",
+        "I want [[5\u201310 years of reliable use]].",
+        "Neutral styling is [[important]].",
+        "A good warranty is [[nice to have]]."
+      ]
+    },
+    {
+      "id": "bed_100",
+      "gender": "male",
+      "background": "Caregiver for an older relative and prioritizes comfort features that improve daily life.",
+      "ground_truth_need": "He needs an adjustable bed base for an older adult, with reliability of the motorized functions as the top priority because failures would be disruptive. Next is comfort functionality\u2014head and foot elevation plus optional massage. Target budget is $2,200 with a hard cap of $3,200. He values good customer service, in-home support options, and a straightforward remote. Secondary preferences include quiet operation, stable frame feel, and a warranty that covers parts and labor.",
+      "context_trail": [
+        "I\u2019m looking for a bed.",
+        "My top priority is [[an adjustable base that\u2019s reliable and not prone to breakdowns]].",
+        "I need [[head and foot elevation for comfort]].",
+        "I\u2019m budgeting [[around $2,200, max $3,200]].",
+        "Good customer service is [[important]].",
+        "I prefer [[a simple remote that\u2019s easy to use]].",
+        "Quiet operation matters because [[it\u2019s used at night]].",
+        "A strong warranty that covers labor is [[a big plus]]."
+      ]
+    }
+  ]
+}

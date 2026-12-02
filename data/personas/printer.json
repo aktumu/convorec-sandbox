@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "printer_001",
+      "gender": "female",
+      "background": "Undergraduate living off-campus prints coursework weekly in a small desk nook and hates troubleshooting gadgets. ",
+      "ground_truth_need": "She needs a dependable monochrome laser printer for schoolwork that can reliably output 50\u2013100-page batches without jams, random errors, or driver drama. The top priority is consistent, no-fuss printing; scanning is nice but not essential. She wants decent speed, clear text, and a paper tray that won\u2019t feel flimsy. Wireless printing is a plus, but she can use USB if it improves reliability. She targets $180 and will not exceed $250 total. She dislikes subscription ink programs and wants predictable toner costs and easy replacement.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[something that just prints reliably without random errors or constant fixes]].",
+        "I need [[clean, fast black-and-white text for long batches like 50\u2013100 pages]].",
+        "I\u2019d strongly prefer [[laser instead of inkjet so I\u2019m not dealing with dried-out cartridges]].",
+        "It would help if it has [[basic scanning built in]].",
+        "I\u2019d like [[Wi-Fi printing so I can print from my laptop without plugging in]].",
+        "I can\u2019t go over [[$250 maximum all-in]].",
+        "I\u2019d rather avoid [[any ink/toner subscription or \u201csmart\u201d lockout schemes]]."
+      ]
+    },
+    {
+      "id": "printer_002",
+      "gender": "male",
+      "background": "Remote worker shares a home office with a partner and prints forms, labels, and occasional color charts for errands.",
+      "ground_truth_need": "He wants an all-in-one printer for a two-person household, mainly for documents and occasional color graphs, not photos. The biggest driver is low maintenance: it should connect easily, stay connected, and not require frequent cleaning cycles. Copy/scan is required for paperwork, while fax is unnecessary. He prefers Wi-Fi and mobile printing, with automatic duplex as a strong preference to save paper. He targets $220 and will not exceed $320. He also cares about reasonable consumable costs and wants to avoid printers known for constant error codes or finicky app setups.",
+      "context_trail": [
+        "Need a printer.",
+        "I really want [[an all-in-one with scanning and copying built in]].",
+        "The most important thing after that is [[low maintenance\u2014no constant cleaning cycles or weird error codes]].",
+        "I\u2019d like [[reliable Wi-Fi that doesn\u2019t drop off the network]].",
+        "I prefer [[automatic duplex printing]].",
+        "I want [[mobile printing from phones without complicated setup]].",
+        "Please keep it [[under $320 max, ideally closer to $220]].",
+        "I\u2019d rather not deal with [[expensive consumables that run out quickly]]."
+      ]
+    },
+    {
+      "id": "printer_003",
+      "gender": "non-binary",
+      "background": "Freelance designer prints drafts at home a few times a month and keeps most work digital between gigs.",
+      "ground_truth_need": "They need a color printer with good-looking graphics for client-ready drafts like resumes, pitch decks, and simple vector art proofs, plus a scanner for occasional signatures. Because they print infrequently, the key requirement is that ink/toner won\u2019t dry out or clog after months of sitting idle; they would accept higher upfront cost to avoid wasted cartridges. Wi-Fi printing is preferred. They target $350 with a hard max of $500. Photo printing is not the goal, but color consistency and crisp text on plain paper matter. They dislike printers that demand frequent calibration or proprietary-only cartridges.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My dealbreaker is [[it has to work after sitting unused for months without clogged ink or dried-out cartridges]].",
+        "I need [[color output that looks professional for presentations and resumes]].",
+        "I want [[a built-in scanner for occasional paperwork]].",
+        "I\u2019d like [[Wi-Fi printing so I can place it anywhere]].",
+        "I\u2019m willing to pay more upfront, but only up to [[$500 maximum]].",
+        "I prefer [[laser or another low-clog technology over traditional inkjet]].",
+        "I\u2019d rather avoid [[printers that force frequent calibration or waste ink on maintenance routines]]."
+      ]
+    },
+    {
+      "id": "printer_004",
+      "gender": "female",
+      "background": "Parent managing household paperwork prints a few pages weekly and needs quick copies for school and medical forms.",
+      "ground_truth_need": "She needs a simple, dependable all-in-one for home paperwork: printing forms, permission slips, and occasional color highlights, plus scanning/copying is required. The top priority is ease of use for the whole family\u2014straightforward setup, clear buttons, and predictable behavior. Wi-Fi printing from phones is important, and she wants the device to wake quickly and not \u201cgo offline\u201d randomly. She targets $170 and will not exceed $250. She prefers automatic document feeder for scanning multiple pages, but can live without duplex if reliability stays high. She dislikes tiny, expensive cartridges that empty fast.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The biggest thing is [[it needs to be simple and dependable for everyday household forms]].",
+        "I need [[scan and copy built in]].",
+        "I\u2019d really like [[phone printing over home Wi-Fi]].",
+        "I can\u2019t deal with [[a printer that randomly shows \u201coffline\u201d or refuses to wake up]].",
+        "I want [[reasonably sized cartridges so I\u2019m not replacing ink constantly]].",
+        "I need it to stay within [[$250 maximum]].",
+        "If possible, I\u2019d like [[an automatic document feeder for multi-page scanning]]."
+      ]
+    },
+    {
+      "id": "printer_005",
+      "gender": "male",
+      "background": "Graduate student in a tiny apartment wants a compact setup and prints mostly black-and-white readings and forms.",
+      "ground_truth_need": "He wants a small, straightforward printer that fits on a narrow shelf and doesn\u2019t require frequent attention. Primary need is reliable monochrome document printing; scanning is optional. He prefers wireless printing from a laptop, but would accept USB for a smaller footprint. He prints a few times a week, typically under 30 pages per session. He targets $90 and won\u2019t go above $130. He strongly prefers laser for crisp text and lower hassle, but if that exceeds budget, he\u2019ll prioritize reliability and low running cost over color. He dislikes bulky all-in-ones and complicated app-only setup.",
+      "context_trail": [
+        "Need a printer.",
+        "My top constraint is [[it has to be compact enough for a small apartment shelf]].",
+        "I mainly need [[reliable black-and-white document printing]].",
+        "I\u2019d like [[simple setup without relying on a buggy phone app]].",
+        "I prefer [[laser for sharp text and less fuss]].",
+        "Wireless would be great, but I can live with it if it at least has [[USB printing that just works]].",
+        "Please keep it [[under $130 max]].",
+        "I\u2019d rather not pay for [[expensive refills that run out quickly]]."
+      ]
+    },
+    {
+      "id": "printer_006",
+      "gender": "unspecified",
+      "background": "Small business owner prints invoices daily and needs a workhorse device that won\u2019t stall during customer pickups.",
+      "ground_truth_need": "They need a durable monochrome laser printer that can handle frequent daily printing without paper jams, overheating, or cryptic error states. Automatic duplex is required for invoices and packing slips, and reliable Wi-Fi is strongly preferred, though Ethernet is acceptable if it improves uptime. They don\u2019t need scanning or color. They target $280 with a hard max of $450 because downtime is costly. They prefer a higher-capacity paper tray and consistent print speed. They dislike consumer inkjets and want toner that lasts, with readily available replacement parts like rollers if needed.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The dealbreaker is [[it must be a reliable workhorse for daily business printing with minimal downtime]].",
+        "I need [[automatic duplex printing]].",
+        "I want [[monochrome laser, not inkjet]].",
+        "I\u2019d prefer [[Ethernet or rock-solid Wi-Fi so it stays connected]].",
+        "I want [[a higher-capacity paper tray to avoid constant refilling]].",
+        "My hard cap is [[$450 max]].",
+        "I want [[long-lasting toner with easy-to-find replacements]]."
+      ]
+    },
+    {
+      "id": "printer_007",
+      "gender": "female",
+      "background": "Home office manager for a family of four prints school packets and occasional color flyers for community events.",
+      "ground_truth_need": "She needs a color all-in-one for a busy home office used by multiple people, with reliable printing and scanning/copying for school and community paperwork. Priority one is network reliability and multi-user friendliness\u2014everyone should be able to print without reconnecting every time. Color is needed for simple flyers but not photo-grade. She wants an automatic document feeder and prefers duplex. She targets $300 and will not exceed $450. Consumable costs matter: she wants reasonably priced ink/toner and avoids printers known for guzzling ink on maintenance. She also wants quiet operation since the printer sits near a shared living space.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My biggest need is [[reliable multi-user wireless printing that doesn\u2019t constantly disconnect]].",
+        "I need [[scan and copy features for school paperwork]].",
+        "I do need [[color printing for simple flyers and charts]].",
+        "An [[automatic document feeder]] would save me a lot of time.",
+        "I\u2019d prefer [[duplex printing to cut down on paper]].",
+        "I need it under [[$450 maximum]].",
+        "I want [[reasonable refill costs and not a printer that wastes ink on maintenance]]."
+      ]
+    },
+    {
+      "id": "printer_008",
+      "gender": "male",
+      "background": "Music teacher prints sheet music weekly and occasionally needs color accents for lesson materials and rehearsal notes.",
+      "ground_truth_need": "He needs a home printer that handles lots of sheet music\u2014clean staff lines, accurate registration, and dependable feeding for multi-page jobs. Color is useful for highlighting parts but not for photo printing. A scanner is a plus for archiving marked-up pages. He prefers Wi-Fi printing from a laptop and wants a printer that doesn\u2019t jam when printing 30\u201360 pages at a time. He targets $160 and won\u2019t exceed $250. Running costs matter because he prints often; he prefers efficient ink/toner usage and avoids printers that chew through cartridges quickly.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[sharp, consistent line quality for printing sheet music without smudging or broken staff lines]].",
+        "I often print in batches, so I need [[reliable paper feeding for 30\u201360 pages at a time]].",
+        "I\u2019d like [[some color capability for occasional highlights]].",
+        "Wi-Fi is important because I want [[wireless printing from my laptop]].",
+        "If possible, I\u2019d like [[a built-in scanner for archiving marked-up pages]].",
+        "I need to keep it [[under $250 max]].",
+        "I want [[efficient consumables so the ink/toner doesn\u2019t disappear fast]]."
+      ]
+    },
+    {
+      "id": "printer_009",
+      "gender": "female",
+      "background": "Frequent traveler prints only a few times per year but needs the printer to work immediately for last-minute forms.",
+      "ground_truth_need": "She wants a printer that can sit idle for long stretches and still print correctly the moment she needs a one-page document for travel, insurance, or government forms. Reliability after inactivity is the main requirement; she\u2019s tired of inkjets that clog and waste cartridges. She can accept monochrome-only if that improves consistency, but scanning/copying would be convenient. She prefers Wi-Fi printing from a phone. She targets $240 and will not exceed $380. She values quick first-page-out and a straightforward interface, and she dislikes devices that require constant firmware/app updates to function.",
+      "context_trail": [
+        "Need a printer.",
+        "The key thing is [[it must print perfectly even if I haven\u2019t used it for 6+ months]].",
+        "I strongly prefer [[no ink clogs or dried cartridges, so laser is ideal]].",
+        "I\u2019m okay with it being [[black-and-white only if that\u2019s more dependable]].",
+        "I\u2019d like [[Wi-Fi printing from my phone]].",
+        "A [[scanner/copier built in]] would be convenient for forms.",
+        "I can spend up to [[$380 max]].",
+        "I want [[minimal dependence on apps or frequent updates just to print]]."
+      ]
+    },
+    {
+      "id": "printer_010",
+      "gender": "male",
+      "background": "MacBook user in a minimalist apartment wants a seamless setup and prints occasional contracts and shipping labels.",
+      "ground_truth_need": "He needs a wireless printer that plays nicely with macOS and iPhone printing, with stable Wi-Fi and simple driver behavior. The biggest priority is connection reliability and fast, interruption-free printing when he hits print. He mostly prints monochrome documents and labels, with only occasional color needs; scanning is optional. He wants a durable device and is willing to pay for quality, targeting $260 with a hard max of $450. He dislikes printers that require creating accounts, subscriptions, or invasive companion apps. Compact size is a nice-to-have but secondary to reliability.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top need is [[seamless printing from a MacBook and iPhone over Wi-Fi]].",
+        "I can\u2019t deal with [[a printer that drops connections or pauses mid-job]].",
+        "I mostly need [[quick, crisp text for documents and labels]].",
+        "I prefer [[a durable model built to last, not a disposable gadget]].",
+        "I want to avoid [[printers that force account creation or subscription features]].",
+        "Budget isn\u2019t tight, but I\u2019d like to stay under [[$450 max]].",
+        "If it\u2019s possible without tradeoffs, I\u2019d like [[a compact footprint]]."
+      ]
+    },
+    {
+      "id": "printer_011",
+      "gender": "female",
+      "background": "Community volunteer prints event packets monthly and needs scanning for sign-in sheets and reimbursements.",
+      "ground_truth_need": "She needs a reliable all-in-one for document printing plus scanning, with occasional color for simple handouts. The primary requirement is low hassle: it should be easy to replace consumables and shouldn\u2019t throw frequent paper or cartridge errors. She prints in bursts\u2014sometimes 80 pages in a weekend\u2014so it must tolerate bigger jobs. Wi-Fi is important for flexible placement. She targets $200 and will not exceed $300. She prefers duplex but can sacrifice it for reliability. She dislikes printers that waste ink on automatic cleaning or report empty cartridges too early.",
+      "context_trail": [
+        "I want a printer.",
+        "My main priority is [[a low-maintenance printer that doesn\u2019t constantly jam or throw error messages]].",
+        "I need [[scan functionality for paperwork and sign-in sheets]].",
+        "It should handle [[occasional big batches like 80 pages without choking]].",
+        "I\u2019d like [[Wi-Fi printing so I can move it around the room]].",
+        "Some [[basic color printing]] would be helpful for handouts.",
+        "I\u2019m trying to keep it [[under $300 max]].",
+        "I\u2019d prefer [[consumables that don\u2019t run out or get flagged \u201cempty\u201d too quickly]]."
+      ]
+    },
+    {
+      "id": "printer_012",
+      "gender": "male",
+      "background": "New homeowner setting up a basic office prints tax documents and occasional manuals and wants to stop replacing printers frequently.",
+      "ground_truth_need": "He wants a straightforward, reliable printer that won\u2019t need replacement every couple of years due to mysterious failures. Primary requirement is durability and consistent performance for standard documents; color is not important. He would like a scanner for occasional recordkeeping but can compromise if it raises complexity. He prefers laser for predictable results and low maintenance. Wireless is a plus, but stability matters more than features. He targets $230 with a hard cap of $350. He dislikes printers that are expensive to repair or that use tiny cartridges with high cost per page.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "What matters most is [[long-term reliability so I\u2019m not replacing another printer in a year or two]].",
+        "I mainly need [[simple document printing, mostly black and white]].",
+        "I prefer [[laser because I want low maintenance and consistent results]].",
+        "A [[scanner built in]] would be nice for records.",
+        "I\u2019d like [[stable wireless printing, but only if it doesn\u2019t reduce reliability]].",
+        "I\u2019d like to keep it under [[$350 max]].",
+        "I want [[reasonable cost per page and no overpriced \u201crepairs cost more than replacement\u201d situation]]."
+      ]
+    },
+    {
+      "id": "printer_013",
+      "gender": "female",
+      "background": "College student on a tight budget prints occasional assignments and scholarship forms and shares space with roommates.",
+      "ground_truth_need": "She needs the cheapest printer that is still dependable enough for school documents. Budget is the top driver: she targets $70 and will not exceed $110, including any starter supplies. She prints mostly black-and-white, a few pages at a time, with occasional longer packets near deadlines. She wants simple setup and would like wireless printing, but she\u2019ll accept USB to stay within budget. She is wary of printers with extremely expensive cartridges and wants refills that are easy to find. She dislikes printers that refuse to print due to \u201clow ink\u201d warnings when black text is all she needs.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "I need it to be [[under $110 max, ideally around $70]].",
+        "Even at that price, it has to be [[reliable enough that it won\u2019t fail right before a deadline]].",
+        "I mostly print [[black-and-white assignments and forms]].",
+        "I\u2019d like [[wireless printing]], but I can compromise if needed.",
+        "I want [[cartridges/toner that aren\u2019t ridiculously expensive to replace]].",
+        "I can\u2019t deal with [[printers that block printing because of \u201clow ink\u201d warnings]].",
+        "I\u2019d prefer [[a small footprint since I share space with roommates]]."
+      ]
+    },
+    {
+      "id": "printer_014",
+      "gender": "non-binary",
+      "background": "Startup founder prints pitch decks and contracts weekly and needs a polished look without spending time babysitting hardware.",
+      "ground_truth_need": "They need a fast, dependable color printer for crisp text and clean graphics on plain paper, plus scanning for signed documents. The primary requirement is speed and stability\u2014no interruptions during time-sensitive printing. They prefer an all-in-one color laser for low maintenance and consistent output. Duplex printing is strongly preferred for contracts. They target $600 and will not exceed $900, prioritizing performance over upfront cost. They also care about reasonable ongoing costs and dislike printers that require proprietary phone apps or constant account logins. Quiet operation is a secondary preference for a shared workspace.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My top priority is [[fast, interruption-free printing when I\u2019m in a rush]].",
+        "I need [[professional-looking color for decks and clean black text for contracts]].",
+        "I want [[an all-in-one with scanning for signed documents]].",
+        "I strongly prefer [[color laser for low maintenance and consistent output]].",
+        "Duplex is important because I print contracts, so [[automatic duplex]] would help.",
+        "I can spend more, but I need to keep it under [[$900 max]].",
+        "I want to avoid [[printers that force app accounts or constant logins]]."
+      ]
+    },
+    {
+      "id": "printer_015",
+      "gender": "male",
+      "background": "Retiree printing recipes and occasional letters wants something familiar, dependable, and easy to operate without tech headaches.",
+      "ground_truth_need": "He needs a simple printer for light home use: recipes, letters, and basic forms. The primary driver is ease of use\u2014clear controls, straightforward setup, and predictable behavior. He would like an all-in-one with scanning/copying for occasional paperwork, but he does not need fax or photo features. Wi-Fi is helpful but not required if it complicates things. He targets $140 and will not exceed $220. He prefers a model with decent support and readily available cartridges/toner. He dislikes complicated touchscreens, noisy warm-up routines, and printers that demand frequent firmware updates.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The main thing is [[it must be easy to use with straightforward controls]].",
+        "I\u2019d like [[scan and copy]] for occasional paperwork.",
+        "I don\u2019t need extras like fax, so I want [[a simple, no-frills setup]].",
+        "I\u2019d prefer [[quiet operation]], since it\u2019s near my living space.",
+        "Wi-Fi is nice, but only if it\u2019s [[simple wireless setup without constant reconnecting]].",
+        "I\u2019d like to keep it under [[$220 max]].",
+        "I want [[cartridges or toner that are easy to find and replace]]."
+      ]
+    },
+    {
+      "id": "printer_016",
+      "gender": "female",
+      "background": "Teacher with limited prep time prints classroom packets and quizzes and needs a dependable machine that won\u2019t jam mid-stack.",
+      "ground_truth_need": "She needs a printer that can reliably crank out classroom packets\u2014often 100+ pages\u2014without frequent jams, misfeeds, or overheating. Print quality should be crisp for text and simple diagrams; color is optional and secondary. She prefers monochrome laser for speed and low maintenance, and duplex would be helpful but is not mandatory. Wireless printing is useful, though she can use USB if it increases reliability. She targets $300 with a hard cap of $450. She wants high-yield consumables and dislikes frequent cartridge changes and printers that slow down dramatically during long jobs.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top need is [[reliable long-run printing for big classroom packets without constant jams]].",
+        "I want [[fast printing that doesn\u2019t crawl during 100+ page jobs]].",
+        "I prefer [[monochrome laser for low maintenance and crisp text]].",
+        "High-yield refills matter because I want [[toner that lasts a long time]].",
+        "Duplex would be helpful, so [[automatic duplex printing]] is a plus.",
+        "I can spend up to [[$450 max]].",
+        "Wireless is nice, but I mainly need [[a stable connection that won\u2019t drop mid-job]]."
+      ]
+    },
+    {
+      "id": "printer_017",
+      "gender": "non-binary",
+      "background": "Apartment dweller sells online occasionally and prints shipping labels and receipts, needing quick output without taking much desk space.",
+      "ground_truth_need": "They need a compact printer primarily for shipping labels and basic receipts, with sharp black text and reliable feeding of label sheets. The top priority is compatibility with common shipping workflows and consistent results\u2014no smearing or misalignment. Color is unnecessary; scanning is optional. They prefer Wi-Fi printing from a laptop, but speed and reliability matter more. They target $120 and will not exceed $200. They prefer a printer that doesn\u2019t require special proprietary label rolls and can handle standard letter paper too. They dislike printers that frequently \u201csleep\u201d and then take ages to wake.",
+      "context_trail": [
+        "Need a printer.",
+        "My main priority is [[clean, reliable printing for shipping labels without smears or alignment issues]].",
+        "I need [[a compact footprint for a small desk]].",
+        "I only need [[black-and-white printing]].",
+        "I want [[reliable feeding of label sheets and regular paper]].",
+        "Wi-Fi would help, so [[wireless printing from my laptop]] is preferred.",
+        "I\u2019d like to stay under [[$200 max]].",
+        "I can\u2019t deal with [[printers that sleep too aggressively and take forever to wake]]."
+      ]
+    },
+    {
+      "id": "printer_018",
+      "gender": "male",
+      "background": "IT-averse roommate household shares one printer and wants to minimize drama, costs, and app-based setup fights.",
+      "ground_truth_need": "He wants a shared household printer that \u201cjust works\u201d for multiple users with minimal setup and minimal maintenance. Reliability is the top priority, followed by easy network access for phones and laptops. They mostly print black-and-white documents, with occasional color pages acceptable but not required. Scanning is nice but optional. He targets $200 and will not exceed $300. Running costs should be reasonable and predictable, and he wants to avoid models that require subscription ink programs or force registration. He dislikes printers that are overly picky about third-party refills or frequently show cryptic error codes.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The biggest requirement is [[reliability\u2014no cryptic errors or constant troubleshooting]].",
+        "It needs to work well for [[multiple users in the same house]].",
+        "I\u2019d like [[easy Wi-Fi printing for both phones and laptops]].",
+        "I mostly need [[black-and-white documents]], so color isn\u2019t a must.",
+        "I want to avoid [[subscription ink programs or forced registration]].",
+        "I need it to stay under [[$300 max]].",
+        "I\u2019d like [[predictable refill costs and less picky behavior about consumables]]."
+      ]
+    },
+    {
+      "id": "printer_019",
+      "gender": "female",
+      "background": "Part-time student and caregiver prints medical forms and school documents and wants something dependable without wasting money on cartridges.",
+      "ground_truth_need": "She needs a printer for mostly black-and-white forms and occasional color highlights, with scanning required for uploading paperwork. The key priority is ink/toner efficiency and low total cost of ownership, because she prints regularly and has been burned by cartridges that empty quickly. She wants consistent, jam-free performance for 20\u201340 page runs. Wi-Fi printing is preferred for convenience, but reliability matters more. She targets $180 and will not exceed $275. She dislikes printers that refuse to print when one color is empty, and she wants clear warnings without lockouts.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My top priority is [[low running costs\u2014cartridges or toner that lasts and doesn\u2019t cost a fortune]].",
+        "I need [[a scanner for uploading forms]].",
+        "It has to be [[reliable for 20\u201340 page runs without jamming]].",
+        "I\u2019d prefer [[Wi-Fi printing for convenience]].",
+        "I want to avoid [[printers that block printing because a color cartridge is empty]].",
+        "I can\u2019t go over [[$275 max]].",
+        "I want [[clear, honest supply warnings without \u201cgotcha\u201d lockouts]]."
+      ]
+    },
+    {
+      "id": "printer_020",
+      "gender": "unspecified",
+      "background": "Home office for a side hustle prints occasional color marketing drafts and needs an all-in-one that won\u2019t be a headache to maintain.",
+      "ground_truth_need": "They need an all-in-one color printer for occasional marketing drafts, invoices, and scanning receipts, but they don\u2019t print photos. The primary driver is overall reliability and sane maintenance\u2014no constant head cleaning, no random \u201cservice required\u201d errors, and no finicky cartridges. They prefer Wi-Fi and want decent color for charts and simple branding. Automatic duplex is a bonus. They target $260 and will not exceed $400. They also care about shelf-life of supplies since printing is sporadic, and they dislike printers that waste ink during idle maintenance or require expensive repairs.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[reliable day-to-day operation without constant maintenance or random failures]].",
+        "I need [[an all-in-one with scanning for receipts and paperwork]].",
+        "I want [[decent color for charts and simple marketing drafts]].",
+        "I\u2019d like [[Wi-Fi printing so it\u2019s easy to place in my office]].",
+        "Since I print sporadically, I need [[supplies that won\u2019t dry out or go bad quickly]].",
+        "I\u2019m aiming for [[$400 maximum]].",
+        "If possible, I\u2019d like [[automatic duplex printing]]."
+      ]
+    },
+    {
+      "id": "printer_021",
+      "gender": "male",
+      "background": "Law student prints dense case readings daily and studies in a quiet shared apartment.",
+      "ground_truth_need": "He needs a fast, dependable monochrome printer for heavy daily document printing, often hundreds of pages per week. The top priority is speed and consistency, with no slowdowns or overheating during long print runs. Duplex printing is very important to cut paper usage. He does not need color or scanning. Noise level matters because he prints late at night. He targets $220 and will not exceed $350. He prefers laser technology for crisp text and predictable results, and wants toner that lasts a long time. He dislikes printers that pause mid-job or require frequent restarts.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[fast, consistent printing for large volumes of text-heavy documents]].",
+        "I really need [[automatic duplex to save paper]].",
+        "I only need [[black-and-white output]].",
+        "I want [[quiet operation for late-night printing]].",
+        "I prefer [[laser for speed and reliability]].",
+        "I need it to stay under [[$350 max]].",
+        "I want [[long-lasting toner so I\u2019m not constantly replacing it]]."
+      ]
+    },
+    {
+      "id": "printer_022",
+      "gender": "female",
+      "background": "Craft hobbyist prints templates and patterns at home and occasionally scans hand-drawn designs.",
+      "ground_truth_need": "She needs a printer primarily for templates, sewing patterns, and craft layouts, with accurate scaling and consistent alignment. The most important factor is print accuracy\u2014no shrinking, stretching, or misalignment between pages. Scanning is required for digitizing sketches. Color is useful but not photo-critical. She prefers inkjet for flexibility with paper types, but wants one that doesn\u2019t clog easily. She targets $180 and will not exceed $280. Wireless printing is helpful, and she wants straightforward software controls. She dislikes printers that auto-resize documents or force borderless defaults.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "The most important thing is [[accurate scaling so templates print at true size]].",
+        "I need [[consistent alignment across multiple pages]].",
+        "I want [[a built-in scanner for digitizing sketches]].",
+        "Some [[color printing]] is helpful for patterns.",
+        "I\u2019d like [[wireless printing with simple controls]].",
+        "I need to keep it under [[$280 max]].",
+        "I want to avoid [[printers that auto-resize or force borderless printing]]."
+      ]
+    },
+    {
+      "id": "printer_023",
+      "gender": "unspecified",
+      "background": "Startup intern prints onboarding documents and occasional slides in a small shared office.",
+      "ground_truth_need": "They need a reliable office printer for mixed document use: onboarding packets, spreadsheets, and simple color slides. The top requirement is reliability in a shared environment, where multiple people print from different devices. Color is needed but not at photo quality. Scanning and copying are required. Duplex printing is strongly preferred. They target $300 with a hard max of $500. They want easy network setup and predictable consumable costs. They dislike printers that require frequent driver reinstalls or have inconsistent color output between pages.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The biggest need is [[reliable shared use without connection or driver issues]].",
+        "I need [[scan and copy features]].",
+        "I do need [[color printing for slides and charts]].",
+        "I\u2019d really like [[automatic duplex printing]].",
+        "I want [[easy network setup for multiple devices]].",
+        "We need to stay under [[$500 max]].",
+        "I want [[predictable consumable costs without surprises]]."
+      ]
+    },
+    {
+      "id": "printer_024",
+      "gender": "male",
+      "background": "Photographer occasionally prints proofs at home but mainly needs documents and invoices.",
+      "ground_truth_need": "He needs a printer that can handle everyday documents while also producing decent color proofs for client previews, though final prints are outsourced. Color accuracy matters more than speed for those proofs, while text clarity matters for invoices. Scanning is optional. He prefers inkjet for color fidelity but wants one that manages idle time well. He targets $400 and will not exceed $650. Wireless printing is required. He dislikes printers that aggressively clean heads and waste ink, and wants manual control over color settings.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main requirement is [[accurate, consistent color for proof prints]].",
+        "I also need [[sharp text for invoices and paperwork]].",
+        "Wireless is a must, so [[reliable Wi-Fi printing]] is required.",
+        "I prefer [[inkjet for better color fidelity]].",
+        "I want [[manual control over color settings]].",
+        "I can spend up to [[$650 max]].",
+        "I want to avoid [[excessive ink waste from constant cleaning cycles]]."
+      ]
+    },
+    {
+      "id": "printer_025",
+      "gender": "female",
+      "background": "Nonprofit coordinator prints reports monthly and needs scanning for signed volunteer forms.",
+      "ground_truth_need": "She needs a dependable all-in-one printer for reports, volunteer forms, and simple color handouts. Reliability and ease of use are top priorities, since different volunteers may operate it. Scanning with an automatic document feeder is important. Color is secondary but useful. Duplex printing is preferred to save paper. She targets $250 and will not exceed $400. She wants predictable ink or toner costs and dislikes printers that lock features behind subscriptions. Quiet operation is a plus in a shared workspace.",
+      "context_trail": [
+        "I want a printer.",
+        "My top priority is [[easy, reliable operation for multiple people]].",
+        "I need [[scan functionality with an automatic document feeder]].",
+        "Some [[color printing]] is useful for handouts.",
+        "I\u2019d like [[duplex printing to reduce paper use]].",
+        "Quiet operation matters, so [[low noise]] is a plus.",
+        "I need to stay under [[$400 max]].",
+        "I want to avoid [[subscription-based ink or locked features]]."
+      ]
+    },
+    {
+      "id": "printer_026",
+      "gender": "male",
+      "background": "Warehouse manager prints shipping manifests daily in a dusty back-office environment.",
+      "ground_truth_need": "He needs a rugged, dependable monochrome printer that can operate reliably in a less-than-ideal environment with dust and temperature swings. The most important requirement is durability and resistance to jams. Speed is important for daily manifests, and duplex is helpful but not mandatory. He does not need scanning or color. Ethernet connectivity is preferred for stability. He targets $350 and will not exceed $600. He wants high-yield toner and minimal maintenance. He dislikes fragile consumer printers and complex touch interfaces.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The most important thing is [[durability in a rough, dusty office environment]].",
+        "I need [[reliable, jam-resistant paper handling]].",
+        "I only need [[black-and-white printing]].",
+        "Speed matters, so I want [[fast output for daily manifests]].",
+        "I prefer [[Ethernet for a stable connection]].",
+        "Budget-wise, I can go up to [[$600 max]].",
+        "I want [[high-yield toner with minimal maintenance]]."
+      ]
+    },
+    {
+      "id": "printer_027",
+      "gender": "female",
+      "background": "High school student prints assignments weekly and needs something affordable but dependable for deadlines.",
+      "ground_truth_need": "She needs a basic printer for school assignments and occasional longer packets. The main priority is affordability, but it still must be reliable enough to not fail before deadlines. She prints mostly black-and-white, with rare color needs. Wireless printing from a laptop is preferred. Scanning is not required. She targets $90 and will not exceed $140. She wants low-cost refills and dislikes printers that stop printing due to non-critical warnings. Compact size is helpful for her bedroom desk.",
+      "context_trail": [
+        "I need a printer.",
+        "The biggest thing is [[keeping it very affordable]].",
+        "Even so, it has to be [[reliable enough for school deadlines]].",
+        "I mostly print [[black-and-white assignments]].",
+        "I\u2019d like [[wireless printing from my laptop]].",
+        "I want [[cheap, easy-to-find refills]].",
+        "I can\u2019t go over [[$140 max]].",
+        "I need [[a compact size for a small desk]]."
+      ]
+    },
+    {
+      "id": "printer_028",
+      "gender": "non-binary",
+      "background": "Technical writer prints drafts for review and scans annotated pages back into digital files.",
+      "ground_truth_need": "They need a printer for frequent draft printing with very clear text and consistent margins, plus reliable scanning for annotated revisions. The top priority is text clarity and alignment accuracy. Color is not needed. Duplex printing is preferred for drafts. They want a printer that handles moderate weekly volume without slowdown. Wi-Fi is preferred but USB is acceptable if more stable. They target $270 and will not exceed $400. They dislike printers that alter margins or scaling unexpectedly and want predictable output settings.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main need is [[very clear, precise text with consistent margins]].",
+        "I need [[reliable scanning for annotated drafts]].",
+        "I\u2019d prefer [[automatic duplex printing for drafts]].",
+        "I only need [[black-and-white output]].",
+        "Stability matters, so [[a dependable connection]] is important.",
+        "I want to stay under [[$400 max]].",
+        "I want [[predictable scaling without margin or size surprises]]."
+      ]
+    },
+    {
+      "id": "printer_029",
+      "gender": "male",
+      "background": "Real estate agent prints contracts on demand and scans signed pages while traveling between offices.",
+      "ground_truth_need": "He needs a fast, reliable all-in-one printer for contracts, disclosures, and scanning signed documents. The primary requirement is speed and readiness\u2014prints should start immediately without warm-up delays. Duplex printing is important for contracts. Wireless printing from a laptop and phone is required. Color is not essential. He targets $320 and will not exceed $500. He wants a compact but sturdy device and dislikes printers that require frequent recalibration or complicated network reconfiguration.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My top priority is [[fast, ready-to-go printing with minimal warm-up]].",
+        "I need [[scan functionality for signed documents]].",
+        "Duplex matters, so [[automatic duplex printing]] is important.",
+        "I need [[reliable wireless printing from my laptop and phone]].",
+        "I only need [[black-and-white documents]].",
+        "I need to keep it under [[$500 max]].",
+        "I want [[a compact but sturdy build]]."
+      ]
+    },
+    {
+      "id": "printer_030",
+      "gender": "female",
+      "background": "Book club organizer prints reading guides monthly and needs scanning for annotated notes.",
+      "ground_truth_need": "She needs a home printer for monthly reading guides, discussion notes, and scanning handwritten annotations. The key requirement is reliable, hassle-free operation for occasional bursts of 40\u201360 pages. Color is useful for highlights but not critical. She wants an all-in-one with simple controls. Wireless printing is preferred. She targets $160 and will not exceed $260. She dislikes printers that dry out between uses or require long cleaning cycles, and wants reasonable refill costs.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The most important thing is [[reliable printing even if I only use it once or twice a month]].",
+        "I need [[scan functionality for notes and annotations]].",
+        "Some [[color printing]] is helpful for highlights.",
+        "I\u2019d like [[simple controls without confusing menus]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I need it under [[$260 max]].",
+        "I want [[refills that don\u2019t dry out or waste ink]]."
+      ]
+    },
+    {
+      "id": "printer_031",
+      "gender": "male",
+      "background": "Engineering student prints diagrams and problem sets and values precision and consistent output.",
+      "ground_truth_need": "He needs a printer for diagrams, equations, and problem sets where precision matters. The main requirement is sharp line quality and consistent scaling so diagrams remain accurate. Color is occasionally helpful but not essential. Duplex printing is useful. He prefers laser for clarity and reliability. Wireless printing is preferred. He targets $240 and will not exceed $380. He dislikes printers that blur fine lines or alter scaling, and wants stable drivers that work well with technical PDFs.",
+      "context_trail": [
+        "I want a printer.",
+        "My top need is [[sharp, precise line quality for diagrams and equations]].",
+        "I need [[consistent scaling so diagrams stay accurate]].",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "I\u2019d like [[wireless printing from my laptop]].",
+        "I prefer [[laser for clarity and reliability]].",
+        "I need to stay under [[$380 max]].",
+        "I want [[stable drivers that handle technical PDFs well]]."
+      ]
+    },
+    {
+      "id": "printer_032",
+      "gender": "female",
+      "background": "Small daycare operator prints sign-in sheets and learning activities several times a week.",
+      "ground_truth_need": "She needs a dependable printer for daily sign-in sheets, notices, and simple learning activities. The top priority is reliability and easy operation, since staff may use it interchangeably. Color is useful for activities. Scanning and copying are required. Duplex is a nice-to-have. She targets $280 and will not exceed $420. She wants sturdy paper handling and dislikes frequent jams or error messages. Consumable costs matter due to regular printing, and she prefers straightforward replacements.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The most important thing is [[reliable daily printing without jams or errors]].",
+        "I need [[scan and copy built in]].",
+        "I want [[color printing for learning activities]].",
+        "It should be [[easy for multiple staff to use]].",
+        "Duplex would help, so [[automatic duplex printing]] is a plus.",
+        "I need it under [[$420 max]].",
+        "I want [[simple, affordable consumable replacements]]."
+      ]
+    },
+    {
+      "id": "printer_033",
+      "gender": "non-binary",
+      "background": "Zine creator prints short-run booklets and needs consistent alignment and duplex control.",
+      "ground_truth_need": "They need a printer for small zine runs, requiring precise alignment, consistent margins, and reliable duplex control. The primary requirement is print consistency across multiple copies. Color is optional but useful for covers. They do not need scanning. They want manual control over print settings. They target $350 and will not exceed $550. Wireless is nice but not critical. They dislike printers that shift margins between pages or override user-selected duplex settings.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My top priority is [[consistent alignment and margins across multiple copies]].",
+        "I need [[reliable manual duplex control]].",
+        "Some [[color printing]] is helpful for covers.",
+        "I want [[manual control over print settings]].",
+        "I don\u2019t really need [[scanning or copying]].",
+        "I can go up to [[$550 max]].",
+        "I want to avoid [[printers that override or ignore my chosen settings]]."
+      ]
+    },
+    {
+      "id": "printer_034",
+      "gender": "male",
+      "background": "Home renovator prints plans and permits occasionally and needs large, clear documents.",
+      "ground_truth_need": "He needs a printer for permits, contracts, and renovation plans, usually printed infrequently but sometimes in larger sets. The main requirement is clear, legible output for detailed text and diagrams. Color is not necessary. He prefers a printer that works immediately after sitting unused. Scanning is helpful for records. He targets $260 and will not exceed $400. Wireless printing is preferred. He dislikes printers that clog, misprint after idle periods, or require complex recalibration.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The main thing is [[clear, legible output for detailed plans and permits]].",
+        "It has to [[work reliably even after long idle periods]].",
+        "I\u2019d like [[scan functionality for records]].",
+        "I only need [[black-and-white printing]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I want to keep it under [[$400 max]].",
+        "I want [[minimal recalibration or setup fuss]]."
+      ]
+    },
+    {
+      "id": "printer_035",
+      "gender": "female",
+      "background": "Remote HR coordinator prints onboarding packets and scans signed forms weekly.",
+      "ground_truth_need": "She needs an all-in-one printer for onboarding packets, policy documents, and scanning signed forms. The top priority is smooth scanning and reliable document handling. Color is not critical. Duplex printing is strongly preferred. Wireless printing is required. She targets $290 and will not exceed $450. She wants predictable performance and dislikes printers that misfeed during scanning or require frequent resets. Quiet operation is helpful for video calls in the same room.",
+      "context_trail": [
+        "I want a printer.",
+        "My top priority is [[reliable scanning and document handling]].",
+        "I need [[automatic duplex printing]].",
+        "Wireless is required, so [[stable Wi-Fi printing]] matters.",
+        "I mainly need [[black-and-white documents]].",
+        "Quiet operation helps, so [[low noise]] is a plus.",
+        "I need to stay under [[$450 max]].",
+        "I want [[a printer that doesn\u2019t need frequent resets or fixes]]."
+      ]
+    },
+    {
+      "id": "printer_036",
+      "gender": "male",
+      "background": "Hobby board gamer prints rule summaries and player aids and wants consistent formatting.",
+      "ground_truth_need": "He needs a printer for rule summaries, reference sheets, and player aids, often printed in small batches. The key requirement is consistent formatting and margins so pages line up neatly. Color is useful but not mandatory. Duplex printing is helpful. Wireless printing from a laptop is preferred. He targets $150 and will not exceed $250. He dislikes printers that resize documents or add unexpected borders, and wants predictable output every time.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[consistent formatting and margins on every print]].",
+        "Duplex would help, so [[automatic duplex printing]] is useful.",
+        "Some [[color printing]] is nice for charts.",
+        "I want [[wireless printing from my laptop]].",
+        "I only print small batches, so [[reliable output without warm-up hassles]] matters.",
+        "I need it under [[$250 max]].",
+        "I want to avoid [[printers that resize or add borders unexpectedly]]."
+      ]
+    },
+    {
+      "id": "printer_037",
+      "gender": "female",
+      "background": "Medical office assistant prints patient forms and scans insurance documents throughout the day.",
+      "ground_truth_need": "She needs a reliable all-in-one printer for constant daily use in a medical office. The most important requirement is dependable scanning and printing with minimal downtime. Duplex printing is required for forms. Color is not essential. Ethernet or very stable Wi-Fi is needed. She targets $500 and will not exceed $800. She wants high-capacity trays and consumables to reduce interruptions. She dislikes slow interfaces and printers that freeze under continuous use.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The top requirement is [[reliable, all-day operation with minimal downtime]].",
+        "I need [[fast, dependable scanning for paperwork]].",
+        "Duplex is required, so [[automatic duplex printing]] is a must.",
+        "I only need [[black-and-white documents]].",
+        "I want [[very stable network connectivity]].",
+        "Budget-wise, I can go up to [[$800 max]].",
+        "I want [[high-capacity trays and consumables to reduce interruptions]]."
+      ]
+    },
+    {
+      "id": "printer_038",
+      "gender": "non-binary",
+      "background": "Digital nomad sets up temporary home offices and needs a printer that travels and reconnects easily.",
+      "ground_truth_need": "They need a compact, lightweight printer that can be moved between temporary living spaces and set up quickly each time. The primary requirement is easy setup and reconnection on new Wi-Fi networks. They print occasional documents and travel forms. Color is not necessary. Scanning is optional. They target $180 and will not exceed $300. They want reliable wireless printing and simple controls. They dislike printers that require lengthy setup, driver troubleshooting, or region-locked apps.",
+      "context_trail": [
+        "I want a printer.",
+        "My top priority is [[easy setup and reconnection on new Wi-Fi networks]].",
+        "I need [[a compact, lightweight design for moving around]].",
+        "I only need [[basic document printing]].",
+        "I\u2019d like [[simple, intuitive controls]].",
+        "Scanning would be nice, but [[it\u2019s optional]].",
+        "I want to stay under [[$300 max]].",
+        "I want to avoid [[region-locked apps or complicated drivers]]."
+      ]
+    },
+    {
+      "id": "printer_039",
+      "gender": "male",
+      "background": "Finance consultant prints confidential reports at home and values security and predictability.",
+      "ground_truth_need": "He needs a printer for confidential reports and financial documents, printed regularly at home. The main requirement is predictable, secure operation without cloud dependence. Duplex printing is important. Color is not required. He prefers wired connections to avoid network instability. Scanning is optional. He targets $300 and will not exceed $450. He wants consistent output quality and dislikes printers that rely heavily on cloud services or mandatory online accounts.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[predictable, secure printing without cloud dependence]].",
+        "I need [[automatic duplex printing]].",
+        "I only need [[black-and-white documents]].",
+        "I prefer [[wired connectivity for stability and security]].",
+        "I want [[consistent output quality every time]].",
+        "I need to stay under [[$450 max]].",
+        "I want to avoid [[mandatory online accounts or cloud features]]."
+      ]
+    },
+    {
+      "id": "printer_040",
+      "gender": "female",
+      "background": "Local organizer prints flyers and meeting notes weekly and scans sign-in sheets after events.",
+      "ground_truth_need": "She needs an all-in-one printer for weekly flyers, meeting notes, and scanning sign-in sheets. The top requirement is reliability and ease of use under time pressure. Color printing is needed for flyers. Duplex is helpful. Wireless printing is required for flexibility. She targets $240 and will not exceed $380. She wants affordable consumables and dislikes printers that jam easily or have confusing interfaces. Moderate speed is sufficient as long as output is consistent.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My main priority is [[reliable, stress-free printing when I\u2019m on a tight schedule]].",
+        "I need [[color printing for flyers]].",
+        "I need [[scan functionality for sign-in sheets]].",
+        "Wireless is required, so [[Wi-Fi printing]] matters.",
+        "Duplex would help, so [[automatic duplex printing]] is a plus.",
+        "I need to stay under [[$380 max]].",
+        "I want [[easy-to-use controls without confusing menus]]."
+      ]
+    },
+    {
+      "id": "printer_041",
+      "gender": "female",
+      "background": "Remote accountant prints financial statements weekly and scans receipts for expense tracking from a home office.",
+      "ground_truth_need": "She needs a dependable all-in-one printer for frequent financial documents and scanning receipts. The most important requirement is accuracy and consistency\u2014no missing pages, skewed scans, or misprints. Duplex printing is critical for statements. Color is unnecessary. Wireless printing is required, but stability matters more than speed. She targets $300 and will not exceed $450. She prefers laser for predictability and low maintenance, wants high-yield consumables, and dislikes printers that alter document scaling or require frequent recalibration.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[accurate, consistent printing and scanning with no missing or skewed pages]].",
+        "I need [[automatic duplex printing for statements]].",
+        "I only need [[black-and-white documents]].",
+        "Wireless is required, so [[stable Wi-Fi printing]] matters.",
+        "I prefer [[laser for predictable results and low maintenance]].",
+        "I need to keep it under [[$450 max]].",
+        "I want [[high-yield consumables to reduce replacements]]."
+      ]
+    },
+    {
+      "id": "printer_042",
+      "gender": "male",
+      "background": "Urban apartment renter prints lease documents and shipping labels and wants something unobtrusive and simple.",
+      "ground_truth_need": "He needs a compact printer for occasional documents like leases, returns, and shipping labels. The main requirement is simplicity and reliability without taking much space. Color is not needed. Scanning is optional. He prefers wireless printing from a laptop and phone. He targets $130 and will not exceed $220. He wants low ongoing costs and dislikes printers that are noisy, bulky, or dependent on subscription ink services.",
+      "context_trail": [
+        "I want a printer.",
+        "The main thing is [[a simple, reliable printer that doesn\u2019t take up much space]].",
+        "I only need [[black-and-white printing]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I mainly print [[documents and shipping labels]].",
+        "I want [[low ongoing costs for refills]].",
+        "I need to stay under [[$220 max]].",
+        "I want to avoid [[subscription-based ink programs]]."
+      ]
+    },
+    {
+      "id": "printer_043",
+      "gender": "non-binary",
+      "background": "Graduate researcher prints drafts and annotated articles and scans marked-up pages weekly.",
+      "ground_truth_need": "They need a printer for academic drafts, journal articles, and scanning annotated pages. The top requirement is crisp, readable text and accurate scanning. Duplex printing is very important to reduce paper use. Color is unnecessary. Wireless printing is preferred but USB is acceptable for stability. They target $260 and will not exceed $400. They prefer laser for text clarity and want predictable margins and scaling. They dislike printers that downscale PDFs or compress scans aggressively.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[very clear, readable text for academic papers]].",
+        "I need [[accurate scanning for annotated pages]].",
+        "Duplex is important, so [[automatic duplex printing]] matters.",
+        "I only need [[black-and-white output]].",
+        "I prefer [[laser for text clarity and consistency]].",
+        "I want to keep it under [[$400 max]].",
+        "I want [[predictable margins and scaling for PDFs]]."
+      ]
+    },
+    {
+      "id": "printer_044",
+      "gender": "female",
+      "background": "Elementary school teacher prints worksheets daily and scans completed assignments for records.",
+      "ground_truth_need": "She needs a printer that can reliably handle daily classroom worksheets and scanning completed assignments. The most important requirement is jam-free operation under frequent use. Duplex printing is helpful but not required. Color is useful for simple visuals. Wireless printing is preferred for flexibility. She targets $280 and will not exceed $420. She wants durable construction, high-yield consumables, and dislikes printers that slow down during long runs or require constant clearing of errors.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[reliable, jam-free printing for daily worksheets]].",
+        "I need [[scan functionality for completed assignments]].",
+        "Some [[color printing]] is helpful for visuals.",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I want [[durable hardware for frequent use]].",
+        "I need it under [[$420 max]].",
+        "I want [[high-yield consumables to reduce downtime]]."
+      ]
+    },
+    {
+      "id": "printer_045",
+      "gender": "male",
+      "background": "Consultant who travels weekly prints contracts at home and values quick first-page output.",
+      "ground_truth_need": "He needs a printer that can quickly print contracts and disclosures on demand before meetings. The primary requirement is fast first-page-out with minimal warm-up. Duplex printing is important. Color is not required. Wireless printing from a laptop is necessary. He targets $300 and will not exceed $480. He wants consistent performance and dislikes printers that go into deep sleep or take long to wake. Compact size is secondary to speed.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My top priority is [[fast first-page printing with minimal warm-up]].",
+        "I need [[automatic duplex printing]].",
+        "I only need [[black-and-white documents]].",
+        "I require [[wireless printing from my laptop]].",
+        "I want [[consistent performance without slow wake-ups]].",
+        "I need to keep it under [[$480 max]].",
+        "A [[compact size]] would be nice but isn\u2019t critical."
+      ]
+    },
+    {
+      "id": "printer_046",
+      "gender": "female",
+      "background": "Volunteer treasurer prints reports quarterly and scans receipts for bookkeeping.",
+      "ground_truth_need": "She needs an all-in-one printer for quarterly reports and scanning receipts, with long idle periods between uses. The top requirement is reliability after inactivity\u2014no dried ink or error states. Color is not necessary. Wireless printing is preferred. Duplex is optional. She targets $200 and will not exceed $320. She prefers laser or other low-maintenance technology, wants simple controls, and dislikes printers that require frequent cleaning cycles or app updates.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The main thing is [[reliable printing even after long idle periods]].",
+        "I need [[scan functionality for receipts]].",
+        "I only need [[black-and-white output]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I want [[simple controls without frequent updates]].",
+        "I need to stay under [[$320 max]].",
+        "I prefer [[low-maintenance technology over traditional inkjet]]."
+      ]
+    },
+    {
+      "id": "printer_047",
+      "gender": "non-binary",
+      "background": "UX researcher prints usability test scripts and scans participant notes weekly.",
+      "ground_truth_need": "They need a reliable all-in-one printer for scripts, consent forms, and scanning handwritten notes. The most important requirement is dependable scanning quality and document handling. Duplex printing is preferred. Color is not critical. Wireless printing is required. They target $280 and will not exceed $420. They want consistent results across batches and dislike printers that skew scans or misfeed thin paper.",
+      "context_trail": [
+        "I want a printer.",
+        "My top priority is [[reliable, high-quality scanning for handwritten notes]].",
+        "I need [[dependable document printing for scripts and forms]].",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "Wireless is required, so [[stable Wi-Fi printing]] matters.",
+        "I only need [[basic black-and-white output]].",
+        "I need it under [[$420 max]].",
+        "I want [[good paper handling for thin forms]]."
+      ]
+    },
+    {
+      "id": "printer_048",
+      "gender": "male",
+      "background": "Side business owner prints invoices and shipping slips several times a day.",
+      "ground_truth_need": "He needs a dependable printer for invoices and shipping slips with multiple short print jobs throughout the day. The main requirement is reliability and quick responsiveness. Duplex printing is helpful. Color is not needed. Ethernet or stable Wi-Fi is preferred. He targets $260 and will not exceed $400. He wants durable construction and dislikes printers that slow down, jam, or require frequent resets under repeated use.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[reliable, responsive printing throughout the day]].",
+        "I mainly print [[invoices and shipping slips]].",
+        "Duplex would help, so [[automatic duplex printing]] is a plus.",
+        "I only need [[black-and-white documents]].",
+        "I want [[stable network connectivity]].",
+        "I need to stay under [[$400 max]].",
+        "I want [[durable hardware that won\u2019t need frequent resets]]."
+      ]
+    },
+    {
+      "id": "printer_049",
+      "gender": "female",
+      "background": "Community college student prints assignments weekly and scans ID documents occasionally.",
+      "ground_truth_need": "She needs a printer for weekly assignments and occasional scanning of ID or paperwork. The most important factor is affordability balanced with reliability. She prints mostly black-and-white. Wireless printing from a laptop is preferred. She targets $100 and will not exceed $160. She wants low-cost refills and dislikes printers that block printing due to low-ink warnings or require expensive cartridges.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The biggest thing is [[keeping the cost as low as possible]].",
+        "It still needs to be [[reliable for weekly assignments]].",
+        "I mostly print [[black-and-white documents]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I want [[cheap, easy-to-find refills]].",
+        "I can\u2019t go over [[$160 max]].",
+        "I want to avoid [[printers that block printing over low-ink warnings]]."
+      ]
+    },
+    {
+      "id": "printer_050",
+      "gender": "male",
+      "background": "Home renovator and landlord prints leases and maintenance checklists a few times per month.",
+      "ground_truth_need": "He needs a printer for leases, maintenance checklists, and scanning signed forms, used a few times per month. The main requirement is reliability after idle periods. Duplex printing is helpful. Color is not needed. Wireless printing is preferred. He targets $240 and will not exceed $380. He wants simple setup and dislikes printers that clog, misalign pages, or require extensive recalibration after sitting unused.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My top priority is [[reliable printing after sitting unused for weeks]].",
+        "I need [[scan functionality for signed forms]].",
+        "Duplex would help, so [[automatic duplex printing]] is a plus.",
+        "I only need [[black-and-white documents]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I need to keep it under [[$380 max]].",
+        "I want [[simple setup without constant recalibration]]."
+      ]
+    },
+    {
+      "id": "printer_051",
+      "gender": "female",
+      "background": "Yoga studio owner prints class schedules and scans waivers weekly in a shared front desk area.",
+      "ground_truth_need": "She needs an all-in-one printer for schedules, waivers, and scanning forms at the front desk. The top requirement is reliability and ease of use for staff. Color is useful for schedules. Duplex printing is optional. Wireless printing is required. She targets $260 and will not exceed $400. She wants quiet operation and dislikes printers that jam or confuse non-technical users.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[easy, reliable operation for staff at the front desk]].",
+        "I need [[scan functionality for waivers]].",
+        "Some [[color printing]] is useful for schedules.",
+        "Wireless is required, so [[Wi-Fi printing]] matters.",
+        "Quiet operation helps, so [[low noise]] is a plus.",
+        "I need it under [[$400 max]].",
+        "I want [[minimal jamming and simple controls]]."
+      ]
+    },
+    {
+      "id": "printer_052",
+      "gender": "male",
+      "background": "Policy analyst prints long reports monthly and values clean formatting and duplex efficiency.",
+      "ground_truth_need": "He needs a printer for long policy reports, often 80\u2013150 pages, printed monthly. The primary requirement is clean, consistent formatting and reliable duplex printing. Color is unnecessary. Wireless printing is preferred but stability matters more. He targets $320 and will not exceed $500. He prefers laser for clarity and low maintenance, wants high-capacity trays, and dislikes printers that slow down or misalign pages in long jobs.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[clean, consistent formatting for long reports]].",
+        "I need [[reliable automatic duplex printing]].",
+        "I only need [[black-and-white output]].",
+        "I want [[steady performance on 100+ page jobs]].",
+        "I prefer [[laser for clarity and low maintenance]].",
+        "I need to stay under [[$500 max]].",
+        "I\u2019d like [[high-capacity paper handling]]."
+      ]
+    },
+    {
+      "id": "printer_053",
+      "gender": "non-binary",
+      "background": "Art student prints concept boards and scans sketches for digital portfolios.",
+      "ground_truth_need": "They need a printer for concept boards, references, and scanning sketches. The top requirement is decent color reproduction for reference images, though not photo-grade. Scanning quality is important. Wireless printing is required. Duplex is optional. They target $220 and will not exceed $360. They want simple controls and dislike printers that oversaturate colors or distort images.",
+      "context_trail": [
+        "I want a printer.",
+        "My main priority is [[decent, accurate color for concept boards]].",
+        "I need [[good scanning quality for sketches]].",
+        "Wireless is required, so [[Wi-Fi printing]] matters.",
+        "Duplex is optional, so [[single-sided printing]] is fine.",
+        "I want [[simple, intuitive controls]].",
+        "I need it under [[$360 max]].",
+        "I want to avoid [[overly saturated or distorted colors]]."
+      ]
+    },
+    {
+      "id": "printer_054",
+      "gender": "female",
+      "background": "Home baker prints recipes and order slips weekly and scans handwritten notes.",
+      "ground_truth_need": "She needs a printer for recipes, order slips, and scanning handwritten notes. The main requirement is clear text and reliable paper handling, especially with occasional grease-smudged pages. Color is not necessary. Wireless printing is preferred. She targets $170 and will not exceed $280. She wants easy-to-clean surfaces and dislikes printers that jam easily or have tiny buttons.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[clear, readable text for recipes and orders]].",
+        "I need [[reliable paper handling without frequent jams]].",
+        "I\u2019d like [[scan functionality for handwritten notes]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I want [[easy-to-clean surfaces]].",
+        "I need to keep it under [[$280 max]].",
+        "I want [[simple physical controls, not tiny buttons]]."
+      ]
+    },
+    {
+      "id": "printer_055",
+      "gender": "male",
+      "background": "Home-school parent prints lesson plans and worksheets daily for two children.",
+      "ground_truth_need": "He needs a printer that can handle daily worksheets and lesson plans without jamming or slowing down. The most important requirement is reliability under frequent use. Color is helpful for learning materials. Scanning is useful. Duplex printing is preferred. Wireless printing is required. He targets $300 and will not exceed $450. He wants durable construction and affordable consumables, and dislikes printers that require frequent maintenance or resets.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My top priority is [[reliable daily printing without constant jams]].",
+        "Some [[color printing]] is helpful for lessons.",
+        "I need [[scan functionality for worksheets]].",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "Wireless is required, so [[Wi-Fi printing]] matters.",
+        "I need to stay under [[$450 max]].",
+        "I want [[durable hardware and affordable consumables]]."
+      ]
+    },
+    {
+      "id": "printer_056",
+      "gender": "female",
+      "background": "Part-time realtor prints flyers occasionally and scans signed disclosures at home.",
+      "ground_truth_need": "She needs a printer for occasional flyers and scanning signed disclosures. The main requirement is ease of use and reliability after idle periods. Color is required for flyers. Duplex is optional. Wireless printing is preferred. She targets $220 and will not exceed $350. She wants consistent color and dislikes printers that clog or misalign pages after sitting unused.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The most important thing is [[reliable printing even if it sits unused for a while]].",
+        "I need [[color printing for flyers]].",
+        "I want [[scan functionality for signed disclosures]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I want [[consistent color output]].",
+        "I need to keep it under [[$350 max]].",
+        "I want to avoid [[clogs or misalignment after idle periods]]."
+      ]
+    },
+    {
+      "id": "printer_057",
+      "gender": "non-binary",
+      "background": "Freelance editor prints manuscripts and marks them up by hand for review.",
+      "ground_truth_need": "They need a printer for manuscripts with clean, readable text and consistent margins. The top requirement is text clarity and predictable formatting. Duplex printing is preferred. Color is unnecessary. Wireless printing is helpful but not required. They target $230 and will not exceed $360. They want quiet operation and dislike printers that resize documents or introduce layout changes.",
+      "context_trail": [
+        "I want a printer.",
+        "My main priority is [[clear, readable text with predictable formatting]].",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "I only need [[black-and-white output]].",
+        "Quiet operation helps, so [[low noise]] is important.",
+        "Wireless would be nice, so [[Wi-Fi printing]] is a plus.",
+        "I need to stay under [[$360 max]].",
+        "I want to avoid [[any resizing or layout changes]]."
+      ]
+    },
+    {
+      "id": "printer_058",
+      "gender": "male",
+      "background": "Nonprofit admin prints grant applications and scans signed paperwork monthly.",
+      "ground_truth_need": "He needs an all-in-one printer for grant applications and scanning signed paperwork. The main requirement is reliability and accurate scanning. Duplex printing is important. Color is not required. Wireless printing is preferred. He targets $280 and will not exceed $430. He wants simple setup and dislikes printers that frequently show errors or require repeated troubleshooting.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[reliable printing and accurate scanning for official paperwork]].",
+        "I need [[automatic duplex printing]].",
+        "I only need [[black-and-white documents]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I want [[simple setup without constant troubleshooting]].",
+        "I need to keep it under [[$430 max]].",
+        "I want [[clear, dependable scan quality]]."
+      ]
+    },
+    {
+      "id": "printer_059",
+      "gender": "female",
+      "background": "Online course creator prints worksheets and scans exercises for feedback cycles.",
+      "ground_truth_need": "She needs an all-in-one printer for worksheets, handouts, and scanning completed exercises. The primary requirement is consistent performance and decent scanning speed. Color is useful but not essential. Duplex printing is preferred. Wireless printing is required. She targets $310 and will not exceed $480. She wants predictable costs and dislikes printers that slow down or misfeed during scanning.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My top priority is [[consistent performance for printing and scanning worksheets]].",
+        "I need [[scan functionality with decent speed]].",
+        "Some [[color printing]] is helpful.",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "Wireless is required, so [[Wi-Fi printing]] matters.",
+        "I need to stay under [[$480 max]].",
+        "I want [[predictable operating costs]]."
+      ]
+    },
+    {
+      "id": "printer_060",
+      "gender": "unspecified",
+      "background": "Shared household of roommates prints bills, forms, and occasional essays from multiple devices.",
+      "ground_truth_need": "They need a shared household printer that works reliably for multiple users and devices. The top requirement is network stability and ease of access. Color is not necessary. Scanning is optional. Duplex printing is helpful. They target $220 and will not exceed $350. They want low-maintenance operation and dislike printers that constantly go offline or require frequent reconfiguration.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The biggest requirement is [[reliable shared access for multiple users]].",
+        "I want [[stable network connectivity that doesn\u2019t drop]].",
+        "I only need [[basic black-and-white printing]].",
+        "Duplex would help, so [[automatic duplex printing]] is a plus.",
+        "I want [[low-maintenance operation]].",
+        "I need to stay under [[$350 max]].",
+        "I want to avoid [[frequent reconfiguration or setup hassles]]."
+      ]
+    },
+    {
+      "id": "printer_061",
+      "gender": "male",
+      "background": "Busy household parent prints school packets nightly and needs a machine that won\u2019t derail bedtime routines.",
+      "ground_truth_need": "He needs a reliable all-in-one printer for frequent school packets, permission slips, and occasional scanning of forms. The top priority is jam-free, predictable operation during quick nightly print sessions; he cannot waste time troubleshooting. Wireless printing from multiple devices is important, and scanning/copying is required. Color is useful but not essential. He strongly prefers automatic duplex to save paper. He targets $260 and has a hard max of $400. He wants reasonable consumable costs and dislikes printers that go \u201coffline\u201d or demand account logins.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[reliable, no-drama printing with minimal jams or troubleshooting]].",
+        "I need [[scan and copy built in]].",
+        "I want [[stable Wi-Fi printing for multiple family devices]].",
+        "I\u2019d strongly prefer [[automatic duplex to save paper]].",
+        "Color is helpful, but only if it\u2019s [[basic color for worksheets and charts]].",
+        "I need it under [[$400 max]].",
+        "I want to avoid [[printers that require accounts or cloud logins to work]]."
+      ]
+    },
+    {
+      "id": "printer_062",
+      "gender": "female",
+      "background": "Small apartment resident prints occasional forms and return labels and wants a quiet, compact setup.",
+      "ground_truth_need": "She needs a compact printer for occasional home documents, shipping labels, and quick copies, with minimal noise and minimal footprint. The top requirement is small size that fits on a narrow shelf; reliability comes next because she prints at inconvenient times. She prefers monochrome printing and can skip color. Scanning/copying is a plus but not mandatory. Wireless printing from a phone is preferred. She targets $140 and will not exceed $230. She dislikes subscription ink plans and wants straightforward refills.",
+      "context_trail": [
+        "I need a printer.",
+        "The biggest requirement is [[a compact printer that fits in a very small space]].",
+        "I want [[quiet operation so it\u2019s not disruptive]].",
+        "I only need [[black-and-white printing]].",
+        "Wireless would help, so [[phone-friendly Wi-Fi printing]] is preferred.",
+        "I\u2019d like [[basic copying capability]] if possible.",
+        "Please keep it [[under $230 max]].",
+        "I want to avoid [[subscription-based ink programs]]."
+      ]
+    },
+    {
+      "id": "printer_063",
+      "gender": "non-binary",
+      "background": "Freelance paralegal prints court forms daily and scans signed pages for clients.",
+      "ground_truth_need": "They need a dependable all-in-one for daily legal forms with accurate scanning of signed documents. The top priority is scan reliability and clarity, especially for multi-page documents, followed closely by consistent, crisp black text printing. Automatic duplex is required for forms. Ethernet or very stable Wi-Fi is needed for uptime. Color is unnecessary. They target $420 and will not exceed $650. They want an automatic document feeder and dislike machines that skew scans, misfeed paper, or pause mid-job.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[reliable, clear scanning for multi-page signed documents]].",
+        "I need [[an automatic document feeder for scanning stacks]].",
+        "Duplex is required, so [[automatic duplex printing]] is a must.",
+        "I want [[crisp black text for official forms]].",
+        "I need [[very stable connectivity for uptime]].",
+        "I can spend up to [[$650 max]].",
+        "I want to avoid [[paper misfeeds and skewed scans]]."
+      ]
+    },
+    {
+      "id": "printer_064",
+      "gender": "female",
+      "background": "Art club volunteer prints occasional posters and handouts and scans sign-in sheets after events.",
+      "ground_truth_need": "She needs an all-in-one color printer for club handouts, simple posters, and scanning sign-in sheets. The top requirement is decent color output for graphics on plain paper, while reliability and easy operation matter because different volunteers use it. Scanning/copying is required. Wireless printing is preferred for flexible placement. Duplex is a nice-to-have. She targets $240 with a hard max of $380. She wants predictable consumable costs and dislikes printers that waste ink on maintenance cycles.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My main priority is [[good-looking color printing for flyers and simple posters]].",
+        "I need [[scan and copy features]].",
+        "It should be [[easy for different people to use without confusion]].",
+        "Wireless is important, so [[reliable Wi-Fi printing]] matters.",
+        "Duplex would help, so [[automatic duplex printing]] is a plus.",
+        "I need to keep it under [[$380 max]].",
+        "I want to avoid [[ink-wasting maintenance routines]]."
+      ]
+    },
+    {
+      "id": "printer_065",
+      "gender": "male",
+      "background": "Home office worker prints a handful of documents daily and hates devices that lose network connection.",
+      "ground_truth_need": "He needs a printer for daily work documents, mostly black-and-white, with occasional scanning of signed pages. The top priority is network reliability: it must stay connected and be available instantly when he prints. Scanning is useful but secondary. Duplex is strongly preferred. He prefers laser for consistency and lower maintenance. He targets $280 and will not exceed $420. He dislikes printers that go offline, require frequent re-pairing, or rely on cloud accounts to print.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[rock-solid connection so it never randomly goes offline]].",
+        "I\u2019d strongly prefer [[automatic duplex printing]].",
+        "I mostly need [[black-and-white documents]].",
+        "I\u2019d like [[scan capability]] for signed pages.",
+        "I prefer [[laser for consistent output and low maintenance]].",
+        "I need it under [[$420 max]].",
+        "I want to avoid [[printers that require cloud accounts or constant app prompts]]."
+      ]
+    },
+    {
+      "id": "printer_066",
+      "gender": "female",
+      "background": "Grad student prints lab protocols and labels and needs precise, repeatable output for compliance binders.",
+      "ground_truth_need": "She needs a printer that produces consistent, sharp text and accurate formatting for lab protocols, compliance documents, and occasional labels. The top priority is print accuracy\u2014margins, scaling, and line clarity must be consistent across PDFs. Duplex is very important for binders. Color is not required. She prefers laser. Wireless is preferred but she\u2019ll accept USB if it improves consistency. She targets $230 with a hard max of $360. She dislikes printers that auto-scale documents or change margins unexpectedly.",
+      "context_trail": [
+        "I need a printer.",
+        "My top priority is [[consistent, accurate formatting for PDFs with no scaling or margin surprises]].",
+        "I need [[automatic duplex printing]].",
+        "I only need [[black-and-white output]].",
+        "I prefer [[laser for sharp text and predictable results]].",
+        "I\u2019d like [[stable printing from my laptop]], even if that\u2019s via USB.",
+        "I need to keep it under [[$360 max]].",
+        "I want to avoid [[auto-scaling \u201cfit to page\u201d behavior]]."
+      ]
+    },
+    {
+      "id": "printer_067",
+      "gender": "male",
+      "background": "Small retail shop owner prints receipts and inventory sheets and needs something fast that won\u2019t stall at peak hours.",
+      "ground_truth_need": "He needs a dependable monochrome printer for quick receipts, inventory sheets, and occasional signage drafts. The top priority is responsiveness and uptime\u2014print jobs should start immediately with minimal warm-up and no frequent errors. Color is unnecessary. He doesn\u2019t need scanning. Ethernet is preferred for stability. He targets $300 and will not exceed $500. He wants a sturdy paper path and high-yield toner, and dislikes consumer printers that jam easily or slow dramatically under repeated short jobs.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[fast, always-ready printing with minimal downtime]].",
+        "I only need [[black-and-white output]].",
+        "I prefer [[Ethernet for a stable connection]].",
+        "I don\u2019t need scanning, so [[print-only is fine]].",
+        "I want [[high-yield toner to reduce replacements]].",
+        "I need to keep it under [[$500 max]].",
+        "I want to avoid [[frequent jams during repeated short print jobs]]."
+      ]
+    },
+    {
+      "id": "printer_068",
+      "gender": "female",
+      "background": "Crafter prints patterns on different paper types and wants dependable feeding without constant tweaks.",
+      "ground_truth_need": "She needs a printer that handles varied paper types\u2014standard letter, slightly heavier cardstock, and pattern sheets\u2014without misfeeds. The top priority is paper handling reliability, followed by accurate scaling for patterns. Scanning is optional. Color is helpful but not essential. Wireless printing is preferred. She targets $200 with a hard max of $320. She dislikes printers that require constant tray adjustments or that warp pages, and wants straightforward settings that don\u2019t reset unexpectedly.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[reliable paper handling for different paper types without misfeeds]].",
+        "I need [[accurate scaling for templates and patterns]].",
+        "Some [[basic color printing]] would be helpful.",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "Scanning is optional, but [[a copier function]] would be nice.",
+        "I need it under [[$320 max]].",
+        "I want to avoid [[settings that reset or require constant tray tweaking]]."
+      ]
+    },
+    {
+      "id": "printer_069",
+      "gender": "non-binary",
+      "background": "Podcast producer prints contracts and invoices and wants a simple device that won\u2019t eat cartridges.",
+      "ground_truth_need": "They need a printer for contracts, invoices, and occasional mailing labels, mostly black-and-white. The top priority is low total cost of ownership\u2014reasonable consumable pricing and decent yield\u2014because they print steadily all year. Reliability is next, with preference for laser to avoid ink drying. Scanning is a plus but not required. Wireless printing is preferred. They target $220 and will not exceed $350. They dislike subscription lock-ins and printers that refuse to print when supplies are low.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My main priority is [[low running costs with decent yield on toner/ink]].",
+        "I want [[reliable printing without constant errors]].",
+        "I prefer [[laser to avoid dried-out ink]].",
+        "I mostly need [[black-and-white documents]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I need to keep it under [[$350 max]].",
+        "I want to avoid [[subscription lock-ins or supply-based print blocking]]."
+      ]
+    },
+    {
+      "id": "printer_070",
+      "gender": "male",
+      "background": "Student living in a dorm prints infrequently and needs a printer that works immediately for last-minute submissions.",
+      "ground_truth_need": "He needs a small printer for occasional assignments and forms, often printed at the last minute. The top priority is reliability after long idle periods; he\u2019s tired of clogged ink and wasted cartridges. He can accept monochrome-only. Wireless printing is preferred but he\u2019ll use USB if simpler. Scanning is not needed. He targets $160 and will not exceed $260. He prefers laser or other low-maintenance tech and dislikes complicated app setups and frequent firmware nags.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The most important thing is [[it must work even if I haven\u2019t printed in months]].",
+        "I prefer [[laser to avoid clogged ink and wasted cartridges]].",
+        "I only need [[black-and-white printing]].",
+        "I want [[simple setup without a buggy app]].",
+        "Wireless is nice, but [[USB printing that just works]] is acceptable.",
+        "I need to keep it under [[$260 max]].",
+        "I want to avoid [[constant firmware prompts or nags]]."
+      ]
+    },
+    {
+      "id": "printer_071",
+      "gender": "female",
+      "background": "Therapist running a quiet home practice prints intake forms and scans signed paperwork between sessions.",
+      "ground_truth_need": "She needs a quiet, reliable all-in-one for printing intake forms and scanning signed paperwork. The top priority is privacy-friendly operation and simplicity\u2014she wants local, dependable use without cloud dependence or forced accounts. Scanning quality and an automatic document feeder are important. Color is not needed. Duplex is preferred. Wi-Fi is useful but stability matters. She targets $350 and will not exceed $550. She dislikes loud warm-ups, confusing touchscreens, and devices that store documents in cloud services by default.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My top priority is [[privacy-friendly printing and scanning without cloud dependence]].",
+        "I need [[reliable scanning with an automatic document feeder]].",
+        "Quiet matters, so [[low-noise operation]] is important.",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "I only need [[black-and-white documents]].",
+        "I need to stay under [[$550 max]].",
+        "I want to avoid [[confusing interfaces or default cloud storage behavior]]."
+      ]
+    },
+    {
+      "id": "printer_072",
+      "gender": "male",
+      "background": "Home office tinkerer prints a mix of docs and wants broad compatibility without drivers breaking after updates.",
+      "ground_truth_need": "He needs a printer for mixed home-office documents with the top priority being broad compatibility and stable drivers across multiple computers and operating system updates. He prints mostly black-and-white with occasional color. Scanning is useful. Duplex is preferred. Wireless printing is required, but he\u2019s fine with Ethernet as backup. He targets $320 and will not exceed $520. He dislikes printers that require uninstall/reinstall cycles, flaky companion apps, or inconsistent print dialogs.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[stable compatibility and drivers that won\u2019t break after OS updates]].",
+        "I need [[reliable wireless printing]].",
+        "I\u2019d like [[scan and copy features]].",
+        "I mostly print [[black-and-white documents]].",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "I need to keep it under [[$520 max]].",
+        "I want to avoid [[buggy companion apps and constant reinstalling]]."
+      ]
+    },
+    {
+      "id": "printer_073",
+      "gender": "non-binary",
+      "background": "Community organizer prints bilingual flyers and needs consistent color and quick copying for meetings.",
+      "ground_truth_need": "They need an all-in-one color printer for bilingual flyers and meeting packets, plus quick copying and scanning. The top priority is consistent, readable color and sharp text so materials look professional. Reliability and ease of use matter for busy prep. Wireless printing is required. Duplex is preferred. They target $280 and will not exceed $450. They want reasonable consumable costs and dislike printers that oversaturate colors or smear on plain paper.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My top priority is [[consistent, readable color with sharp text for flyers]].",
+        "I need [[copy and scan functionality for meeting prep]].",
+        "Wireless is required, so [[reliable Wi-Fi printing]] matters.",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "I want [[output that doesn\u2019t smear on plain paper]].",
+        "I need to keep it under [[$450 max]].",
+        "I want [[reasonable consumable costs for regular printing]]."
+      ]
+    },
+    {
+      "id": "printer_074",
+      "gender": "female",
+      "background": "Small-town librarian prints notices and handouts and needs a machine that many coworkers can use reliably.",
+      "ground_truth_need": "She needs a dependable office all-in-one used by multiple staff for notices, handouts, and scanning documents. The top priority is shared reliability: simple, consistent operation with stable networking for many users. Scanning/copying is required, and an ADF is strongly preferred. Color is helpful but secondary. Duplex is preferred. She targets $500 with a hard max of $800. She wants sturdy paper handling and dislikes confusing error messages or frequent consumable replacement interruptions.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The biggest requirement is [[reliable shared use for many coworkers without constant issues]].",
+        "I need [[scan and copy built in]].",
+        "I\u2019d strongly prefer [[an automatic document feeder]].",
+        "I want [[stable networking for multiple computers]].",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "I can go up to [[$800 max]].",
+        "Some [[basic color printing]] would be useful for notices."
+      ]
+    },
+    {
+      "id": "printer_075",
+      "gender": "male",
+      "background": "New graduate setting up a first home office prints resumes and official documents and is very budget sensitive.",
+      "ground_truth_need": "He needs an affordable printer for resumes, job paperwork, and occasional forms. The top priority is keeping upfront cost very low, but it still must be reliable enough to avoid last-minute failures. Color is not needed. Wireless printing is preferred. Scanning is optional. He targets $80 with a hard max of $140. He is wary of printers with expensive cartridges and wants predictable refills. He dislikes subscription plans and printers that refuse to print black when any color is empty.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[staying under $140 max, ideally around $80]].",
+        "Even at that price, I need [[reliability for important documents]].",
+        "I only need [[black-and-white printing]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I want [[inexpensive refills with predictable costs]].",
+        "I want to avoid [[subscription plans or account requirements]].",
+        "I can\u2019t deal with [[printers that block black printing when color is low]]."
+      ]
+    },
+    {
+      "id": "printer_076",
+      "gender": "female",
+      "background": "Nursing student prints study guides and clinical paperwork and needs scanning for submissions.",
+      "ground_truth_need": "She needs a reliable all-in-one for printing study guides and clinical paperwork, plus scanning documents for online submissions. The top priority is dependable printing with clear text and minimal jams. Scanning is required. Duplex is strongly preferred for large study packets. Color is optional. Wireless printing is preferred. She targets $210 with a hard max of $330. She wants reasonable running costs and dislikes printers that guzzle ink on cleaning or frequently show low-ink warnings prematurely.",
+      "context_trail": [
+        "I need a printer.",
+        "My main priority is [[reliable printing with clear text and minimal jams]].",
+        "I need [[scan functionality for submitting paperwork]].",
+        "I\u2019d strongly prefer [[automatic duplex for study packets]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "Color is optional, so [[black-and-white focus is fine]].",
+        "I need to keep it under [[$330 max]].",
+        "I want [[reasonable running costs without wasteful cleaning cycles]]."
+      ]
+    },
+    {
+      "id": "printer_077",
+      "gender": "non-binary",
+      "background": "Indie author prints draft chapters and wants a printer that preserves layout exactly for editing rounds.",
+      "ground_truth_need": "They need a printer for manuscript drafts where consistent layout is essential: margins, line breaks, and page numbers must match every time. The top priority is predictable formatting and crisp text. Duplex is preferred. Color is unnecessary. Scanning is optional. They prefer quiet operation and stable connectivity, and they\u2019re fine with USB if it avoids surprises. They target $260 with a hard max of $420. They dislike printers that auto-resize documents, change margins between jobs, or introduce random blank pages.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[predictable formatting so margins and page breaks stay consistent]].",
+        "I need [[crisp, readable text for draft chapters]].",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "I only need [[black-and-white output]].",
+        "Quiet matters, so [[low-noise printing]] is important.",
+        "I need to keep it under [[$420 max]].",
+        "I want to avoid [[auto-resizing or layout changes between jobs]]."
+      ]
+    },
+    {
+      "id": "printer_078",
+      "gender": "male",
+      "background": "Home-based tutor prints worksheets and needs quick copying for last-minute sessions.",
+      "ground_truth_need": "He needs an all-in-one for printing and copying worksheets on short notice, plus occasional scanning. The top priority is quick, reliable copying/printing without warm-up delays. Color is helpful but not critical. Duplex is preferred. Wireless printing is required for convenience. He targets $240 and will not exceed $380. He wants sturdy paper feeding for repeated small jobs and dislikes printers that stall, jam, or require multiple steps to make a simple copy.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[fast, reliable printing and copying with minimal warm-up]].",
+        "I need [[copy functionality that\u2019s simple and quick]].",
+        "Wireless is required, so [[Wi-Fi printing]] matters.",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "Some [[basic color printing]] is useful for diagrams.",
+        "I need to keep it under [[$380 max]].",
+        "I want [[reliable paper feeding for repeated small jobs]]."
+      ]
+    },
+    {
+      "id": "printer_079",
+      "gender": "female",
+      "background": "Finance professional prints confidential documents at home and prefers a straightforward setup with minimal cloud features.",
+      "ground_truth_need": "She needs a printer for confidential documents and occasional scanning, with the top priority being privacy and local control. She wants the printer to work without mandatory accounts or cloud reliance. Duplex is important. Color is unnecessary. She prefers wired connectivity for stability and security, though Wi-Fi is acceptable if it can be locked down. She targets $340 and will not exceed $520. She prefers laser for consistency and dislikes printers that push cloud storage, telemetry, or aggressive app dependence.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My main priority is [[privacy-focused, local printing without mandatory cloud features]].",
+        "I need [[automatic duplex printing]].",
+        "I only need [[black-and-white output]].",
+        "I prefer [[wired connectivity for stability and security]].",
+        "I\u2019d like [[basic scanning]] for occasional documents.",
+        "I need to keep it under [[$520 max]].",
+        "I want to avoid [[app dependence or account creation prompts]]."
+      ]
+    },
+    {
+      "id": "printer_080",
+      "gender": "unspecified",
+      "background": "Shared co-living space wants one printer for everyone and needs something resilient to misuse and constant device switching.",
+      "ground_truth_need": "They need a shared printer that multiple residents can use from phones and laptops with minimal configuration. The top requirement is multi-user reliability: it should stay available and not require constant reconnecting. Printing is mostly black-and-white documents, with occasional scanning for forms. Duplex is preferred. Wireless printing is required. They target $280 and will not exceed $450. They want durable hardware and straightforward consumables, and they dislike printers that frequently go offline, get stuck in error states, or demand individualized accounts.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "The biggest requirement is [[reliable multi-user access without constant reconnecting]].",
+        "Wireless is required, so [[stable Wi-Fi printing for many devices]] matters.",
+        "I mostly need [[black-and-white documents]].",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "I\u2019d like [[basic scanning]] for forms.",
+        "I need to keep it under [[$450 max]].",
+        "I want [[durable hardware that won\u2019t get stuck in error states]]."
+      ]
+    },
+    {
+      "id": "printer_081",
+      "gender": "female",
+      "background": "Freelance translator prints bilingual drafts and needs exact formatting to compare language versions.",
+      "ground_truth_need": "She needs a printer that produces highly consistent formatting so bilingual drafts line up page-for-page during review. The top priority is predictable margins, scaling, and line breaks; even small shifts are unacceptable. Duplex printing is preferred to compare versions back-to-back. Color is unnecessary. Scanning is optional. She prefers laser for text clarity and reliability. Wireless printing is helpful but she can use USB if it ensures consistency. She targets $280 and will not exceed $420. She dislikes printers that auto-scale PDFs or alter spacing between jobs.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[perfectly consistent formatting so pages line up exactly]].",
+        "I need [[predictable margins and line breaks across PDFs]].",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "I only need [[black-and-white output]].",
+        "I prefer [[laser for crisp, consistent text]].",
+        "I need to keep it under [[$420 max]].",
+        "I want to avoid [[any auto-scaling or layout changes]]."
+      ]
+    },
+    {
+      "id": "printer_082",
+      "gender": "male",
+      "background": "Local campaign volunteer prints canvassing packets and scans signed pledge cards weekly.",
+      "ground_truth_need": "He needs an all-in-one printer for canvassing packets, voter lists, and scanning signed pledge cards. The top requirement is reliability under time pressure before events. Scanning with an automatic document feeder is important. Color is useful for headings but not essential. Wireless printing is required. Duplex is preferred to save paper. He targets $260 and will not exceed $400. He wants straightforward operation and dislikes printers that jam, misfeed, or confuse occasional users.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My main priority is [[reliable printing when I\u2019m preparing packets under time pressure]].",
+        "I need [[scan functionality with an automatic document feeder]].",
+        "Wireless is required, so [[Wi-Fi printing]] matters.",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "Some [[basic color printing]] is helpful for headings.",
+        "I need to keep it under [[$400 max]].",
+        "I want [[simple operation for volunteers who aren\u2019t techy]]."
+      ]
+    },
+    {
+      "id": "printer_083",
+      "gender": "non-binary",
+      "background": "Academic administrator prints policy memos and scans signed approvals regularly.",
+      "ground_truth_need": "They need a dependable all-in-one for policy memos, approvals, and scanning signed documents. The top priority is accuracy and reliability\u2014no missing pages, skewed scans, or misfeeds. Duplex printing is required. Color is not necessary. Wireless printing is preferred, but Ethernet is acceptable if more stable. They target $360 and will not exceed $550. They want consistent output and dislike printers that freeze, restart, or lose network connection mid-job.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[accurate, reliable printing and scanning with no missing pages]].",
+        "I need [[automatic duplex printing]].",
+        "I want [[dependable scanning for signed documents]].",
+        "I only need [[black-and-white output]].",
+        "I want [[stable network connectivity]].",
+        "I need to keep it under [[$550 max]].",
+        "I want to avoid [[freezing, restarts, or mid-job failures]]."
+      ]
+    },
+    {
+      "id": "printer_084",
+      "gender": "female",
+      "background": "Home organizer prints labels and inventory sheets and wants consistent alignment for filing systems.",
+      "ground_truth_need": "She needs a printer for labels, inventory sheets, and organizational templates. The top requirement is alignment accuracy so labels and grids line up correctly every time. Color is helpful but secondary. Scanning is optional. Wireless printing is preferred. Duplex is not required. She targets $180 and will not exceed $300. She dislikes printers that shift alignment, resize documents, or require constant calibration.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[precise alignment so labels and grids line up perfectly]].",
+        "I need [[consistent scaling across prints]].",
+        "Some [[basic color printing]] is helpful.",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "Scanning is optional, so [[print quality matters more]].",
+        "I need to keep it under [[$300 max]].",
+        "I want to avoid [[printers that drift or need constant recalibration]]."
+      ]
+    },
+    {
+      "id": "printer_085",
+      "gender": "male",
+      "background": "Night-shift worker prints forms late at night and needs something quiet and instantly responsive.",
+      "ground_truth_need": "He needs a printer for forms and paperwork printed late at night. The top priority is quiet operation combined with quick first-page output; loud warm-ups or long delays are unacceptable. Color is not required. Scanning is optional. Wireless printing is preferred. He targets $230 and will not exceed $360. He wants reliable performance after idle periods and dislikes printers that enter deep sleep or make loud mechanical noises.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[quiet printing with minimal warm-up noise]].",
+        "I need [[fast first-page output]].",
+        "I only need [[black-and-white documents]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I want [[reliable performance after idle periods]].",
+        "I need to keep it under [[$360 max]].",
+        "I want to avoid [[deep sleep delays or loud mechanics]]."
+      ]
+    },
+    {
+      "id": "printer_086",
+      "gender": "female",
+      "background": "Small NGO staffer prints reports quarterly and needs dependable scanning for signed grant paperwork.",
+      "ground_truth_need": "She needs an all-in-one printer for quarterly reports and scanning signed grant documents. The top priority is dependable scanning accuracy and document handling. Duplex printing is important. Color is not required. Wireless printing is preferred. She targets $300 and will not exceed $480. She wants straightforward setup and dislikes printers that skew scans, misfeed stacks, or require repeated troubleshooting.",
+      "context_trail": [
+        "I want a printer.",
+        "My main priority is [[accurate, reliable scanning for signed paperwork]].",
+        "I need [[automatic duplex printing]].",
+        "I only need [[black-and-white output]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I want [[simple setup without constant fixes]].",
+        "I need to keep it under [[$480 max]].",
+        "I want to avoid [[skewed scans or paper misfeeds]]."
+      ]
+    },
+    {
+      "id": "printer_087",
+      "gender": "non-binary",
+      "background": "Graduate teaching assistant prints exams and solution keys and needs reliable duplex for stapling packets.",
+      "ground_truth_need": "They need a printer for exams, solution keys, and handouts, often printed in medium batches. The top requirement is reliable duplex printing so packets collate correctly. Print speed and consistency matter during grading periods. Color is unnecessary. Scanning is optional. Wireless printing is preferred. They target $260 and will not exceed $400. They want jam-resistant paper handling and dislike printers that slow down or misalign pages in duplex mode.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[reliable duplex printing for exam packets]].",
+        "I need [[consistent performance for medium-sized print runs]].",
+        "I only need [[black-and-white output]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I want [[jam-resistant paper handling]].",
+        "I need to keep it under [[$400 max]].",
+        "I want to avoid [[misalignment or slowdowns in duplex mode]]."
+      ]
+    },
+    {
+      "id": "printer_088",
+      "gender": "male",
+      "background": "Home-based consultant prints proposals and wants a professional look without photo-quality color.",
+      "ground_truth_need": "He needs a printer for proposals, reports, and contracts with a professional appearance. The top priority is crisp text and clean, restrained color for charts\u2014not photos. Duplex printing is preferred. Wireless printing is required. Scanning is optional. He targets $340 and will not exceed $520. He prefers laser for consistency and dislikes printers that oversaturate colors or introduce banding.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My main priority is [[crisp, professional-looking text and charts]].",
+        "I need [[clean, restrained color rather than photo-quality output]].",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "Wireless is required, so [[Wi-Fi printing]] matters.",
+        "I prefer [[laser for consistency and low maintenance]].",
+        "I need to keep it under [[$520 max]].",
+        "I want to avoid [[banding or oversaturated colors]]."
+      ]
+    },
+    {
+      "id": "printer_089",
+      "gender": "female",
+      "background": "Retiree volunteers at home and prints schedules and scans forms a few times a month.",
+      "ground_truth_need": "She needs a simple all-in-one printer for occasional schedules and scanning volunteer forms. The top priority is ease of use with clear controls and predictable behavior. Color is optional. Wireless printing is helpful but not required. Duplex is not essential. She targets $160 and will not exceed $260. She wants low-maintenance operation and dislikes complicated menus, tiny buttons, or frequent update prompts.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[easy-to-use controls with predictable behavior]].",
+        "I need [[scan functionality for volunteer forms]].",
+        "Color is optional, so [[basic black-and-white printing]] is fine.",
+        "Wireless would help, so [[Wi-Fi printing]] is a plus.",
+        "I want [[low-maintenance operation]].",
+        "I need to keep it under [[$260 max]].",
+        "I want to avoid [[confusing menus or constant update prompts]]."
+      ]
+    },
+    {
+      "id": "printer_090",
+      "gender": "male",
+      "background": "Shared family office prints taxes and school forms and needs something dependable for everyone.",
+      "ground_truth_need": "He needs a family-shared printer for taxes, school forms, and general paperwork. The top priority is reliability across different users and devices. Scanning and copying are required. Color is useful but secondary. Duplex printing is preferred. Wireless printing is required. He targets $300 and will not exceed $460. He wants durable hardware and dislikes printers that go offline, jam frequently, or confuse less technical family members.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[reliable shared use for multiple family members]].",
+        "I need [[scan and copy built in]].",
+        "Wireless is required, so [[stable Wi-Fi printing]] matters.",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "Some [[basic color printing]] is useful.",
+        "I need to keep it under [[$460 max]].",
+        "I want [[durable hardware that\u2019s easy for everyone to use]]."
+      ]
+    },
+    {
+      "id": "printer_091",
+      "gender": "non-binary",
+      "background": "Grant writer prints proposals and needs reliable scanning for signed letters of support.",
+      "ground_truth_need": "They need an all-in-one printer for grant proposals and scanning signed letters. The top priority is scanning accuracy and clean document handling. Duplex printing is important. Color is not required. Wireless printing is preferred. They target $320 and will not exceed $500. They want consistent output and dislike printers that skew scans, misfeed paper, or slow down significantly on multi-page jobs.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My main priority is [[accurate, dependable scanning for official documents]].",
+        "I need [[automatic duplex printing]].",
+        "I only need [[black-and-white output]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "I want [[consistent performance on multi-page jobs]].",
+        "I need to keep it under [[$500 max]].",
+        "I want to avoid [[skewed scans or paper misfeeds]]."
+      ]
+    },
+    {
+      "id": "printer_092",
+      "gender": "female",
+      "background": "Event planner prints seating charts and needs quick copies during setup windows.",
+      "ground_truth_need": "She needs an all-in-one printer for seating charts, schedules, and quick copies during event setup. The top priority is speed and responsiveness\u2014printing and copying must be quick without warm-up delays. Color is helpful but not critical. Duplex is optional. Wireless printing is required. She targets $280 and will not exceed $430. She wants reliable paper handling and dislikes printers that stall, jam, or require complex steps for copying.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[fast, responsive printing and copying with minimal delays]].",
+        "I need [[easy copy functionality for last-minute changes]].",
+        "Wireless is required, so [[Wi-Fi printing]] matters.",
+        "Some [[basic color printing]] is useful.",
+        "Duplex is optional, so [[single-sided printing]] is fine.",
+        "I need to keep it under [[$430 max]].",
+        "I want [[reliable paper handling during quick turnaround jobs]]."
+      ]
+    },
+    {
+      "id": "printer_093",
+      "gender": "male",
+      "background": "Home archivist prints records and scans documents for long-term digital storage.",
+      "ground_truth_need": "He needs a printer and scanner for archiving documents at home. The top priority is accurate scanning and consistent print quality for reference copies. Duplex printing is preferred. Color is not required. Wireless printing is optional. He targets $300 and will not exceed $480. He wants stable operation and dislikes printers that compress scans too much or alter document size.",
+      "context_trail": [
+        "I want a printer.",
+        "My main priority is [[accurate scanning for long-term archiving]].",
+        "I want [[consistent, readable print quality]].",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "I only need [[black-and-white documents]].",
+        "Wireless is optional, so [[connection stability matters more]].",
+        "I need to keep it under [[$480 max]].",
+        "I want to avoid [[over-compressed scans or altered sizes]]."
+      ]
+    },
+    {
+      "id": "printer_094",
+      "gender": "female",
+      "background": "Homeschool co-op organizer prints packets and scans attendance sheets weekly.",
+      "ground_truth_need": "She needs an all-in-one printer for weekly packets and scanning attendance sheets. The top priority is reliability and ease of use under regular deadlines. Duplex printing is strongly preferred. Color is helpful for learning materials. Wireless printing is required. She targets $300 and will not exceed $460. She wants predictable consumable costs and dislikes printers that jam, misfeed, or require frequent resets.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[reliable printing under weekly deadlines]].",
+        "I need [[scan functionality for attendance sheets]].",
+        "Duplex would help, so [[automatic duplex printing]] is strongly preferred.",
+        "Some [[basic color printing]] is useful.",
+        "Wireless is required, so [[Wi-Fi printing]] matters.",
+        "I need to keep it under [[$460 max]].",
+        "I want [[predictable consumable costs]]."
+      ]
+    },
+    {
+      "id": "printer_095",
+      "gender": "non-binary",
+      "background": "Remote policy advisor prints briefs and wants a printer that behaves consistently across devices.",
+      "ground_truth_need": "They need a printer for briefs and policy documents with the top priority being consistent behavior across multiple laptops. Formatting, margins, and scaling must be identical regardless of device. Duplex printing is preferred. Color is unnecessary. Wireless printing is required. They target $340 and will not exceed $520. They dislike printers with inconsistent drivers, flaky print dialogs, or device-specific quirks.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My main priority is [[consistent output across different laptops and devices]].",
+        "I need [[predictable formatting and margins]].",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "I only need [[black-and-white printing]].",
+        "Wireless is required, so [[Wi-Fi printing]] matters.",
+        "I need to keep it under [[$520 max]].",
+        "I want to avoid [[driver inconsistencies or device-specific quirks]]."
+      ]
+    },
+    {
+      "id": "printer_096",
+      "gender": "male",
+      "background": "Nontechnical homeowner prints occasional documents and wants something that works without thinking about it.",
+      "ground_truth_need": "He needs a simple printer for occasional home documents. The top priority is ease and reliability: it should just work when needed with no setup headaches. Color is not required. Scanning is optional. Wireless printing is preferred but not required. He targets $150 and will not exceed $250. He dislikes complicated menus, account creation, and printers that need frequent attention or updates.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[something that just works with no fuss]].",
+        "I only need [[basic document printing]].",
+        "Color isn\u2019t necessary, so [[black-and-white is fine]].",
+        "Wireless would help, so [[Wi-Fi printing]] is a plus.",
+        "Scanning is optional, so [[simplicity matters more]].",
+        "I need to keep it under [[$250 max]].",
+        "I want to avoid [[accounts, subscriptions, or frequent updates]]."
+      ]
+    },
+    {
+      "id": "printer_097",
+      "gender": "female",
+      "background": "Home-based nonprofit consultant prints reports and needs predictable costs for reimbursements.",
+      "ground_truth_need": "She needs a printer for reports and invoices with the top priority being predictable, reasonable operating costs for reimbursement purposes. Reliability is also important. Color is not required. Duplex printing is preferred. Wireless printing is required. She targets $260 and will not exceed $420. She prefers laser for cost predictability and dislikes subscription pricing or cartridges that empty unexpectedly.",
+      "context_trail": [
+        "I want to buy a printer.",
+        "My main priority is [[predictable, reasonable running costs]].",
+        "I need [[reliable document printing]].",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "I only need [[black-and-white output]].",
+        "Wireless is required, so [[Wi-Fi printing]] matters.",
+        "I need to keep it under [[$420 max]].",
+        "I want to avoid [[subscription pricing or surprise cartridge depletion]]."
+      ]
+    },
+    {
+      "id": "printer_098",
+      "gender": "non-binary",
+      "background": "Accessibility advocate prints large-text materials and needs consistent scaling and contrast.",
+      "ground_truth_need": "They need a printer for large-text accessibility materials. The top priority is accurate scaling and strong contrast so enlarged text remains readable and consistent. Color is not required. Duplex printing is optional. Wireless printing is preferred. Scanning is optional. They target $240 and will not exceed $380. They dislike printers that downscale documents, reduce contrast, or override print settings.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[accurate scaling for large-text materials]].",
+        "I need [[strong, consistent text contrast]].",
+        "I only need [[black-and-white output]].",
+        "Wireless would help, so [[Wi-Fi printing]] is preferred.",
+        "Duplex is optional, so [[single-sided printing]] is fine.",
+        "I need to keep it under [[$380 max]].",
+        "I want to avoid [[settings overrides that reduce size or contrast]]."
+      ]
+    },
+    {
+      "id": "printer_099",
+      "gender": "male",
+      "background": "Part-time contractor prints invoices and compliance forms and needs something dependable in a garage office.",
+      "ground_truth_need": "He needs a printer for invoices and compliance forms used in a garage office. The top priority is reliability in a less-controlled environment. Color is not required. Duplex printing is preferred. Wireless printing is helpful but Ethernet is acceptable. Scanning is optional. He targets $300 and will not exceed $480. He wants sturdy construction and dislikes fragile consumer printers that jam or fail with dust or temperature changes.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My main priority is [[reliable operation in a garage or workshop environment]].",
+        "I only need [[black-and-white documents]].",
+        "Duplex would help, so [[automatic duplex printing]] is preferred.",
+        "I want [[sturdy construction and durability]].",
+        "Ethernet is fine, so [[connection stability matters more than wireless]].",
+        "I need to keep it under [[$480 max]].",
+        "I want to avoid [[fragile consumer designs that jam easily]]."
+      ]
+    },
+    {
+      "id": "printer_100",
+      "gender": "female",
+      "background": "Busy consultant prints contracts from multiple devices and wants a printer that never surprises her.",
+      "ground_truth_need": "She needs a dependable printer for contracts and reports printed from multiple devices. The top priority is predictability: every print job should behave the same way with no surprises. Duplex printing is required. Color is not necessary. Wireless printing is required with strong stability. Scanning is optional. She targets $360 and will not exceed $560. She prefers laser for consistency and dislikes printers that change settings, prompt unexpected updates, or behave differently across devices.",
+      "context_trail": [
+        "I\u2019m looking for a printer.",
+        "My top priority is [[predictable, consistent behavior on every print job]].",
+        "I need [[automatic duplex printing]].",
+        "I only need [[black-and-white output]].",
+        "Wireless is required, so [[stable Wi-Fi printing]] matters.",
+        "I prefer [[laser for consistency and reliability]].",
+        "I need to keep it under [[$560 max]].",
+        "I want to avoid [[unexpected setting changes or surprise updates]]."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "jacket_001",
+      "gender": "male",
+      "background": "Works outdoors year-round in a rural area, splitting time between manual labor, commuting, and weekend home projects.",
+      "ground_truth_need": "He needs a rugged, buy-it-for-life style jacket for cold and wet outdoor work, prioritizing durability above all else. Abrasion resistance, strong stitching, and tough fabric that can handle branches, tools, and daily wear are dealbreakers. Weather protection matters, but he prefers moderate insulation he can layer under rather than bulky warmth. He dislikes flashy branding and fragile technical fabrics. Budget-wise, he targets around $200 but will stretch to a hard maximum of $300 if longevity is clearly superior. Secondary preferences include workwear aesthetics, ease of repair, and practical pockets.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[something extremely durable that can take years of hard use]].",
+        "I also need [[basic protection from wind and light rain for outdoor work]].",
+        "I prefer [[moderate warmth so I can layer instead of wearing a bulky coat]].",
+        "I can\u2019t deal with [[flashy logos or overly technical-looking designs]].",
+        "My target budget is [[around $200, with a hard cap near $300]].",
+        "I\u2019d really like [[heavy-duty fabrics like canvas or thick synthetics]].",
+        "Extra points if it has [[useful work pockets and reinforced seams]]."
+      ]
+    },
+    {
+      "id": "jacket_002",
+      "gender": "female",
+      "background": "Lives in a rainy coastal city and commutes daily by walking and public transport in variable weather.",
+      "ground_truth_need": "She wants a reliable daily jacket that can handle frequent rain while remaining comfortable during active commuting. Waterproofing is the top priority, with breathability close behind so she doesn\u2019t overheat while walking. She values durability for multi-season use but doesn\u2019t need extreme ruggedness. Style should be clean and versatile enough for casual office wear. She dislikes heavy insulation and prefers a lighter shell she can layer. Budget-wise, she aims for $250 and is uncomfortable going over $300 unless performance is exceptional.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[being properly waterproof for daily rain]].",
+        "It also has to be [[breathable enough that I don\u2019t feel sweaty when walking]].",
+        "I want [[something lightweight that works with layers]].",
+        "I\u2019d prefer [[a simple, clean style I can wear around town]].",
+        "My budget is [[around $250, with $300 as a hard limit]].",
+        "I need [[fabric that holds up to near-daily use]].",
+        "A hood is nice, but [[it shouldn\u2019t feel bulky or stiff]]."
+      ]
+    },
+    {
+      "id": "jacket_003",
+      "gender": "male",
+      "background": "Graduate student who bikes frequently and spends weekends hiking in mixed urban and outdoor environments.",
+      "ground_truth_need": "He\u2019s looking for a versatile jacket that works for biking, light hiking, and everyday wear. Breathability and freedom of movement are critical, since overheating while biking is a major pain point. Weather resistance matters, especially wind and light rain, but extreme waterproofing is less important than comfort. He prefers athletic fits and lightweight materials. Budget sensitivity is moderate due to student finances: he targets $150 and caps out at $220. Secondary preferences include packability and understated aesthetics.",
+      "context_trail": [
+        "I want to buy a jacket.",
+        "My top concern is [[not overheating when I\u2019m biking or moving]].",
+        "I need [[good wind resistance for riding in cool weather]].",
+        "Light rain protection matters, but [[comfort is more important than full waterproofing]].",
+        "I prefer [[a lightweight, flexible fit rather than something stiff]].",
+        "My budget is [[about $150, with a max around $220]].",
+        "It would be great if [[it packs down easily for travel]].",
+        "I\u2019d like [[a low-key look that works off the bike too]]."
+      ]
+    },
+    {
+      "id": "jacket_004",
+      "gender": "female",
+      "background": "Enjoys winter travel and outdoor sightseeing, often visiting cold regions despite living in a mild climate.",
+      "ground_truth_need": "She needs a very warm winter jacket capable of handling severe cold during trips, where she struggles with low temperatures. Insulation and heat retention are the top priorities, followed by wind protection. Durability matters, but comfort and warmth come first. She wants something stylish enough for city wear, not a purely expedition look. Weight is a concern, as she dislikes overly heavy coats. Budget-wise, she targets $300 and is willing to stretch to $450 if the jacket significantly improves warmth and longevity.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[serious warmth for very cold weather]].",
+        "I also need [[strong wind protection to avoid heat loss]].",
+        "I want [[something comfortable, not stiff or overly heavy]].",
+        "It should still [[look good enough for city wear]].",
+        "My budget is [[around $300, with a hard cap near $450]].",
+        "I\u2019d like [[materials that hold up over many winters]].",
+        "I prefer [[a fit that doesn\u2019t feel oversized or boxy]]."
+      ]
+    },
+    {
+      "id": "jacket_005",
+      "gender": "male",
+      "background": "Works in a casual office but spends evenings and weekends outdoors in cool, variable weather.",
+      "ground_truth_need": "He wants a single jacket that transitions easily between casual social settings and light outdoor use. Versatility is the key driver, with moderate warmth and weather resistance balanced against appearance. He dislikes puffy insulation and wants something streamlined. Durability matters, but not at the expense of comfort or style. Budget is fairly strict: he wants to stay under $200 and will only stretch slightly if the jacket clearly replaces multiple others. Secondary preferences include neutral colors and minimal branding.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My top priority is [[something versatile enough for both casual wear and outdoors]].",
+        "I want [[moderate warmth without a puffy feel]].",
+        "It should offer [[basic resistance to wind and light rain]].",
+        "I really care about [[a clean, streamlined look]].",
+        "My budget is [[ideally under $200]].",
+        "I\u2019d prefer [[neutral colors that go with most outfits]].",
+        "Minimal branding is important since [[I don\u2019t want logos to stand out]]."
+      ]
+    },
+    {
+      "id": "jacket_006",
+      "gender": "male",
+      "background": "Outdoor enthusiast who hikes and fishes frequently in wet, rugged environments.",
+      "ground_truth_need": "He needs a jacket that can survive repeated exposure to rain, brush, and rough terrain. Waterproof performance is non-negotiable, followed closely by durability against tearing and abrasion. Breathability matters for long days outside, but he\u2019s willing to sacrifice some comfort for protection. Fit can be utilitarian rather than stylish. Budget-wise, he expects to pay for performance, targeting $250 and maxing out at $350. Secondary concerns include quiet fabric and functional hoods.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The biggest requirement is [[reliable waterproofing in heavy rain]].",
+        "I also need [[very durable fabric that won\u2019t tear easily]].",
+        "It should be [[breathable enough for long active days]].",
+        "I\u2019m fine if [[style is more utilitarian than fashionable]].",
+        "My budget is [[around $250, with a max near $350]].",
+        "I\u2019d like [[a hood that actually works in wind]].",
+        "Quiet fabric matters since [[I don\u2019t want loud movement noise outdoors]]."
+      ]
+    },
+    {
+      "id": "jacket_007",
+      "gender": "female",
+      "background": "Urban resident who values fashion but wants fewer, longer-lasting wardrobe pieces.",
+      "ground_truth_need": "She\u2019s searching for a high-quality leather jacket that balances durability with timeless style. Fit and leather quality are the top priorities, as she plans to wear it for many years. She prefers classic silhouettes over trendy cuts and dislikes cheap-feeling finishes. Weather protection is secondary, since it\u2019s mostly for mild conditions. Budget-wise, she targets $300 and has a hard ceiling at $400. Secondary preferences include minimal hardware and easy maintenance.",
+      "context_trail": [
+        "I want to buy a jacket.",
+        "My main focus is [[high-quality leather that lasts for years]].",
+        "Fit matters a lot, so I need [[a clean, well-tailored silhouette]].",
+        "I prefer [[timeless style over trendy designs]].",
+        "I don\u2019t care much about [[heavy insulation or winter performance]].",
+        "My budget is [[around $300, maxing out at $400]].",
+        "I\u2019d like [[minimal hardware and subtle details]].",
+        "Easy care is a bonus since [[I don\u2019t want high-maintenance leather]]."
+      ]
+    },
+    {
+      "id": "jacket_008",
+      "gender": "male",
+      "background": "Lives in a cold region and spends long hours outdoors for work and commuting.",
+      "ground_truth_need": "He needs a warm, insulated jacket that can handle freezing temperatures without constant layering. Warmth is the primary driver, followed by wind resistance and durability. Waterproofing is helpful but secondary to insulation. He dislikes overly technical designs and wants something straightforward. Budget is flexible but value-conscious: he aims for $250 and will stretch to $400 if warmth and lifespan justify it. Secondary preferences include simple closures and reliable zippers.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[staying warm in freezing conditions]].",
+        "I also need [[strong wind resistance]].",
+        "Durability matters since [[I wear it daily in winter]].",
+        "I don\u2019t want [[overly technical or flashy designs]].",
+        "My budget is [[around $250, with a hard cap near $400]].",
+        "Waterproofing is useful but [[not as critical as insulation]].",
+        "I\u2019d appreciate [[simple, reliable hardware like zippers]]."
+      ]
+    },
+    {
+      "id": "jacket_009",
+      "gender": "female",
+      "background": "Frequent traveler who packs light and moves between different climates throughout the year.",
+      "ground_truth_need": "She wants a lightweight, packable jacket that works across seasons and climates. Weight and compressibility are the top priorities, followed by basic weather protection. She prefers minimal insulation so the jacket adapts to layering. Durability matters, but extreme ruggedness isn\u2019t required. Budget-wise, she targets $200 and won\u2019t exceed $280. Secondary preferences include neutral aesthetics and quick-drying materials.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My biggest priority is [[something lightweight and easy to pack]].",
+        "I want [[basic protection from wind and rain]].",
+        "I prefer [[minimal insulation so I can layer]].",
+        "It should dry quickly since [[I\u2019m often on the move]].",
+        "My budget is [[around $200, with a max of $280]].",
+        "Neutral colors matter because [[I want it to match everything]].",
+        "Durability is nice, but [[it doesn\u2019t need to be ultra-rugged]]."
+      ]
+    },
+    {
+      "id": "jacket_010",
+      "gender": "male",
+      "background": "Motorcycle rider who wants protective gear that doesn\u2019t look overly technical off the bike.",
+      "ground_truth_need": "He\u2019s searching for a leather jacket suitable for riding that can also be worn casually. Protection and leather thickness are the top priorities, including the ability to accommodate armor. Durability is critical, as he expects years of use. Style matters more than insulation, since it\u2019s mainly for mild to cool weather. Budget-wise, he targets $350 and has a firm maximum of $450. Secondary preferences include classic motorcycle styling and quality stitching.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The main thing I need is [[thick, protective leather suitable for riding]].",
+        "It must also [[hold up for many years of use]].",
+        "I want [[a design that doesn\u2019t scream motorcycle gear]].",
+        "Insulation isn\u2019t a big deal since [[I ride in mild weather]].",
+        "My budget is [[around $350, with $450 as a hard max]].",
+        "I\u2019d like [[compatibility with removable armor]].",
+        "Strong stitching matters because [[I don\u2019t want seams failing]]."
+      ]
+    },
+    {
+      "id": "jacket_011",
+      "gender": "female",
+      "background": "Enjoys weekend hikes and daily errands in a region with frequent light rain.",
+      "ground_truth_need": "She wants a practical everyday jacket that handles drizzle and wind without feeling heavy. Comfort is the top priority, especially soft fabrics and freedom of movement. Weather resistance is important but doesn\u2019t need to handle extreme storms. She prefers a casual, outdoorsy look. Budget-wise, she aims for $180 and is hesitant to exceed $250. Secondary preferences include adjustable cuffs and a comfortable hood.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[overall comfort and ease of movement]].",
+        "I need [[protection from light rain and wind]].",
+        "I prefer [[soft fabrics over stiff shells]].",
+        "Style should feel [[casual and outdoorsy]].",
+        "My budget is [[around $180, maxing out at $250]].",
+        "Adjustable features matter since [[I like dialing in the fit]].",
+        "A good hood is important because [[I often forget umbrellas]]."
+      ]
+    },
+    {
+      "id": "jacket_012",
+      "gender": "male",
+      "background": "Lives in a mountainous area and spends winters skiing and commuting in cold conditions.",
+      "ground_truth_need": "He needs a jacket that can double for skiing and everyday winter wear. Insulation and snow resistance are top priorities, followed by durability against abrasion from gear. He wants enough warmth that layering isn\u2019t always necessary. Style should be neutral enough for town use. Budget-wise, he targets $300 and will stretch to $450 for proven performance. Secondary preferences include ventilation zips and helmet-compatible hoods.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[warmth suitable for skiing and winter use]].",
+        "It needs [[good resistance to snow and moisture]].",
+        "I want [[something durable enough for ski gear wear]].",
+        "I\u2019d like [[a neutral look I can wear in town]].",
+        "My budget is [[around $300, with a max near $450]].",
+        "Ventilation is helpful since [[I heat up when active]].",
+        "A functional hood matters because [[I ski in bad weather]]."
+      ]
+    },
+    {
+      "id": "jacket_013",
+      "gender": "unspecified",
+      "background": "Works remotely and values minimalism, preferring fewer but higher-quality possessions.",
+      "ground_truth_need": "They want a simple, long-lasting jacket for everyday use that avoids unnecessary features. Build quality and materials are the main drivers, followed by versatility across seasons. Weather protection is moderate, focusing on wind and occasional rain. Style should be understated and timeless. Budget-wise, they aim for $220 and have a hard ceiling of $300. Secondary preferences include ease of repair and classic colors.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My biggest priority is [[high build quality that lasts many years]].",
+        "I want [[a simple, no-frills design]].",
+        "It should work across seasons with [[light weather protection]].",
+        "I prefer [[timeless, understated styling]].",
+        "My budget is [[around $220, maxing out at $300]].",
+        "Repairability matters because [[I don\u2019t want to replace it easily]].",
+        "Classic colors are best since [[I avoid trendy looks]]."
+      ]
+    },
+    {
+      "id": "jacket_014",
+      "gender": "male",
+      "background": "Spends long hours commuting in windy conditions and values practical outerwear.",
+      "ground_truth_need": "He needs a windproof jacket for daily commuting, where cutting wind chill is the top concern. Lightweight comfort matters, as he wears it for extended periods. Water resistance is secondary but useful for unexpected rain. He prefers straightforward designs and dislikes excessive insulation. Budget-wise, he targets $150 and won\u2019t exceed $220. Secondary preferences include packability and durable zippers.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[strong wind protection]].",
+        "I want [[something lightweight for all-day wear]].",
+        "Basic rain resistance helps, but [[wind is the main issue]].",
+        "I don\u2019t want [[heavy insulation]].",
+        "My budget is [[around $150, with a max of $220]].",
+        "Packability is nice since [[I commute with a bag]].",
+        "Reliable zippers matter because [[I open and close it constantly]]."
+      ]
+    },
+    {
+      "id": "jacket_015",
+      "gender": "female",
+      "background": "Outdoor runner who trains year-round in cool and rainy conditions.",
+      "ground_truth_need": "She needs a jacket specifically for running in poor weather. Breathability is the top priority, as overheating is a major issue. Weather resistance should handle rain and wind without trapping heat. Weight and freedom of movement are critical. Durability matters but is secondary to performance. Budget-wise, she targets $180 and caps out at $250. Secondary preferences include reflective details and slim fit.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My top priority is [[maximum breathability while running]].",
+        "I need [[protection from rain and wind]].",
+        "It has to be [[very lightweight and flexible]].",
+        "Durability matters, but [[performance comes first]].",
+        "My budget is [[around $180, with a max near $250]].",
+        "Reflective details are helpful since [[I run in low light]].",
+        "I prefer [[a slim, athletic fit]]."
+      ]
+    },
+    {
+      "id": "jacket_016",
+      "gender": "male",
+      "background": "Lives in a temperate climate and wants one dependable jacket for most situations.",
+      "ground_truth_need": "He\u2019s searching for an all-around jacket that balances warmth, weather resistance, and everyday comfort. Versatility is the main driver, followed by durability. He wants something that works with layering rather than extreme insulation. Style should be neutral and broadly wearable. Budget-wise, he aims for $200 and will stretch to $300 if it truly replaces multiple jackets. Secondary preferences include adjustable features and solid warranties.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[a versatile jacket I can use in many situations]].",
+        "I want [[a balance of warmth and weather resistance]].",
+        "I prefer [[something that works well with layering]].",
+        "Durability matters because [[I don\u2019t want to replace it often]].",
+        "My budget is [[around $200, maxing out near $300]].",
+        "Adjustable features are useful since [[conditions change a lot]].",
+        "A good warranty is nice because [[I value long-term support]]."
+      ]
+    },
+    {
+      "id": "jacket_017",
+      "gender": "female",
+      "background": "Enjoys city life but frequently travels to colder regions to visit family.",
+      "ground_truth_need": "She needs a jacket that handles cold weather travel without looking overly technical. Warmth is the primary concern, followed by packability for flights. She prefers lighter insulation that still performs well. Durability matters for repeated trips. Budget-wise, she targets $250 and won\u2019t exceed $350. Secondary preferences include sleek styling and easy layering.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[staying warm during cold-weather trips]].",
+        "I also need [[something packable for flying]].",
+        "I prefer [[lighter insulation that still works well]].",
+        "Durability matters since [[I travel with it often]].",
+        "My budget is [[around $250, with a max near $350]].",
+        "I want [[a sleek look rather than an outdoorsy one]].",
+        "It should layer easily because [[I adjust for different climates]]."
+      ]
+    },
+    {
+      "id": "jacket_018",
+      "gender": "male",
+      "background": "Hands-on hobbyist who spends weekends in workshops and outdoor DIY projects.",
+      "ground_truth_need": "He wants a tough jacket that protects him during messy, abrasive work. Durability is the top priority, especially fabric strength and seam quality. Comfort is secondary but still important for long wear. Weather resistance should handle wind and occasional rain. Budget-wise, he targets $120 and has a firm cap at $180. Secondary preferences include easy cleaning and relaxed fit.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My biggest requirement is [[extreme durability for rough work]].",
+        "Comfort matters since [[I wear it for long stretches]].",
+        "It should handle [[wind and light rain]].",
+        "I prefer [[a relaxed fit for layering and movement]].",
+        "My budget is [[around $120, maxing out at $180]].",
+        "Easy cleaning is important because [[it gets dirty fast]].",
+        "I don\u2019t care much about style since [[function comes first]]."
+      ]
+    },
+    {
+      "id": "jacket_019",
+      "gender": "female",
+      "background": "Values ethical consumption and wants durable products to reduce waste.",
+      "ground_truth_need": "She\u2019s looking for a jacket that lasts many years to avoid frequent replacements. Longevity and material quality are the top priorities. Weather protection should cover everyday rain and cold, but extreme performance isn\u2019t required. She prefers classic styling and avoids fast-fashion brands. Budget-wise, she targets $220 and can stretch to $320 if durability is proven. Secondary preferences include responsible materials and repair options.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My top priority is [[long-term durability to avoid replacing it]].",
+        "I want [[solid materials that feel well-made]].",
+        "It should handle [[everyday rain and cool weather]].",
+        "I prefer [[classic styling over trends]].",
+        "My budget is [[around $220, with a max near $320]].",
+        "Ethical production matters since [[I try to buy responsibly]].",
+        "Repair options are appealing because [[I want to extend its life]]."
+      ]
+    },
+    {
+      "id": "jacket_020",
+      "gender": "male",
+      "background": "Lives in a windy, wet climate and relies on public transport for daily commuting.",
+      "ground_truth_need": "He needs a dependable everyday jacket that handles wind-driven rain and frequent wear. Weather protection is the primary driver, especially against wind and steady rain. Comfort and breathability are important for commuting. Durability matters, but weight should stay reasonable. Budget-wise, he aims for $200 and has a hard cap at $280. Secondary preferences include functional hoods and understated styling.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[strong protection from wind and rain]].",
+        "I also need [[comfort for daily commuting]].",
+        "Breathability matters so [[I don\u2019t overheat indoors]].",
+        "I want [[something durable for frequent use]].",
+        "My budget is [[around $200, with a max near $280]].",
+        "A good hood is important because [[rain is often sideways]].",
+        "I prefer [[simple, understated styling]]."
+      ]
+    },
+    {
+      "id": "jacket_021",
+      "gender": "female",
+      "background": "Works in a creative office and wants a single jacket that can handle errands, dinners out, and occasional weekend trips.",
+      "ground_truth_need": "She wants a versatile jacket that looks polished enough for mid-formal settings but still holds up to regular everyday use. The top priority is a flattering, fitted cut that doesn\u2019t feel restrictive. Durability is a close second because she\u2019s tired of jackets looking worn after one season. She prefers medium warmth with room for a light sweater, and dislikes loud branding or overly outdoorsy styling. Budget is important: she targets $160 and has a hard max of $220, only stretching if the jacket is clearly better-made. Secondary preferences include neutral colors, smooth zippers, and easy care.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[a fitted, polished look that works for going out]].",
+        "I also need [[something that won\u2019t look beat up after a season]].",
+        "I want [[medium warmth with room for a light layer underneath]].",
+        "I can\u2019t deal with [[big logos or super outdoorsy styling]].",
+        "My budget is [[around $160, with a hard cap near $220]].",
+        "I\u2019d prefer [[neutral colors that match most outfits]].",
+        "Smooth hardware matters since [[I hate zippers that snag]]."
+      ]
+    },
+    {
+      "id": "jacket_022",
+      "gender": "male",
+      "background": "Lives in a wet, mild climate and commutes mostly on foot, with occasional cycling to work.",
+      "ground_truth_need": "He needs a lightweight rain jacket for frequent showers that won\u2019t turn into a sauna when he\u2019s moving. Waterproofing is the top requirement, but breathability is nearly as important because he sweats easily. He prefers a minimal shell with a hood and good seam sealing, and he dislikes bulky insulation. He wants something durable enough for near-daily use across multiple rainy seasons. Budget is moderately strict: he targets $200 and won\u2019t exceed $300. Secondary preferences include packability and a subdued, non-technical look.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[staying dry in real rain, not just drizzle]].",
+        "It also has to be [[breathable enough for walking and biking]].",
+        "I prefer [[a lightweight shell with no heavy insulation]].",
+        "I need [[a hood that actually stays put in wind]].",
+        "My budget is [[around $200, with $300 as a hard max]].",
+        "I want [[something durable for near-daily wear]].",
+        "Ideally it has [[a low-key look instead of a super technical vibe]]."
+      ]
+    },
+    {
+      "id": "jacket_023",
+      "gender": "male",
+      "background": "Weekend motorcyclist who likes classic style and wants one jacket to wear both on and off the bike.",
+      "ground_truth_need": "He wants a caf\u00e9 racer\u2013style leather jacket that feels like a long-term investment piece. Top priority is high-quality leather with solid construction, especially strong seams and sturdy zippers. Fit is important: he wants a slim, streamlined silhouette that layers lightly without feeling tight. He prefers traditional moto styling without excessive padding or loud branding. Budget is flexible for quality: target $350 with a hard ceiling at $500. Secondary preferences include darker brown or black colorways and a break-in that becomes comfortable over time.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[top-tier leather quality and construction]].",
+        "I want [[a slim caf\u00e9-racer style rather than a bulky cut]].",
+        "I care about [[sturdy zippers and seams that won\u2019t fail]].",
+        "I prefer [[minimal branding and classic moto details]].",
+        "My budget is [[around $350, with a hard max near $500]].",
+        "I\u2019d like [[a darker color like black or deep brown]].",
+        "Comfort matters, but [[I\u2019m fine with a jacket that breaks in over time]]."
+      ]
+    },
+    {
+      "id": "jacket_024",
+      "gender": "female",
+      "background": "Lives in a colder European city and spends lots of time outdoors walking, even in winter.",
+      "ground_truth_need": "She needs a winter jacket that stays warm in sub-freezing temperatures without using down insulation due to a sensitivity. The dealbreaker is non-down insulation that still performs well, followed by wind resistance. She wants a practical, easy-to-zip design with a hood, and prefers a military-inspired look in dark colors. Waterproofing is helpful but secondary to warmth and wind protection. Budget is mid-range: target $220 with a hard maximum of $320. Secondary preferences include comfort around the neck and durable outer fabric that resists scuffs.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The biggest requirement is [[no down insulation, but still warm in winter]].",
+        "I also need [[strong wind protection for cold days]].",
+        "I prefer [[a darker, military-inspired style]].",
+        "A hood is important because [[I\u2019m outside a lot in bad weather]].",
+        "My budget is [[around $220, with a hard cap near $320]].",
+        "Waterproofing is a plus, but [[warmth matters more than being fully rainproof]].",
+        "I want [[a durable outer fabric that won\u2019t scuff easily]]."
+      ]
+    },
+    {
+      "id": "jacket_025",
+      "gender": "male",
+      "background": "Tech worker who travels frequently and prefers multi-pocket clothing to avoid carrying a bag.",
+      "ground_truth_need": "He wants a daily jacket with a lot of internal organization for travel and commuting, with enough pockets to hold phone, passport, chargers, and small accessories securely. Pocket layout is the primary driver, followed by weather protection since he\u2019s often caught in rain. It needs a hood and true waterproofing rather than a flimsy water-resistant finish. He also cares about durability because he\u2019s had pocket seams tear in the past. Budget is moderate: target $200, hard max $300. Secondary preferences include a clean look and comfortable lining.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[lots of well-placed inner pockets for travel]].",
+        "It also needs [[true waterproofing for rainy commutes]].",
+        "A hood is required since [[I\u2019m often out without an umbrella]].",
+        "Durability matters because [[I\u2019ve had pocket seams tear before]].",
+        "My budget is [[around $200, with $300 as a hard limit]].",
+        "I prefer [[a clean style that doesn\u2019t look gimmicky]].",
+        "Comfort matters, especially [[a lining that doesn\u2019t feel clammy]]."
+      ]
+    },
+    {
+      "id": "jacket_026",
+      "gender": "female",
+      "background": "Outdoor recreation enthusiast who hikes regularly in heavy rain and is frustrated by jackets that fail after a couple years.",
+      "ground_truth_need": "She needs a truly waterproof hiking jacket that can handle sustained heavy rain and repeated abrasion from pack straps. Waterproofing is the dealbreaker, followed by durability over multiple seasons. Breathability is important but she\u2019ll accept some tradeoff if it prevents wetting out. She wants a functional hood and prefers a simple design without unnecessary features. Budget-wise, she targets $250 and is willing to go up to $400 if it meaningfully improves longevity and rain performance. Secondary preferences include pit zips and a comfortable fit for layering.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[staying dry in heavy rain for hours]].",
+        "I also need [[a jacket that won\u2019t fall apart after a couple seasons]].",
+        "Breathability matters, but [[rain protection comes first]].",
+        "I want [[a functional hood that works with wind]].",
+        "My budget is [[around $250, with a hard max near $400]].",
+        "Extra ventilation helps, so [[pit zips would be ideal]].",
+        "I need [[room to layer comfortably underneath]]."
+      ]
+    },
+    {
+      "id": "jacket_027",
+      "gender": "male",
+      "background": "Works in a warehouse and outdoors, and needs reliable gear in extended sizes.",
+      "ground_truth_need": "He needs a warm work jacket that can take a beating, especially around elbows and seams, and it must come in 2XL. Fit availability is a dealbreaker because most brands run too small for him. Durability is next, since he\u2019s torn jackets at stress points before. Warmth matters for outdoor shifts, ideally with an option for a flannel- or wool-like lining without being overly bulky. Budget is value-focused: target $140 with a hard cap at $220. Secondary preferences include easy-to-use zippers with gloves and practical pockets.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The biggest requirement is [[it must come in a true 2XL that fits]].",
+        "I also need [[serious durability at elbows and seams]].",
+        "I want [[warmth for outdoor shifts without a giant puffy coat]].",
+        "A work lining is a plus, like [[flannel-style comfort inside]].",
+        "My budget is [[around $140, with a hard cap near $220]].",
+        "I want [[zippers that are easy with gloves on]].",
+        "Useful pockets matter because [[I carry tools and a phone]]."
+      ]
+    },
+    {
+      "id": "jacket_028",
+      "gender": "female",
+      "background": "Lives in a windy city and wants a spring/fall staple jacket that feels classic rather than trendy.",
+      "ground_truth_need": "She wants a simple, durable bomber-style jacket for transitional seasons. The main priority is long-term durability with quality materials and stitching, since she plans to wear it frequently. She prefers some water resistance for light rain, but doesn\u2019t need a full rain shell. Fit should be comfortable but not oversized, and she dislikes shiny, cheap-looking fabrics. Budget is moderate: target $180 with a hard max of $260. Secondary preferences include a sturdy zipper, ribbed cuffs that don\u2019t stretch out, and muted colors.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My top priority is [[a bomber that\u2019s genuinely durable for years]].",
+        "I\u2019d like [[light water resistance for spring and fall showers]].",
+        "I prefer [[a fabric that doesn\u2019t look shiny or cheap]].",
+        "Fit matters, so [[I want comfortable but not oversized]].",
+        "My budget is [[around $180, maxing out near $260]].",
+        "I want [[ribbed cuffs that won\u2019t get baggy quickly]].",
+        "A sturdy zipper matters because [[I hate hardware that feels flimsy]]."
+      ]
+    },
+    {
+      "id": "jacket_029",
+      "gender": "male",
+      "background": "Lives in the UK and travels monthly to a much colder region, needing one system that can adapt to both climates.",
+      "ground_truth_need": "He needs a jacket solution that handles wet, windy near-freezing UK conditions and also works in deep winter cold when traveling, ideally via layering or a modular system. Versatility across temperature ranges is the top priority, followed by wind and rain protection. He wants reliable warmth options for extreme cold without sweating in milder weather. Durability matters because he commutes frequently. Budget is mid-to-high: target \u00a3250 equivalent with a hard max around \u00a3350. Secondary preferences include a hood, simple styling, and avoiding overly flimsy outer fabrics.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[one setup that works in both mild wet winters and extreme cold trips]].",
+        "I need [[strong wind and rain protection for daily use]].",
+        "I want [[flexible warmth so I can adjust by layering]].",
+        "Durability matters because [[I wear it constantly when commuting]].",
+        "My budget is [[roughly in the mid-range, with a hard cap around \u00a3350]].",
+        "A hood is important since [[weather is often miserable]].",
+        "I prefer [[an outer fabric that doesn\u2019t feel thin or fragile]]."
+      ]
+    },
+    {
+      "id": "jacket_030",
+      "gender": "female",
+      "background": "New to snowy winters and wants a stylish coat that feels dependable rather than fashion-only.",
+      "ground_truth_need": "She needs a warm parka-style winter jacket that can handle harsh cold and wind while still looking fitted and stylish. Warmth is the dealbreaker because she runs cold and wants confidence outdoors. Wind protection and coverage length matter, along with a comfortable hood. She prefers a sleek silhouette, not a bulky expedition look, and wants durable materials that won\u2019t pill or fray. Budget is value-conscious: target $300, hard max $450, and she wants clear justification for higher prices. Secondary preferences include minimal logos and easy maintenance.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[serious warmth for harsh winter cold]].",
+        "I also need [[strong wind protection so the cold doesn\u2019t cut through]].",
+        "Style matters, so [[I want a fitted look, not a huge puffy parka]].",
+        "I want [[good coverage length for extra warmth]].",
+        "My budget is [[around $300, with a hard max near $450]].",
+        "Minimal branding matters because [[I don\u2019t like loud logos]].",
+        "I\u2019d like [[durable fabric that won\u2019t look worn quickly]]."
+      ]
+    },
+    {
+      "id": "jacket_031",
+      "gender": "male",
+      "background": "Sails on weekends and wants one light jacket that can handle spray, wind, and everyday errands.",
+      "ground_truth_need": "He needs a lightweight jacket for sailing and daily use where wind resistance is the top priority. It should handle water exposure like light rain and sea spray, but he\u2019s more focused on staying comfortable and mobile than on mountaineering-grade waterproofing. Durability matters, especially salt-friendly hardware and robust fabric. He prefers straightforward styling and is skeptical of trendy brands with declining quality. Budget is $220 target with a hard max of $280. Secondary preferences include adjustable cuffs, a decent hood, and easy layering.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[excellent wind resistance for sailing]].",
+        "I also need [[water resistance for rain and sea spray]].",
+        "Durability matters, especially [[hardware that won\u2019t corrode easily]].",
+        "I want [[a lightweight feel with good mobility]].",
+        "My budget is [[around $220, with a hard cap near $280]].",
+        "I prefer [[simple styling that works day-to-day]].",
+        "Adjustable cuffs are useful because [[wind sneaks in at the wrists]]."
+      ]
+    },
+    {
+      "id": "jacket_032",
+      "gender": "female",
+      "background": "Commutes by bike in a rainy season climate and wants gear that performs without being overly expensive.",
+      "ground_truth_need": "She needs a lightweight rain jacket for cycling that keeps her dry without trapping too much heat. Breathability is the primary driver because she rides actively and gets sweaty fast. Waterproofing is important, but she\u2019s willing to accept some compromise if ventilation is better. Fit should allow movement and cover her lower back while riding. Budget is strict: target $180 with a hard max of $250. Secondary preferences include reflective accents, packability, and a hood compatible with a helmet or cap.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[good breathability so I don\u2019t overheat while cycling]].",
+        "I still need [[reliable rain protection during wet rides]].",
+        "Fit matters for biking, so [[it should move well and stay covered in back]].",
+        "I\u2019d like [[some reflective details for safety]].",
+        "My budget is [[around $180, with a hard max near $250]].",
+        "Packability matters because [[I carry it when the weather changes]].",
+        "A hood is a plus if [[it works with a helmet or cap]]."
+      ]
+    },
+    {
+      "id": "jacket_033",
+      "gender": "male",
+      "background": "Lives in New England and wants a warm outer layer that doesn\u2019t feel like wearing a sleeping bag.",
+      "ground_truth_need": "He needs a warm jacket for winter that can handle cold days without being overly heavy or bulky. Warmth is the main priority, followed by comfort and wearability for everyday activities. He wants something durable enough to last multiple winters and prefers a classic look that works for casual nights out. Waterproofing is secondary, but wind resistance is important. Budget is capped: target $180 with a hard max of $250, though he\u2019ll pay slightly more if the difference is meaningful. Secondary preferences include a hood and minimal branding.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My top priority is [[warmth for real winter weather]].",
+        "I don\u2019t want it to be [[super heavy or bulky]].",
+        "I need [[good wind resistance]].",
+        "Durability matters because [[I want it to last several winters]].",
+        "My budget is [[around $180, with a hard cap near $250]].",
+        "I\u2019d like [[a hood for cold, windy days]].",
+        "I prefer [[minimal branding so it looks more classic]]."
+      ]
+    },
+    {
+      "id": "jacket_034",
+      "gender": "non-binary",
+      "background": "Enjoys hiking and urban exploring in a wet climate, and dislikes buying gear that feels like it\u2019s only for mountains or only for the city.",
+      "ground_truth_need": "They want a waterproof jacket that bridges casual everyday wear and practical outdoor use. The top requirement is dependable waterproof fabric and construction, with breathability next so it\u2019s comfortable on long walks. They want durability against daily abrasion and prefer a simple silhouette without loud branding. They don\u2019t need extreme alpine features but also don\u2019t want a fragile \u201ccity\u201d raincoat. Budget is flexible for performance: target $250, hard max $400. Secondary preferences include a hood, adjustable hem, and quiet fabric.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The main thing I need is [[a truly waterproof jacket that works day-to-day]].",
+        "It also needs [[breathability for long walks and hikes]].",
+        "I want [[durability that can handle frequent wear]].",
+        "I prefer [[a simple look that isn\u2019t overly \u201cmountain\u201d or \u201ccity\u201d]].",
+        "My budget is [[around $250, with a hard cap near $400]].",
+        "A hood matters because [[rain is common where I live]].",
+        "Quiet fabric is a plus since [[I hate loud crinkly shells]]."
+      ]
+    },
+    {
+      "id": "jacket_035",
+      "gender": "male",
+      "background": "Lives in a warm desert climate but occasionally travels to very cold regions and doesn\u2019t handle cold well.",
+      "ground_truth_need": "He needs an extremely warm winter jacket for travel to harsh cold, despite not using it daily at home. Warmth is the clear dealbreaker, followed by wind protection and a well-sealing hood. He still wants it to look reasonably stylish and fitted, not like an oversized expedition suit. Durability matters, but comfort and warmth come first. Budget is value-focused: he targets $300 and caps at $450, wanting something much less than luxury-status coats while still being truly warm. Secondary preferences include easy layering and durable zippers.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The biggest requirement is [[maximum warmth for really cold winters]].",
+        "I also need [[strong wind protection]].",
+        "I want [[a hood that seals well in bad weather]].",
+        "Fit matters because [[I don\u2019t want an oversized, boxy coat]].",
+        "My budget is [[around $300, with a hard max near $450]].",
+        "I\u2019d like [[a style that still looks good in town]].",
+        "Durable zippers matter because [[I don\u2019t want failures in the cold]]."
+      ]
+    },
+    {
+      "id": "jacket_036",
+      "gender": "female",
+      "background": "Owns a small dog and plans occasional cold-weather camping trips where the dog needs extra warmth.",
+      "ground_truth_need": "She needs a warm jacket for a small, tall-and-slim dog for cold nights outdoors. Fit is the top priority because typical dog coats slide around on her dog\u2019s body shape. Warmth is next, with insulation that stays effective when the dog is resting. She wants durable fabric that won\u2019t tear on brush, and simple closures that are easy to put on. Budget is moderate: target $60 with a hard max of $110. Secondary preferences include water resistance and coverage that doesn\u2019t restrict movement.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[a good fit for a tall, skinny small dog]].",
+        "I also need [[real warmth for cold nights outdoors]].",
+        "Durability matters because [[it may brush against branches on trails]].",
+        "I want [[easy closures that don\u2019t take forever to put on]].",
+        "My budget is [[around $60, with a hard cap near $110]].",
+        "Water resistance is helpful since [[camping often means damp conditions]].",
+        "It should allow movement because [[I don\u2019t want it to restrict running]]."
+      ]
+    },
+    {
+      "id": "jacket_037",
+      "gender": "male",
+      "background": "Works as a guide in very cold conditions and needs high-performing insulation that still layers well under shell clothing.",
+      "ground_truth_need": "He needs a down jacket for extreme cold work, primarily as an insulating layer that can be worn under another outer shell. Warmth-to-weight is the top priority, followed by packability and durability for repeated use. He wants quality construction that can handle guiding season after season, and he values brands with good repair support. Budget is strict for the category: target $320 with a hard max of $400. Secondary preferences include a hood, high collar, and fabric that resists minor moisture and abrasion.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[high warmth-to-weight for very cold work]].",
+        "I need [[it to layer well under a shell]].",
+        "Packability matters because [[I carry it when I\u2019m moving]].",
+        "Durability is important since [[I\u2019ll use it hard all season]].",
+        "My budget is [[around $320, with a hard cap near $400]].",
+        "A hood and high collar help because [[heat loss around the neck is brutal]].",
+        "Some moisture resistance is nice since [[snow and damp happen constantly]]."
+      ]
+    },
+    {
+      "id": "jacket_038",
+      "gender": "female",
+      "background": "Prefers denim and workwear aesthetics and wants a staple layer that holds up to frequent wear.",
+      "ground_truth_need": "She wants a women\u2019s denim jacket that feels well-made and durable rather than thin fashion denim. Fabric weight and stitching quality are the main priorities, followed by a flattering but wearable fit. She wants something that layers over sweaters without binding at the shoulders. She prefers classic washes and minimal embellishments. Budget is moderate: target $150 with a hard max of $300, but she expects clear quality improvements above the target. Secondary preferences include sturdy buttons, good pocket placement, and comfort after break-in.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[a durable denim jacket with substantial fabric]].",
+        "I also care about [[strong stitching that won\u2019t unravel]].",
+        "Fit matters, so [[it should layer over sweaters comfortably]].",
+        "I prefer [[classic styling with minimal extra details]].",
+        "My budget is [[around $150, with a hard max near $300]].",
+        "I want [[sturdy buttons and hardware]].",
+        "Comfort matters because [[I want it to feel better after break-in]]."
+      ]
+    },
+    {
+      "id": "jacket_039",
+      "gender": "male",
+      "background": "Enjoys lakeside summer activities like jet skiing and boating and wants gear that doesn\u2019t feel like cheap rental equipment.",
+      "ground_truth_need": "He needs a durable, comfortable life jacket for active water sports. Safety and secure fit are the top priorities, followed by comfort that won\u2019t chafe during long days on the water. He also wants it to hold up to sun, water, and rough handling without fraying or losing buoyancy. Style matters more than usual because he hates bulky, ugly vests. Budget is moderate: target $120 and hard max $200. Secondary preferences include quick-drying materials, freedom of movement, and sturdy buckles.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[a secure, safe fit for water sports]].",
+        "Comfort matters a lot, so I need [[something that won\u2019t chafe all day]].",
+        "I want [[durability that holds up to sun and rough handling]].",
+        "I care about [[a design that isn\u2019t bulky or ugly]].",
+        "My budget is [[around $120, with a hard max near $200]].",
+        "Quick-drying fabric is useful since [[I\u2019m in and out of the water]].",
+        "I want [[buckles and straps that feel sturdy and reliable]]."
+      ]
+    },
+    {
+      "id": "jacket_040",
+      "gender": "unspecified",
+      "background": "Likes simple, classic outerwear and wants an affordable jacket that still feels built to last.",
+      "ground_truth_need": "They need a durable everyday jacket that fits a tight budget but doesn\u2019t feel disposable. The top priority is price-to-durability value, with a hard spending ceiling. Next is basic comfort and warmth for cool weather, not deep-winter conditions. They want straightforward styling without loud branding and prefer fabrics that don\u2019t tear easily. They\u2019re okay sacrificing premium features if the jacket lasts. Budget is critical: target $80 with a hard max of $100. Secondary preferences include decent pockets and a zipper that doesn\u2019t fail quickly.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My top priority is [[a durable jacket that stays under $100]].",
+        "I need [[good value so it doesn\u2019t feel disposable]].",
+        "It should have [[enough warmth for cool weather]].",
+        "I prefer [[simple styling without big logos]].",
+        "My budget is [[ideally around $80, hard capped at $100]].",
+        "I want [[fabric that won\u2019t tear easily]].",
+        "A reliable zipper matters because [[I\u2019ve had cheap zippers fail fast]]."
+      ]
+    },
+    {
+      "id": "jacket_041",
+      "gender": "male",
+      "background": "Office worker who walks to work daily and wants a dependable jacket for unpredictable urban weather.",
+      "ground_truth_need": "He needs a daily commuter jacket that balances weather protection and comfort for frequent walking. Wind resistance is the top priority, since cold gusts make his commute miserable. Light rain protection is important, but he doesn\u2019t need a full storm shell. He prefers moderate warmth so he can wear it across fall and early winter without overheating indoors. Style should be clean and office-appropriate. Budget is firm: target $180 with a hard max of $240. Secondary preferences include a lightweight feel, a hood that stows away, and durable outer fabric.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[strong wind protection for daily walking]].",
+        "I also need [[some rain resistance for bad weather days]].",
+        "I want [[moderate warmth that works across seasons]].",
+        "It should look [[clean enough for an office setting]].",
+        "My budget is [[around $180, with a hard cap near $240]].",
+        "I prefer [[a lightweight feel rather than something bulky]].",
+        "A stowable hood is nice because [[I don\u2019t always need it]]."
+      ]
+    },
+    {
+      "id": "jacket_042",
+      "gender": "female",
+      "background": "Hikes frequently in forested areas and dislikes replacing outdoor gear every couple of years.",
+      "ground_truth_need": "She wants a tough hiking jacket that can withstand branches, pack straps, and frequent use. Durability is the top priority, especially tear resistance and strong stitching. Weather protection matters for rain and wind, but she\u2019s more focused on longevity than ultralight performance. Breathability is important for uphill hiking. She prefers functional design over fashion. Budget is flexible for quality: target $240 with a hard max of $380. Secondary preferences include reinforced shoulders, a comfortable hood, and easy layering.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The biggest requirement is [[serious durability for rough hiking]].",
+        "I also need [[protection from rain and wind]].",
+        "Breathability matters because [[I hike uphill a lot]].",
+        "I want [[functional design over stylish details]].",
+        "My budget is [[around $240, with a hard cap near $380]].",
+        "Reinforced areas help since [[pack straps cause wear]].",
+        "I need [[room to layer comfortably underneath]]."
+      ]
+    },
+    {
+      "id": "jacket_043",
+      "gender": "male",
+      "background": "Enjoys casual fashion and wants one jacket that elevates outfits without being fragile.",
+      "ground_truth_need": "He wants a stylish casual jacket that still feels durable enough for everyday wear. Appearance is the top priority, specifically a clean, modern silhouette that works with jeans and boots. Durability is next because he doesn\u2019t want a purely fashion piece that falls apart. Warmth should be light to moderate, suitable for cool evenings. He dislikes technical fabrics and prefers natural or matte materials. Budget is moderate: target $200 with a hard max of $300. Secondary preferences include neutral tones and minimal hardware.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[a sharp, modern look for everyday outfits]].",
+        "I also want [[something durable enough for regular wear]].",
+        "I prefer [[light to moderate warmth for cool weather]].",
+        "I don\u2019t like [[overly technical or shiny fabrics]].",
+        "My budget is [[around $200, with a hard max near $300]].",
+        "Neutral colors matter because [[I want it to match easily]].",
+        "Minimal hardware is best since [[I like clean design]]."
+      ]
+    },
+    {
+      "id": "jacket_044",
+      "gender": "female",
+      "background": "Lives in a very rainy region and relies on public transport year-round.",
+      "ground_truth_need": "She needs a truly waterproof everyday jacket that can survive heavy, frequent rain. Waterproof performance is the dealbreaker, including sealed seams and a reliable hood. Breathability is important but secondary to staying dry. She wants something durable enough for near-daily wear and prefers a simple, understated look. Warmth should be minimal to moderate so it works year-round with layers. Budget is mid-range: target $230 with a hard max of $350. Secondary preferences include longer coverage and adjustable cuffs.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[reliable waterproofing in heavy rain]].",
+        "A good hood matters since [[rain is often wind-driven]].",
+        "I need [[durability for near-daily use]].",
+        "Breathability helps, but [[staying dry comes first]].",
+        "My budget is [[around $230, with a hard cap near $350]].",
+        "I\u2019d like [[slightly longer coverage for extra protection]].",
+        "Adjustable cuffs are useful because [[water runs down sleeves]]."
+      ]
+    },
+    {
+      "id": "jacket_045",
+      "gender": "male",
+      "background": "Works outdoors seasonally and wants a jacket that can take abuse without constant repairs.",
+      "ground_truth_need": "He needs a rugged work jacket that can handle scraping, lifting, and rough environments. Durability is the top priority, especially fabric thickness and seam strength. Warmth should be moderate for cool weather work, not deep winter. He prefers straightforward workwear styling and doesn\u2019t care about fashion. Budget is value-focused: target $120 with a hard cap at $200. Secondary preferences include reinforced elbows, easy-to-replace zippers, and roomy pockets.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[a jacket that can take real physical abuse]].",
+        "I need [[thick, tough fabric with strong seams]].",
+        "I want [[moderate warmth for working outdoors]].",
+        "Style isn\u2019t important as long as [[it\u2019s practical workwear]].",
+        "My budget is [[around $120, with a hard cap near $200]].",
+        "Reinforced elbows matter because [[that\u2019s where mine always fail]].",
+        "Roomy pockets are useful since [[I carry tools and gear]]."
+      ]
+    },
+    {
+      "id": "jacket_046",
+      "gender": "female",
+      "background": "Travels often for work and wants a jacket that adapts to different climates without taking up much space.",
+      "ground_truth_need": "She wants a lightweight, packable jacket that works across a wide temperature range. Packability is the top priority because she travels with limited luggage. Wind and light rain protection are important for city walking. She prefers minimal insulation so she can layer as needed. Durability matters but she prioritizes weight and versatility. Budget is moderate: target $190 with a hard max of $280. Secondary preferences include wrinkle resistance, neutral colors, and a streamlined fit.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My biggest priority is [[something very packable for travel]].",
+        "I need [[wind protection for city walking]].",
+        "Light rain resistance is important, but [[I don\u2019t need heavy insulation]].",
+        "I want [[a streamlined fit that layers easily]].",
+        "My budget is [[around $190, with a hard cap near $280]].",
+        "Wrinkle resistance helps since [[I\u2019m often out of a suitcase]].",
+        "Neutral colors matter because [[I travel with limited outfits]]."
+      ]
+    },
+    {
+      "id": "jacket_047",
+      "gender": "male",
+      "background": "Lives in a snowy region and wants one jacket that covers most winter situations.",
+      "ground_truth_need": "He needs a dependable winter jacket that handles snow, cold, and wind for everyday use. Warmth is the top priority, but he doesn\u2019t want something overly bulky. Wind resistance and a well-designed hood are critical. He wants something durable enough to last multiple winters. Style should be simple and versatile. Budget is mid-range: target $260 with a hard max of $380. Secondary preferences include good coverage length and quality insulation that doesn\u2019t shift.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[reliable warmth for winter weather]].",
+        "I also need [[strong wind resistance]].",
+        "I want [[a hood that actually protects my face]].",
+        "I don\u2019t want [[something overly bulky or heavy]].",
+        "My budget is [[around $260, with a hard cap near $380]].",
+        "Durability matters because [[I want it to last many winters]].",
+        "Longer coverage helps since [[cold sneaks in around the waist]]."
+      ]
+    },
+    {
+      "id": "jacket_048",
+      "gender": "female",
+      "background": "Prefers classic menswear-inspired clothing and wants a jacket that ages well.",
+      "ground_truth_need": "She wants a wool or wool-blend jacket that feels substantial and timeless. Fabric quality is the top priority, especially warmth and durability without synthetic shine. Fit should be tailored but comfortable. She plans to wear it casually and to nicer outings, so versatility matters. Weather resistance is secondary, mainly for dry cold days. Budget is moderate-high: target $280 with a hard max of $420. Secondary preferences include quality lining, sturdy buttons, and classic colors.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[high-quality wool or wool-blend fabric]].",
+        "I want [[a tailored fit that still feels comfortable]].",
+        "Versatility matters since [[I\u2019ll wear it casually and dressed up]].",
+        "I don\u2019t need [[full rain protection]].",
+        "My budget is [[around $280, with a hard cap near $420]].",
+        "A good lining matters because [[it affects warmth and comfort]].",
+        "Classic colors are best since [[I want it to age well]]."
+      ]
+    },
+    {
+      "id": "jacket_049",
+      "gender": "male",
+      "background": "Outdoor runner who trains year-round and replaces gear only when it truly wears out.",
+      "ground_truth_need": "He needs a running jacket that performs well in rain and wind without overheating. Breathability is the dealbreaker, followed closely by weather protection. Weight and freedom of movement are critical. He wants something durable enough to survive frequent washing and heavy use. Style is unimportant compared to performance. Budget is capped: target $160 with a hard max of $230. Secondary preferences include reflective elements and a snug but flexible fit.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[excellent breathability while running]].",
+        "I also need [[protection from rain and wind]].",
+        "It has to be [[lightweight and unrestricted in movement]].",
+        "Durability matters because [[I train in it constantly]].",
+        "My budget is [[around $160, with a hard cap near $230]].",
+        "Reflective details help since [[I run in low-light conditions]].",
+        "I prefer [[a snug fit that doesn\u2019t flap]]."
+      ]
+    },
+    {
+      "id": "jacket_050",
+      "gender": "unspecified",
+      "background": "Values practicality and wants a single jacket to cover errands, travel, and light outdoor use.",
+      "ground_truth_need": "They want a versatile everyday jacket that works in many situations without drawing attention. Versatility is the top priority, followed by durability. Weather protection should handle wind and occasional rain. Warmth should be moderate so it works across seasons with layering. They prefer neutral styling and dislike trendy features. Budget is strict: target $170 with a hard max of $240. Secondary preferences include easy care fabrics and reliable hardware.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[a versatile jacket that works in many situations]].",
+        "I also need [[durability for regular everyday wear]].",
+        "It should handle [[wind and occasional rain]].",
+        "I want [[moderate warmth that layers well]].",
+        "My budget is [[around $170, with a hard cap near $240]].",
+        "Neutral styling matters because [[I don\u2019t want it to stand out]].",
+        "Reliable hardware is important since [[cheap zippers annoy me]]."
+      ]
+    },
+    {
+      "id": "jacket_051",
+      "gender": "male",
+      "background": "Works in construction and wants a replacement for an old jacket that lasted over a decade.",
+      "ground_truth_need": "He needs a tough work jacket comparable to older, higher-quality workwear he\u2019s owned before. Durability is the clear top priority, especially fabric toughness and seam integrity. Warmth should be moderate for working outdoors in cold weather. He prefers traditional work jacket styling and is skeptical of newer brands\u2019 quality claims. Budget is value-driven: target $150 with a hard cap at $250. Secondary preferences include reinforced stress points, easy repairs, and practical pockets.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The biggest requirement is [[old-school durability that lasts for years]].",
+        "I need [[tough fabric and strong seams]].",
+        "I want [[enough warmth for cold outdoor work]].",
+        "I prefer [[traditional work jacket styling]].",
+        "My budget is [[around $150, with a hard cap near $250]].",
+        "Reinforced stress points matter because [[that\u2019s where failures happen]].",
+        "Repairability is important since [[I fix gear instead of replacing it]]."
+      ]
+    },
+    {
+      "id": "jacket_052",
+      "gender": "female",
+      "background": "Lives in a mild climate but wants a dependable jacket for hiking trips to colder regions.",
+      "ground_truth_need": "She needs a lightweight insulated jacket that provides warmth during hikes without adding much bulk. Warmth-to-weight is the top priority, followed by packability. She wants something durable enough for outdoor use but still comfortable for casual wear. Weather resistance is helpful for light snow or drizzle. Budget is moderate: target $220 with a hard max of $320. Secondary preferences include a hood, good collar coverage, and a flattering fit.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[good warmth without a lot of bulk]].",
+        "Packability matters since [[I travel and hike with it]].",
+        "I want [[durability for outdoor use]].",
+        "Light weather resistance is helpful, but [[it\u2019s not for heavy storms]].",
+        "My budget is [[around $220, with a hard cap near $320]].",
+        "A hood is useful because [[conditions change quickly outdoors]].",
+        "Fit matters since [[I want it to look good casually too]]."
+      ]
+    },
+    {
+      "id": "jacket_053",
+      "gender": "male",
+      "background": "Commutes daily by bike and dislikes jackets that flap, soak through, or feel clammy.",
+      "ground_truth_need": "He needs a cycling-friendly jacket that stays comfortable during active commuting. Breathability is the top priority, followed closely by rain protection. Fit should be trim and longer in back for coverage while riding. He wants lightweight materials that don\u2019t restrict movement. Durability matters for daily use. Budget is strict: target $180 with a hard max of $260. Secondary preferences include reflective elements, quiet fabric, and adjustable hems.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[staying breathable while cycling]].",
+        "I also need [[reliable rain protection]].",
+        "Fit matters, so [[it should cover my back when riding]].",
+        "I want [[lightweight, flexible materials]].",
+        "My budget is [[around $180, with a hard cap near $260]].",
+        "Reflective details help since [[I ride in traffic]].",
+        "Quiet fabric is important because [[I hate noisy shells]]."
+      ]
+    },
+    {
+      "id": "jacket_054",
+      "gender": "female",
+      "background": "Enjoys outdoor walks in winter and values comfort over technical performance.",
+      "ground_truth_need": "She wants a warm, comfortable winter jacket for everyday walks and errands. Comfort is the top priority, especially softness and ease of movement. Warmth is important, but she doesn\u2019t need extreme cold performance. She prefers simple styling and dislikes stiff fabrics. Budget is modest: target $160 with a hard max of $240. Secondary preferences include a cozy collar, practical pockets, and easy maintenance.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[comfort and softness when wearing it]].",
+        "I need [[enough warmth for winter walks]].",
+        "I don\u2019t want [[stiff or crunchy fabrics]].",
+        "Simple styling matters since [[I wear it every day]].",
+        "My budget is [[around $160, with a hard cap near $240]].",
+        "A cozy collar is nice because [[my neck gets cold easily]].",
+        "Easy care matters since [[I don\u2019t want special washing routines]]."
+      ]
+    },
+    {
+      "id": "jacket_055",
+      "gender": "male",
+      "background": "Minimalist who wants fewer possessions and prefers spending once on quality.",
+      "ground_truth_need": "He needs a high-quality everyday jacket that can last many years and replace multiple cheaper ones. Longevity is the top priority, followed by versatility across seasons. Weather protection should cover wind and rain, but he\u2019s fine layering for warmth. He prefers understated, classic design with no visible branding. Budget is flexible for value: target $250 with a hard max of $400. Secondary preferences include repairability, strong warranties, and timeless colors.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My top priority is [[long-term durability so I don\u2019t replace it often]].",
+        "I want [[a versatile jacket that works year-round]].",
+        "It should handle [[wind and rain reliably]].",
+        "I prefer [[classic design with no visible logos]].",
+        "My budget is [[around $250, with a hard cap near $400]].",
+        "Repairability matters because [[I maintain my gear]].",
+        "Timeless colors are best since [[I avoid trends]]."
+      ]
+    },
+    {
+      "id": "jacket_056",
+      "gender": "female",
+      "background": "Lives in a coastal area with frequent wind and drizzle, and walks her dog multiple times a day.",
+      "ground_truth_need": "She needs a practical everyday jacket that handles wind-driven drizzle and frequent short outings. Wind protection is the top priority, followed by water resistance. Comfort and ease of movement matter since she\u2019s constantly walking. Warmth should be light to moderate. She wants something durable enough for daily wear. Budget is moderate: target $190 with a hard max of $270. Secondary preferences include a hood, easy-to-use pockets, and a length that covers her hips.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The main thing I need is [[strong wind protection for coastal weather]].",
+        "I also want [[water resistance for constant drizzle]].",
+        "Comfort matters since [[I\u2019m moving in it all day]].",
+        "I want [[light to moderate warmth]].",
+        "My budget is [[around $190, with a hard cap near $270]].",
+        "A hood is useful because [[rain comes unexpectedly]].",
+        "Hip-length coverage helps since [[wind hits low]]."
+      ]
+    },
+    {
+      "id": "jacket_057",
+      "gender": "male",
+      "background": "Spends time hunting and hiking and dislikes noisy, shiny outdoor fabrics.",
+      "ground_truth_need": "He needs a quiet, matte-fabric jacket for hunting and hiking. Noise reduction is the top priority, followed by wind and water resistance. Durability matters for moving through brush, but he prefers softer materials over stiff shells. Warmth should be moderate and layer-friendly. Budget is mid-range: target $210 with a hard max of $320. Secondary preferences include earthy colors, functional pockets, and a hood that doesn\u2019t block peripheral vision.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The biggest requirement is [[quiet fabric that doesn\u2019t make noise]].",
+        "I also need [[wind and water resistance outdoors]].",
+        "Durability matters because [[I move through brush]].",
+        "I prefer [[softer materials over stiff shells]].",
+        "My budget is [[around $210, with a hard cap near $320]].",
+        "Earth-tone colors help since [[I don\u2019t want to stand out]].",
+        "A good hood matters because [[visibility is important when hunting]]."
+      ]
+    },
+    {
+      "id": "jacket_058",
+      "gender": "female",
+      "background": "Owns multiple jackets but wants to replace them with one high-performing waterproof option.",
+      "ground_truth_need": "She wants a high-quality waterproof jacket that can replace several less reliable ones. Waterproofing is the clear top priority, including fabric that doesn\u2019t wet out easily. Breathability matters for walking and light hiking. She wants durability for multi-year use and prefers simple, functional design. Warmth is secondary since she layers. Budget is flexible for performance: target $260 with a hard max of $420. Secondary preferences include pit zips, adjustable hood, and a slightly longer cut.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My top priority is [[excellent waterproof performance that lasts]].",
+        "I also need [[breathability for active use]].",
+        "Durability matters because [[I want one jacket for years]].",
+        "I don\u2019t need [[built-in insulation]].",
+        "My budget is [[around $260, with a hard cap near $420]].",
+        "Extra ventilation helps, so [[pit zips would be great]].",
+        "A longer cut is nice because [[it adds coverage in rain]]."
+      ]
+    },
+    {
+      "id": "jacket_059",
+      "gender": "male",
+      "background": "Lives in a hot climate but wants a dependable jacket for occasional cold snaps and travel.",
+      "ground_truth_need": "He needs a lightweight jacket for cool evenings and travel to milder cold climates. Weight and packability are the top priorities since he rarely wears it at home. He wants moderate warmth and good wind protection. Durability matters but he doesn\u2019t need heavy-duty construction. Style should be casual and versatile. Budget is conservative: target $120 with a hard max of $180. Secondary preferences include easy layering and simple colors.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[a lightweight jacket that packs easily]].",
+        "I need [[enough warmth for cool evenings]].",
+        "Wind protection matters because [[cold air hits suddenly]].",
+        "Durability is nice, but [[I won\u2019t use it every day]].",
+        "My budget is [[around $120, with a hard cap near $180]].",
+        "I prefer [[casual styling that works anywhere]].",
+        "Simple colors are best since [[I want easy matching]]."
+      ]
+    },
+    {
+      "id": "jacket_060",
+      "gender": "unspecified",
+      "background": "Looks for long-lasting basics and avoids impulse fashion purchases.",
+      "ground_truth_need": "They want a dependable midweight jacket that balances durability, comfort, and price. Durability is the top priority, especially fabric quality and stitching. Warmth should cover cool to cold days with layering. Weather resistance should handle wind and light rain. They prefer understated design and neutral colors. Budget is firm: target $200 with a hard max of $280. Secondary preferences include reliable zippers, easy care, and consistent sizing.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[durability that justifies buying once]].",
+        "I want [[fabric and stitching that feel solid]].",
+        "It should handle [[cool to cold weather with layers]].",
+        "Some wind and rain protection helps, but [[it doesn\u2019t need to be extreme]].",
+        "My budget is [[around $200, with a hard cap near $280]].",
+        "Neutral design matters since [[I avoid trendy pieces]].",
+        "Easy care is important because [[I don\u2019t want special treatment]]."
+      ]
+    },
+    {
+      "id": "jacket_061",
+      "gender": "male",
+      "background": "Lives in a rainy city and walks long distances daily for work and errands.",
+      "ground_truth_need": "He needs a dependable rain jacket for everyday walking in persistent rain. Waterproofing is the clear dealbreaker, especially seam sealing and fabric that resists wetting out. Breathability is important to avoid overheating during long walks. He wants something durable enough for daily use across multiple seasons. Warmth should be minimal so it works year-round with layers. Budget is moderate: target $220 with a hard max of $320. Secondary preferences include a longer cut, adjustable hood, and understated design.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[staying completely dry in steady rain]].",
+        "I also need [[breathability for long walks]].",
+        "Durability matters since [[I wear it almost every day]].",
+        "I want [[minimal insulation so I can layer]].",
+        "My budget is [[around $220, with a hard cap near $320]].",
+        "A longer cut helps because [[rain soaks my legs otherwise]].",
+        "I prefer [[simple styling without flashy details]]."
+      ]
+    },
+    {
+      "id": "jacket_062",
+      "gender": "female",
+      "background": "Works in retail and needs a jacket that looks tidy but survives constant wear.",
+      "ground_truth_need": "She wants a neat-looking everyday jacket that can handle being worn for long shifts and commutes. Durability is the top priority because she\u2019s hard on clothes. Comfort comes next, especially flexible fabric and ease of movement. Warmth should be moderate for indoor-outdoor transitions. She prefers a clean, professional look without technical features. Budget is constrained: target $150 with a hard max of $220. Secondary preferences include stain resistance and reliable closures.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[durability for constant daily wear]].",
+        "Comfort matters since [[I\u2019m in it for long shifts]].",
+        "I want [[moderate warmth for going in and out]].",
+        "It should look [[tidy and professional]].",
+        "My budget is [[around $150, with a hard cap near $220]].",
+        "Stain resistance helps because [[I work around customers and stock]].",
+        "Reliable closures matter since [[snaps and zippers get used nonstop]]."
+      ]
+    },
+    {
+      "id": "jacket_063",
+      "gender": "male",
+      "background": "Enjoys classic American workwear and wants a jacket that ages with character.",
+      "ground_truth_need": "He wants a canvas or duck-style work jacket that develops patina over time. Fabric durability is the top priority, followed by traditional construction and stitching. Warmth should be moderate, suitable for fall and mild winter with layers. He prefers classic styling and avoids modern technical materials. Budget is value-oriented: target $180 with a hard max of $260. Secondary preferences include metal hardware, reinforced stress points, and a relaxed fit.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The main thing I want is [[tough canvas fabric that lasts years]].",
+        "I care about [[traditional construction and stitching]].",
+        "Warmth should be [[enough for fall and mild winter]].",
+        "I prefer [[classic workwear style over modern tech looks]].",
+        "My budget is [[around $180, with a hard cap near $260]].",
+        "Reinforced stress points matter because [[that\u2019s where jackets fail]].",
+        "I want [[a relaxed fit that layers easily]]."
+      ]
+    },
+    {
+      "id": "jacket_064",
+      "gender": "female",
+      "background": "Walks her dog year-round in a windy, damp neighborhood.",
+      "ground_truth_need": "She needs a practical jacket for frequent short outings in wind and drizzle. Wind protection is the top priority, followed by water resistance. Comfort and ease of movement matter because she\u2019s constantly walking. Warmth should be light to moderate. She wants something durable enough for daily wear without feeling heavy. Budget is modest: target $160 with a hard max of $240. Secondary preferences include pockets, a hood, and easy-care fabric.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The biggest requirement is [[strong wind protection]].",
+        "I also need [[water resistance for drizzle]].",
+        "Comfort matters since [[I\u2019m walking in it all the time]].",
+        "I want [[light to moderate warmth]].",
+        "My budget is [[around $160, with a hard cap near $240]].",
+        "Pockets are useful because [[I carry dog gear]].",
+        "A hood helps since [[weather changes quickly]]."
+      ]
+    },
+    {
+      "id": "jacket_065",
+      "gender": "male",
+      "background": "Outdoor hobbyist who camps and fishes and dislikes replacing gear often.",
+      "ground_truth_need": "He needs a rugged outdoor jacket that can handle rough conditions and frequent use. Durability is the top priority, especially tear resistance and seam strength. Weather protection matters for rain and wind, but breathability should still be decent. He prefers functional design over looks. Budget is flexible for quality: target $250 with a hard max of $380. Secondary preferences include quiet fabric, a functional hood, and room for layering.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[rugged durability for outdoor use]].",
+        "I also need [[protection from rain and wind]].",
+        "Breathability matters because [[I\u2019m active outside]].",
+        "Style isn\u2019t important as long as [[it\u2019s functional]].",
+        "My budget is [[around $250, with a hard cap near $380]].",
+        "Quiet fabric helps since [[I fish and camp]].",
+        "I need [[enough room for layering]]."
+      ]
+    },
+    {
+      "id": "jacket_066",
+      "gender": "female",
+      "background": "Prefers casual clothing and wants a jacket that works for errands and social outings.",
+      "ground_truth_need": "She wants a casual jacket that looks good while still feeling sturdy. Style is the top priority, specifically a clean silhouette that works with everyday outfits. Durability is next so it doesn\u2019t look worn quickly. Warmth should be light to moderate for cool evenings. She dislikes bulky or technical designs. Budget is moderate: target $170 with a hard max of $250. Secondary preferences include neutral colors, smooth lining, and comfortable cuffs.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[a clean, stylish look for everyday wear]].",
+        "I also want [[durability so it doesn\u2019t wear out fast]].",
+        "I need [[light to moderate warmth]].",
+        "I don\u2019t like [[bulky or technical designs]].",
+        "My budget is [[around $170, with a hard cap near $250]].",
+        "Neutral colors help since [[I mix and match outfits]].",
+        "Comfortable cuffs matter because [[I notice tight wrists]]."
+      ]
+    },
+    {
+      "id": "jacket_067",
+      "gender": "male",
+      "background": "Commutes by public transit and spends time waiting outdoors in winter.",
+      "ground_truth_need": "He needs a warm winter jacket that protects him while standing around in cold wind. Warmth is the top priority, followed by wind resistance. He wants something comfortable enough to wear for long periods. Durability matters for daily use. He prefers simple, understated styling. Budget is mid-range: target $240 with a hard max of $360. Secondary preferences include a hood, good coverage length, and reliable insulation.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[staying warm while standing in the cold]].",
+        "I also need [[strong wind resistance]].",
+        "Comfort matters since [[I wear it for long stretches]].",
+        "I prefer [[simple, understated style]].",
+        "My budget is [[around $240, with a hard cap near $360]].",
+        "A hood is helpful because [[wind hits my face]].",
+        "Longer coverage helps since [[cold creeps up from below]]."
+      ]
+    },
+    {
+      "id": "jacket_068",
+      "gender": "female",
+      "background": "Frequently travels for leisure and wants one jacket that covers many situations.",
+      "ground_truth_need": "She wants a versatile travel jacket that works in different climates. Versatility is the top priority, followed by packability. She wants light weather protection and minimal insulation so she can layer. Durability matters but weight comes first. Budget is moderate: target $200 with a hard max of $280. Secondary preferences include wrinkle resistance, secure pockets, and neutral styling.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[versatility across different climates]].",
+        "Packability matters since [[I travel light]].",
+        "I want [[light weather protection without bulk]].",
+        "Durability is important, but [[keeping weight low matters more]].",
+        "My budget is [[around $200, with a hard cap near $280]].",
+        "Secure pockets help because [[I travel with valuables]].",
+        "Neutral style is best since [[I want it to blend anywhere]]."
+      ]
+    },
+    {
+      "id": "jacket_069",
+      "gender": "male",
+      "background": "Enjoys cold-weather hiking and dislikes heavy jackets that restrict movement.",
+      "ground_truth_need": "He needs a winter hiking jacket that balances warmth and mobility. Warmth is important but must not compromise movement. Breathability matters to prevent overheating on climbs. Wind resistance is key for exposed areas. Durability matters for trail use. Budget is moderate-high: target $260 with a hard max of $380. Secondary preferences include adjustable vents, a helmet-compatible hood, and lightweight insulation.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[warmth without restricting movement]].",
+        "I also need [[breathability for uphill hiking]].",
+        "Wind resistance matters because [[trails can be exposed]].",
+        "Durability is important for [[frequent trail use]].",
+        "My budget is [[around $260, with a hard cap near $380]].",
+        "Adjustable vents help since [[conditions change fast]].",
+        "A compatible hood is useful because [[I hike in bad weather]]."
+      ]
+    },
+    {
+      "id": "jacket_070",
+      "gender": "unspecified",
+      "background": "Prefers practical clothing and wants a reliable jacket for everyday life.",
+      "ground_truth_need": "They want a dependable everyday jacket that balances durability, comfort, and price. Durability is the top priority, followed by moderate warmth and weather resistance. They want something that works across seasons with layering. Style should be neutral and unobtrusive. Budget is firm: target $180 with a hard max of $260. Secondary preferences include easy maintenance, good pockets, and consistent sizing.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[durability for everyday use]].",
+        "I want [[moderate warmth that layers well]].",
+        "It should handle [[wind and light rain]].",
+        "I prefer [[neutral, low-key styling]].",
+        "My budget is [[around $180, with a hard cap near $260]].",
+        "Easy care matters since [[I don\u2019t want special washing]].",
+        "Good pockets are useful because [[I carry small items daily]]."
+      ]
+    },
+    {
+      "id": "jacket_071",
+      "gender": "male",
+      "background": "Works night shifts outdoors and values warmth and visibility.",
+      "ground_truth_need": "He needs a warm jacket for outdoor night work where visibility and warmth are critical. Warmth is the top priority, followed by wind resistance. He also wants reflective elements for safety. Durability matters for repeated use. Style is secondary to function. Budget is moderate: target $220 with a hard max of $320. Secondary preferences include a hood, insulated pockets, and comfortable lining.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[staying warm during night shifts]].",
+        "I also need [[strong wind resistance]].",
+        "Visibility matters, so [[reflective details are important]].",
+        "Durability is needed because [[I wear it constantly]].",
+        "My budget is [[around $220, with a hard cap near $320]].",
+        "A hood helps since [[I work outside in bad weather]].",
+        "Insulated pockets are nice because [[my hands get cold]]."
+      ]
+    },
+    {
+      "id": "jacket_072",
+      "gender": "female",
+      "background": "Lives in a mild climate and wants a light jacket mainly for evenings and travel.",
+      "ground_truth_need": "She wants a lightweight jacket for cool evenings and travel. Weight and packability are the top priorities. She wants light wind protection and minimal warmth. Durability matters but she won\u2019t use it daily. Style should be casual and versatile. Budget is conservative: target $120 with a hard max of $180. Secondary preferences include soft fabric, easy layering, and neutral colors.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[a very lightweight feel]].",
+        "Packability matters since [[I travel with limited space]].",
+        "I want [[light wind protection]].",
+        "Durability is nice, but [[I won\u2019t wear it every day]].",
+        "My budget is [[around $120, with a hard cap near $180]].",
+        "Soft fabric is important because [[I value comfort]].",
+        "Neutral colors help since [[I match it with many outfits]]."
+      ]
+    },
+    {
+      "id": "jacket_073",
+      "gender": "male",
+      "background": "Spends time in workshops and garages and needs a jacket that tolerates grime.",
+      "ground_truth_need": "He needs a tough jacket for workshop and garage use. Durability is the top priority, especially fabric that resists tearing and abrasion. Comfort matters for long sessions. Warmth should be moderate. He doesn\u2019t care about looks. Budget is value-focused: target $110 with a hard max of $180. Secondary preferences include easy cleaning, reinforced sleeves, and practical pockets.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The biggest requirement is [[tough fabric that won\u2019t tear easily]].",
+        "Comfort matters since [[I wear it for hours]].",
+        "I need [[moderate warmth for cool garages]].",
+        "I don\u2019t care about style as long as [[it works]].",
+        "My budget is [[around $110, with a hard cap near $180]].",
+        "Easy cleaning is important because [[it gets greasy]].",
+        "Reinforced sleeves help since [[they take the most abuse]]."
+      ]
+    },
+    {
+      "id": "jacket_074",
+      "gender": "female",
+      "background": "Commutes daily and wants a jacket that feels polished without being fragile.",
+      "ground_truth_need": "She wants a commuter jacket that looks refined but holds up to everyday wear. Appearance is the top priority, specifically a clean and polished look. Durability comes next so it doesn\u2019t look worn quickly. Warmth should be moderate. She prefers minimal branding and subtle details. Budget is moderate: target $190 with a hard max of $270. Secondary preferences include smooth lining, reliable zippers, and a flattering cut.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[a polished look for commuting]].",
+        "I also want [[durability for everyday wear]].",
+        "I need [[moderate warmth]].",
+        "I prefer [[minimal branding and subtle details]].",
+        "My budget is [[around $190, with a hard cap near $270]].",
+        "Smooth lining matters because [[I layer underneath]].",
+        "A flattering cut is important since [[I wear it to work]]."
+      ]
+    },
+    {
+      "id": "jacket_075",
+      "gender": "male",
+      "background": "Lives in a windy plain and wants a jacket mainly to cut wind chill.",
+      "ground_truth_need": "He needs a jacket primarily to block strong wind in open areas. Wind resistance is the top priority, far above other features. Warmth should be light to moderate so he can wear it often. He wants something comfortable and not overly stiff. Durability matters but is secondary. Budget is conservative: target $140 with a hard max of $220. Secondary preferences include adjustable cuffs, a hood, and simple styling.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[blocking strong wind]].",
+        "I want [[light to moderate warmth]].",
+        "Comfort matters since [[I wear it often]].",
+        "Durability is helpful, but [[wind blocking comes first]].",
+        "My budget is [[around $140, with a hard cap near $220]].",
+        "Adjustable cuffs help because [[wind sneaks in]].",
+        "A hood is useful since [[wind hits my head]]."
+      ]
+    },
+    {
+      "id": "jacket_076",
+      "gender": "female",
+      "background": "Enjoys casual outdoor activities and wants a jacket that lasts several seasons.",
+      "ground_truth_need": "She wants a casual outdoor jacket that balances durability and comfort. Longevity is the top priority because she dislikes replacing jackets often. Weather protection should handle wind and light rain. Warmth should be moderate. She prefers relaxed, casual styling. Budget is moderate: target $180 with a hard max of $260. Secondary preferences include soft lining, practical pockets, and easy layering.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[longevity over multiple seasons]].",
+        "I need [[basic wind and rain protection]].",
+        "I want [[moderate warmth]].",
+        "I prefer [[relaxed, casual styling]].",
+        "My budget is [[around $180, with a hard cap near $260]].",
+        "Soft lining helps because [[comfort matters]].",
+        "Easy layering is useful since [[weather varies]]."
+      ]
+    },
+    {
+      "id": "jacket_077",
+      "gender": "male",
+      "background": "Hunts and hikes and wants quiet, practical outerwear for the field.",
+      "ground_truth_need": "He needs a field jacket that stays quiet and functional outdoors. Noise reduction is the top priority, followed by wind and water resistance. Durability matters for brush and rough terrain. Warmth should be moderate and layer-friendly. He prefers earthy colors and simple design. Budget is mid-range: target $220 with a hard max of $330. Secondary preferences include roomy pockets and a hood that doesn\u2019t obstruct vision.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The biggest requirement is [[quiet fabric for hunting]].",
+        "I also need [[wind and water resistance]].",
+        "Durability matters because [[I move through brush]].",
+        "Warmth should be [[moderate and layer-friendly]].",
+        "My budget is [[around $220, with a hard cap near $330]].",
+        "Earth-tone colors help since [[I blend into surroundings]].",
+        "A good hood matters because [[I need visibility]]."
+      ]
+    },
+    {
+      "id": "jacket_078",
+      "gender": "female",
+      "background": "Urban dweller who wants one reliable jacket for most daily situations.",
+      "ground_truth_need": "She wants a versatile everyday jacket that works for errands, commuting, and light outdoor use. Versatility is the top priority, followed by durability. Weather protection should handle wind and occasional rain. Warmth should be moderate. She prefers clean, modern styling. Budget is firm: target $200 with a hard max of $280. Secondary preferences include a hood, comfortable fit, and reliable hardware.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[versatility for everyday situations]].",
+        "I also need [[durability for regular wear]].",
+        "It should handle [[wind and light rain]].",
+        "I want [[moderate warmth]].",
+        "My budget is [[around $200, with a hard cap near $280]].",
+        "A hood is useful because [[weather is unpredictable]].",
+        "Reliable hardware matters since [[cheap parts fail fast]]."
+      ]
+    },
+    {
+      "id": "jacket_079",
+      "gender": "male",
+      "background": "Lives in a snowy city and wants a jacket that feels warm without bulk.",
+      "ground_truth_need": "He needs a winter jacket that provides good warmth without excessive bulk. Warmth is the top priority, followed by comfort and mobility. Wind resistance is important for city streets. Durability matters for daily winter use. Style should be simple and urban-friendly. Budget is moderate-high: target $260 with a hard max of $380. Secondary preferences include insulated pockets and a well-designed hood.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[staying warm without bulky insulation]].",
+        "I also need [[comfort and easy movement]].",
+        "Wind resistance matters because [[streets are windy]].",
+        "Durability is important for [[daily winter wear]].",
+        "My budget is [[around $260, with a hard cap near $380]].",
+        "Insulated pockets help since [[my hands get cold]].",
+        "A good hood matters because [[snow and wind hit my face]]."
+      ]
+    },
+    {
+      "id": "jacket_080",
+      "gender": "unspecified",
+      "background": "Wants a simple, long-lasting jacket and dislikes overthinking clothing choices.",
+      "ground_truth_need": "They want a straightforward jacket that just works for everyday life. Simplicity and durability are the top priorities. It should provide moderate warmth and basic weather protection. They prefer neutral styling and no unnecessary features. Budget is strict: target $160 with a hard max of $240. Secondary preferences include easy care, decent pockets, and comfortable fit.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[simple, reliable durability]].",
+        "I want [[moderate warmth for daily use]].",
+        "It should handle [[basic wind and light rain]].",
+        "I prefer [[no-frills, neutral design]].",
+        "My budget is [[around $160, with a hard cap near $240]].",
+        "Easy care matters since [[I don\u2019t want hassle]].",
+        "Comfortable fit is important because [[I wear it a lot]]."
+      ]
+    },
+    {
+      "id": "jacket_081",
+      "gender": "male",
+      "background": "Lives in a mountainous region and spends weekends hiking and camping in unpredictable weather.",
+      "ground_truth_need": "He needs a dependable outdoor jacket that can handle sudden weather changes in the mountains. Weather protection is the top priority, especially wind and rain resistance. Durability comes next because rocky terrain and pack straps cause wear. Breathability matters for uphill movement, and warmth should be moderate and layer-friendly. He prefers practical design over style. Budget is mid-range: target $240 with a hard max of $360. Secondary preferences include a helmet-compatible hood, reinforced shoulders, and adjustable ventilation.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[strong wind and rain protection]].",
+        "I also need [[durability for rough mountain use]].",
+        "Breathability matters since [[I hike uphill a lot]].",
+        "Warmth should be [[moderate and easy to layer]].",
+        "My budget is [[around $240, with a hard cap near $360]].",
+        "A compatible hood helps because [[weather turns fast]].",
+        "Reinforced shoulders are useful since [[I carry a pack]]."
+      ]
+    },
+    {
+      "id": "jacket_082",
+      "gender": "female",
+      "background": "Urban professional who walks between meetings and wants a polished but practical outer layer.",
+      "ground_truth_need": "She wants a commuter jacket that looks refined while still offering everyday weather protection. Appearance is the top priority, with a clean silhouette suitable for work settings. Durability is next so it holds up to frequent wear. Warmth should be light to moderate for city use. She dislikes sporty or technical aesthetics. Budget is moderate: target $200 with a hard max of $300. Secondary preferences include smooth lining, subtle hardware, and neutral colors.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[a polished look suitable for work]].",
+        "I also need [[durability for frequent commuting]].",
+        "I want [[light to moderate warmth]].",
+        "I don\u2019t like [[sporty or technical styling]].",
+        "My budget is [[around $200, with a hard cap near $300]].",
+        "Smooth lining matters because [[I wear blazers underneath]].",
+        "Neutral colors help since [[I mix it with work outfits]]."
+      ]
+    },
+    {
+      "id": "jacket_083",
+      "gender": "male",
+      "background": "Works on a university campus and walks long distances between buildings year-round.",
+      "ground_truth_need": "He needs an everyday jacket that\u2019s comfortable for lots of walking and sitting indoors. Comfort is the top priority, especially flexibility and not overheating. Wind resistance matters more than heavy insulation. Durability should handle daily use across semesters. Style should be casual and academic-friendly. Budget is modest: target $150 with a hard max of $220. Secondary preferences include lightweight feel, easy zippers, and good pocket placement.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[comfort for long days of walking]].",
+        "I want [[wind resistance without heavy insulation]].",
+        "Durability matters because [[I wear it every day]].",
+        "I prefer [[casual, low-key styling]].",
+        "My budget is [[around $150, with a hard cap near $220]].",
+        "Lightweight feel is important since [[I\u2019m indoors a lot]].",
+        "Good pockets help because [[I carry keys and notebooks]]."
+      ]
+    },
+    {
+      "id": "jacket_084",
+      "gender": "female",
+      "background": "Enjoys long countryside walks and needs a jacket that handles light rain and wind.",
+      "ground_truth_need": "She wants a comfortable walking jacket for rural paths and open fields. Wind protection is the top priority, followed by water resistance for light rain. Comfort and ease of movement matter for long walks. Warmth should be moderate. She prefers practical design over fashion. Budget is moderate: target $180 with a hard max of $260. Secondary preferences include longer coverage, a hood, and breathable fabric.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[good wind protection in open areas]].",
+        "I also need [[water resistance for light rain]].",
+        "Comfort matters since [[I walk for hours]].",
+        "I want [[moderate warmth]].",
+        "My budget is [[around $180, with a hard cap near $260]].",
+        "Longer coverage helps because [[wind hits my hips]].",
+        "Breathable fabric is important since [[I\u2019m active]]."
+      ]
+    },
+    {
+      "id": "jacket_085",
+      "gender": "male",
+      "background": "Owns a small business and wants a jacket that looks respectable while being hard-wearing.",
+      "ground_truth_need": "He needs a jacket that balances professional appearance with durability. Style is the top priority because he meets clients regularly, followed by durability for daily wear. Warmth should be light to moderate. Weather protection should handle wind and brief rain. He dislikes flashy logos. Budget is mid-range: target $220 with a hard max of $320. Secondary preferences include quality materials, reliable zippers, and a tailored but comfortable fit.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[a professional look that still feels sturdy]].",
+        "I also need [[durability for everyday use]].",
+        "I want [[light to moderate warmth]].",
+        "I prefer [[subtle branding or none at all]].",
+        "My budget is [[around $220, with a hard cap near $320]].",
+        "Quality materials matter because [[I want it to age well]].",
+        "A tailored fit helps since [[I wear it to meetings]]."
+      ]
+    },
+    {
+      "id": "jacket_086",
+      "gender": "female",
+      "background": "Lives in a very rainy coastal town and walks everywhere year-round.",
+      "ground_truth_need": "She needs a highly reliable rain jacket for constant exposure to rain and wind. Waterproofing is the clear dealbreaker, including seam sealing and a well-designed hood. Durability matters because she wears it almost daily. Breathability is important but secondary to staying dry. Warmth should be minimal for layering flexibility. Budget is mid-to-high: target $260 with a hard max of $400. Secondary preferences include longer length, adjustable cuffs, and muted colors.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[true waterproofing that doesn\u2019t fail]].",
+        "A good hood matters because [[rain is often windy]].",
+        "Durability is important since [[I wear it almost every day]].",
+        "Breathability helps, but [[staying dry is the priority]].",
+        "My budget is [[around $260, with a hard cap near $400]].",
+        "Longer length helps because [[rain runs down my legs]].",
+        "Adjustable cuffs matter since [[water sneaks in easily]]."
+      ]
+    },
+    {
+      "id": "jacket_087",
+      "gender": "male",
+      "background": "Spends winters outdoors coaching youth sports and standing still for long periods.",
+      "ground_truth_need": "He needs a very warm winter jacket for long periods of standing in cold conditions. Warmth is the top priority, far above weight or packability. Wind resistance is critical, followed by comfort for long wear. Durability matters for repeated seasonal use. Style is secondary to function. Budget is moderate-high: target $280 with a hard max of $420. Secondary preferences include insulated pockets, a deep hood, and good coverage length.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[maximum warmth for standing in the cold]].",
+        "I also need [[strong wind resistance]].",
+        "Comfort matters since [[I\u2019m wearing it for hours]].",
+        "Durability is important for [[season after season use]].",
+        "My budget is [[around $280, with a hard cap near $420]].",
+        "Insulated pockets help because [[my hands get numb]].",
+        "A deep hood matters since [[wind and snow hit my face]]."
+      ]
+    },
+    {
+      "id": "jacket_088",
+      "gender": "female",
+      "background": "Minimalist traveler who wants one jacket that replaces several others.",
+      "ground_truth_need": "She wants a single versatile jacket that can replace multiple layers while traveling. Versatility is the top priority, followed by durability. Weather protection should handle wind and rain. Warmth should be moderate and adaptable with layers. She prefers understated design. Budget is flexible: target $250 with a hard max of $380. Secondary preferences include packability, secure pockets, and neutral colors.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[versatility to replace multiple jackets]].",
+        "Durability matters because [[I travel often]].",
+        "I need [[wind and rain protection]].",
+        "Warmth should be [[moderate and layer-friendly]].",
+        "My budget is [[around $250, with a hard cap near $380]].",
+        "Packability helps since [[I travel light]].",
+        "Neutral design matters because [[I wear it everywhere]]."
+      ]
+    },
+    {
+      "id": "jacket_089",
+      "gender": "male",
+      "background": "Works in logistics and frequently moves between indoor and outdoor environments.",
+      "ground_truth_need": "He needs a jacket that handles frequent temperature changes without feeling uncomfortable. Breathability is the top priority, followed by durability. Warmth should be light to moderate, and wind resistance matters for outdoor loading areas. He prefers simple, work-appropriate styling. Budget is value-driven: target $160 with a hard max of $240. Secondary preferences include flexible fabric, easy zippers, and practical pockets.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The main thing I need is [[good breathability for moving in and out]].",
+        "Durability matters because [[I\u2019m rough on work clothes]].",
+        "I want [[light to moderate warmth]].",
+        "Wind resistance helps since [[loading areas are drafty]].",
+        "My budget is [[around $160, with a hard cap near $240]].",
+        "Flexible fabric is important because [[I move a lot]].",
+        "Practical pockets help since [[I carry tools and devices]]."
+      ]
+    },
+    {
+      "id": "jacket_090",
+      "gender": "female",
+      "background": "Enjoys weekend markets and casual outings and wants a jacket that feels comfortable and cute.",
+      "ground_truth_need": "She wants a casual jacket that feels comfortable and looks good for relaxed social activities. Comfort is the top priority, especially softness and ease of movement. Style comes next, with a preference for relaxed, flattering cuts. Warmth should be light to moderate. Durability matters but isn\u2019t extreme. Budget is modest: target $140 with a hard max of $220. Secondary preferences include soft lining, nice colors, and easy care.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[comfort and softness when wearing it]].",
+        "I also want [[a flattering, casual style]].",
+        "I need [[light to moderate warmth]].",
+        "Durability matters, but [[it\u2019s mostly for casual wear]].",
+        "My budget is [[around $140, with a hard cap near $220]].",
+        "Soft lining is important because [[I\u2019m sensitive to rough fabric]].",
+        "Easy care helps since [[I wash clothes often]]."
+      ]
+    },
+    {
+      "id": "jacket_091",
+      "gender": "male",
+      "background": "Lives in a windy rural area and wants a jacket mainly to block chill during chores.",
+      "ground_truth_need": "He needs a practical jacket primarily to block wind during outdoor chores. Wind resistance is the top priority, followed by moderate warmth. Durability matters for farm and yard work. He doesn\u2019t care about looks. Budget is conservative: target $120 with a hard max of $200. Secondary preferences include adjustable cuffs, a hood, and easy-on zippers.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[blocking wind effectively]].",
+        "I want [[moderate warmth for outdoor chores]].",
+        "Durability matters because [[I work outside a lot]].",
+        "Style doesn\u2019t matter as long as [[it\u2019s functional]].",
+        "My budget is [[around $120, with a hard cap near $200]].",
+        "Adjustable cuffs help since [[wind sneaks in]].",
+        "A hood is useful because [[weather changes quickly]]."
+      ]
+    },
+    {
+      "id": "jacket_092",
+      "gender": "female",
+      "background": "Prefers eco-conscious purchases and wants a jacket that lasts for many years.",
+      "ground_truth_need": "She wants a long-lasting jacket to reduce frequent replacements. Longevity is the top priority, followed by quality materials and construction. Weather protection should cover wind and rain. Warmth should be moderate and adaptable. She prefers timeless design. Budget is flexible for durability: target $240 with a hard max of $380. Secondary preferences include repair options, ethical sourcing, and classic colors.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[long-term durability to avoid replacing it]].",
+        "I want [[high-quality materials and construction]].",
+        "It should handle [[wind and rain]].",
+        "Warmth should be [[moderate and adaptable]].",
+        "My budget is [[around $240, with a hard cap near $380]].",
+        "Repair options matter because [[I want it to last]].",
+        "Timeless colors help since [[I avoid trends]]."
+      ]
+    },
+    {
+      "id": "jacket_093",
+      "gender": "male",
+      "background": "Urban cyclist who rides daily in mixed weather conditions.",
+      "ground_truth_need": "He needs a cycling jacket that performs well in rain and wind while staying breathable. Breathability is the top priority, followed by weather protection. Fit should be bike-specific with good coverage in back. Durability matters for daily riding. Budget is mid-range: target $200 with a hard max of $300. Secondary preferences include reflective details, quiet fabric, and adjustable hems.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[breathability while cycling]].",
+        "I also need [[rain and wind protection]].",
+        "Fit matters, so [[it should cover my back when riding]].",
+        "Durability is important because [[I ride daily]].",
+        "My budget is [[around $200, with a hard cap near $300]].",
+        "Reflective details help since [[I ride in traffic]].",
+        "Quiet fabric is important because [[noisy shells are annoying]]."
+      ]
+    },
+    {
+      "id": "jacket_094",
+      "gender": "female",
+      "background": "Lives in a colder climate and wants a winter jacket that feels cozy but not bulky.",
+      "ground_truth_need": "She needs a warm winter jacket that feels cozy without being overly bulky. Warmth is the top priority, followed by comfort and softness. Wind resistance is important. She prefers a flattering silhouette. Durability matters for winter use. Budget is moderate-high: target $260 with a hard max of $380. Secondary preferences include a plush collar, insulated hood, and easy movement.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[feeling warm and cozy in winter]].",
+        "Comfort matters, so [[softness is important]].",
+        "Wind resistance helps because [[cold air cuts through]].",
+        "I want [[a flattering shape, not a boxy coat]].",
+        "My budget is [[around $260, with a hard cap near $380]].",
+        "A plush collar is nice because [[my neck gets cold]].",
+        "Easy movement matters since [[I walk a lot]]."
+      ]
+    },
+    {
+      "id": "jacket_095",
+      "gender": "male",
+      "background": "Enjoys classic leather pieces and wants a jacket that lasts decades with care.",
+      "ground_truth_need": "He wants a high-quality leather jacket that can last decades if properly maintained. Leather quality is the top priority, followed by construction and stitching. Fit should be classic rather than trendy. Warmth is secondary since it\u2019s for mild to cool weather. Budget is flexible for quality: target $400 with a hard max of $550. Secondary preferences include solid hardware, minimal branding, and leather that develops character over time.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[premium leather quality]].",
+        "I also need [[strong construction and stitching]].",
+        "I want [[a classic, timeless fit]].",
+        "Warmth isn\u2019t critical since [[it\u2019s for mild weather]].",
+        "My budget is [[around $400, with a hard cap near $550]].",
+        "Solid hardware matters because [[cheap zippers ruin leather]].",
+        "Minimal branding is important since [[I prefer subtle pieces]]."
+      ]
+    },
+    {
+      "id": "jacket_096",
+      "gender": "female",
+      "background": "Works in healthcare and wants a jacket that\u2019s easy to clean and durable.",
+      "ground_truth_need": "She needs a practical jacket for commuting to work that\u2019s easy to clean and durable. Durability is the top priority, followed by easy care. Warmth should be moderate. Weather protection should handle wind and light rain. She prefers simple styling. Budget is modest: target $150 with a hard max of $220. Secondary preferences include stain resistance, smooth lining, and comfortable cuffs.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[durability for frequent use]].",
+        "Easy care matters because [[I need to wash it often]].",
+        "I want [[moderate warmth]].",
+        "It should handle [[wind and light rain]].",
+        "My budget is [[around $150, with a hard cap near $220]].",
+        "Stain resistance helps since [[work can be messy]].",
+        "Comfortable cuffs matter because [[I notice tight sleeves]]."
+      ]
+    },
+    {
+      "id": "jacket_097",
+      "gender": "male",
+      "background": "Enjoys traveling by train and bus and wants a jacket comfortable for long sits.",
+      "ground_truth_need": "He needs a jacket that stays comfortable during long periods of sitting while traveling. Comfort is the top priority, followed by breathability. Warmth should be light to moderate. Durability matters for frequent travel. Style should be casual and versatile. Budget is moderate: target $180 with a hard max of $260. Secondary preferences include soft fabric, good pockets, and wrinkle resistance.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[comfort when sitting for long periods]].",
+        "Breathability matters since [[I overheat easily]].",
+        "I want [[light to moderate warmth]].",
+        "Durability is important because [[I travel often]].",
+        "My budget is [[around $180, with a hard cap near $260]].",
+        "Soft fabric helps since [[stiff jackets bother me]].",
+        "Wrinkle resistance matters because [[I\u2019m often on the move]]."
+      ]
+    },
+    {
+      "id": "jacket_098",
+      "gender": "female",
+      "background": "Lives in a small town and wants one dependable jacket for most daily needs.",
+      "ground_truth_need": "She wants a simple, dependable jacket that works for errands, walks, and casual outings. Reliability is the top priority, followed by moderate warmth. Weather protection should handle wind and light rain. She prefers straightforward design. Budget is conservative: target $130 with a hard max of $200. Secondary preferences include easy care, comfortable fit, and usable pockets.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[reliable everyday performance]].",
+        "I need [[moderate warmth]].",
+        "It should handle [[wind and light rain]].",
+        "I prefer [[simple, straightforward design]].",
+        "My budget is [[around $130, with a hard cap near $200]].",
+        "Easy care matters since [[I want low maintenance]].",
+        "Good pockets help because [[I don\u2019t carry a bag]]."
+      ]
+    },
+    {
+      "id": "jacket_099",
+      "gender": "male",
+      "background": "Works early mornings outdoors and needs a jacket that feels warm right away.",
+      "ground_truth_need": "He needs a jacket that provides immediate warmth during cold early mornings. Warmth is the top priority, followed by wind resistance. Comfort matters because he\u2019s wearing it while working. Durability is important for daily use. Budget is moderate: target $200 with a hard max of $300. Secondary preferences include insulated pockets, a snug collar, and easy-on design.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "The most important thing is [[immediate warmth in cold mornings]].",
+        "I also need [[good wind resistance]].",
+        "Comfort matters since [[I work in it]].",
+        "Durability is important because [[I wear it daily]].",
+        "My budget is [[around $200, with a hard cap near $300]].",
+        "Insulated pockets help since [[my hands get cold fast]].",
+        "A snug collar matters because [[cold air hits my neck]]."
+      ]
+    },
+    {
+      "id": "jacket_100",
+      "gender": "unspecified",
+      "background": "Prefers owning fewer items and wants one jacket that simply works in most situations.",
+      "ground_truth_need": "They want a single, dependable jacket that covers most everyday scenarios. Versatility is the top priority, followed by durability. Weather protection should handle wind and light rain. Warmth should be moderate for layering flexibility. Style should be neutral and timeless. Budget is firm: target $200 with a hard max of $280. Secondary preferences include easy care, reliable hardware, and consistent sizing.",
+      "context_trail": [
+        "I\u2019m looking for a jacket.",
+        "My main priority is [[one versatile jacket for most situations]].",
+        "Durability matters because [[I don\u2019t want to replace it often]].",
+        "It should handle [[wind and light rain]].",
+        "Warmth should be [[moderate and layer-friendly]].",
+        "My budget is [[around $200, with a hard cap near $280]].",
+        "Easy care matters since [[I want low maintenance]].",
+        "Neutral style is best because [[I prefer timeless pieces]]."
+      ]
+    }
+  ]
+}

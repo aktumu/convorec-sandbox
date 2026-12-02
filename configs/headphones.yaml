@@ -1,0 +1,42 @@
+category: headphones
+display_name: Headphones
+
+catalog_path: data/categories/headphones/products.jsonl
+questions_path: data/categories/headphones/questions.yaml
+index_dir: data/categories/headphones/index
+
+# Initial recommendations, also added to every recommendation candidate pool.
+default_slate:
+  - B00HVLUR18
+  - B0C3HCD34R
+  - B0BS1QCFHX
+
+scrape:
+  seed_queries:
+    - "headphones"
+    - "wireless headphones"
+    - "wired headphones"
+    - "earbuds"
+    - "gaming headset"
+    - "over ear headphones"
+    - "wireless over ear noise cancelling headphones"
+    - "wireless headphones multipoint microphone calls"
+    - "wired closed back studio monitor headphones"
+    - "wired open back studio headphones"
+    - "wired Xbox PC gaming headset with microphone"
+    - "wireless TV headphones with charging dock"
+    - "sweat resistant over ear workout headphones"
+    - "water resistant sport earbuds with ear hooks"
+    - "durable wired earbuds with microphone and inline playback and volume controls"
+    - "balanced wired in ear monitors"
+    - "dust and drop resistant jobsite headphones"
+    - "volume limited kids headphones"
+    - "sleep earbuds for side sleepers"
+    - "bone conduction sports headphones"
+    - "wired on ear DJ headphones"
+    - "bass headphones"
+    - "over ear headphones with replaceable ear pads"
+    - "3.5mm audio cable for headphones"
+    - "Bluetooth receiver for wired headphones"
+  target_products: 100
+  reviews_per_product: 8

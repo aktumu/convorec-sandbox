@@ -1,0 +1,110 @@
+# Headphones question bank.
+# Controlled ATR follows YAML order; adaptive conversations choose remaining questions.
+# First seven: use case, budget, four specific features, then the catch-all.
+# Each feature question targets one attribute; optional features follow the catch-all.
+
+openers:
+  - id: use_case
+    topic: use_case
+    text: "What will you mainly use the headphones for?"
+
+  - id: budget
+    topic: budget
+    text: "What price range are you considering?"
+
+followups:
+  - id: style
+    topic: form_factor
+    text: "Do you prefer over-ear, on-ear, or in-ear headphones?"
+
+  - id: connection
+    topic: connection
+    text: "Would you prefer wired or wireless?"
+
+  - id: noise_isolation
+    topic: noise_isolation
+    text: "How important is blocking out surrounding noise?"
+
+  - id: durability
+    topic: durability
+    text: "How much does long-term durability matter to you?"
+
+  - id: other_requirements
+    topic: other
+    text: "What's the most important thing we haven't covered yet?"
+
+  - id: comfort
+    topic: comfort
+    text: "Do you have any particular requirements for comfort?"
+
+  - id: secure_fit
+    topic: secure_fit
+    text: "Do they need to stay in place during exercise?"
+
+  - id: compatibility
+    topic: compatibility
+    text: "Which devices must they work with?"
+
+  - id: microphone
+    topic: microphone
+    text: "Is microphone quality for calls important to you?"
+
+  - id: water_resistance
+    topic: water_resistance
+    text: "Do you need resistance to sweat or water?"
+
+  - id: battery
+    topic: battery
+    text: "For wireless headphones, how much battery life do you need?"
+
+  - id: playback_controls
+    topic: playback_controls
+    text: "Do you need playback controls on the headphones?"
+
+  - id: volume_controls
+    topic: volume_controls
+    text: "Do you need volume controls on the headphones?"
+
+  - id: microphone_controls
+    topic: microphone_controls
+    text: "Do you need a microphone mute control?"
+
+  - id: awareness
+    topic: awareness
+    text: "Do you need to hear your surroundings while listening?"
+
+  - id: sound_leakage
+    topic: sound_leakage
+    text: "How important is keeping your audio from being heard by people nearby?"
+
+  - id: latency
+    topic: latency
+    text: "Is low audio latency important for your use?"
+
+  - id: sound_profile
+    topic: sound_profile
+    text: "Do you prefer a particular sound profile, such as neutral sound or stronger bass?"
+
+  - id: replaceable_cable
+    topic: replaceable_cable
+    text: "How important is a replaceable cable?"
+
+  - id: replaceable_pads
+    topic: replaceable_pads
+    text: "Would you want replaceable ear pads?"
+
+  - id: multipoint
+    topic: multipoint
+    text: "Do you need simultaneous connections to multiple devices?"
+
+  - id: portability
+    topic: portability
+    text: "How important is a compact size for carrying them?"
+
+  - id: appearance
+    topic: appearance
+    text: "Do you have any preferences about appearance?"
+
+  - id: brand
+    topic: brand
+    text: "Are there brands you prefer or would rather avoid?"

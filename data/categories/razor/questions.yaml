@@ -1,0 +1,98 @@
+# Razor question bank.
+# Controlled ATR follows YAML order; adaptive conversations choose remaining questions.
+# First seven: use case, budget, four specific features, then the catch-all.
+# Each feature question targets one attribute; optional features follow the catch-all.
+
+openers:
+  - id: use_case
+    topic: use_case
+    text: "What will you mainly use the razor for?"
+
+  - id: budget
+    topic: budget
+    text: "Do you have a budget range?"
+
+followups:
+  - id: razor_type
+    topic: razor_type
+    text: "Do you prefer a manual or electric razor?"
+
+  - id: skin_sensitivity
+    topic: skin_sensitivity
+    text: "How important is avoiding skin irritation?"
+
+  - id: closeness
+    topic: closeness
+    text: "How close a shave are you looking for?"
+
+  - id: durability
+    topic: durability
+    text: "How much does long-term durability matter to you?"
+
+  - id: other_requirements
+    topic: other
+    text: "What's the most important thing we haven't covered yet?"
+
+  - id: frequency
+    topic: frequency
+    text: "How often will you use it?"
+
+  - id: wet_dry
+    topic: wet_dry
+    text: "Do you prefer to shave wet or dry?"
+
+  - id: power
+    topic: power
+    text: "For an electric razor, do you have a preferred power source?"
+
+  - id: runtime
+    topic: runtime
+    text: "For an electric razor, how many shaves should it last between charges?"
+
+  - id: cleaning
+    topic: cleaning
+    text: "How much effort are you willing to put into cleaning it?"
+
+  - id: replacement_cost
+    topic: replacement_cost
+    text: "How much do replacement blade or head costs matter to you?"
+
+  - id: replacement_availability
+    topic: replacement_availability
+    text: "Is easy access to replacement blades or heads important?"
+
+  - id: trim_length
+    topic: trim_length
+    text: "Do you need adjustable trimming lengths?"
+
+  - id: edging
+    topic: edging
+    text: "Do you need a tool for precise edging?"
+
+  - id: grip
+    topic: grip
+    text: "Do you have any particular grip requirements?"
+
+  - id: weight
+    topic: weight
+    text: "How important is a lightweight razor?"
+
+  - id: portability
+    topic: portability
+    text: "Does it need to fit into a small travel bag?"
+
+  - id: standby
+    topic: standby
+    text: "Will it need to work after long periods without use?"
+
+  - id: noise
+    topic: noise
+    text: "How important is quiet operation?"
+
+  - id: waste
+    topic: waste
+    text: "How much does reducing disposable waste matter to you?"
+
+  - id: brand
+    topic: brand
+    text: "Do you have any brand preferences?"

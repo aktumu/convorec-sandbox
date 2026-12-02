@@ -1,0 +1,49 @@
+category: knife
+display_name: Knife
+
+catalog_path: data/categories/knife/products.jsonl
+questions_path: data/categories/knife/questions.yaml
+index_dir: data/categories/knife/index
+
+# Initial recommendations, also added to every recommendation candidate pool.
+default_slate:
+  - B008M5U1C2
+  - B07VHN6FZH
+  - B08WJSCL6C
+
+scrape:
+  seed_queries:
+    - "knife"
+    - "kitchen knife"
+    - "pocket knife"
+    - "utility knife"
+    - "outdoor knife"
+    - "kitchen knife set"
+    - "8 inch stainless steel chef knife"
+    - "stainless steel santoku knife"
+    - "stainless steel paring knife"
+    - "full tang kitchen knife block set"
+    - "Japanese sashimi knife"
+    - "serrated bread knife"
+    - "stainless steel steak knife set"
+    - "butcher knife meat cleaver"
+    - "electric carving knife"
+    - "heavy duty corded electric fillet knife"
+    - "compact folding pocket utility knife"
+    - "slim retractable package cutter"
+    - "compact self retracting utility knife with closed position lock"
+    - "premium folding knife"
+    - "fixed blade camping and fishing knife"
+    - "saltwater sailing knife"
+    - "hori hori garden knife"
+    - "precision hobby knife"
+    - "woodworking marking knife"
+    - "compact keychain pocket knife"
+    - "saltwater sailing rigging knife with marlinspike"
+    - "pull through knife sharpener"
+    - "diamond sharpening stone set"
+    - "empty countertop knife block"
+    - "chef knife roll"
+    - "hard chef knife carrying case"
+  target_products: 100
+  reviews_per_product: 8

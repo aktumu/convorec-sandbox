@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "pant_001",
+      "gender": "unspecified",
+      "background": "Works from home in a drafty apartment and likes slow weekends, prioritizing cozy routines and low-effort comfort.",
+      "ground_truth_need": "They want pajama pants for daily lounging and sleeping that feel warm and substantial, not flimsy or scratchy, and that won\u2019t thin out quickly. The top priority is a thick flannel or similarly cozy fabric with a soft hand-feel and minimal static. Second, seams and seat need to hold up to frequent washing without pilling or blowing out. A relaxed fit with enough room to move is important, but they dislike overly baggy legs. Budget target is $45, with a hard max of $70, and they prefer simple solid colors over loud prints. ",
+      "context_trail": [
+        "I\u2019m looking for pajama pants.",
+        "My main priority is [[thick, warm fabric that doesn\u2019t feel flimsy]].",
+        "I can\u2019t deal with [[scratchy material against my skin]].",
+        "I need [[sturdy seams that won\u2019t split after washing]].",
+        "I\u2019d prefer [[a relaxed fit with room to move]].",
+        "I don\u2019t want [[legs that are extremely baggy]].",
+        "Please keep it around [[$45 with a hard max of $70]].",
+        "I\u2019d rather have [[simple solid colors than loud patterns]]."
+      ]
+    },
+    {
+      "id": "pant_002",
+      "gender": "male",
+      "background": "Commutes on foot most days and is replacing everyday pants frequently due to wear, trying to buy fewer, better items.",
+      "ground_truth_need": "He needs everyday pants (jeans or chinos) that stop failing in the inner-thigh/crotch area, since previous pairs blow out within a year. The primary dealbreaker is durability in high-friction zones: reinforced gusset or tougher fabric/weave that resists abrasion. Next, he wants a comfortable fit for walking and stairs without restrictive tightness. He prefers midweight fabric that works across seasons and doesn\u2019t look overly \u201ctechnical\u201d in casual settings. Budget target is $120, hard max $180, and he\u2019s willing to pay more if longevity is clearly better. He dislikes flimsy belt loops and weak stitching.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "The big thing is [[they must resist crotch/inner-thigh wear-through]].",
+        "I also need [[a comfortable fit for lots of walking]].",
+        "I\u2019d like [[sturdy stitching and belt loops]].",
+        "I prefer [[midweight fabric that works year-round]].",
+        "I don\u2019t want [[an overly \u201ctechy\u201d look]].",
+        "I\u2019m aiming for [[about $120, absolute max $180]].",
+        "I\u2019d rather avoid [[fabric that pills quickly]]."
+      ]
+    },
+    {
+      "id": "pant_003",
+      "gender": "male",
+      "background": "Lives in a hot, humid area and wants one or two reliable pairs that feel comfortable all day and don\u2019t look sloppy.",
+      "ground_truth_need": "He wants lightweight, stretchy denim-like pants that keep a jeans appearance but feel breathable in heat. The top priority is a fabric that stretches and moves easily without feeling plasticky, especially in the thighs and knees. Second, he needs better build quality than budget fast-fashion: reinforced belt loops, durable stitching, and fabric that doesn\u2019t attract lint and dust. He wants a tapered-but-not-skinny fit and prefers darker washes for versatility. Budget target is $110, with a hard max of $160, and he\u2019s open to blends if they don\u2019t lose shape. He dislikes rough exterior textures and overly stiff waistbands.",
+      "context_trail": [
+        "I want to buy pants.",
+        "My top requirement is [[lightweight stretch that\u2019s comfortable in humidity]].",
+        "I need [[better durability than typical fast-fashion jeans]].",
+        "I want [[fabric that doesn\u2019t grab lint and dust easily]].",
+        "I prefer [[a tapered fit that isn\u2019t skinny]].",
+        "I\u2019d like [[a denim-like look rather than dress slacks]].",
+        "I\u2019m thinking [[around $110, max $160]].",
+        "I\u2019d rather avoid [[a rough, dry-feeling outer surface]]."
+      ]
+    },
+    {
+      "id": "pant_004",
+      "gender": "male",
+      "background": "Does hands-on exterior work and is constantly kneeling, scraping, and moving tools around a jobsite.",
+      "ground_truth_need": "He needs white work pants for painting and prep tasks that won\u2019t tear at the seat or blow out when scraping against rough surfaces. The primary dealbreaker is abrasion resistance in the backside and knees, ideally with heavier fabric or reinforced panels. Second, he needs mobility for ladders and crouching without binding. He prefers stain-tolerant fabric that can be washed often and still stay presentable. Tool-friendly pockets are a plus but not required. Budget target is $60, hard max $100, and he\u2019s willing to pay up if they last a full season of heavy use. He dislikes thin fabric that becomes see-through.",
+      "context_trail": [
+        "I\u2019m looking for work pants.",
+        "The main thing is [[abrasion resistance so the seat won\u2019t wear into holes]].",
+        "I also need [[good mobility for crouching and climbing]].",
+        "I want [[reinforced knees to handle kneeling]].",
+        "I\u2019d prefer [[fabric that stays decent after frequent washing]].",
+        "I don\u2019t want [[thin material that turns see-through]].",
+        "I\u2019m aiming for [[about $60, max $100]].",
+        "If possible, add [[practical pockets for small tools]]."
+      ]
+    },
+    {
+      "id": "pant_005",
+      "gender": "unspecified",
+      "background": "Works in a casual office and likes taking a brisk lunchtime hike, trying to keep their wardrobe minimal.",
+      "ground_truth_need": "They want pants that can pass in a polo-and-office setting but also survive a daily hour of trail walking. The top priority is a clean, non-bulky look suitable for work\u2014no loud cargo styling or obvious hiking sheen. Second, the fabric must be durable enough for brush contact and repeated movement without snagging. They also value comfort and stretch, especially at the knees, and prefer quick-drying material for sweaty lunches. Budget target is $140 with a hard max of $220, and they\u2019re okay with \u201ctechnical chinos\u201d as long as they don\u2019t read as outdoor gear. They dislike noisy swishy fabric.",
+      "context_trail": [
+        "I need pants.",
+        "My biggest priority is [[they must look office-appropriate with a polo]].",
+        "They also need [[durability for regular hiking]].",
+        "I want [[comfortable stretch for knee movement]].",
+        "I\u2019d like [[quick-drying fabric for midday sweat]].",
+        "I can\u2019t stand [[noisy, swishy material]].",
+        "My budget is [[around $140, hard max $220]].",
+        "I\u2019d prefer [[a matte finish over a shiny technical look]]."
+      ]
+    },
+    {
+      "id": "pant_006",
+      "gender": "unspecified",
+      "background": "Prefers simple casual outfits and is trying to replace a discontinued favorite with something that feels familiar and easy to wear.",
+      "ground_truth_need": "They want cotton 5-pocket pants similar to a brushed cotton style they used to buy, with a soft broken-in feel and everyday versatility. The primary requirement is a comfortable cotton-based fabric that feels smooth and slightly brushed, not stiff or slick. Second, they want consistent sizing and a classic straight fit that works with sneakers or casual shoes. Durability matters, especially seams and pocket edges, but they don\u2019t need heavy workwear. Budget target is $50, hard max $90, and they\u2019d like multiple color options like tan, olive, or navy. They dislike overly skinny cuts and low-rise waistbands.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "The most important thing is [[soft cotton fabric with a brushed feel]].",
+        "I need [[a classic 5-pocket style]].",
+        "I prefer [[a straight fit rather than skinny]].",
+        "I want [[reliable sizing that doesn\u2019t vary wildly]].",
+        "I\u2019d like [[seams and pocket edges that hold up]].",
+        "I\u2019m trying to stay near [[$50, max $90]].",
+        "Bonus if there are [[multiple neutral color options]]."
+      ]
+    },
+    {
+      "id": "pant_007",
+      "gender": "male",
+      "background": "Recently had weight fluctuations and wants pants that stay comfortable through changes without needing frequent replacements.",
+      "ground_truth_need": "He needs durable pants with an adjustable or elastic waist that can accommodate size changes while still looking presentable. The top dealbreaker is a waistband system that can expand or tighten comfortably, not a rigid button-only closure. Second, he needs strong crotch construction to avoid repeat blowouts, ideally with a gusset or extra reinforcement. He prefers a casual look that can pass for errands and light travel, not obvious sweatpants. Breathable fabric is a plus. Budget target is $90, hard max $140, and he values longevity over trendiness. He dislikes tight thighs and waistbands that roll or pinch.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "The key requirement is [[an adjustable or elastic waist that stays comfortable]].",
+        "I also need [[a reinforced crotch so it won\u2019t rip again]].",
+        "I\u2019d prefer [[a casual look that doesn\u2019t resemble sweatpants]].",
+        "I want [[roomy thighs without feeling baggy]].",
+        "I\u2019d like [[a waistband that won\u2019t roll or pinch]].",
+        "I\u2019m aiming for [[around $90, max $140]].",
+        "If possible, choose [[breathable fabric for all-day wear]]."
+      ]
+    },
+    {
+      "id": "pant_008",
+      "gender": "female",
+      "background": "Runs quick errands between home tasks and wants comfortable clothes that still look intentional outside the house.",
+      "ground_truth_need": "She wants lounge pants that are genuinely comfortable for lazy days but don\u2019t look sloppy when worn to the store or on short outings. The top priority is a flattering, put-together silhouette\u2014clean lines, not overly baggy, and no pajama prints. Second, the fabric must be soft with good stretch and recovery, avoiding thin material that gets saggy at the knees. She prefers lighter weight than traditional heavy sweatpants and dislikes tight ankle cuffs. Budget target is $55, hard max $95, and she\u2019d like pockets for a phone. She avoids fabrics that feel scratchy or pill easily.",
+      "context_trail": [
+        "I\u2019m looking for lounge pants.",
+        "My main priority is [[they should look presentable in public]].",
+        "I need [[soft fabric with stretch that doesn\u2019t get saggy]].",
+        "I prefer [[a lighter feel than heavy sweatpants]].",
+        "I can\u2019t stand [[tight ankle cuffs]].",
+        "I want [[material that won\u2019t pill quickly]].",
+        "I\u2019m targeting [[about $55, max $95]].",
+        "It would help to have [[real pockets that fit a phone]]."
+      ]
+    },
+    {
+      "id": "pant_009",
+      "gender": "male",
+      "background": "Spends weekends camping and hiking and carries small gear daily, valuing utility and toughness over fashion.",
+      "ground_truth_need": "He wants durable cargo-style pants for outdoor trips that won\u2019t tear at the knees or split at seams after rough use. The primary dealbreaker is rugged construction\u2014strong fabric and reinforced stress points\u2014because he frequently trips or kneels on rocky ground. Second, he needs functional storage: roomy side pockets that actually hold everyday carry items securely. He prefers a comfortable fit that allows big steps and squatting. Budget target is $85, hard max $140, and he\u2019s fine with a utilitarian look. He dislikes jeans because pockets are too small and movement feels restrictive.",
+      "context_trail": [
+        "I\u2019m looking for cargo pants.",
+        "The biggest priority is [[serious durability so they don\u2019t tear at knees or seams]].",
+        "I also need [[large side pockets for everyday carry]].",
+        "I want [[a fit that allows squatting and big steps]].",
+        "I\u2019d like [[reinforced stress points like knees and seat]].",
+        "I prefer [[a closure that keeps pocket contents secure]].",
+        "I\u2019m aiming for [[around $85, max $140]].",
+        "I\u2019d rather avoid [[a stiff, restrictive feel like typical jeans]]."
+      ]
+    },
+    {
+      "id": "pant_010",
+      "gender": "male",
+      "background": "Keeps a small wardrobe for work and social outings, trying to buy one dependable staple instead of rotating cheap pairs.",
+      "ground_truth_need": "He wants khaki pants that can serve as an everyday staple and hold up for years with regular wear. The top priority is longevity\u2014fabric and stitching that won\u2019t thin out, fray, or lose shape quickly. Second, he wants a classic, versatile look that works with casual shirts and can pass for a slightly dressier setting. Comfort matters, especially a waistband that doesn\u2019t dig in during long days. Budget target is $90, hard max $100, and he expects good value at that limit. He dislikes overly shiny fabric and sloppy, overly wide legs.",
+      "context_trail": [
+        "I\u2019m looking for khaki pants.",
+        "My main requirement is [[long-lasting construction that won\u2019t fall apart quickly]].",
+        "I need [[a classic look that works for most situations]].",
+        "Comfort matters, so I want [[a waistband that doesn\u2019t dig in]].",
+        "I\u2019d prefer [[fabric that keeps its shape over time]].",
+        "I don\u2019t want [[a shiny, dressy-looking finish]].",
+        "My budget is [[$90 target with a hard max of $100]].",
+        "I\u2019d like [[a straight leg that isn\u2019t overly wide]]."
+      ]
+    },
+    {
+      "id": "pant_011",
+      "gender": "unspecified",
+      "background": "On a tight budget and mostly needs comfortable homewear for evenings and weekends, prioritizing basic practicality.",
+      "ground_truth_need": "They want comfortable sleep or lounge pants primarily for wearing around the house. The top priority is low cost while still feeling soft\u2014previous cheap pairs felt scratchy or thin and didn\u2019t last. Second, they want comfort for sitting and sleeping, with a relaxed fit that doesn\u2019t bind. They prefer easy-care fabric that can be washed frequently without shrinking dramatically. Pockets are nice but not essential. Budget target is $20, with a hard max of $30, and they\u2019ll trade fancy branding for comfort and decent stitching. They dislike stiff waistbands and fabrics that overheat at night.",
+      "context_trail": [
+        "I\u2019m looking for pajama pants.",
+        "The biggest factor is [[keeping it under $30]].",
+        "I need [[soft fabric that doesn\u2019t feel scratchy]].",
+        "I want [[a relaxed fit for sleeping comfortably]].",
+        "I\u2019d like [[material that won\u2019t shrink a ton in the wash]].",
+        "I can\u2019t deal with [[a stiff waistband that digs in]].",
+        "I\u2019d prefer [[fabric that doesn\u2019t make me overheat at night]].",
+        "If possible, include [[decent stitching so it doesn\u2019t fall apart fast]]."
+      ]
+    },
+    {
+      "id": "pant_012",
+      "gender": "male",
+      "background": "Starting college in a very cold, snowy place and needs practical clothing that works both outdoors and indoors all day.",
+      "ground_truth_need": "He needs winter pants suitable for short walks between dorms and classes in snow, but comfortable to sit in during lectures without overheating. The top requirement is warmth and wind resistance for outdoor exposure, ideally with room for layering on extreme days. Second, indoor comfort is crucial: they can\u2019t be overly insulated or noisy. He wants reliable sizing and a fit that allows movement with a backpack and winter boots. Budget target is $160, hard max $250, and he\u2019ll pay for proven cold-weather performance. He dislikes stiff, crunchy fabrics and overly tight calves that snag on boots.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My top priority is [[staying warm and blocking wind in snowy weather]].",
+        "I also need [[comfort indoors so I\u2019m not roasting in class]].",
+        "I want [[enough room to layer underneath on colder days]].",
+        "I prefer [[a fit that moves easily while walking]].",
+        "I can\u2019t stand [[noisy, crunchy fabric]].",
+        "Budget-wise, I\u2019m targeting [[about $160, max $250]].",
+        "I\u2019d like [[calves that won\u2019t snag on boots]]."
+      ]
+    },
+    {
+      "id": "pant_013",
+      "gender": "unspecified",
+      "background": "Bikes and walks around town daily and wants one pair that can handle commuting and casual office time without looking sporty.",
+      "ground_truth_need": "They want everyday pants suitable for office and city life that won\u2019t fail at the crotch after a year, with enough mobility for cycling and long walks. The top dealbreaker is durability at high-stress points\u2014strong crotch construction and abrasion resistance. Second, they need stretch and comfort for biking without feeling tight or restrictive. They prefer a clean, minimal style that\u2019s easy to find in European retailers and works with casual shoes. Budget target is $100, hard max $150, but they\u2019re open to sales. They dislike heavy denim that stays damp and pants that look like hiking gear.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "The most important thing is [[they shouldn\u2019t blow out in the crotch after a year]].",
+        "I also need [[mobility that works well for biking]].",
+        "I want [[a clean style that\u2019s fine for office or town]].",
+        "I\u2019d prefer [[options that are easy to buy in Europe]].",
+        "I don\u2019t want [[heavy denim that feels clammy]].",
+        "I\u2019m aiming for [[around $100, max $150]].",
+        "I\u2019d rather avoid [[an obvious hiking-pants look]]."
+      ]
+    },
+    {
+      "id": "pant_014",
+      "gender": "female",
+      "background": "Does strength training and HIIT in a cold climate and wants gear that performs well and holds up through frequent washes.",
+      "ground_truth_need": "She needs workout pants that handle deep squats and dynamic drills without becoming see-through or losing shape. The top priority is squat-proof stretch with strong recovery so the fabric doesn\u2019t bag out after a few sessions. Second, she needs warmth appropriate for a cold city, without feeling bulky. She wants a comfortable waistband that stays put during movement and fabric that doesn\u2019t pill quickly from friction. Budget target is $95, hard max $150, and she\u2019ll spend more if the pants keep their compression and fit after washing. She dislikes seams that chafe and ankles that ride up.",
+      "context_trail": [
+        "I\u2019m looking for workout pants.",
+        "My main priority is [[squat-proof stretch that doesn\u2019t lose its shape]].",
+        "I also need [[enough warmth for a cold climate]].",
+        "I want [[a waistband that stays put during HIIT]].",
+        "I\u2019d like [[fabric that won\u2019t pill from friction]].",
+        "I can\u2019t deal with [[seams that chafe during movement]].",
+        "I\u2019m targeting [[about $95, max $150]].",
+        "I\u2019d prefer [[ankles that don\u2019t ride up]]."
+      ]
+    },
+    {
+      "id": "pant_015",
+      "gender": "male",
+      "background": "Works long shifts on active job sites and needs clothing that survives rough conditions while staying comfortable for hours.",
+      "ground_truth_need": "He needs durable work pants (or shorts-length options, but pants preferred) for construction that resist tears, abrasions, and blown seams. The top dealbreaker is heavy-duty durability\u2014reinforced knees, tough fabric, and stitching that holds up to kneeling and crawling. Second, he needs practical storage for tools and a phone without awkward flapping. Comfort matters: enough stretch to move and a waistband that doesn\u2019t pinch when bending. Budget target is $75, hard max $130, and he\u2019ll pay for proven toughness. He dislikes thin fabric and pockets that rip out quickly.",
+      "context_trail": [
+        "I\u2019m looking for work pants.",
+        "The top priority is [[heavy-duty durability for construction abuse]].",
+        "I also need [[reinforced knees for kneeling]].",
+        "I want [[useful pockets for tools and a phone]].",
+        "Comfort-wise, I prefer [[some stretch for bending and climbing]].",
+        "I don\u2019t want [[thin fabric that tears easily]].",
+        "I\u2019m aiming for [[around $75, max $130]].",
+        "I\u2019d like [[pockets that won\u2019t rip out at the seams]]."
+      ]
+    },
+    {
+      "id": "pant_016",
+      "gender": "female",
+      "background": "Spends evenings at home reading and doing light chores, and wants comfortable clothes that don\u2019t feel heavy or restrictive.",
+      "ground_truth_need": "She wants women\u2019s lounge pants that are soft, stretchy, and comfortable for constant at-home wear, but her old favorites became thin and scratchy in newer versions. The top requirement is a soft hand-feel with fabric that stays thick enough to feel cozy without being heavy like traditional sweatpants. Second, she needs good stretch and freedom of movement without knees bagging out. She dislikes cinched ankles and wants a relaxed, straight leg. Budget target is $60, hard max $110, and she prefers simple colors. She avoids fabrics that itch and anything overly tight at the calves.",
+      "context_trail": [
+        "I\u2019m looking for lounge pants.",
+        "My main priority is [[soft, comfortable fabric that isn\u2019t scratchy]].",
+        "I also want [[material that stays thicker and not flimsy]].",
+        "I need [[stretch that lets me move freely]].",
+        "I don\u2019t want [[knees that get baggy quickly]].",
+        "I can\u2019t stand [[cinched ankle openings]].",
+        "My budget is [[around $60, max $110]].",
+        "I\u2019d prefer [[simple, neutral colors]]."
+      ]
+    },
+    {
+      "id": "pant_017",
+      "gender": "male",
+      "background": "Carries everyday tools and gadgets and wants clothing that supports daily utility without looking like tactical cosplay.",
+      "ground_truth_need": "He wants rugged pants for everyday carry that can handle abrasion and frequent pocket use without tearing or stretching out. The top priority is durable fabric and construction\u2014reinforced pocket edges and strong stitching\u2014since he carries items daily. Second, he needs functional pocket layout that comfortably fits EDC gear without printing too much. He prefers a subtle, everyday look rather than overt tactical styling. Comfort matters for sitting and walking, and he wants moderate stretch. Budget target is $130, hard max $200, and he\u2019ll pay more for durability. He dislikes flimsy pocket linings and overly tight fits.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My main priority is [[rugged durability for daily pocket-heavy use]].",
+        "I also need [[pockets that actually work for everyday carry]].",
+        "I\u2019d prefer [[a subtle look rather than tactical styling]].",
+        "Comfort-wise, I want [[enough stretch for sitting and walking]].",
+        "I don\u2019t want [[flimsy pocket linings that rip]].",
+        "Budget is [[around $130, max $200]].",
+        "I\u2019d like [[a fit that isn\u2019t overly tight]]."
+      ]
+    },
+    {
+      "id": "pant_018",
+      "gender": "female",
+      "background": "Travels often and values a small set of reliable essentials, especially comfortable items that survive years of frequent wear.",
+      "ground_truth_need": "She wants women\u2019s cotton or bamboo lounge pants that feel light and soft but last for years, replacing an older pair that finally wore out after extensive use. The top requirement is a soft, breathable fabric that\u2019s comfortable in warmer indoor temperatures and doesn\u2019t cling. Second, longevity matters: strong seams and fabric that resists thinning, pilling, and tearing over time. She prefers a relaxed fit without looking sloppy and wants a smooth waistband. Budget target is $70, hard max $120, and she\u2019s willing to invest if they truly last. She dislikes scratchy fabric and overly stiff drawstrings.",
+      "context_trail": [
+        "I\u2019m looking for lounge pants.",
+        "The most important thing is [[soft, breathable cotton or bamboo feel]].",
+        "I also need [[them to last for years without thinning out]].",
+        "I want [[seams that won\u2019t unravel over time]].",
+        "I prefer [[a relaxed fit that doesn\u2019t look sloppy]].",
+        "I can\u2019t deal with [[fabric that pills quickly]].",
+        "I\u2019m aiming for [[about $70, max $120]].",
+        "I\u2019d like [[a smooth waistband that feels gentle]]."
+      ]
+    },
+    {
+      "id": "pant_019",
+      "gender": "male",
+      "background": "Works outdoors in all weather, frequently brushing against plants and equipment, and needs reliable clothing for daily labor.",
+      "ground_truth_need": "He needs tough work trousers for professional groundskeeping/grass cutting that resist snags, abrasions, and repeated washing. The primary dealbreaker is durability against tearing and seam failure, especially around knees and thighs where he moves constantly. Second, he needs comfort and mobility for long hours of walking and crouching. He prefers fabric that doesn\u2019t trap heat excessively and dries reasonably fast after dew or light rain. Budget target is $80, hard max $140, and he wants practical pockets without excessive bulk. He dislikes fabric that catches on vegetation and pants that feel stiff when damp.",
+      "context_trail": [
+        "I\u2019m looking for work pants.",
+        "My top priority is [[tear resistance for outdoor labor and snags]].",
+        "I also need [[mobility for walking and crouching all day]].",
+        "I want [[reinforced areas around knees and thighs]].",
+        "I\u2019d prefer [[fabric that doesn\u2019t trap too much heat]].",
+        "I don\u2019t want [[material that catches easily on brush]].",
+        "My budget is [[around $80, max $140]].",
+        "I\u2019d like [[pockets that are useful but not bulky]]."
+      ]
+    },
+    {
+      "id": "pant_020",
+      "gender": "non-binary",
+      "background": "Likes minimalist style and walks everywhere, wanting a small rotation of dependable pants that work for errands and casual meetups.",
+      "ground_truth_need": "They want versatile everyday pants that balance comfort and durability, after getting tired of cheap pairs degrading quickly. The primary requirement is durability and shape retention over frequent wear\u2014fabric that doesn\u2019t stretch out, sag, or develop weak points fast. Second, they want comfort for long walks, with enough ease through hips and thighs. They prefer a clean silhouette and neutral colors, avoiding loud branding. Budget target is $100, hard max $160, and they\u2019ll pay more if the pants clearly last longer than typical mall options. They dislike scratchy fabric and waistbands that pinch when sitting.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My biggest priority is [[durability and shape retention over frequent wear]].",
+        "I also need [[comfort for lots of walking]].",
+        "I prefer [[a clean, minimalist silhouette]].",
+        "I want [[neutral colors without loud branding]].",
+        "I can\u2019t deal with [[a waistband that pinches when sitting]].",
+        "Budget-wise I\u2019m aiming for [[around $100, max $160]].",
+        "I\u2019d rather avoid [[scratchy fabric textures]]."
+      ]
+    },
+    {
+      "id": "pant_021",
+      "gender": "male",
+      "background": "Works on renovation crews and spends long days on ladders and roofs, often scraping against rough surfaces and tools.",
+      "ground_truth_need": "He needs white painting/work pants that won\u2019t get shredded by abrasive contact on rooftops and scaffolding. The top priority is abrasion resistance and reinforced seat/knee areas so the fabric doesn\u2019t wear into holes. Next, he needs freedom of movement for climbing and kneeling without binding. He wants sturdy stitching and belt loops that won\u2019t rip out under load, plus pockets that can handle a utility knife and rags. Budget target is $55 with a hard max of $90, and he prefers a classic workwear cut rather than slim. Breathability is a bonus but secondary.",
+      "context_trail": [
+        "I\u2019m looking for white work pants.",
+        "My main priority is [[abrasion resistance so the seat won\u2019t wear into holes]].",
+        "I also need [[reinforced knees for kneeling on rough surfaces]].",
+        "I want [[easy movement for climbing and crouching]].",
+        "I need [[strong stitching that won\u2019t pop]].",
+        "I\u2019d like [[belt loops that won\u2019t tear off]].",
+        "Please keep it around [[$55 with a hard max of $90]].",
+        "I\u2019d prefer [[pockets that can take daily jobsite abuse]]."
+      ]
+    },
+    {
+      "id": "pant_022",
+      "gender": "unspecified",
+      "background": "Works in a casual office and likes squeezing in a daily lunchtime hike, keeping outfits simple and versatile.",
+      "ground_truth_need": "They want pants that look clean enough for a polo in the office but can handle a daily hour on trails. The top dealbreaker is a truly office-appropriate appearance: matte finish, minimal branding, and no bulky cargo styling. Second, they need durability against snags and abrasion from brush and repeated movement. Comfort is important for walking, including mild stretch at knees and hips. They prefer quick-drying fabric for sweat or light drizzle, but won\u2019t accept loud \u201cswishy\u201d material. Budget target is $130 with a hard max of $200, prioritizing looks first, then durability.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "The biggest priority is [[they must look office-appropriate with a polo]].",
+        "I also need [[durability for regular hiking]].",
+        "I\u2019d like [[a matte finish rather than shiny fabric]].",
+        "I want [[comfortable mobility for walking]].",
+        "I prefer [[quick-drying material]].",
+        "My budget is [[about $130, max $200]].",
+        "I can\u2019t stand [[noisy, swishy fabric]]."
+      ]
+    },
+    {
+      "id": "pant_023",
+      "gender": "unspecified",
+      "background": "Wears the same style of pants for most errands and casual plans, and is replacing a discontinued favorite with something similar.",
+      "ground_truth_need": "They want cotton 5-pocket pants that match the feel of a brushed cotton pair they loved, aiming for an everyday casual staple. The top priority is a soft, slightly brushed cotton hand-feel that\u2019s comfortable from day one, not stiff or slick. Second, they need a dependable, classic fit that isn\u2019t skinny and sits comfortably at the waist. They also care about consistent sizing so reorders are predictable. Durability matters at seams and pocket edges, but heavy workwear isn\u2019t required. Budget target is $45 with a hard max of $85, and they prefer neutral colors for easy pairing.",
+      "context_trail": [
+        "I\u2019m looking for cotton pants.",
+        "My main priority is [[soft brushed cotton that feels broken-in]].",
+        "I need [[a classic 5-pocket style]].",
+        "I prefer [[a straight fit instead of skinny]].",
+        "I want [[reliable, consistent sizing]].",
+        "I\u2019d like [[strong pocket edges that won\u2019t fray]].",
+        "Please keep it around [[$45 with a hard max of $85]].",
+        "I\u2019d prefer [[neutral colors like tan or navy]]."
+      ]
+    },
+    {
+      "id": "pant_024",
+      "gender": "male",
+      "background": "Works outdoors maintaining large properties and spends most days walking, bending, and brushing past vegetation in changing weather.",
+      "ground_truth_need": "He needs durable trousers for professional grass cutting and grounds work that survive constant motion and snag risks. The top dealbreaker is tear and snag resistance so fabric doesn\u2019t shred on brush or equipment. Second, he needs comfort and mobility for long shifts, including easy bending and crouching. He wants fabric that handles frequent washing and dries reasonably fast after dew or light rain. Practical pockets are helpful but should not be overly bulky. Budget target is $70 with a hard max of $120, and he prefers a workwear cut with room in the thighs. Breathability is a plus.",
+      "context_trail": [
+        "I\u2019m looking for work trousers.",
+        "The top priority is [[snag and tear resistance for outdoor work]].",
+        "I also need [[mobility for bending and crouching]].",
+        "I want [[fabric that handles frequent washing]].",
+        "I\u2019d like [[material that dries fairly fast]].",
+        "I prefer [[room through the thighs for comfort]].",
+        "My budget is [[around $70, max $120]].",
+        "I\u2019d like [[useful pockets without bulky cargo styling]]."
+      ]
+    },
+    {
+      "id": "pant_025",
+      "gender": "male",
+      "background": "Has been dealing with weight changes and wants pants that stay comfortable without having to replace them every few months.",
+      "ground_truth_need": "He needs durable pants with a flexible or adjustable waist so they remain wearable through size fluctuations. The top requirement is a comfortable waistband system that adapts\u2014elastic panels, integrated adjusters, or similar\u2014without feeling like sweatpants. Second, he needs reinforced crotch construction to prevent repeat rips under stress. He prefers an everyday casual look suitable for errands and travel, with enough stretch for sitting and walking. He values sturdy stitching and belt loops. Budget target is $95 with a hard max of $150, and he\u2019s willing to pay more for durability and comfort. He dislikes waistbands that roll or pinch.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My main priority is [[an adjustable or flexible waistband]].",
+        "I also need [[a reinforced crotch that won\u2019t rip]].",
+        "I want [[a casual look that doesn\u2019t resemble sweatpants]].",
+        "I\u2019d like [[some stretch for all-day comfort]].",
+        "I need [[sturdy belt loops that won\u2019t tear]].",
+        "Budget-wise, I\u2019m aiming for [[about $95, max $150]].",
+        "I can\u2019t deal with [[a waistband that rolls or pinches]]."
+      ]
+    },
+    {
+      "id": "pant_026",
+      "gender": "female",
+      "background": "Does school pickups and errands daily and wants comfortable clothes that still look intentional when leaving the house.",
+      "ground_truth_need": "She wants lounge pants that feel truly comfortable at home but look presentable enough for quick shopping trips. The top priority is an \u201coutside-okay\u201d silhouette\u2014clean lines, not pajama prints, and not overly slouchy. Second, she needs soft fabric with stretch and recovery so it won\u2019t get saggy at the knees. She prefers lighter weight than traditional sweatpants and dislikes tight cinched ankles. Pockets are important for phone and keys. Budget target is $60 with a hard max of $110, and she prefers solid neutrals. She avoids fabric that pills quickly.",
+      "context_trail": [
+        "I\u2019m looking for lounge pants.",
+        "My main priority is [[they should look presentable in public]].",
+        "I also need [[fabric that won\u2019t get saggy at the knees]].",
+        "I want [[soft material with comfortable stretch]].",
+        "I prefer [[a lighter weight than heavy sweatpants]].",
+        "I don\u2019t want [[cinched ankle openings]].",
+        "My budget is [[around $60, max $110]].",
+        "I\u2019d like [[pockets that fit my phone]]."
+      ]
+    },
+    {
+      "id": "pant_027",
+      "gender": "unspecified",
+      "background": "Spends weekends camping and hiking and carries small items daily, preferring practical clothing that survives rough use.",
+      "ground_truth_need": "They want cargo-style pants that last through repeated outdoor trips without knee tears or seam failures. The top dealbreaker is rugged durability, especially at knees and seams, since they\u2019ve ripped pants from trips and falls before. Second, they require functional cargo storage with side pockets that actually hold gear securely. Fit should allow big steps and squatting without restriction. They prefer a practical, not-fashion look, and are fine with heavier fabric if it improves longevity. Budget target is $80 with a hard max of $140, and they strongly dislike jeans due to restrictive feel and small pockets.",
+      "context_trail": [
+        "I\u2019m looking for cargo pants.",
+        "The biggest priority is [[serious durability so knees and seams won\u2019t rip]].",
+        "I also need [[real side pockets for carrying gear]].",
+        "I want [[a fit that allows squatting and big steps]].",
+        "I\u2019d like [[pockets that close securely]].",
+        "I prefer [[fabric that doesn\u2019t feel restrictive]].",
+        "Budget-wise, I\u2019m aiming for [[around $80, max $140]].",
+        "I\u2019d rather avoid [[tiny-pocket designs like many jeans]]."
+      ]
+    },
+    {
+      "id": "pant_028",
+      "gender": "male",
+      "background": "Keeps a minimal wardrobe for work and weekends and wants a dependable staple that doesn\u2019t need frequent replacing.",
+      "ground_truth_need": "He wants khaki pants that hold up for years and stay presentable, treating them as an everyday cornerstone piece. The top priority is long-term durability and shape retention\u2014fabric and stitching that don\u2019t thin, fray, or bag out quickly. Second, he needs a versatile, classic appearance that works for office days or going out. Comfort matters for long wear, especially a waistband that doesn\u2019t dig in. He prefers a straight or slight taper rather than wide legs, and he dislikes shiny, dress-suit fabric. Budget target is $85 with a hard max of $100, and he expects strong value near the cap.",
+      "context_trail": [
+        "I\u2019m looking for khaki pants.",
+        "My main priority is [[durability that holds up for years]].",
+        "I also need [[a classic look that works in many settings]].",
+        "I want [[fabric that keeps its shape over time]].",
+        "Comfort matters, so I need [[a waistband that doesn\u2019t dig in]].",
+        "I prefer [[a straight or slightly tapered leg]].",
+        "My budget is [[$85 target with a hard max of $100]].",
+        "I\u2019d rather avoid [[a shiny, suit-like fabric]]."
+      ]
+    },
+    {
+      "id": "pant_029",
+      "gender": "unspecified",
+      "background": "Lives in a shared apartment and mainly needs comfortable sleepwear for evenings, trying to keep spending low.",
+      "ground_truth_need": "They need pajama or sleep pants for daily home use that feel comfortable and don\u2019t fall apart quickly despite frequent washing. The top priority is staying within a tight budget, but they still want decent softness against skin. Second, comfort for sleeping is key, including a relaxed fit and a waistband that doesn\u2019t pinch. They prefer easy-care fabric that doesn\u2019t shrink dramatically or twist after laundering. Durability is a secondary concern, focusing on seams and waistband integrity. Budget target is $20 with a hard max of $30, and they\u2019re open to simple designs without branding or trendy details.",
+      "context_trail": [
+        "I\u2019m looking for pajama pants.",
+        "My top priority is [[keeping it under $30]].",
+        "I also need [[soft fabric that feels good on skin]].",
+        "I want [[a relaxed fit for sleeping]].",
+        "I need [[a waistband that doesn\u2019t pinch]].",
+        "I\u2019d like [[material that won\u2019t shrink a lot in the wash]].",
+        "I prefer [[seams that don\u2019t unravel quickly]].",
+        "Ideally they\u2019re [[easy-care and low-fuss]]."
+      ]
+    },
+    {
+      "id": "pant_030",
+      "gender": "unspecified",
+      "background": "Preparing for a cold-weather college move and wants practical clothing that works for short outdoor walks and long indoor days.",
+      "ground_truth_need": "They need winter-appropriate pants for a very cold, snowy campus, balancing warmth outdoors with comfort indoors. The top dealbreaker is sufficient warmth and wind protection for brief outdoor walks, preferably with room to add a base layer on extreme days. Second, they must be comfortable to sit in during class without overheating or feeling bulky. Mobility matters for walking between buildings, and they prefer a quiet fabric that doesn\u2019t crinkle. They want dependable sizing for easy ordering. Budget target is $170 with a hard max of $260, prioritizing performance and comfort over style, but avoiding overly \u201cmountaineering\u201d looks.",
+      "context_trail": [
+        "I\u2019m looking for winter pants.",
+        "The biggest priority is [[warmth and wind protection for snowy weather]].",
+        "I also need [[comfort in class without overheating]].",
+        "I want [[enough room to layer underneath]].",
+        "I need [[easy mobility for walking around campus]].",
+        "I prefer [[quiet fabric that doesn\u2019t crinkle]].",
+        "My budget is [[about $170, max $260]].",
+        "I\u2019d like [[a look that isn\u2019t overly technical]]."
+      ]
+    },
+    {
+      "id": "pant_031",
+      "gender": "unspecified",
+      "background": "Likes outdoor activities but also wants everyday clothes that work in town, valuing practical durability and comfort.",
+      "ground_truth_need": "They want cargo pants suitable for frequent use, with a focus on sturdiness for trips and daily wear. The top priority is seam and fabric strength so the pants don\u2019t rip after a year of use. Second, they want functional cargo pockets with enough capacity for everyday carry items. Comfort matters, especially when walking or sitting for long periods, and they prefer a fit that\u2019s not restrictive. They like a practical aesthetic but don\u2019t want excessive bulk. Budget target is $65 with a hard max of $120, and they\u2019re okay with heavier fabric if it lasts. They dislike tiny pockets and weak stitching.",
+      "context_trail": [
+        "I\u2019m looking for cargo pants.",
+        "My main priority is [[strong seams that won\u2019t rip after regular use]].",
+        "I also need [[cargo pockets with real storage capacity]].",
+        "I want [[comfortable fit for sitting and walking]].",
+        "I\u2019d like [[fabric that resists knee tears]].",
+        "I prefer [[a practical look without excessive bulk]].",
+        "Budget-wise, I\u2019m aiming for [[about $65, max $120]].",
+        "I\u2019d rather avoid [[small-pocket designs]]."
+      ]
+    },
+    {
+      "id": "pant_032",
+      "gender": "unspecified",
+      "background": "Walks and bikes for daily errands and wants one dependable pair that survives constant movement without looking too sporty.",
+      "ground_truth_need": "They need everyday pants that won\u2019t blow out in the crotch after a year, suitable for office or town while handling long walks and bike rides. The top dealbreaker is durability in high-friction areas, ideally with a gusset or reinforced construction. Second, they want mobility and comfort for cycling, including some stretch. They prefer a clean, understated style that doesn\u2019t scream hiking gear, and they want options accessible in Northern Europe. Budget target is $110 with a hard max of $170, but budget is secondary to longevity; they\u2019ll still appreciate good value. They dislike heavy, clammy fabric and inconsistent sizing.",
+      "context_trail": [
+        "I\u2019m looking for everyday pants.",
+        "The main priority is [[crotch durability so they don\u2019t wear through fast]].",
+        "I also need [[comfort for walking and biking]].",
+        "I want [[a clean style suitable for office or town]].",
+        "I\u2019d like [[some stretch for movement]].",
+        "I prefer [[brands that are easy to buy in Northern Europe]].",
+        "My budget is [[around $110, max $170]].",
+        "I\u2019d rather avoid [[heavy fabric that feels clammy]]."
+      ]
+    },
+    {
+      "id": "pant_033",
+      "gender": "female",
+      "background": "Strength trains year-round and wants dependable workout clothing that stays flattering and functional through frequent laundering.",
+      "ground_truth_need": "She needs workout pants for squats and HIIT in a cold city, prioritizing performance and durability. The top requirement is squat-proof, resilient stretch that maintains shape and compression after repeated washes. Second, she wants warmth appropriate for colder conditions without feeling bulky or stiff. Comfort details matter: a waistband that stays put during jumps and runs, and seams that don\u2019t chafe. She prefers fabric that resists pilling from friction. Budget target is $110 with a hard max of $170, and she\u2019s willing to pay near the max if the pants truly keep shape. She dislikes see-through fabric and sliding waistbands.",
+      "context_trail": [
+        "I\u2019m looking for workout pants.",
+        "My main priority is [[squat-proof fabric that keeps its shape after washes]].",
+        "I also need [[enough warmth for a cold climate]].",
+        "I want [[a waistband that stays put during HIIT]].",
+        "I need [[seams that don\u2019t chafe]].",
+        "I\u2019d like [[fabric that resists pilling]].",
+        "My budget is [[about $110, max $170]].",
+        "I\u2019d rather avoid [[material that turns see-through]]."
+      ]
+    },
+    {
+      "id": "pant_034",
+      "gender": "male",
+      "background": "Works construction shifts with lots of bending and kneeling, preferring practical gear that lasts rather than trendy clothing.",
+      "ground_truth_need": "He needs tough construction pants that withstand abrasive jobsite conditions and repeated kneeling. The top dealbreaker is durability\u2014heavy-duty fabric and reinforced stress points so holes and seam blowouts don\u2019t happen quickly. Second, he needs practical storage for tools and a phone that doesn\u2019t rip out. Comfort is important for long shifts, including enough mobility for climbing and crouching. He prefers a straightforward workwear look and doesn\u2019t care about brand as long as performance is strong. Budget target is $80 with a hard max of $140, and he\u2019ll pay more for proven longevity. He dislikes thin fabric and weak pocket stitching.",
+      "context_trail": [
+        "I\u2019m looking for construction work pants.",
+        "My main priority is [[heavy-duty durability that won\u2019t tear or hole quickly]].",
+        "I also need [[reinforced knees for frequent kneeling]].",
+        "I want [[pockets that can hold tools without ripping]].",
+        "I need [[mobility for bending and climbing]].",
+        "I prefer [[a simple workwear look]].",
+        "Budget-wise I\u2019m aiming for [[around $80, max $140]].",
+        "I\u2019d rather avoid [[thin fabric that wears out fast]]."
+      ]
+    },
+    {
+      "id": "pant_035",
+      "gender": "female",
+      "background": "Wants reliable home clothes that feel soft and breathable, after a longtime favorite pair finally wore out from years of use.",
+      "ground_truth_need": "She wants women\u2019s cotton or bamboo lounge pants that are light, soft, and breathable, but significantly longer-lasting than typical cheap options. The top priority is a comfortable, gentle fabric feel that works for daily lounging and sleep without itchiness. Second, longevity is crucial: strong seams and fabric that won\u2019t thin or tear within a couple of years, aiming for multi-year use. She prefers a relaxed, non-clingy fit with a smooth waistband. Budget target is $75 with a hard max of $125, and she\u2019s willing to invest if durability claims seem credible. She dislikes scratchy fabric and stiff waist ties.",
+      "context_trail": [
+        "I\u2019m looking for women\u2019s lounge pants.",
+        "My main priority is [[light, soft cotton or bamboo comfort]].",
+        "I also need [[them to last for more than five years]].",
+        "I want [[strong seams that don\u2019t unravel]].",
+        "I prefer [[a relaxed fit that doesn\u2019t cling]].",
+        "I can\u2019t deal with [[scratchy fabric]].",
+        "My budget is [[around $75, max $125]].",
+        "I\u2019d like [[a smooth waistband without a stiff tie]]."
+      ]
+    },
+    {
+      "id": "pant_036",
+      "gender": "male",
+      "background": "Carries everyday tools and gadgets and wants clothing that supports daily utility while still looking normal in town.",
+      "ground_truth_need": "He needs rugged pants designed for everyday carry use, focusing on construction that survives heavy pocket loading and constant movement. The top dealbreaker is durable fabric and reinforced pocket areas so seams and pocket edges don\u2019t fail. Second, he wants an efficient pocket layout that holds items securely without excessive printing. He prefers a subtle, non-tactical appearance suitable for errands and casual meetups. Comfort matters for sitting, driving, and walking, with moderate stretch. Budget target is $140 with a hard max of $220, prioritizing durability over brand names. He dislikes flimsy pocket linings and overly slim fits.",
+      "context_trail": [
+        "I\u2019m looking for rugged pants.",
+        "My main priority is [[reinforced pockets and seams for everyday carry]].",
+        "I also need [[a pocket layout that holds items securely]].",
+        "I want [[a subtle look that isn\u2019t tactical]].",
+        "I prefer [[moderate stretch for sitting and moving]].",
+        "I\u2019d like [[pockets that don\u2019t cause heavy printing]].",
+        "My budget is [[around $140, max $220]].",
+        "I\u2019d rather avoid [[a very slim, restrictive fit]]."
+      ]
+    },
+    {
+      "id": "pant_037",
+      "gender": "unspecified",
+      "background": "Lives in a humid area and wants a small set of comfortable pants that feel light and move well all day.",
+      "ground_truth_need": "They want stretchy, lightweight pants with a denim-like appearance but better comfort in heat and movement. The top priority is breathable, flexible fabric that feels comfortable inside and out, avoiding rough or dusty textures. Second, they need higher build quality than cheap fast-fashion pairs, including durable belt loops and stitching that won\u2019t fail early. They prefer a tapered fit that isn\u2019t skin-tight and want fabric that resists attracting dust and lint. Budget target is $115 with a hard max of $170, and they\u2019ll pay for noticeable quality improvements. They dislike stiff waistbands and fabric that feels dry or abrasive.",
+      "context_trail": [
+        "I\u2019m looking for lightweight pants.",
+        "My main priority is [[breathable stretch that stays comfortable in heat]].",
+        "I also need [[better quality construction than cheap pairs]].",
+        "I want [[belt loops that won\u2019t rip]].",
+        "I\u2019d prefer [[fabric that doesn\u2019t attract dust and lint]].",
+        "I like [[a tapered fit that isn\u2019t skin-tight]].",
+        "Budget-wise I\u2019m aiming for [[about $115, max $170]].",
+        "I\u2019d rather avoid [[rough, dry-feeling fabric]]."
+      ]
+    },
+    {
+      "id": "pant_038",
+      "gender": "unspecified",
+      "background": "Goes through multiple pairs of pants each year due to high friction wear, trying to buy fewer replacements by choosing smarter.",
+      "ground_truth_need": "They need jeans, trousers, or shorts that don\u2019t wear through between the legs quickly, since inner-thigh failure is their recurring problem. The top dealbreaker is anti-abrasion durability in high-friction zones, ideally with tougher fabric, weave, or reinforced construction. Second, they want a comfortable fit that reduces rubbing without being overly loose. They prefer solid stitching quality and fabric that holds up to frequent washing. They\u2019re open to different materials (denim, canvas, technical blends) if performance is better. Budget target is $120 with a hard max of $200, and they\u2019ll pay more if the longevity improvement is meaningful. They dislike thin fabric and weak seams.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My main priority is [[stopping inner-thigh/crotch wear-through]].",
+        "I also need [[a fit that\u2019s comfortable and reduces rubbing]].",
+        "I want [[strong stitching that holds up to regular wear]].",
+        "I\u2019d like [[fabric that survives frequent washing]].",
+        "I\u2019m open to [[different materials if they last longer]].",
+        "My budget is [[around $120, max $200]].",
+        "I\u2019d rather avoid [[thin fabric that fails quickly]]."
+      ]
+    },
+    {
+      "id": "pant_039",
+      "gender": "female",
+      "background": "Spends most evenings at home and dislikes heavy sweatpants, preferring soft, flexible clothes that feel easy to move in.",
+      "ground_truth_need": "She wants women\u2019s lounging pants with the softness and stretch of leggings but in a looser, more comfortable pant form. The top priority is soft, non-scratchy fabric with good stretch so she can move freely. Second, she needs thickness and durability: fabric that doesn\u2019t turn thin, tear easily, or feel cheap after a few washes. She prefers a lighter feel than heavyweight fleece and dislikes cinched foot openings. She wants a waistband that stays comfortable for long sitting. Budget target is $65 with a hard max of $115, and she prefers solid colors. She avoids fabrics that pill and seams that irritate.",
+      "context_trail": [
+        "I\u2019m looking for women\u2019s lounging pants.",
+        "My main priority is [[soft fabric with good stretch for free movement]].",
+        "I also need [[material that isn\u2019t thin or flimsy]].",
+        "I want [[better durability so they don\u2019t tear easily]].",
+        "I prefer [[a lighter feel than heavy sweatpants]].",
+        "I don\u2019t want [[cinched foot openings]].",
+        "My budget is [[around $65, max $115]].",
+        "I\u2019d like [[a waistband that stays comfortable while sitting]]."
+      ]
+    },
+    {
+      "id": "pant_040",
+      "gender": "unspecified",
+      "background": "Mostly stays at home and wants simple sleepwear that feels cozy, aiming to upgrade from thin, lightweight pairs.",
+      "ground_truth_need": "They want thick, sturdy flannel pajama pants that feel warm and substantial, since lighter options haven\u2019t been cozy enough. The top dealbreaker is genuinely heavy, warm flannel (or similarly cozy fabric) that doesn\u2019t feel flimsy. Second, they want comfort against skin, avoiding scratchy textures or stiff seams. They need decent durability through frequent washing, with fabric that resists pilling and seams that don\u2019t unravel. Fit should be relaxed for sleep but not excessively baggy. Budget target is $55 with a hard max of $90, and they prefer muted colors or simple patterns rather than loud graphics. They dislike static-prone fabric.",
+      "context_trail": [
+        "I\u2019m looking for flannel pajama pants.",
+        "My main priority is [[thick, warm flannel that feels substantial]].",
+        "I also need [[a soft feel that isn\u2019t scratchy]].",
+        "I want [[fabric that holds up through frequent washing]].",
+        "I\u2019d like [[material that doesn\u2019t pill quickly]].",
+        "I prefer [[a relaxed fit that isn\u2019t extremely baggy]].",
+        "My budget is [[around $55, max $90]].",
+        "I\u2019d rather avoid [[static-prone fabric]]."
+      ]
+    },
+    {
+      "id": "pant_041",
+      "gender": "unspecified",
+      "background": "Works at a desk but takes frequent walking breaks, wanting one reliable pair that looks clean and feels comfortable all day.",
+      "ground_truth_need": "They need everyday pants that are comfortable for lots of walking yet still presentable for casual office settings. The top priority is comfort through hips and thighs with enough stretch to move easily, since stiff pants make them avoid walking breaks. Second, they need durability in high-wear areas, especially inner thighs, because prior pairs developed holes quickly. They prefer a simple chino-like look with a matte finish and minimal branding. Budget target is $95 with a hard max of $150, and they\u2019ll pay more for proven longevity. They dislike noisy fabrics and overly slim fits that restrict movement.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My main priority is [[all-day comfort with stretch for walking]].",
+        "I also need [[inner-thigh durability so they don\u2019t wear through]].",
+        "I prefer [[a chino-like look that\u2019s office-friendly]].",
+        "I want [[a matte finish rather than shiny fabric]].",
+        "I\u2019d like [[a fit that isn\u2019t overly slim]].",
+        "My budget is [[around $95, max $150]].",
+        "I can\u2019t stand [[noisy, swishy material]]."
+      ]
+    },
+    {
+      "id": "pant_042",
+      "gender": "female",
+      "background": "Is frequently outdoors in mild rain and wind, commuting by public transit and walking, and wants low-fuss clothing.",
+      "ground_truth_need": "She wants travel-friendly pants that stay comfortable when walking in light rain and still look polished enough for casual meetings. The top priority is quick-drying, weather-tolerant fabric that doesn\u2019t feel clammy after drizzle. Second, she needs comfort and mobility, including a waistband that stays comfortable while sitting on transit. She prefers a sleek, non-technical appearance without loud logos and wants fabric that resists wrinkling for day trips. Budget target is $120 with a hard max of $190, and she\u2019ll pay for comfort and easy care. She dislikes stiff fabric and ankle cuffs that feel tight.",
+      "context_trail": [
+        "I\u2019m looking for travel pants.",
+        "My main priority is [[quick-drying fabric that handles light rain]].",
+        "I also need [[comfortable mobility for lots of walking]].",
+        "I want [[a waistband that stays comfy while sitting on transit]].",
+        "I prefer [[a polished look that doesn\u2019t seem \u201coutdoorsy\u201d]].",
+        "I\u2019d like [[fabric that resists wrinkling]].",
+        "My budget is [[around $120, max $190]].",
+        "I don\u2019t want [[tight ankle cuffs]]."
+      ]
+    },
+    {
+      "id": "pant_043",
+      "gender": "male",
+      "background": "Works in a shop environment with frequent bending and carrying, and gets frustrated when cheap pants tear at stress points.",
+      "ground_truth_need": "He needs work pants that withstand daily shop use without seam failures or torn pockets. The top dealbreaker is construction durability\u2014reinforced seams and pocket edges so tools and movement don\u2019t rip the fabric. Second, he needs mobility for bending and climbing stairs without a restrictive feel. He prefers a straightforward workwear look with practical pockets but not excessive bulk. Fabric should handle frequent washing and resist pilling. Budget target is $70 with a hard max of $120, and he\u2019ll pay more for long-lasting stitching. He dislikes thin fabric and weak belt loops.",
+      "context_trail": [
+        "I\u2019m looking for work pants.",
+        "My main priority is [[reinforced seams so they don\u2019t rip at stress points]].",
+        "I also need [[pockets that won\u2019t tear out]].",
+        "I want [[mobility for bending and moving around all day]].",
+        "I\u2019d like [[fabric that handles frequent washing]].",
+        "I prefer [[a simple workwear look without bulk]].",
+        "Budget-wise, I\u2019m aiming for [[around $70, max $120]].",
+        "I\u2019d rather avoid [[weak belt loops]]."
+      ]
+    },
+    {
+      "id": "pant_044",
+      "gender": "female",
+      "background": "Mostly relaxes at home and wants cozy sleepwear that feels warm without being heavy, especially in a chilly house.",
+      "ground_truth_need": "She wants pajama pants for sleep and lounging that feel warm and cozy but not overly heavy like thick fleece sweatpants. The top priority is a soft, warm fabric\u2014flannel or brushed knit\u2014that feels gentle against skin. Second, she needs breathability to avoid overheating overnight. She wants a relaxed fit for sleeping, a comfortable waistband, and fabric that doesn\u2019t pill quickly after washing. Budget target is $45 with a hard max of $80, and she prefers simple patterns or solids. She dislikes scratchy texture and waistbands that twist or roll.",
+      "context_trail": [
+        "I\u2019m looking for pajama pants.",
+        "My main priority is [[soft, warm fabric that feels cozy]].",
+        "I also need [[breathability so I don\u2019t overheat at night]].",
+        "I want [[a relaxed fit for sleeping]].",
+        "I need [[a comfortable waistband that doesn\u2019t roll]].",
+        "I\u2019d like [[fabric that won\u2019t pill quickly]].",
+        "My budget is [[around $45, max $80]].",
+        "I\u2019d prefer [[simple solids or subtle patterns]]."
+      ]
+    },
+    {
+      "id": "pant_045",
+      "gender": "male",
+      "background": "Lives in a hot climate and wants pants that feel airy and flexible while still looking like everyday denim for casual outings.",
+      "ground_truth_need": "He wants breathable, stretchy denim-look pants for heat and humidity, prioritizing comfort without switching to shorts. The top dealbreaker is lightweight fabric with real stretch that doesn\u2019t feel plasticky or sticky. Second, he needs better durability than cheap jeans, particularly in stitching and belt loops. He prefers a tapered fit that isn\u2019t tight at calves and wants fabric that doesn\u2019t attract lint. Budget target is $100 with a hard max of $160, and he\u2019s open to blends if they keep shape. He dislikes stiff waistbands and rough, dry textures.",
+      "context_trail": [
+        "I\u2019m looking for jeans-style pants.",
+        "My main priority is [[lightweight stretch that stays comfortable in heat]].",
+        "I also need [[strong stitching and belt loops]].",
+        "I want [[fabric that doesn\u2019t feel plasticky or sticky]].",
+        "I prefer [[a tapered fit that isn\u2019t tight at the calves]].",
+        "I\u2019d like [[material that doesn\u2019t attract lint]].",
+        "My budget is [[around $100, max $160]].",
+        "I\u2019d rather avoid [[rough, dry-feeling fabric]]."
+      ]
+    },
+    {
+      "id": "pant_046",
+      "gender": "non-binary",
+      "background": "Enjoys long weekend walks and wants a small set of neutral basics that last, avoiding frequent replacement and clutter.",
+      "ground_truth_need": "They want everyday pants that stay comfortable on long walks and hold up to frequent wear without sagging or thinning. The top priority is durability and shape retention, since their current pants stretch out and look sloppy quickly. Second, comfort matters: enough room through hips and thighs with a waistband that doesn\u2019t pinch while sitting. They prefer minimalist styling in neutral colors and want a fabric that resists pilling. Budget target is $110 with a hard max of $170, and they\u2019ll pay more for longevity. They dislike loud branding and fabrics that feel scratchy.",
+      "context_trail": [
+        "I\u2019m looking for everyday pants.",
+        "My main priority is [[durability and shape retention over time]].",
+        "I also need [[comfort for long walks]].",
+        "I want [[room through hips and thighs]].",
+        "I prefer [[a minimalist style in neutral colors]].",
+        "I\u2019d like [[fabric that resists pilling]].",
+        "My budget is [[around $110, max $170]].",
+        "I\u2019d rather avoid [[loud branding]]."
+      ]
+    },
+    {
+      "id": "pant_047",
+      "gender": "male",
+      "background": "Works in painting and prep and gets frustrated when white pants become see-through or tear, needing dependable gear for daily wear.",
+      "ground_truth_need": "He needs white work pants for painting that remain opaque and durable despite frequent washing and jobsite abrasion. The top dealbreaker is fabric opacity and thickness so the pants don\u2019t become see-through. Second, he needs tear resistance and reinforced stress points, especially knees and seat, because he kneels and scrapes often. Mobility for crouching is important, plus pockets for rags and tools. Budget target is $65 with a hard max of $110, and he prefers a classic workwear fit rather than slim. He dislikes weak stitching and thin pocket fabric.",
+      "context_trail": [
+        "I\u2019m looking for white work pants.",
+        "My main priority is [[opaque, thick fabric that isn\u2019t see-through]].",
+        "I also need [[tear resistance for jobsite abrasion]].",
+        "I want [[reinforced knees and seat]].",
+        "I need [[mobility for crouching and kneeling]].",
+        "I\u2019d like [[pockets that can hold rags and tools]].",
+        "Budget-wise I\u2019m aiming for [[around $65, max $110]].",
+        "I\u2019d rather avoid [[weak stitching that pops]]."
+      ]
+    },
+    {
+      "id": "pant_048",
+      "gender": "unspecified",
+      "background": "Prefers comfortable home clothes and is replacing multiple pairs that developed holes and pilling quickly despite gentle care.",
+      "ground_truth_need": "They want lounge pants that feel soft and cozy while lasting longer than typical cheap options. The top priority is durability\u2014fabric and seams that don\u2019t develop holes or thin patches after a short time. Second, they need comfort: soft material that doesn\u2019t itch or feel rough. They prefer a relaxed fit with straight legs and want fabric that resists pilling after washing. Budget target is $55 with a hard max of $95, and they prefer simple colors. They dislike tight cuffs and waistbands that twist.",
+      "context_trail": [
+        "I\u2019m looking for lounge pants.",
+        "My main priority is [[durability so they don\u2019t get holes quickly]].",
+        "I also need [[soft fabric that isn\u2019t itchy]].",
+        "I want [[material that resists pilling]].",
+        "I prefer [[a relaxed straight-leg fit]].",
+        "I don\u2019t want [[tight cuffs at the ankles]].",
+        "My budget is [[around $55, max $95]].",
+        "I\u2019d like [[a waistband that doesn\u2019t twist]]."
+      ]
+    },
+    {
+      "id": "pant_049",
+      "gender": "male",
+      "background": "Has a small wardrobe for work and weekends and wants one pair of chinos that feels comfortable, looks sharp, and lasts.",
+      "ground_truth_need": "He wants chinos that hold up for years, staying presentable and comfortable without needing constant replacements. The top dealbreaker is longevity\u2014quality fabric and stitching that won\u2019t fray, bag out, or lose shape quickly. Second, he needs a versatile look that can work in casual office situations and for going out, preferably in neutral colors. Comfort is important for long days, with a waistband that doesn\u2019t pinch and a fit that isn\u2019t too tight. Budget target is $90 with a hard max of $110, and he expects clear value. He dislikes shiny fabric and overly wide legs.",
+      "context_trail": [
+        "I\u2019m looking for chinos.",
+        "My main priority is [[long-lasting construction that keeps its shape]].",
+        "I also need [[a versatile look for office and weekends]].",
+        "I want [[a waistband that stays comfortable all day]].",
+        "I prefer [[a straight or mild taper fit]].",
+        "I\u2019d rather avoid [[a shiny, dressy-looking finish]].",
+        "My budget is [[around $90, max $110]].",
+        "I don\u2019t want [[legs that are overly wide]]."
+      ]
+    },
+    {
+      "id": "pant_050",
+      "gender": "unspecified",
+      "background": "Values outdoor mobility but dislikes overly technical styling, wanting pants that transition between casual social plans and light hiking.",
+      "ground_truth_need": "They want pants that can handle light hiking and active days while still looking normal for cafes and casual meetups. The top priority is mobility\u2014stretch and a cut that allows big steps and crouching without pulling. Second, they need abrasion resistance against trail brush and repeated wear. They prefer a matte, non-shiny fabric and a simple silhouette without cargo bulk. Quick-drying is a plus for comfort after sweating. Budget target is $125 with a hard max of $200, and they will pay more for comfort and durability. They dislike swishy fabric and excessive branding.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My main priority is [[mobility with stretch for hiking movement]].",
+        "I also need [[abrasion resistance for trails]].",
+        "I prefer [[a simple silhouette without cargo bulk]].",
+        "I want [[a matte look rather than shiny fabric]].",
+        "I\u2019d like [[quick-drying material for sweaty days]].",
+        "My budget is [[around $125, max $200]].",
+        "I\u2019d rather avoid [[excessive branding]]."
+      ]
+    },
+    {
+      "id": "pant_051",
+      "gender": "male",
+      "background": "Does weekend DIY projects and needs pants that survive crawling and kneeling, but still feel comfortable for long wear.",
+      "ground_truth_need": "He needs durable work pants for home renovation tasks, focusing on toughness around knees and seat. The top dealbreaker is reinforced knees and abrasion-resistant fabric so kneeling on rough surfaces doesn\u2019t destroy them. Second, he needs comfort and flexibility for bending and climbing, with some stretch and a non-pinching waistband. He wants practical pockets for small tools and hardware. Budget target is $60 with a hard max of $110, and he\u2019ll consider paying more if they last significantly longer. He dislikes thin fabric that tears and pockets that rip out.",
+      "context_trail": [
+        "I\u2019m looking for work pants.",
+        "My main priority is [[reinforced knees and tough fabric for kneeling]].",
+        "I also need [[comfort and flexibility for bending]].",
+        "I want [[a waistband that doesn\u2019t pinch]].",
+        "I\u2019d like [[useful pockets for small tools]].",
+        "I don\u2019t want [[thin material that tears easily]].",
+        "My budget is [[around $60, max $110]].",
+        "I\u2019d rather avoid [[pockets that rip out at seams]]."
+      ]
+    },
+    {
+      "id": "pant_052",
+      "gender": "unspecified",
+      "background": "Tends to overheat at night and wants sleepwear that feels soft and breathable, keeping things simple and easy-care.",
+      "ground_truth_need": "They want pajama pants that are comfortable for sleeping, especially avoiding overheating, while still feeling soft against skin. The top priority is breathability and temperature regulation, preferring lighter fabrics that don\u2019t trap heat. Second, they need softness and comfort, avoiding scratchy textures and stiff seams. They want easy-care fabric that holds up to frequent laundering without excessive shrinkage. Fit should be relaxed for sleep. Budget target is $35 with a hard max of $65, and they prefer simple solids. They dislike static-prone fabric and tight waistbands.",
+      "context_trail": [
+        "I\u2019m looking for pajama pants.",
+        "My main priority is [[breathable fabric so I don\u2019t overheat]].",
+        "I also need [[soft material that isn\u2019t scratchy]].",
+        "I want [[a relaxed fit for sleeping]].",
+        "I\u2019d like [[easy-care fabric that washes well]].",
+        "I don\u2019t want [[a tight waistband]].",
+        "My budget is [[around $35, max $65]].",
+        "I\u2019d rather avoid [[static-prone fabric]]."
+      ]
+    },
+    {
+      "id": "pant_053",
+      "gender": "male",
+      "background": "Travels for short work trips and wants pants that pack well, stay comfortable, and don\u2019t look like athletic gear.",
+      "ground_truth_need": "He wants travel-friendly pants that are comfortable for flights and walking but still look presentable for casual business settings. The top dealbreaker is comfort for long sitting, including stretch and a waistband that doesn\u2019t dig in. Second, he wants a polished appearance that doesn\u2019t read like joggers or hiking pants. He prefers wrinkle resistance and quick drying for easy packing and sink-washing. Fit should be tailored but not tight. Budget target is $140 with a hard max of $230, prioritizing comfort and appearance. He dislikes noisy fabric and shiny finishes.",
+      "context_trail": [
+        "I\u2019m looking for travel pants.",
+        "My main priority is [[comfort for long sitting and flights]].",
+        "I also need [[a polished look that isn\u2019t athletic]].",
+        "I want [[wrinkle-resistant fabric for packing]].",
+        "I\u2019d like [[quick drying for easy washing]].",
+        "I prefer [[a tailored fit that isn\u2019t tight]].",
+        "My budget is [[around $140, max $230]].",
+        "I don\u2019t want [[shiny or noisy fabric]]."
+      ]
+    },
+    {
+      "id": "pant_054",
+      "gender": "female",
+      "background": "Wants one pair of pants that can handle daily walking and still look sharp, aiming to reduce decision fatigue in the morning.",
+      "ground_truth_need": "She needs everyday pants that feel comfortable for lots of walking and sitting but still look sleek enough for casual office and dinner. The top priority is a flattering fit that feels put-together, with clean lines and a non-bulky silhouette. Second, comfort matters: stretch and a waistband that stays comfortable all day. She also wants fabric that resists wrinkles and pilling to stay presentable with frequent wear. Budget target is $110 with a hard max of $180, and she\u2019s willing to pay for a reliable staple. She dislikes scratchy material and pants that bag out at the knees.",
+      "context_trail": [
+        "I\u2019m looking for everyday pants.",
+        "My main priority is [[a sleek, flattering fit that looks put-together]].",
+        "I also need [[all-day comfort with some stretch]].",
+        "I want [[a waistband that stays comfortable]].",
+        "I\u2019d like [[fabric that resists wrinkles]].",
+        "I prefer [[material that won\u2019t pill quickly]].",
+        "My budget is [[around $110, max $180]].",
+        "I don\u2019t want [[knees that bag out]]."
+      ]
+    },
+    {
+      "id": "pant_055",
+      "gender": "unspecified",
+      "background": "Works in food service with constant movement and wants durable pants that stay comfortable and look neat for shifts.",
+      "ground_truth_need": "They need work pants for long, active shifts that stay comfortable and hold up to frequent laundering. The top dealbreaker is durability\u2014strong seams and fabric that won\u2019t thin or tear after repeated washes. Second, they need comfort and mobility for constant walking and bending, with a waistband that doesn\u2019t pinch. They prefer a simple, clean look and pockets that can hold small essentials. Budget target is $55 with a hard max of $95, emphasizing value and practicality. They dislike stiff fabric and pants that get saggy during a shift.",
+      "context_trail": [
+        "I\u2019m looking for work pants.",
+        "My main priority is [[durability through frequent washing]].",
+        "I also need [[comfortable mobility for long shifts]].",
+        "I want [[a waistband that doesn\u2019t pinch]].",
+        "I\u2019d like [[fabric that won\u2019t get saggy mid-shift]].",
+        "I prefer [[a simple, clean look]].",
+        "My budget is [[around $55, max $95]].",
+        "I\u2019d like [[pockets for small essentials]]."
+      ]
+    },
+    {
+      "id": "pant_056",
+      "gender": "male",
+      "background": "Often carries gadgets and tools and wants pants that support daily carry without feeling bulky or looking like tactical clothing.",
+      "ground_truth_need": "He wants everyday pants optimized for pocket use, prioritizing durability and smart storage. The top priority is reinforced pocket construction so seams and lining don\u2019t rip under daily carry weight. Second, he wants an efficient pocket layout that holds items securely and comfortably without excessive bulge. He prefers a normal, understated appearance suitable for town and casual work, with moderate stretch for comfort. Budget target is $120 with a hard max of $190, and he values durability over brand prestige. He dislikes flimsy pocket fabric and overly tight fits.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My main priority is [[reinforced pockets that won\u2019t rip under daily carry]].",
+        "I also need [[a pocket layout that keeps items secure]].",
+        "I want [[a normal look that isn\u2019t tactical]].",
+        "I\u2019d like [[moderate stretch for comfort]].",
+        "I prefer [[pockets that don\u2019t add a lot of bulk]].",
+        "My budget is [[around $120, max $190]].",
+        "I\u2019d rather avoid [[an overly tight fit]]."
+      ]
+    },
+    {
+      "id": "pant_057",
+      "gender": "female",
+      "background": "Stays active at home and dislikes stiff clothing, wanting cozy lounge pants that still feel tidy enough for quick outings.",
+      "ground_truth_need": "She wants lounge pants that feel soft and comfortable at home but look neat enough for a quick errand. The top dealbreaker is a presentable silhouette\u2014no pajama prints and not overly baggy. Second, she needs soft fabric with stretch and recovery so it doesn\u2019t sag at the knees. She prefers lightweight comfort over thick fleece and wants pockets. Budget target is $50 with a hard max of $90, and she prefers neutral colors. She dislikes tight cuffs and scratchy fabric, and she wants a waistband that stays comfortable while sitting.",
+      "context_trail": [
+        "I\u2019m looking for lounge pants.",
+        "My main priority is [[a presentable look for quick errands]].",
+        "I also need [[fabric that won\u2019t sag at the knees]].",
+        "I want [[soft stretch for comfort]].",
+        "I prefer [[lighter weight than thick fleece]].",
+        "I\u2019d like [[pockets for my phone]].",
+        "My budget is [[around $50, max $90]].",
+        "I don\u2019t want [[tight ankle cuffs]]."
+      ]
+    },
+    {
+      "id": "pant_058",
+      "gender": "male",
+      "background": "Spends time outdoors in brushy areas and is tired of pants snagging and tearing, prioritizing ruggedness over style.",
+      "ground_truth_need": "He needs outdoor work pants that resist snags and tears from vegetation and rough contact. The top dealbreaker is tough, snag-resistant fabric that doesn\u2019t shred on brush. Second, he needs mobility for bending and stepping over obstacles, with a comfortable fit through thighs. He prefers reinforced knees and durable stitching, plus fabric that dries reasonably fast after dew. Budget target is $85 with a hard max of $150, and he\u2019s willing to invest for durability. He dislikes stiff fabric that feels heavy when damp and pockets that snag on branches.",
+      "context_trail": [
+        "I\u2019m looking for outdoor work pants.",
+        "My main priority is [[snag resistance so brush doesn\u2019t tear them up]].",
+        "I also need [[mobility for bending and big steps]].",
+        "I want [[reinforced knees for rough use]].",
+        "I need [[durable stitching that won\u2019t pop]].",
+        "I\u2019d like [[fabric that dries reasonably fast]].",
+        "My budget is [[around $85, max $150]].",
+        "I\u2019d rather avoid [[pockets that catch on branches]]."
+      ]
+    },
+    {
+      "id": "pant_059",
+      "gender": "unspecified",
+      "background": "Prefers cozy evenings at home in a chilly house and wants thicker sleepwear that feels soft and lasts beyond a season.",
+      "ground_truth_need": "They want warm pajama pants that feel substantial and cozy, replacing thin pairs that never felt warm enough. The top priority is thick, warm fabric\u2014like heavy flannel or brushed knit\u2014that feels soft and comfortable. Second, they need durability through frequent washing, with seams and fabric that resist pilling and thinning. Fit should be relaxed for sleep but not excessively baggy, and they prefer simple colors or subtle patterns. Budget target is $50 with a hard max of $85, and they\u2019ll pay toward the top for noticeable thickness. They dislike scratchy texture and static-prone materials.",
+      "context_trail": [
+        "I\u2019m looking for pajama pants.",
+        "My main priority is [[thick, warm fabric that feels substantial]].",
+        "I also need [[a soft feel that isn\u2019t scratchy]].",
+        "I want [[durability through frequent washing]].",
+        "I\u2019d like [[fabric that resists pilling]].",
+        "I prefer [[a relaxed fit that isn\u2019t extremely baggy]].",
+        "My budget is [[around $50, max $85]].",
+        "I\u2019d rather avoid [[static-prone material]]."
+      ]
+    },
+    {
+      "id": "pant_060",
+      "gender": "male",
+      "background": "Has had multiple pants fail quickly and is trying to invest in fewer, longer-lasting pairs for daily wear.",
+      "ground_truth_need": "He needs durable everyday pants that don\u2019t wear through at the crotch and can handle frequent use. The top dealbreaker is reinforced high-friction areas\u2014gusseted crotch or stronger fabric\u2014since that\u2019s where his pants usually fail. Second, he needs comfort for all-day wear with enough room to move without feeling baggy. He prefers a classic, non-technical look and wants strong stitching and belt loops. Budget target is $130 with a hard max of $210, and he\u2019s willing to pay if durability gains are real. He dislikes thin fabric and fits that are too tight in the thighs.",
+      "context_trail": [
+        "I\u2019m looking for everyday pants.",
+        "My main priority is [[crotch/inner-thigh reinforcement to prevent blowouts]].",
+        "I also need [[a comfortable fit that isn\u2019t tight in the thighs]].",
+        "I want [[strong stitching that holds up]].",
+        "I\u2019d like [[belt loops that don\u2019t rip]].",
+        "I prefer [[a classic look rather than technical styling]].",
+        "My budget is [[around $130, max $210]].",
+        "I\u2019d rather avoid [[thin fabric that wears out fast]]."
+      ]
+    },
+    {
+      "id": "pant_061",
+      "gender": "unspecified",
+      "background": "Walks several miles daily for errands and wants comfortable clothes that don\u2019t look sloppy in public settings.",
+      "ground_truth_need": "They want everyday pants that stay comfortable during long walks while still looking presentable for casual social situations. The top priority is walking comfort, including stretch and ease through hips and thighs. Second, durability matters because frequent movement has worn through previous pairs quickly. They prefer a simple, neutral look that pairs easily with casual tops and shoes. Fabric should be breathable and not noisy. Budget target is $90 with a hard max of $150, and they\u2019re willing to pay more if comfort is clearly better. They dislike overly slim fits and scratchy fabric.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My main priority is [[comfort for long daily walks]].",
+        "I also need [[durability so they don\u2019t wear out quickly]].",
+        "I want [[a simple, neutral look]].",
+        "I prefer [[room through hips and thighs]].",
+        "I don\u2019t want [[noisy fabric when moving]].",
+        "My budget is [[around $90, max $150]].",
+        "I\u2019d rather avoid [[scratchy material]]."
+      ]
+    },
+    {
+      "id": "pant_062",
+      "gender": "female",
+      "background": "Works from home in a cool apartment and values cozy comfort, but still wants clothes that feel nice to wear all day.",
+      "ground_truth_need": "She wants lounge pants that feel warm and soft for long days at home, replacing pairs that felt thin and wore out fast. The top priority is a cozy fabric with enough thickness to feel warm without being heavy or stiff. Second, she needs comfort for sitting, including a waistband that doesn\u2019t dig in. Durability matters: fabric should resist pilling and thinning after washing. She prefers relaxed but tidy styling and solid colors. Budget target is $65 with a hard max of $105, and she\u2019ll spend more for comfort. She dislikes itchy fabric and tight ankle cuffs.",
+      "context_trail": [
+        "I\u2019m looking for lounge pants.",
+        "My main priority is [[cozy, warm fabric that isn\u2019t heavy]].",
+        "I also need [[a waistband that stays comfortable while sitting]].",
+        "I want [[fabric that doesn\u2019t pill quickly]].",
+        "I prefer [[a relaxed but tidy fit]].",
+        "I don\u2019t want [[tight ankle cuffs]].",
+        "My budget is [[around $65, max $105]].",
+        "I\u2019d rather avoid [[itchy material]]."
+      ]
+    },
+    {
+      "id": "pant_063",
+      "gender": "male",
+      "background": "Works outdoors year-round and needs clothing that handles rough conditions without constant replacement.",
+      "ground_truth_need": "He needs rugged outdoor work pants that survive abrasion, snags, and frequent washing. The top dealbreaker is tear resistance from brush and equipment contact, since his current pants shred easily. Second, he needs mobility for walking, bending, and climbing throughout the day. He prefers reinforced knees and durable stitching, plus fabric that dries reasonably fast. Fit should allow layering in cooler weather. Budget target is $90 with a hard max of $160, and he\u2019ll pay for proven toughness. He dislikes stiff fabric and pockets that snag.",
+      "context_trail": [
+        "I\u2019m looking for outdoor work pants.",
+        "My main priority is [[tear resistance for rough outdoor conditions]].",
+        "I also need [[mobility for bending and climbing]].",
+        "I want [[reinforced knees for durability]].",
+        "I\u2019d like [[fabric that dries fairly fast]].",
+        "I prefer [[room to layer in cooler weather]].",
+        "My budget is [[around $90, max $160]].",
+        "I\u2019d rather avoid [[stiff fabric that restricts movement]]."
+      ]
+    },
+    {
+      "id": "pant_064",
+      "gender": "unspecified",
+      "background": "Prefers minimalist clothing and wants fewer, better-made items that stay presentable with frequent wear.",
+      "ground_truth_need": "They want everyday pants that hold their shape and look clean over time, avoiding the need for constant replacement. The top priority is shape retention and fabric quality so knees and seat don\u2019t bag out. Second, comfort matters for all-day wear, including a waistband that doesn\u2019t pinch and enough stretch to move easily. They prefer minimalist styling in neutral colors without logos. Durability at seams and belt loops is important. Budget target is $120 with a hard max of $180, and they\u2019ll pay for longevity. They dislike scratchy fabric and trendy cuts.",
+      "context_trail": [
+        "I\u2019m looking for everyday pants.",
+        "My main priority is [[shape retention so they don\u2019t look worn out fast]].",
+        "I also need [[all-day comfort with stretch]].",
+        "I want [[a waistband that doesn\u2019t pinch]].",
+        "I prefer [[minimalist styling without logos]].",
+        "I\u2019d like [[strong seams and belt loops]].",
+        "My budget is [[around $120, max $180]].",
+        "I\u2019d rather avoid [[trendy or extreme cuts]]."
+      ]
+    },
+    {
+      "id": "pant_065",
+      "gender": "male",
+      "background": "Travels frequently for work and wants pants that stay comfortable, pack well, and don\u2019t look overly casual.",
+      "ground_truth_need": "He wants travel pants that are comfortable for flights and long days while still looking polished enough for meetings. The top dealbreaker is comfort for sitting, including stretch and a forgiving waistband. Second, he wants wrinkle resistance and easy care for packing and travel laundry. He prefers a tailored but not tight fit and a matte finish. Fabric should dry quickly if washed in a sink. Budget target is $150 with a hard max of $240, prioritizing comfort and appearance. He dislikes noisy fabric and jogger-style cuffs.",
+      "context_trail": [
+        "I\u2019m looking for travel pants.",
+        "My main priority is [[comfort for long sitting and flights]].",
+        "I also need [[wrinkle-resistant fabric for packing]].",
+        "I want [[a polished look suitable for meetings]].",
+        "I\u2019d like [[quick-drying material]].",
+        "I prefer [[a tailored fit that isn\u2019t tight]].",
+        "My budget is [[around $150, max $240]].",
+        "I\u2019d rather avoid [[jogger-style cuffs]]."
+      ]
+    },
+    {
+      "id": "pant_066",
+      "gender": "female",
+      "background": "Juggles home life and quick errands and wants comfortable pants that still look intentional outside the house.",
+      "ground_truth_need": "She wants lounge-style pants that feel soft and comfortable at home but are presentable enough for errands. The top priority is a tidy silhouette that doesn\u2019t look like pajamas. Second, she needs soft, stretchy fabric that won\u2019t sag at the knees. She prefers lightweight comfort over heavy fleece and wants practical pockets. Durability matters so the fabric doesn\u2019t pill quickly. Budget target is $55 with a hard max of $95, and she prefers neutral colors. She dislikes tight cuffs and scratchy textures.",
+      "context_trail": [
+        "I\u2019m looking for lounge pants.",
+        "My main priority is [[a presentable silhouette for errands]].",
+        "I also need [[fabric that doesn\u2019t sag at the knees]].",
+        "I want [[soft stretch for comfort]].",
+        "I prefer [[lighter weight than heavy fleece]].",
+        "I\u2019d like [[useful pockets]].",
+        "My budget is [[around $55, max $95]].",
+        "I don\u2019t want [[tight ankle cuffs]]."
+      ]
+    },
+    {
+      "id": "pant_067",
+      "gender": "male",
+      "background": "Works in maintenance and is on his knees often, wanting pants that survive rough treatment.",
+      "ground_truth_need": "He needs work pants that hold up to constant kneeling and contact with hard surfaces. The top dealbreaker is reinforced knees and durable fabric that won\u2019t wear through quickly. Second, he needs mobility for bending and crouching without restriction. He prefers sturdy stitching and pockets that can hold tools without tearing. Fit should be comfortable for long shifts. Budget target is $75 with a hard max of $130, and he values durability over brand. He dislikes thin fabric and stiff, inflexible pants.",
+      "context_trail": [
+        "I\u2019m looking for work pants.",
+        "My main priority is [[reinforced knees for constant kneeling]].",
+        "I also need [[mobility for bending and crouching]].",
+        "I want [[sturdy stitching throughout]].",
+        "I\u2019d like [[pockets that can hold tools]].",
+        "I prefer [[comfortable fit for long shifts]].",
+        "My budget is [[around $75, max $130]].",
+        "I\u2019d rather avoid [[thin, flimsy fabric]]."
+      ]
+    },
+    {
+      "id": "pant_068",
+      "gender": "unspecified",
+      "background": "Likes hiking on weekends but wants pants that don\u2019t look technical for everyday wear in town.",
+      "ground_truth_need": "They want pants that handle light hiking while still looking normal for daily wear. The top priority is mobility, including stretch and a cut that allows big steps. Second, durability matters for trail use, especially abrasion resistance. They prefer a simple silhouette with a matte finish and no cargo bulk. Quick-drying fabric is helpful for comfort. Budget target is $115 with a hard max of $185, and they\u2019ll pay for versatility. They dislike swishy fabric and obvious outdoor branding.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My main priority is [[mobility for hiking and walking]].",
+        "I also need [[durability for trail abrasion]].",
+        "I want [[a simple silhouette without cargo bulk]].",
+        "I prefer [[a matte, non-technical look]].",
+        "I\u2019d like [[quick-drying fabric]].",
+        "My budget is [[around $115, max $185]].",
+        "I\u2019d rather avoid [[swishy material]]."
+      ]
+    },
+    {
+      "id": "pant_069",
+      "gender": "female",
+      "background": "Has circulation sensitivity and wants clothing that feels gentle and comfortable for long periods of sitting.",
+      "ground_truth_need": "She needs pants that stay comfortable for long sitting without tight pressure points. The top dealbreaker is a gentle, non-constricting waistband that doesn\u2019t dig in. Second, she needs soft fabric that feels smooth against skin. She prefers relaxed fits that don\u2019t cling and wants durability so fabric doesn\u2019t thin quickly. Style can be simple and casual. Budget target is $80 with a hard max of $130, and she values comfort over fashion. She dislikes stiff waistbands and scratchy seams.",
+      "context_trail": [
+        "I\u2019m looking for comfortable pants.",
+        "My main priority is [[a gentle waistband that doesn\u2019t dig in]].",
+        "I also need [[soft, smooth fabric]].",
+        "I want [[a relaxed, non-clingy fit]].",
+        "I\u2019d like [[fabric that doesn\u2019t thin quickly]].",
+        "I prefer [[simple, casual styling]].",
+        "My budget is [[around $80, max $130]].",
+        "I don\u2019t want [[scratchy seams]]."
+      ]
+    },
+    {
+      "id": "pant_070",
+      "gender": "male",
+      "background": "Keeps breaking belt loops and seams on cheaper pants and wants a more durable everyday option.",
+      "ground_truth_need": "He needs everyday pants with stronger construction than typical mall brands. The top dealbreaker is reinforced belt loops and seams that don\u2019t tear with regular wear. Second, he needs comfort for daily use, including a fit that allows movement without being baggy. He prefers a classic look suitable for work or casual outings. Fabric should be midweight and not overly stiff. Budget target is $110 with a hard max of $170, and he\u2019s willing to pay for construction quality. He dislikes flimsy stitching and overly trendy designs.",
+      "context_trail": [
+        "I\u2019m looking for everyday pants.",
+        "My main priority is [[reinforced belt loops and seams]].",
+        "I also need [[comfortable fit for daily movement]].",
+        "I want [[a classic, versatile look]].",
+        "I prefer [[midweight fabric]].",
+        "I\u2019d like [[durable stitching throughout]].",
+        "My budget is [[around $110, max $170]].",
+        "I\u2019d rather avoid [[overly trendy styles]]."
+      ]
+    },
+    {
+      "id": "pant_071",
+      "gender": "unspecified",
+      "background": "Prefers minimal spending and wants simple sleepwear that feels okay and lasts reasonably well.",
+      "ground_truth_need": "They want basic pajama pants for sleeping and lounging that are comfortable but inexpensive. The top priority is keeping the price low, since they don\u2019t need premium features. Second, they want fabric that feels soft enough for sleep without itchiness. Fit should be relaxed and easy to move in. Durability is a concern, but expectations are modest. Budget target is $25 with a hard max of $40, and they prefer simple designs. They dislike stiff waistbands and scratchy fabric.",
+      "context_trail": [
+        "I\u2019m looking for pajama pants.",
+        "My main priority is [[keeping the price as low as possible]].",
+        "I also need [[soft fabric for sleeping]].",
+        "I want [[a relaxed, easy fit]].",
+        "I\u2019d like [[a waistband that isn\u2019t stiff]].",
+        "I prefer [[simple, no-frills designs]].",
+        "My budget is [[around $25, max $40]].",
+        "I\u2019d rather avoid [[scratchy material]]."
+      ]
+    },
+    {
+      "id": "pant_072",
+      "gender": "male",
+      "background": "Commutes on foot daily and wants pants that hold up to constant movement without sacrificing comfort.",
+      "ground_truth_need": "He wants durable everyday pants for long daily commutes on foot. The top dealbreaker is resistance to wear at inner thighs and seams, since walking causes friction. Second, he needs comfort and flexibility for long strides and sitting at work. He prefers a clean, non-technical look that works in casual office environments. Fabric should breathe and not feel heavy. Budget target is $100 with a hard max of $160, and he\u2019ll pay for durability. He dislikes overly tight thighs and stiff materials.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My main priority is [[inner-thigh durability for lots of walking]].",
+        "I also need [[comfort and flexibility for long strides]].",
+        "I want [[a clean look suitable for the office]].",
+        "I prefer [[breathable fabric]].",
+        "I don\u2019t want [[overly tight thighs]].",
+        "My budget is [[around $100, max $160]].",
+        "I\u2019d rather avoid [[stiff materials]]."
+      ]
+    },
+    {
+      "id": "pant_073",
+      "gender": "female",
+      "background": "Works from home and wants cozy clothing that feels good all day without looking sloppy on video calls.",
+      "ground_truth_need": "She wants lounge pants that feel soft and comfortable but still look neat enough for video calls. The top priority is a tidy appearance above the waist and through the legs, avoiding pajama prints. Second, comfort matters, including stretch and a waistband that doesn\u2019t pinch during long sitting. She prefers midweight fabric that feels cozy without overheating. Durability is important so fabric doesn\u2019t pill. Budget target is $70 with a hard max of $120, and she prefers neutral colors. She dislikes stiff seams and tight cuffs.",
+      "context_trail": [
+        "I\u2019m looking for lounge pants.",
+        "My main priority is [[a neat look suitable for video calls]].",
+        "I also need [[comfort for long sitting]].",
+        "I want [[stretchy fabric that doesn\u2019t pinch]].",
+        "I prefer [[midweight material that isn\u2019t too hot]].",
+        "I\u2019d like [[fabric that resists pilling]].",
+        "My budget is [[around $70, max $120]].",
+        "I don\u2019t want [[tight cuffs]]."
+      ]
+    },
+    {
+      "id": "pant_074",
+      "gender": "unspecified",
+      "background": "Enjoys outdoor hobbies but dislikes heavy gear, wanting versatile pants for light activity and daily wear.",
+      "ground_truth_need": "They want lightweight pants that work for light outdoor activity and everyday use. The top dealbreaker is lightness and freedom of movement so the pants don\u2019t feel bulky. Second, they need enough durability to handle mild abrasion and frequent wear. They prefer a simple, non-technical style with a matte finish. Quick drying is a plus. Budget target is $105 with a hard max of $165, and they value versatility. They dislike heavy fabric and loud branding.",
+      "context_trail": [
+        "I\u2019m looking for lightweight pants.",
+        "My main priority is [[lightweight feel for easy movement]].",
+        "I also need [[enough durability for everyday use]].",
+        "I want [[a simple, non-technical style]].",
+        "I prefer [[a matte fabric finish]].",
+        "I\u2019d like [[quick-drying material]].",
+        "My budget is [[around $105, max $165]].",
+        "I\u2019d rather avoid [[heavy, bulky fabric]]."
+      ]
+    },
+    {
+      "id": "pant_075",
+      "gender": "male",
+      "background": "Has experienced repeated crotch blowouts and wants to solve that issue once and for all.",
+      "ground_truth_need": "He needs pants that specifically address crotch and inner-thigh wear, since that\u2019s where his pants consistently fail. The top priority is reinforced or gusseted construction to prevent blowouts. Second, he wants a fit that reduces friction without feeling baggy. He prefers durable fabric and strong stitching overall. Style should be everyday casual, not technical. Budget target is $125 with a hard max of $210, and he\u2019s willing to pay if durability claims are credible. He dislikes thin fabric and tight thigh cuts.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My main priority is [[reinforced crotch construction to prevent blowouts]].",
+        "I also need [[a fit that reduces inner-thigh friction]].",
+        "I want [[durable fabric overall]].",
+        "I\u2019d like [[strong stitching throughout]].",
+        "I prefer [[a normal casual look]].",
+        "My budget is [[around $125, max $210]].",
+        "I\u2019d rather avoid [[thin material]]."
+      ]
+    },
+    {
+      "id": "pant_076",
+      "gender": "female",
+      "background": "Wants comfortable homewear that still feels like a small upgrade from basic sweatpants.",
+      "ground_truth_need": "She wants lounge pants that feel soft and comfortable but a bit nicer than basic sweats. The top priority is comfort and softness for all-day wear. Second, she wants a cleaner, more intentional look than old sweatpants. Fabric should have stretch and resist pilling. She prefers lightweight comfort and a waistband that stays comfortable. Budget target is $60 with a hard max of $100, and she likes neutral tones. She dislikes bulky fleece and tight cuffs.",
+      "context_trail": [
+        "I\u2019m looking for lounge pants.",
+        "My main priority is [[soft, all-day comfort]].",
+        "I also need [[a cleaner look than basic sweats]].",
+        "I want [[fabric that resists pilling]].",
+        "I prefer [[lightweight material]].",
+        "I\u2019d like [[a comfortable waistband]].",
+        "My budget is [[around $60, max $100]].",
+        "I don\u2019t want [[bulky fleece]]."
+      ]
+    },
+    {
+      "id": "pant_077",
+      "gender": "unspecified",
+      "background": "Works in retail with long shifts standing and walking, wanting comfort and durability in equal measure.",
+      "ground_truth_need": "They need work pants that stay comfortable through long shifts on their feet. The top dealbreaker is comfort for standing and walking, including stretch and a forgiving waistband. Second, durability matters because pants see frequent washing and movement. They prefer a simple, clean look appropriate for retail environments. Fabric should breathe and not feel heavy. Budget target is $70 with a hard max of $120, and they value reliability over brand. They dislike stiff fabric and pants that sag mid-shift.",
+      "context_trail": [
+        "I\u2019m looking for work pants.",
+        "My main priority is [[comfort for long shifts on my feet]].",
+        "I also need [[durability for frequent wear and washing]].",
+        "I want [[a simple, clean look]].",
+        "I prefer [[breathable fabric]].",
+        "I don\u2019t want [[pants that sag during a shift]].",
+        "My budget is [[around $70, max $120]].",
+        "I\u2019d rather avoid [[stiff material]]."
+      ]
+    },
+    {
+      "id": "pant_078",
+      "gender": "male",
+      "background": "Spends a lot of time sitting at a desk but moves around enough to notice when clothes restrict movement.",
+      "ground_truth_need": "He wants everyday pants that stay comfortable during long desk hours while allowing easy movement. The top priority is a comfortable waistband and stretch so sitting doesn\u2019t feel restrictive. Second, he wants fabric that keeps its shape and doesn\u2019t wrinkle excessively. He prefers a clean, casual look suitable for work-from-home or casual office settings. Budget target is $95 with a hard max of $150, and he values comfort above trendiness. He dislikes tight waistbands and flimsy fabric.",
+      "context_trail": [
+        "I\u2019m looking for everyday pants.",
+        "My main priority is [[a comfortable waistband for long sitting]].",
+        "I also need [[stretch for easy movement]].",
+        "I want [[fabric that keeps its shape]].",
+        "I prefer [[a clean, casual look]].",
+        "I don\u2019t want [[excessive wrinkling]].",
+        "My budget is [[around $95, max $150]].",
+        "I\u2019d rather avoid [[flimsy material]]."
+      ]
+    },
+    {
+      "id": "pant_079",
+      "gender": "unspecified",
+      "background": "Lives in a colder climate and wants warm pants for home that don\u2019t feel bulky or restrictive.",
+      "ground_truth_need": "They want warm lounge or pajama pants that feel cozy in a cold home environment. The top priority is warmth without excessive bulk, preferring brushed or flannel-like fabrics. Second, they need comfort for lounging and sleeping, including a relaxed fit and soft waistband. Durability matters so fabric doesn\u2019t thin quickly. Budget target is $55 with a hard max of $95, and they prefer simple patterns or solids. They dislike scratchy textures and static-prone materials.",
+      "context_trail": [
+        "I\u2019m looking for warm lounge pants.",
+        "My main priority is [[warmth without bulky fabric]].",
+        "I also need [[soft comfort for lounging and sleep]].",
+        "I want [[a relaxed, easy fit]].",
+        "I\u2019d like [[fabric that doesn\u2019t thin quickly]].",
+        "I prefer [[simple patterns or solid colors]].",
+        "My budget is [[around $55, max $95]].",
+        "I\u2019d rather avoid [[static-prone fabric]]."
+      ]
+    },
+    {
+      "id": "pant_080",
+      "gender": "male",
+      "background": "Is trying to build a small, durable wardrobe and wants one dependable pair of pants that does most things well.",
+      "ground_truth_need": "He wants versatile everyday pants that balance comfort, durability, and appearance, reducing the need for multiple pairs. The top dealbreaker is durability and construction quality so the pants last through frequent wear. Second, he needs comfort for walking, sitting, and light activity, including stretch and room through thighs. He prefers a classic, understated style that works in many settings. Fabric should be midweight and breathable. Budget target is $120 with a hard max of $190, and he\u2019s willing to invest for quality. He dislikes flimsy stitching and extreme cuts.",
+      "context_trail": [
+        "I\u2019m looking for versatile pants.",
+        "My main priority is [[durability for frequent everyday wear]].",
+        "I also need [[comfort for walking and sitting]].",
+        "I want [[room through the thighs]].",
+        "I prefer [[a classic, understated style]].",
+        "I\u2019d like [[midweight, breathable fabric]].",
+        "My budget is [[around $120, max $190]].",
+        "I\u2019d rather avoid [[extreme or trendy cuts]]."
+      ]
+    },
+    {
+      "id": "pant_081",
+      "gender": "male",
+      "background": "Commutes by bike and foot daily and wants pants that survive friction without looking sporty at work.",
+      "ground_truth_need": "He needs everyday pants that withstand cycling friction and long walks while still looking appropriate for a casual office. The top priority is durability at the inner thighs and seams, since cycling destroys his pants quickly. Second, he needs stretch and mobility for pedaling and stairs. He prefers a clean, non-technical look with neutral colors and minimal branding. Fabric should breathe and not feel clammy. Budget target is $105 with a hard max of $170, and he\u2019s willing to pay more for proven longevity. He dislikes heavy denim and tight thigh cuts.",
+      "context_trail": [
+        "I\u2019m looking for everyday pants.",
+        "My main priority is [[inner-thigh durability for biking]].",
+        "I also need [[stretch for pedaling and stairs]].",
+        "I want [[a clean look suitable for the office]].",
+        "I prefer [[breathable fabric]].",
+        "I don\u2019t want [[heavy, stiff denim]].",
+        "My budget is [[around $105, max $170]].",
+        "I\u2019d rather avoid [[tight thigh fits]]."
+      ]
+    },
+    {
+      "id": "pant_082",
+      "gender": "female",
+      "background": "Spends most days at home but wants loungewear that still feels like a small upgrade from pajamas.",
+      "ground_truth_need": "She wants lounge pants that feel soft and cozy for home wear but look nicer than sleepwear. The top priority is comfort and softness against skin. Second, she wants a slightly elevated look with clean lines and no obvious pajama prints. Fabric should resist pilling and hold up to frequent washing. She prefers lightweight warmth rather than heavy fleece and wants a comfortable waistband. Budget target is $60 with a hard max of $100, and she likes neutral colors. She dislikes scratchy seams and tight cuffs.",
+      "context_trail": [
+        "I\u2019m looking for lounge pants.",
+        "My main priority is [[soft, cozy comfort]].",
+        "I also need [[a look nicer than pajamas]].",
+        "I want [[fabric that resists pilling]].",
+        "I prefer [[lightweight warmth]].",
+        "I\u2019d like [[a comfortable waistband]].",
+        "My budget is [[around $60, max $100]].",
+        "I don\u2019t want [[tight cuffs]]."
+      ]
+    },
+    {
+      "id": "pant_083",
+      "gender": "unspecified",
+      "background": "Works long shifts standing and wants pants that stay comfortable without stretching out or sagging.",
+      "ground_truth_need": "They need work pants that remain comfortable and presentable throughout long standing shifts. The top priority is all-day comfort, including stretch and a waistband that doesn\u2019t dig in. Second, they need shape retention so the pants don\u2019t sag or look sloppy mid-shift. Fabric should be breathable and durable enough for frequent washing. Style should be simple and clean. Budget target is $75 with a hard max of $125, and they value reliability over brand. They dislike stiff fabric and weak seams.",
+      "context_trail": [
+        "I\u2019m looking for work pants.",
+        "My main priority is [[all-day comfort for standing shifts]].",
+        "I also need [[shape retention so they don\u2019t sag]].",
+        "I want [[a waistband that doesn\u2019t dig in]].",
+        "I prefer [[breathable fabric]].",
+        "I\u2019d like [[durability for frequent washing]].",
+        "My budget is [[around $75, max $125]].",
+        "I\u2019d rather avoid [[stiff material]]."
+      ]
+    },
+    {
+      "id": "pant_084",
+      "gender": "male",
+      "background": "Does frequent DIY projects at home and needs pants that survive kneeling and crawling.",
+      "ground_truth_need": "He needs tough work pants for home projects that can handle kneeling, crawling, and abrasion. The top dealbreaker is reinforced knees and durable fabric so holes don\u2019t develop quickly. Second, he needs flexibility and comfort for bending and climbing ladders. Practical pockets are useful for tools and hardware. He prefers a simple workwear look and doesn\u2019t care about brand. Budget target is $70 with a hard max of $120, and he\u2019ll pay more for durability. He dislikes thin fabric and pockets that tear out.",
+      "context_trail": [
+        "I\u2019m looking for work pants.",
+        "My main priority is [[reinforced knees for kneeling]].",
+        "I also need [[durable fabric that won\u2019t tear]].",
+        "I want [[flexibility for bending and crawling]].",
+        "I\u2019d like [[useful pockets for tools]].",
+        "I prefer [[a simple workwear look]].",
+        "My budget is [[around $70, max $120]].",
+        "I don\u2019t want [[thin material]]."
+      ]
+    },
+    {
+      "id": "pant_085",
+      "gender": "unspecified",
+      "background": "Lives in a very warm climate and wants pants that feel light and airy for everyday wear.",
+      "ground_truth_need": "They want lightweight everyday pants that stay comfortable in heat and humidity. The top priority is breathability and airflow so the fabric doesn\u2019t trap heat. Second, they need comfort and stretch for walking and sitting. They prefer a clean, casual look that works for errands or casual outings. Fabric should resist lint and dust. Budget target is $95 with a hard max of $150, and they\u2019ll pay more for noticeable comfort. They dislike heavy fabric and sticky textures.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My main priority is [[breathable fabric for hot weather]].",
+        "I also need [[lightweight comfort with stretch]].",
+        "I want [[a clean, casual look]].",
+        "I prefer [[fabric that doesn\u2019t attract lint]].",
+        "I don\u2019t want [[heavy material]].",
+        "My budget is [[around $95, max $150]].",
+        "I\u2019d rather avoid [[sticky or plasticky textures]]."
+      ]
+    },
+    {
+      "id": "pant_086",
+      "gender": "female",
+      "background": "Works remotely and wants cozy clothing that still feels presentable enough for quick video calls.",
+      "ground_truth_need": "She wants lounge pants that feel soft and comfortable all day but still look neat on video calls. The top priority is a tidy appearance through the waist and legs. Second, she needs comfort for long sitting, including stretch and a gentle waistband. Fabric should be midweight and resist pilling. She prefers neutral colors and minimal detailing. Budget target is $70 with a hard max of $120, and she\u2019ll pay more for comfort. She dislikes tight cuffs and scratchy seams.",
+      "context_trail": [
+        "I\u2019m looking for lounge pants.",
+        "My main priority is [[a neat look for video calls]].",
+        "I also need [[comfort for long sitting]].",
+        "I want [[stretchy fabric with a gentle waistband]].",
+        "I prefer [[midweight material]].",
+        "I\u2019d like [[fabric that resists pilling]].",
+        "My budget is [[around $70, max $120]].",
+        "I don\u2019t want [[tight cuffs]]."
+      ]
+    },
+    {
+      "id": "pant_087",
+      "gender": "male",
+      "background": "Has had multiple pants fail at seams and wants something sturdier for daily wear.",
+      "ground_truth_need": "He needs everyday pants with stronger construction than what he\u2019s been buying. The top dealbreaker is reinforced seams and stitching that won\u2019t fail under normal use. Second, he needs comfort for daily movement, including enough room in the thighs. He prefers a classic, understated look suitable for work or weekends. Fabric should be midweight and not overly stiff. Budget target is $115 with a hard max of $180, and he\u2019s willing to pay for durability. He dislikes flimsy stitching and trendy cuts.",
+      "context_trail": [
+        "I\u2019m looking for everyday pants.",
+        "My main priority is [[reinforced seams that won\u2019t rip]].",
+        "I also need [[comfortable room through the thighs]].",
+        "I want [[a classic, understated style]].",
+        "I prefer [[midweight fabric]].",
+        "I\u2019d like [[durable stitching throughout]].",
+        "My budget is [[around $115, max $180]].",
+        "I\u2019d rather avoid [[trendy or extreme cuts]]."
+      ]
+    },
+    {
+      "id": "pant_088",
+      "gender": "unspecified",
+      "background": "Spends evenings at home and wants warm sleepwear that feels substantial and lasts.",
+      "ground_truth_need": "They want warm pajama pants that feel thick and cozy, replacing thin pairs that never felt warm enough. The top priority is substantial, warm fabric like heavy flannel. Second, they need softness against skin without scratchiness. Durability matters so fabric doesn\u2019t pill or thin quickly with washing. Fit should be relaxed for sleep. Budget target is $50 with a hard max of $90, and they prefer muted colors. They dislike static-prone materials.",
+      "context_trail": [
+        "I\u2019m looking for pajama pants.",
+        "My main priority is [[thick, warm fabric]].",
+        "I also need [[a soft feel that isn\u2019t scratchy]].",
+        "I want [[durability through washing]].",
+        "I\u2019d like [[fabric that resists pilling]].",
+        "I prefer [[a relaxed fit for sleeping]].",
+        "My budget is [[around $50, max $90]].",
+        "I\u2019d rather avoid [[static-prone material]]."
+      ]
+    },
+    {
+      "id": "pant_089",
+      "gender": "female",
+      "background": "Walks frequently for errands and wants pants that feel good all day without looking sloppy.",
+      "ground_truth_need": "She wants everyday pants that are comfortable for walking and sitting but still look polished. The top priority is a flattering, put-together fit with clean lines. Second, comfort matters, including stretch and a waistband that stays comfortable all day. Fabric should resist wrinkles and pilling. She prefers neutral colors and minimal branding. Budget target is $105 with a hard max of $170, and she\u2019s willing to invest in a staple piece. She dislikes scratchy fabric and baggy knees.",
+      "context_trail": [
+        "I\u2019m looking for everyday pants.",
+        "My main priority is [[a flattering, polished fit]].",
+        "I also need [[all-day comfort with stretch]].",
+        "I want [[a waistband that stays comfortable]].",
+        "I\u2019d like [[fabric that resists wrinkles]].",
+        "I prefer [[material that doesn\u2019t pill quickly]].",
+        "My budget is [[around $105, max $170]].",
+        "I don\u2019t want [[knees that bag out]]."
+      ]
+    },
+    {
+      "id": "pant_090",
+      "gender": "male",
+      "background": "Spends long hours sitting and standing at work and wants pants that don\u2019t feel restrictive.",
+      "ground_truth_need": "He needs everyday pants that stay comfortable through long periods of sitting and standing. The top dealbreaker is a comfortable waistband with enough stretch to avoid pressure points. Second, he needs fabric that holds its shape and doesn\u2019t wrinkle excessively. He prefers a simple, casual-professional look. Budget target is $100 with a hard max of $160, and he values comfort over style trends. He dislikes stiff fabric and tight waists.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My main priority is [[a comfortable waistband for long sitting]].",
+        "I also need [[stretch for moving between sitting and standing]].",
+        "I want [[fabric that keeps its shape]].",
+        "I prefer [[a simple, casual-professional look]].",
+        "I don\u2019t want [[excessive wrinkling]].",
+        "My budget is [[around $100, max $160]].",
+        "I\u2019d rather avoid [[stiff material]]."
+      ]
+    },
+    {
+      "id": "pant_091",
+      "gender": "unspecified",
+      "background": "Is highly budget-conscious and needs basic sleepwear that\u2019s comfortable enough and easy to maintain.",
+      "ground_truth_need": "They want simple pajama pants for sleeping and lounging without spending much. The top priority is low cost, since they don\u2019t need premium features. Second, they want fabric that feels soft enough for sleep. Fit should be relaxed and easy. Durability is a concern but expectations are modest. Budget target is $22 with a hard max of $35, and they prefer plain designs. They dislike stiff waistbands and scratchy fabric.",
+      "context_trail": [
+        "I\u2019m looking for pajama pants.",
+        "My main priority is [[keeping the cost very low]].",
+        "I also need [[soft fabric for sleeping]].",
+        "I want [[a relaxed, easy fit]].",
+        "I\u2019d like [[a non-stiff waistband]].",
+        "I prefer [[simple, plain designs]].",
+        "My budget is [[around $22, max $35]].",
+        "I\u2019d rather avoid [[scratchy material]]."
+      ]
+    },
+    {
+      "id": "pant_092",
+      "gender": "male",
+      "background": "Works outdoors and frequently brushes against equipment and vegetation, wearing through pants quickly.",
+      "ground_truth_need": "He needs outdoor work pants that resist snags and abrasion from brush and equipment. The top dealbreaker is tough, snag-resistant fabric that doesn\u2019t tear easily. Second, he needs mobility for walking, bending, and climbing. Reinforced knees and durable stitching are important. Fabric should dry reasonably fast after dew or rain. Budget target is $90 with a hard max of $150, and he\u2019s willing to invest for durability. He dislikes heavy, stiff fabric.",
+      "context_trail": [
+        "I\u2019m looking for outdoor work pants.",
+        "My main priority is [[snag-resistant fabric]].",
+        "I also need [[mobility for bending and climbing]].",
+        "I want [[reinforced knees]].",
+        "I\u2019d like [[durable stitching]].",
+        "I prefer [[fabric that dries quickly]].",
+        "My budget is [[around $90, max $150]].",
+        "I don\u2019t want [[stiff, heavy material]]."
+      ]
+    },
+    {
+      "id": "pant_093",
+      "gender": "female",
+      "background": "Likes cozy evenings and wants lounge pants that feel warm without being overly heavy.",
+      "ground_truth_need": "She wants lounge pants that keep her warm in a cool house while still feeling soft and flexible. The top priority is warmth without bulk, preferring brushed or flannel-like fabrics. Second, she needs comfort for sitting and relaxing, including a gentle waistband. Fabric should resist pilling and last through washing. Budget target is $55 with a hard max of $95, and she prefers simple colors. She dislikes scratchy textures and static.",
+      "context_trail": [
+        "I\u2019m looking for lounge pants.",
+        "My main priority is [[warmth without heavy bulk]].",
+        "I also need [[soft comfort for relaxing]].",
+        "I want [[a gentle, comfortable waistband]].",
+        "I\u2019d like [[fabric that resists pilling]].",
+        "I prefer [[simple, solid colors]].",
+        "My budget is [[around $55, max $95]].",
+        "I\u2019d rather avoid [[static-prone fabric]]."
+      ]
+    },
+    {
+      "id": "pant_094",
+      "gender": "male",
+      "background": "Is building a minimalist wardrobe and wants pants that can be worn in many situations.",
+      "ground_truth_need": "He wants versatile pants that work for work, errands, and casual outings, reducing the need for multiple pairs. The top dealbreaker is durability and construction quality so they last a long time. Second, comfort matters for walking and sitting, with enough stretch and room in the thighs. He prefers a classic, neutral style. Fabric should be breathable and midweight. Budget target is $120 with a hard max of $190, and he\u2019s willing to invest for quality. He dislikes extreme cuts and flimsy fabric.",
+      "context_trail": [
+        "I\u2019m looking for versatile pants.",
+        "My main priority is [[long-term durability]].",
+        "I also need [[comfort for walking and sitting]].",
+        "I want [[room through the thighs]].",
+        "I prefer [[a classic, neutral style]].",
+        "I\u2019d like [[breathable midweight fabric]].",
+        "My budget is [[around $120, max $190]].",
+        "I\u2019d rather avoid [[extreme cuts]]."
+      ]
+    },
+    {
+      "id": "pant_095",
+      "gender": "unspecified",
+      "background": "Works in hospitality and wants pants that stay neat and comfortable through long, active shifts.",
+      "ground_truth_need": "They need work pants that stay comfortable and presentable through long, active hospitality shifts. The top priority is comfort for constant movement, including stretch and a forgiving waistband. Second, durability matters because of frequent washing. They prefer a clean, professional look with minimal details. Fabric should breathe and resist sagging. Budget target is $65 with a hard max of $110, and they value practicality. They dislike stiff fabric and pants that look wrinkled mid-shift.",
+      "context_trail": [
+        "I\u2019m looking for work pants.",
+        "My main priority is [[comfort for long, active shifts]].",
+        "I also need [[durability through frequent washing]].",
+        "I want [[a clean, professional look]].",
+        "I prefer [[breathable fabric]].",
+        "I don\u2019t want [[pants that sag or wrinkle quickly]].",
+        "My budget is [[around $65, max $110]].",
+        "I\u2019d rather avoid [[stiff material]]."
+      ]
+    },
+    {
+      "id": "pant_096",
+      "gender": "male",
+      "background": "Is tired of cheap pants failing and wants to invest in a tougher option for daily use.",
+      "ground_truth_need": "He needs everyday pants that clearly outperform cheap options in durability. The top dealbreaker is reinforced stress points so seams and fabric don\u2019t fail prematurely. Second, he needs comfort for daily wear, including a fit that allows movement without excess bagginess. He prefers a simple, classic look. Budget target is $135 with a hard max of $220, and he\u2019s willing to invest if durability is proven. He dislikes thin fabric and weak belt loops.",
+      "context_trail": [
+        "I\u2019m looking for everyday pants.",
+        "My main priority is [[reinforced stress points for durability]].",
+        "I also need [[comfortable fit for daily movement]].",
+        "I want [[a simple, classic style]].",
+        "I\u2019d like [[strong belt loops]].",
+        "I prefer [[midweight, sturdy fabric]].",
+        "My budget is [[around $135, max $220]].",
+        "I\u2019d rather avoid [[thin material]]."
+      ]
+    },
+    {
+      "id": "pant_097",
+      "gender": "female",
+      "background": "Values comfort first and wants pants that feel gentle and easy to wear all day.",
+      "ground_truth_need": "She wants comfortable everyday pants that feel gentle on her body. The top priority is a non-constricting waistband that doesn\u2019t dig in. Second, she needs soft fabric that feels smooth against skin. Fit should be relaxed without looking sloppy. Durability matters but is secondary to comfort. Budget target is $85 with a hard max of $140, and she values ease of wear. She dislikes stiff waistbands and scratchy seams.",
+      "context_trail": [
+        "I\u2019m looking for comfortable pants.",
+        "My main priority is [[a non-constricting waistband]].",
+        "I also need [[soft, smooth fabric]].",
+        "I want [[a relaxed but neat fit]].",
+        "I\u2019d like [[fabric that holds up reasonably well]].",
+        "I prefer [[simple, casual styling]].",
+        "My budget is [[around $85, max $140]].",
+        "I don\u2019t want [[scratchy seams]]."
+      ]
+    },
+    {
+      "id": "pant_098",
+      "gender": "unspecified",
+      "background": "Likes walking and light outdoor activity but wants pants that blend into everyday outfits.",
+      "ground_truth_need": "They want pants that handle walking and light outdoor activity without looking like technical gear. The top priority is mobility and stretch for active movement. Second, they need durability for regular wear and mild abrasion. They prefer a simple silhouette and matte fabric. Quick drying is a plus. Budget target is $110 with a hard max of $180, and they value versatility. They dislike swishy fabric and obvious outdoor branding.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My main priority is [[mobility with stretch for walking]].",
+        "I also need [[durability for regular wear]].",
+        "I want [[a simple silhouette]].",
+        "I prefer [[a matte fabric finish]].",
+        "I\u2019d like [[quick-drying material]].",
+        "My budget is [[around $110, max $180]].",
+        "I\u2019d rather avoid [[swishy fabric]]."
+      ]
+    },
+    {
+      "id": "pant_099",
+      "gender": "male",
+      "background": "Lives in a cold house and wants sleepwear that feels warm and sturdy.",
+      "ground_truth_need": "He wants warm pajama pants that feel thick and durable, replacing pairs that felt flimsy. The top priority is warmth and fabric thickness. Second, he needs softness against skin without itchiness. Durability matters so fabric doesn\u2019t thin or pill quickly. Fit should be relaxed for sleeping. Budget target is $60 with a hard max of $100, and he prefers simple designs. He dislikes static and rough seams.",
+      "context_trail": [
+        "I\u2019m looking for pajama pants.",
+        "My main priority is [[warm, thick fabric]].",
+        "I also need [[soft comfort for sleeping]].",
+        "I want [[durable material that lasts]].",
+        "I\u2019d like [[fabric that resists pilling]].",
+        "I prefer [[a relaxed sleep fit]].",
+        "My budget is [[around $60, max $100]].",
+        "I\u2019d rather avoid [[static and rough seams]]."
+      ]
+    },
+    {
+      "id": "pant_100",
+      "gender": "unspecified",
+      "background": "Is trying to buy fewer clothes overall and wants one dependable pair of pants that covers most needs.",
+      "ground_truth_need": "They want versatile everyday pants that combine comfort, durability, and a neutral appearance, reducing wardrobe size. The top dealbreaker is overall durability so the pants last through frequent wear. Second, they need comfort for walking, sitting, and light activity. They prefer a classic, minimalist look with neutral colors. Fabric should be breathable and midweight. Budget target is $125 with a hard max of $200, and they\u2019re willing to invest for quality. They dislike flimsy construction and extreme styling.",
+      "context_trail": [
+        "I\u2019m looking for pants.",
+        "My main priority is [[durability for frequent everyday wear]].",
+        "I also need [[comfort for walking and sitting]].",
+        "I want [[a classic, minimalist look]].",
+        "I prefer [[neutral colors]].",
+        "I\u2019d like [[breathable midweight fabric]].",
+        "My budget is [[around $125, max $200]].",
+        "I\u2019d rather avoid [[flimsy construction]]."
+      ]
+    }
+  ]
+}

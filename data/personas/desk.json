@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "desk_001",
+      "gender": "male",
+      "background": "Works from a small apartment, gaming and doing remote work most evenings, and wants a long-term setup that won\u2019t feel flimsy.",
+      "ground_truth_need": "He needs a large, durable desk that can reliably support a heavy dual-monitor arm plus peripherals without wobble, since stability is his top concern. Target size is roughly 60\u201372 inches wide with enough depth for comfortable viewing distance, and he strongly prefers solid wood or a thick butcher-block-style top with a sturdy steel frame. Built-in drawers are helpful but not mandatory; cable management and a clean look matter more than color. Budget target is $600 with a hard max of $900, and he\u2019ll pay extra for proven longevity and high weight capacity. ",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[it not wobbling when I type or bump the desk]].",
+        "I need [[enough surface for two or three monitors plus other gear]].",
+        "I'd strongly prefer [[a desk that can handle a heavy monitor arm and equipment weight]].",
+        "I want [[a durable top like solid wood or a thick butcher-block style surface]].",
+        "It would help if it had [[some kind of drawers for small items]].",
+        "I care about [[basic cable management to keep the setup tidy]].",
+        "My budget is [[around $600, and I can't go over $900]]."
+      ]
+    },
+    {
+      "id": "desk_002",
+      "gender": "female",
+      "background": "Graduate student in a shared house, studies late and moves between rooms sometimes, prioritizing function over trendy furniture.",
+      "ground_truth_need": "She needs a sturdy desk for daily studying that won\u2019t wobble on carpet and can survive frequent heavy use. The surface should fit a laptop, a 27-inch monitor, and textbooks, ideally around 48\u201360 inches wide with decent depth. She dislikes particleboard that chips and screws that strip, and she wants something simple to assemble with replaceable hardware. A small drawer or shelf is a plus, but stability and durability come first. She\u2019s price-sensitive: target $180, hard max $250, and she\u2019s willing to sacrifice aesthetics for a desk that feels solid and lasts through school.",
+      "context_trail": [
+        "I need a desk.",
+        "The biggest thing is [[it has to feel rock-solid and not wobble]].",
+        "I need [[a surface big enough for a laptop, a monitor, and books]].",
+        "I can't deal with [[cheap particleboard that chips or strips at the screws]].",
+        "Ideally it should be [[stable on carpet or uneven floors]].",
+        "I'd like [[assembly that doesn't rely on flimsy cam locks]].",
+        "A bonus would be [[one small drawer or shelf for supplies]].",
+        "I need to keep it [[under $250, ideally closer to $180]]."
+      ]
+    },
+    {
+      "id": "desk_003",
+      "gender": "non-binary",
+      "background": "Remote worker with chronic back stiffness who alternates between sitting and standing throughout the day in a dedicated home office corner.",
+      "ground_truth_need": "They need an electric sit-stand desk because the ability to change posture is the top driver for managing discomfort during long workdays. It must adjust low enough for a shorter user and high enough for standing, with smooth, reliable lift and minimal wobble at standing height. The desktop should be about 55\u201365 inches wide to fit a monitor and laptop dock, and they want decent cable routing to avoid snagging during height changes. Finish can be simple, but durability and warranty matter. Budget target is $700 with a hard cap of $1,100, prioritizing stability and low minimum height over extras.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My top need is [[an electric sit-stand desk so I can switch positions]].",
+        "It must [[go down to around 26\u201327 inches for my height]].",
+        "I really care about [[being stable even when fully raised]].",
+        "I need [[a desktop wide enough for a monitor and laptop setup]].",
+        "I'd like [[smooth, quiet lifting without jerky motion]].",
+        "I prefer [[built-in cable management for the moving cords]].",
+        "I'd like to spend [[around $700, with a hard max of $1,100]]."
+      ]
+    },
+    {
+      "id": "desk_004",
+      "gender": "male",
+      "background": "New hire in a hybrid role setting up a home office, using two monitors and lots of paperwork, and wants a practical long-term layout.",
+      "ground_truth_need": "He wants an L-shaped desk to separate computer work from paperwork, with enough space to keep two distinct zones without feeling cramped. Stability is critical because he plans to mount two monitors and hates desks that sway. He prefers a sturdy metal frame and a durable top that won\u2019t sag over time. Storage is useful: at least one drawer or a file-drawer option for documents. A reversible L orientation is a plus for room layout flexibility. Budget target is $450 with a firm ceiling of $750, prioritizing stability and surface area over premium finishes.",
+      "context_trail": [
+        "I want to buy a desk.",
+        "The key thing is [[an L-shaped layout so I can split work areas]].",
+        "I need [[a desk that stays stable with a dual-monitor mount]].",
+        "I want [[enough space for a computer side and a paperwork side]].",
+        "I prefer [[a sturdy metal frame that won't sag over time]].",
+        "It would help to have [[at least one drawer or file storage]].",
+        "A nice-to-have is [[a reversible L so it fits my room]].",
+        "I'm aiming for [[about $450 and I can't exceed $750]]."
+      ]
+    },
+    {
+      "id": "desk_005",
+      "gender": "female",
+      "background": "Artist and hobby crafter working in a bright studio nook, frequently switching between sketching, laptop work, and organizing supplies.",
+      "ground_truth_need": "She needs a drafting-style desk or table with an adjustable tilt surface because angled work is essential for drawing comfort. It should feel sturdy when tilted and not creep downward, with a usable flat area for a laptop or tools. She wants durable hardware and availability of replacement parts because she\u2019s had adjustable furniture fail at joints before. Size can be modest, but she needs enough width for sketch pads and a lamp clamp. Budget target is $300 with a hard max of $550, prioritizing stability of the tilt mechanism and long-term serviceability over fancy finishes.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main requirement is [[a tilting drafting surface for drawing]].",
+        "It has to [[lock firmly and not slip when angled]].",
+        "I care a lot about [[durable joints and hardware that won't strip]].",
+        "I want [[replacement parts or serviceability if something wears out]].",
+        "I need [[enough room for a large sketch pad and tools]].",
+        "I'd like [[a flat secondary area for my laptop or supplies]].",
+        "I'd like to keep it [[around $300, with a max of $550]]."
+      ]
+    },
+    {
+      "id": "desk_006",
+      "gender": "unspecified",
+      "background": "Frequently travels between two cities for caregiving, and wants a portable work surface for laptop use in bed and on the couch.",
+      "ground_truth_need": "They need a lap desk or bed tray that keeps the working surface stable without resting directly on their thighs, because heat and discomfort are dealbreakers. It must fit a 16\u201317 inch laptop with some mouse space and have sturdy legs or a bridge design that clears the lap. They want something that feels well-made rather than overpriced decorative wood, and it should be easy to wipe clean. Weight should be reasonable for carrying between locations. Budget target is $60 with a hard cap of $120, prioritizing ergonomics and stability over premium aesthetics.",
+      "context_trail": [
+        "I need a desk.",
+        "The most important thing is [[it shouldn't sit directly on my lap]].",
+        "I need [[enough space for a 16\u201317 inch laptop plus some mouse room]].",
+        "It has to [[feel stable on a bed or couch without tipping]].",
+        "I'd prefer [[sturdy legs or a bridge design that clears my legs]].",
+        "I want [[something easy to wipe clean and not fussy to maintain]].",
+        "It should be [[light enough to carry between rooms or trips]].",
+        "I'd like to spend [[around $60, and not more than $120]]."
+      ]
+    },
+    {
+      "id": "desk_007",
+      "gender": "male",
+      "background": "Works in a hot apartment with no central AC, sits at a computer for long stretches, and is trying to keep a minimal clutter setup.",
+      "ground_truth_need": "He needs a desk that pairs well with a powerful cooling setup, but the desk itself must be sturdy and vibration-resistant since he\u2019s sensitive to rattles. He wants a compact-to-medium size desk that fits a monitor, keyboard, and a small fan without feeling cramped, and he dislikes glossy tops that show scratches. Cable management matters because he has multiple devices and wants fewer dangling cords. He prefers a simple, durable surface and a frame that doesn\u2019t squeak. Budget target is $250 with a hard max of $450, prioritizing stability, noise-free build quality, and practical surface area.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The main thing is [[it needs to be stable and not rattle or vibrate]].",
+        "I need [[enough space for a monitor, keyboard, and a small desk fan]].",
+        "I can't stand [[a frame that squeaks when I shift or lean]].",
+        "I'd prefer [[a surface that won't scratch easily or show every mark]].",
+        "I want [[a layout that keeps cables from dangling everywhere]].",
+        "I prefer [[a simple, minimal look without bulky add-ons]].",
+        "I'm trying to stay [[around $250, with a max of $450]]."
+      ]
+    },
+    {
+      "id": "desk_008",
+      "gender": "female",
+      "background": "Shorter-than-average office worker setting up a compact work-from-home station and wants proper ergonomics without DIY carpentry.",
+      "ground_truth_need": "She needs a desk that sits lower than standard because ergonomics are her top priority, and typical 29-inch desks force her shoulders up. Ideally, the desk height is adjustable down to about 26\u201327 inches or comes in a lower fixed height. It should still be sturdy for typing and occasional leaning, with a surface large enough for a monitor and notebook. She prefers a reputable brand with good customer support because she doesn\u2019t want to fight with missing parts. Budget target is $500 with a hard max of $900, prioritizing correct height range and stability over drawers or premium materials.",
+      "context_trail": [
+        "I want to buy a desk.",
+        "My top priority is [[a height around 26\u201327 inches instead of standard]].",
+        "I need [[something stable for typing and daily use]].",
+        "I'd like [[a surface that fits a monitor and a notebook comfortably]].",
+        "I prefer [[a brand with solid customer support and warranty]].",
+        "I'd like [[easy assembly with clearly labeled parts]].",
+        "I don't really need [[drawers or extra storage built in]].",
+        "I'm aiming for [[about $500, with a hard max of $900]]."
+      ]
+    },
+    {
+      "id": "desk_009",
+      "gender": "male",
+      "background": "IT contractor who relocates often, assembling and disassembling furniture repeatedly, and wants gear that survives moves without loosening.",
+      "ground_truth_need": "He needs a desk that can be moved and reassembled multiple times without degrading, because durability through relocation is the dealbreaker. He prefers a modular design with sturdy fasteners and replaceable hardware, and he avoids cheap cam-lock construction that rounds out after a couple moves. The desk must handle a monitor stand and tools without wobble and have a tough surface that won\u2019t dent easily. Size around 48\u201360 inches is fine for his temporary offices. Budget target is $350 with a hard maximum of $600, prioritizing rugged build, hardware quality, and repeatable assembly.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[it has to survive being disassembled and moved repeatedly]].",
+        "I want [[hardware that can be tightened again without stripping]].",
+        "I can't deal with [[cheap cam-lock joints that loosen over time]].",
+        "It needs [[solid stability for a monitor and work tools]].",
+        "I'd prefer [[a tough top that won't dent or chip easily]].",
+        "I only need [[a medium size, roughly 48\u201360 inches wide]].",
+        "I'd like to keep it [[around $350, max $600]]."
+      ]
+    },
+    {
+      "id": "desk_010",
+      "gender": "female",
+      "background": "Home office worker who recently transitioned to standing more and is building a comfortable setup for long daily video calls.",
+      "ground_truth_need": "She needs a standing desk converter that sits on top of an existing desk, with an easy lift mechanism because she\u2019ll raise and lower it multiple times a day. The keyboard and mouse platform must be large enough for relaxed shoulders and normal spacing, not a cramped tiny tray. She\u2019s also concerned about safety and sturdiness: she wants a higher weight rating and a design that won\u2019t feel like it could tip if she leans lightly. It should fit dual monitors or a monitor plus laptop. Budget target is $250 with a hard cap of $450, prioritizing ergonomic tray size and stability over compactness.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main requirement is [[a standing desk converter that goes on top of my current desk]].",
+        "I need [[a large keyboard and mouse tray so my arms can stay relaxed]].",
+        "It has to feel [[stable enough that light leaning won't make it tip]].",
+        "I want [[a higher weight capacity for monitors and accessories]].",
+        "I'd like [[a simple lift mechanism that's easy to raise and lower]].",
+        "It should [[fit a monitor setup without crowding the work surface]].",
+        "I'm hoping to spend [[about $250, with a max of $450]]."
+      ]
+    },
+    {
+      "id": "desk_011",
+      "gender": "non-binary",
+      "background": "Designer working from a small studio, uses dual monitors and a pen display, and wants a clean, premium look for client video calls.",
+      "ground_truth_need": "They want a desk that looks refined on camera but still feels extremely sturdy, since a shaky surface ruins pen-display work. The top should be wide and deep enough for dual monitors and a drawing tablet, with excellent cable management to keep the background clean. They prefer a real wood veneer or solid surface rather than flimsy laminate that peels, and they dislike glossy finishes that reflect ring lights. Storage is optional; aesthetics and stability come first. Budget target is $800 with a hard max of $1,500, prioritizing premium build quality, tidy cable routing, and camera-friendly appearance.",
+      "context_trail": [
+        "I need a desk.",
+        "The top priority is [[a desk that doesn't shake when I draw or write]].",
+        "I want [[a clean, professional look that appears nice on video calls]].",
+        "I need [[enough space for dual monitors plus a pen display]].",
+        "I prefer [[materials that won't peel, like real wood or quality veneer]].",
+        "I don't want [[a glossy surface that reflects lights]].",
+        "I'd like [[strong cable management to keep everything tidy]].",
+        "My budget is [[around $800, with a hard cap of $1,500]]."
+      ]
+    },
+    {
+      "id": "desk_012",
+      "gender": "male",
+      "background": "Student-athlete with a cramped bedroom, doing homework on a desktop PC and needing furniture that fits tightly without feeling flimsy.",
+      "ground_truth_need": "He needs a compact desk that maximizes usable surface while fitting in a small room, and it must be sturdy because he tends to lean and move around while studying. He wants a desk deep enough for a monitor at a comfortable distance, plus space for notebooks, and he dislikes narrow tops that force clutter. He prefers a simple design with a durable finish that resists scratches from bags and gear. Budget is a major constraint: target $120, hard max $200, and he\u2019s willing to skip storage and aesthetics if he can get stability and a decent work surface.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[it has to fit in a small bedroom without being tiny]].",
+        "I need [[it to be sturdy because I lean on the desk a lot]].",
+        "I want [[enough depth to keep my monitor at a comfortable distance]].",
+        "I can't stand [[a narrow top that forces everything into a pile]].",
+        "I'd like [[a finish that won't scratch easily from daily wear]].",
+        "I can skip [[extra shelves or drawers if the surface is good]].",
+        "I need to stay [[around $120, and definitely under $200]]."
+      ]
+    },
+    {
+      "id": "desk_013",
+      "gender": "female",
+      "background": "Renter who avoids heavy DIY, wants to upgrade from a shaky big-box desk, and cares about long-term durability more than matching decor.",
+      "ground_truth_need": "She wants a buy-it-for-long-time desk that feels like real furniture, not disposable flat-pack, and her top issue is wobble from her current desk. She needs a large surface for two monitors and occasional crafting, ideally 60 inches or more wide, and she wants at least one drawer to reduce desktop clutter. She\u2019s flexible on color and style but prefers solid wood or a thick engineered top with a strong frame. She\u2019s willing to pay for longevity: target $700, hard max $1,200, prioritizing stability, durability, and usable space over trendy design details.",
+      "context_trail": [
+        "I want to buy a desk.",
+        "My biggest dealbreaker is [[a desk that wobbles or feels unstable]].",
+        "I need [[a large surface that can handle two monitors and projects]].",
+        "I prefer [[a build that feels like real furniture, not disposable flat-pack]].",
+        "I'd like [[at least one drawer to reduce clutter]].",
+        "I'm flexible on looks, but I want [[durable materials like solid wood or a thick top]].",
+        "I'd rather have [[a sturdy frame than fancy design features]].",
+        "I'm aiming for [[around $700, with a max of $1,200]]."
+      ]
+    },
+    {
+      "id": "desk_014",
+      "gender": "unspecified",
+      "background": "Works nights in a shared space, sensitive to noise and movement, and is building a calm workstation for writing and quiet tasks.",
+      "ground_truth_need": "They need a desk that feels quiet and solid during typing, because squeaks, rattles, and rocking are immediate dealbreakers in a shared home. The desk should be medium-sized and sturdy with good leg bracing, and it must not transmit vibrations when bumped. A matte surface is preferred to reduce glare, and they want a simple shape that\u2019s easy to keep clean. Storage is optional, but a clean cable path is helpful. Budget target is $300 with a hard cap of $550, prioritizing silent stability and build quality over size and decorative elements.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The main thing is [[it must not squeak, rattle, or rock when I type]].",
+        "I want [[a sturdy frame with good bracing for stability]].",
+        "I'd prefer [[a matte surface to avoid glare at night]].",
+        "I need [[a size that works in a shared room without dominating it]].",
+        "I'd like [[a surface that's easy to wipe clean]].",
+        "Cable mess bothers me, so [[some basic cable routing]] would help.",
+        "I'm budgeting [[around $300, and I can't exceed $550]]."
+      ]
+    },
+    {
+      "id": "desk_015",
+      "gender": "male",
+      "background": "Home office user who recently got into standing work and wants to build comfort into the routine without overhauling the whole room.",
+      "ground_truth_need": "He needs a standing desk setup that is comfortable for long periods, and his top priority is reducing foot and leg fatigue. He wants a desk that works well with an anti-fatigue mat and allows a neutral posture, plus an optional standing-height stool for breaks. The desk itself should be stable and sized for a monitor, laptop, and notes, with easy cable management. He values durability and cleanability because he uses it daily. Budget target is $650 with a hard cap of $1,000, prioritizing comfort accessories compatibility and stability over luxury finishes.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[a setup that supports standing comfortably for long stretches]].",
+        "I want [[a desk height range that keeps my posture neutral]].",
+        "I need [[stability at standing height so it doesn't shake]].",
+        "I'd like [[compatibility with a quality anti-fatigue mat]].",
+        "A nice option is [[being able to use a standing-height stool for breaks]].",
+        "I want [[basic cable management for a daily workstation]].",
+        "I'm aiming for [[around $650, with a max of $1,000]]."
+      ]
+    },
+    {
+      "id": "desk_016",
+      "gender": "female",
+      "background": "Lives in Europe and orders many items online, cautious about shipping costs and compatibility, and wants a dependable desk upgrade for work.",
+      "ground_truth_need": "She needs a sturdy desk that can be purchased and shipped within Europe without surprise import fees, and availability is a primary constraint for her. The desk should be stable for daily laptop and monitor use, with a durable surface that doesn\u2019t stain easily. She prefers straightforward assembly instructions and standard hardware so replacements are easy to source locally. A modest size is fine, but it must feel solid, not hollow or flimsy. Budget target is \u20ac350 with a hard max of \u20ac600, prioritizing EU-friendly purchasing, stability, and practicality over premium materials or brand cachet.",
+      "context_trail": [
+        "I need a desk.",
+        "My top priority is [[being able to buy it easily in Europe without huge shipping or import costs]].",
+        "I need [[a desk that feels stable for daily work]].",
+        "I want [[a surface that won't stain or wear quickly]].",
+        "I'd prefer [[simple assembly with clear instructions]].",
+        "I care about [[standard hardware so parts are easy to replace locally]].",
+        "I only need [[a modest size for a laptop and one monitor]].",
+        "I'd like to stay [[around \u20ac350, with a max of \u20ac600]]."
+      ]
+    },
+    {
+      "id": "desk_017",
+      "gender": "non-binary",
+      "background": "Streamer and gamer using multiple mounted accessories, wants a desk that can safely support clamps and arms without crushing the edge.",
+      "ground_truth_need": "They need a desk with a thick, clamp-friendly edge and high rigidity because they use a monitor arm, microphone boom, and camera clamp\u2014edge strength is the dealbreaker. The desk should be wide enough for a multi-monitor setup and deep enough for a keyboard and control surface without crowding. They want minimal bounce during intense gameplay and prefer a sturdy frame that doesn\u2019t flex. A durable finish that resists scratches matters more than color. Budget target is $500 with a hard max of $950, prioritizing clamp compatibility, stability, and surface size over storage.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The key requirement is [[a thick, clamp-friendly edge for mounts and arms]].",
+        "I need [[a desk that stays rigid with multiple accessories attached]].",
+        "I want [[enough width for a multi-monitor streaming setup]].",
+        "I need [[enough depth so peripherals don't feel cramped]].",
+        "I care about [[minimal bounce during gameplay and typing]].",
+        "I prefer [[a durable finish that won't scratch easily]].",
+        "I'm trying to spend [[around $500, with a max of $950]]."
+      ]
+    },
+    {
+      "id": "desk_018",
+      "gender": "male",
+      "background": "Minimalist renter who dislikes bulky furniture, wants a simple sturdy desk and is considering a DIY-style slab-on-supports approach.",
+      "ground_truth_need": "He wants a desk that is exceptionally sturdy and simple, with a \u201cbuilt like a tank\u201d feel, because he\u2019s frustrated with wobbly office-store desks. He\u2019s open to a slab-on-cabinets style but wants a ready-made option that achieves similar rigidity and weight-bearing capacity without the hassle. The desktop should be large enough for a monitor, laptop, and paperwork, and he prefers a durable wood-like surface. Storage is optional but a clean look matters. Budget target is $400 with a hard max of $800, prioritizing stability and structure over brand and fancy features.",
+      "context_trail": [
+        "I need a desk.",
+        "The main thing is [[I want a desk that feels extremely sturdy and tank-like]].",
+        "I can't deal with [[wobble like the cheap office-store desks]].",
+        "I'm open to [[a slab-style look as long as it's rigid]].",
+        "I need [[enough surface for a monitor, laptop, and paperwork]].",
+        "I prefer [[a durable wood-like top that won't sag]].",
+        "I'd like [[a clean, simple design without bulky extras]].",
+        "I'd like to spend [[around $400, with a max of $800]]."
+      ]
+    },
+    {
+      "id": "desk_019",
+      "gender": "female",
+      "background": "Busy parent working from home between errands, wants quick setup improvements and values furniture that stays neat and organized.",
+      "ground_truth_need": "She needs a desk that helps keep her workspace organized and functional because she\u2019s constantly switching tasks and can\u2019t afford clutter. Her top priority is having practical storage\u2014drawers or compartments\u2014to quickly put things away. The desk should still be stable for a monitor and laptop, with enough surface area for occasional paperwork. She prefers durable finishes that wipe clean easily and resist stains from daily life. A straightforward, not-too-heavy design is ideal. Budget target is $320 with a hard cap of $550, prioritizing storage and easy cleaning over premium materials or oversized dimensions.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[built-in storage like drawers to keep clutter under control]].",
+        "I need [[a stable surface for my monitor and laptop]].",
+        "I'd like [[enough desktop space for occasional paperwork]].",
+        "I really want [[a finish that's easy to wipe clean]].",
+        "I prefer [[something that resists stains and daily wear]].",
+        "I'd like [[a design that's not overly heavy or hard to move]].",
+        "I'd like to stay [[around $320, with a max of $550]]."
+      ]
+    },
+    {
+      "id": "desk_020",
+      "gender": "unspecified",
+      "background": "New remote employee setting up a dual-monitor workstation, wants ergonomic flexibility and is willing to invest to avoid replacements.",
+      "ground_truth_need": "They need a high-quality adjustable desk because long hours at the computer demand ergonomic flexibility, and their top priority is a reliable height-adjust system that won\u2019t fail. The desk must be stable with dual monitors and should have a surface that accommodates a keyboard, mouse, and documents comfortably. They want sturdy materials and a reputable warranty, since they\u2019re trying to avoid replacing furniture after a couple years. A clean aesthetic is preferred, but durability and stability matter more. Budget target is $900 with a hard max of $1,600, prioritizing reliability, stability, and warranty over drawers or luxury finishes.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a reliable adjustable desk mechanism that will last]].",
+        "I need [[strong stability with dual monitors]].",
+        "I want [[enough space for keyboard, mouse, and documents]].",
+        "I care about [[a reputable warranty and good customer support]].",
+        "I prefer [[durable materials over fancy features]].",
+        "I'd like [[a clean, simple look for a home office]].",
+        "I'm targeting [[around $900, with a max of $1,600]]."
+      ]
+    },
+    {
+      "id": "desk_021",
+      "gender": "female",
+      "background": "Lives in a tiny studio and works remotely at night, trying to fit a full workstation into one wall without crowding the bed.",
+      "ground_truth_need": "She needs a compact desk that fits a narrow wall and leaves walking space, with the smallest footprint possible while still feeling stable. A depth that comfortably fits a 24\u201327 inch monitor and keyboard is important, but width can be modest. She strongly dislikes desks that wobble or rack side-to-side on uneven floors, and she wants adjustable feet or a design that doesn\u2019t rock. Easy assembly matters because she\u2019s doing it alone. Target budget is $180 with a hard max of $300; she\u2019s willing to sacrifice storage and fancy finishes for stability and the right dimensions.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[it has to fit a very small space without blocking walkways]].",
+        "I need [[a depth that works for a monitor and keyboard comfortably]].",
+        "I can't deal with [[a desk that wobbles or rocks]].",
+        "It would help if it has [[adjustable feet for uneven floors]].",
+        "I want [[assembly that's simple for one person]].",
+        "I don't really need [[extra storage like drawers or shelves]].",
+        "I\u2019m trying to spend [[around $180 and not go over $300]]."
+      ]
+    },
+    {
+      "id": "desk_022",
+      "gender": "male",
+      "background": "Runs a small music production setup at home and needs a workstation that stays solid while using a MIDI keyboard and studio monitors.",
+      "ground_truth_need": "He needs a desk that won\u2019t shake while playing a MIDI keyboard, because stability under rhythmic movement is the top requirement. The surface must be wide enough for an ultrawide monitor plus nearfield speakers and provide space for a small audio interface. He prefers a thick top that won\u2019t sag and a frame that doesn\u2019t resonate or rattle. Cable management is important to keep audio and power lines tidy. He\u2019s flexible on color but prefers a matte surface to reduce reflections. Target budget is $500 with a hard max of $900, prioritizing stability and surface layout over storage.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a desk that stays stable while I play a MIDI keyboard]].",
+        "I need [[enough width for an ultrawide monitor and speakers]].",
+        "I want [[a thick top that won\u2019t sag over time]].",
+        "I can\u2019t stand [[frames that rattle or resonate]].",
+        "I\u2019d like [[good cable management for audio and power cords]].",
+        "I prefer [[a matte surface that doesn\u2019t reflect light]].",
+        "I\u2019m aiming for [[about $500, with a max of $900]]."
+      ]
+    },
+    {
+      "id": "desk_023",
+      "gender": "non-binary",
+      "background": "Works in tech and wants a clean, modern office look, but has had bad luck with furniture that arrives damaged or missing parts.",
+      "ground_truth_need": "They want a desk from a seller with reliable quality control and responsive support, because avoiding damaged shipments and missing parts is their biggest concern. The desk should be sturdy for daily typing and support a monitor arm without wobble. A medium-large top is ideal for dual monitors and a laptop dock, and they\u2019d like integrated cable routing to keep the space neat. They prefer a minimalist style with a durable surface that doesn\u2019t show fingerprints easily. Target budget is $650 with a hard max of $1,200, prioritizing dependable delivery/support and stability over premium materials.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[reliable quality control and customer support if something arrives wrong]].",
+        "I need [[a stable desk that won\u2019t wobble during daily work]].",
+        "It should [[work well with a monitor arm without flexing]].",
+        "I want [[enough surface for dual monitors and a laptop dock]].",
+        "I\u2019d like [[cable management to keep the setup clean]].",
+        "I prefer [[a durable surface that doesn\u2019t show fingerprints easily]].",
+        "I\u2019m targeting [[around $650, with a hard cap of $1,200]]."
+      ]
+    },
+    {
+      "id": "desk_024",
+      "gender": "female",
+      "background": "High school teacher who grades papers at home and wants a desk that can double as a small crafting and planning table.",
+      "ground_truth_need": "She needs a desk with lots of usable surface area because spreading out papers is her top priority. The desk should be stable and comfortable for long sessions, with enough depth to keep a laptop open while writing. Storage is helpful: a drawer or filing space for supplies and student work. She prefers a finish that wipes clean easily and won\u2019t stain from pens or coffee. The look can be simple, but she wants something that won\u2019t feel flimsy after a year. Target budget is $300 with a hard max of $600, prioritizing surface area and practicality over trendy design.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a big surface so I can spread out papers and materials]].",
+        "I need [[enough depth to write comfortably while my laptop is open]].",
+        "I want [[a stable desk that doesn\u2019t wobble while I work]].",
+        "It would help to have [[some storage like drawers or a file area]].",
+        "I prefer [[a finish that wipes clean easily]].",
+        "I don\u2019t want [[something that feels flimsy after a year of use]].",
+        "I\u2019d like to spend [[around $300, with a max of $600]]."
+      ]
+    },
+    {
+      "id": "desk_025",
+      "gender": "male",
+      "background": "Works in finance from home and wants a polished executive look for video calls without sacrificing daily usability.",
+      "ground_truth_need": "He wants a desk that looks premium and professional on camera, with a clean silhouette and materials that read as high-end. It must still be stable for frequent typing and occasional leaning, and it should fit a 32-inch monitor plus a laptop and document pad. He prefers real wood tones or quality veneer and dislikes overly industrial designs. Integrated cable management is important to keep the background tidy. Budget is less sensitive: target $1,200 with a hard max of $2,500, prioritizing appearance and build quality over storage, though a slim drawer is a nice bonus.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[a premium, professional look that reads well on video calls]].",
+        "I need [[a stable desk for typing and leaning without wobble]].",
+        "It should [[fit a large monitor, laptop, and a document pad]].",
+        "I prefer [[real wood tones or quality veneer over cheap laminate]].",
+        "I\u2019d like [[cable management to keep the setup visually clean]].",
+        "A nice bonus would be [[a slim drawer for small items]].",
+        "I\u2019m comfortable spending [[around $1,200, up to $2,500]]."
+      ]
+    },
+    {
+      "id": "desk_026",
+      "gender": "unspecified",
+      "background": "Lives with a curious cat that jumps on furniture, and wants a workspace that won\u2019t tip or wobble when the cat lands.",
+      "ground_truth_need": "They need a desk that is extremely stable and resistant to tipping, because a cat frequently jumps onto the surface and any wobble is unacceptable. The desk should have a solid base, a sturdy frame, and a top that won\u2019t chip easily. They want enough surface for a laptop and monitor, but they don\u2019t need an oversized footprint. Cable management matters to prevent dangling cords from becoming toys. Budget target is $220 with a hard max of $400, prioritizing stability and safety over aesthetics and extra storage.",
+      "context_trail": [
+        "I need a desk.",
+        "The most important thing is [[it must be very stable and not tip if something jumps on it]].",
+        "I need [[a sturdy frame that doesn\u2019t wobble side-to-side]].",
+        "I want [[a surface that won\u2019t chip easily]].",
+        "It should [[fit a laptop and one monitor comfortably]].",
+        "I\u2019d like [[cable management so cords aren\u2019t dangling]].",
+        "I don\u2019t need [[a huge desk or lots of storage]].",
+        "I\u2019m trying to keep it [[around $220, with a max of $400]]."
+      ]
+    },
+    {
+      "id": "desk_027",
+      "gender": "female",
+      "background": "Works in customer support from home and shares the room with a partner, so noise and wobble are especially annoying.",
+      "ground_truth_need": "She needs a desk that is quiet and stable because she takes calls all day and any squeaks or wobble are distracting. The desk should have enough surface for a monitor, laptop, and headset stand, with cable routing to avoid tangles. She prefers a simple, neutral look that blends into a shared room and wants a surface that\u2019s easy to clean. Storage is optional, but she likes a small drawer for pens. Target budget is $250 with a hard max of $500, prioritizing quiet stability and tidy cable routing over premium finishes.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[a desk that stays quiet and doesn\u2019t squeak or wobble]].",
+        "I need [[enough space for a monitor, laptop, and small accessories]].",
+        "I\u2019d like [[cable routing so cords don\u2019t tangle in a shared room]].",
+        "I prefer [[a simple neutral style that blends in]].",
+        "I want [[a surface that\u2019s easy to wipe down]].",
+        "A bonus would be [[one small drawer for pens and notes]].",
+        "I\u2019d like to spend [[around $250, with a max of $500]]."
+      ]
+    },
+    {
+      "id": "desk_028",
+      "gender": "male",
+      "background": "DIY-minded homeowner building a workshop office, wants a heavy-duty desk that can be modified and drilled without regret.",
+      "ground_truth_need": "He needs a heavy-duty work desk with a thick top that can handle drilling, clamping, and occasional impacts, making durability the top requirement. He wants a simple, robust structure with minimal wobble, and he prefers a surface that can be sanded or refinished if it gets damaged. Size should be large enough for a monitor and tools, ideally 60 inches wide or more. Appearance is secondary; he cares more about materials and sturdiness. Target budget is $450 with a hard max of $800, prioritizing a thick, mod-friendly top and rugged frame over storage and refined aesthetics.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a thick, heavy-duty top that can take real wear]].",
+        "I want [[a desk that doesn\u2019t wobble when I\u2019m working on it]].",
+        "I prefer [[a surface I can sand or refinish if it gets beat up]].",
+        "I need [[enough room for a monitor plus tools and parts]].",
+        "I\u2019m fine with [[a plain look instead of something decorative]].",
+        "I\u2019d like [[a design that\u2019s easy to drill into or modify]].",
+        "I\u2019m aiming for [[about $450, with a max of $800]]."
+      ]
+    },
+    {
+      "id": "desk_029",
+      "gender": "female",
+      "background": "Works in a bright room with lots of sunlight and wants to reduce glare while keeping the workspace looking tidy.",
+      "ground_truth_need": "She needs a desk with a low-glare surface because reflections in sunlight are her biggest annoyance during work. The desk must be stable for typing and a monitor stand, with enough surface area for a laptop and note-taking. She prefers a finish that doesn\u2019t show dust and fingerprints easily and wants cable management to keep the workspace neat. Size can be medium, but the desk should feel solid and not flimsy. Target budget is $350 with a hard max of $650, prioritizing anti-glare surface and stability over storage features.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[a low-glare surface that won\u2019t reflect sunlight]].",
+        "I need [[a stable desk for typing and monitor use]].",
+        "I want [[enough space for a laptop and writing area]].",
+        "I prefer [[a finish that doesn\u2019t show fingerprints and dust easily]].",
+        "I\u2019d like [[cable management to keep things tidy]].",
+        "I don\u2019t really need [[lots of drawers or storage]].",
+        "I\u2019m aiming for [[around $350, with a max of $650]]."
+      ]
+    },
+    {
+      "id": "desk_030",
+      "gender": "male",
+      "background": "Plays competitive games and uses a very low mouse sensitivity, needing lots of room for wide mouse movement.",
+      "ground_truth_need": "He needs a desk with a very large usable surface because wide mouse movement is the top requirement for his play style. The desk must be stable under fast movements and shouldn\u2019t wobble when he flicks the mouse or leans forward. He wants enough depth to keep the monitor at a comfortable distance and room for a full-size keyboard. A tough surface that won\u2019t get sticky or peel is important, and he prefers rounded or comfortable edges. Target budget is $300 with a hard max of $550, prioritizing surface area and stability over storage and premium materials.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a huge usable surface for low-sensitivity mouse movement]].",
+        "I need [[a desk that won\u2019t wobble during fast gameplay]].",
+        "It should [[have enough depth for comfortable monitor distance]].",
+        "I want [[space for a full-size keyboard and big mousepad]].",
+        "I prefer [[a durable top that won\u2019t peel or get tacky]].",
+        "I\u2019d like [[a comfortable edge that doesn\u2019t dig into my arms]].",
+        "I\u2019m aiming for [[around $300, with a max of $550]]."
+      ]
+    },
+    {
+      "id": "desk_031",
+      "gender": "non-binary",
+      "background": "Works from a converted closet office and needs a desk that can fit a very specific nook measurement.",
+      "ground_truth_need": "They need a desk that fits exact dimensions because their workspace is a tight nook with limited clearance, making size the primary constraint. The desk must be stable and not feel flimsy despite being narrow, and it should allow comfortable typing and a small monitor. They prefer a simple style and a surface that can handle daily wear. Assembly should be straightforward since the space is cramped. Target budget is $200 with a hard max of $400, prioritizing exact fit and stability over storage or premium finishes.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[it has to fit a tight nook with specific measurements]].",
+        "I need [[a desk that still feels stable even if it\u2019s narrow]].",
+        "It should [[work for typing and a small monitor setup]].",
+        "I prefer [[a simple design that doesn\u2019t look bulky]].",
+        "I want [[a surface that can handle daily wear without peeling]].",
+        "I\u2019d like [[easy assembly since the space is cramped]].",
+        "I\u2019m trying to spend [[around $200, with a max of $400]]."
+      ]
+    },
+    {
+      "id": "desk_032",
+      "gender": "female",
+      "background": "Works in healthcare administration and needs a home desk that supports lots of paperwork and a printer without sagging.",
+      "ground_truth_need": "She needs a desk with high weight capacity because she keeps a printer and stacks of paperwork on it, and sagging is her main fear. The desk should have a wide surface and feel solid, with sturdy legs and good bracing. She prefers at least one drawer or filing solution to keep documents organized, and she wants a surface finish that wipes clean easily. She\u2019s flexible on style but wants something that looks professional enough for occasional video calls. Target budget is $450 with a hard max of $850, prioritizing weight capacity and stability over fancy aesthetics.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[high weight capacity so it won\u2019t sag under a printer and paper stacks]].",
+        "I need [[a sturdy frame that feels solid and well-braced]].",
+        "I want [[a wide surface for paperwork and computer work]].",
+        "It would help to have [[a drawer or file storage for documents]].",
+        "I prefer [[a surface that wipes clean easily]].",
+        "I\u2019d like [[a look that feels professional for video calls]].",
+        "I\u2019m aiming for [[around $450, with a max of $850]]."
+      ]
+    },
+    {
+      "id": "desk_033",
+      "gender": "male",
+      "background": "Lives in an older building with uneven floors, and every piece of furniture tends to rock unless it\u2019s designed to compensate.",
+      "ground_truth_need": "He needs a desk that remains stable on uneven floors, making adjustable leveling feet the top requirement. He wants a medium-sized desk that supports a monitor and laptop, with minimal wobble and a rigid frame. He prefers a straightforward, durable build and doesn\u2019t want a fragile glossy finish. Cable management is a small plus. Target budget is $280 with a hard max of $500, prioritizing stability on uneven flooring and overall rigidity over storage and aesthetics.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[adjustable leveling feet so it won\u2019t rock on uneven floors]].",
+        "I need [[a rigid frame that doesn\u2019t wobble]].",
+        "It should [[fit a monitor and laptop comfortably]].",
+        "I prefer [[a durable finish instead of a glossy fragile surface]].",
+        "I want [[a build that feels sturdy, not hollow]].",
+        "A small bonus is [[some basic cable management]].",
+        "I\u2019m aiming for [[around $280, with a max of $500]]."
+      ]
+    },
+    {
+      "id": "desk_034",
+      "gender": "female",
+      "background": "Freelance writer who changes posture often and wants a desk that supports good ergonomics without buying a full standing desk.",
+      "ground_truth_need": "She needs a desk with a keyboard tray or a setup that allows a lower typing position because wrist comfort is her top priority. The desk should be stable and not wobble while typing, and it should fit a monitor plus a notebook. She prefers a smaller footprint but wants enough depth to avoid feeling cramped. Easy assembly is important since she\u2019s working alone. Target budget is $220 with a hard max of $450, prioritizing ergonomic typing position and stability over storage and premium materials.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a comfortable typing height, ideally with a keyboard tray option]].",
+        "I need [[a stable surface that doesn\u2019t wobble while I type]].",
+        "It should [[fit a monitor and notebook without feeling cramped]].",
+        "I want [[a smaller footprint that still feels functional]].",
+        "I prefer [[easy assembly I can do by myself]].",
+        "I don\u2019t really need [[lots of drawers or storage]].",
+        "I\u2019m aiming for [[around $220, with a max of $450]]."
+      ]
+    },
+    {
+      "id": "desk_035",
+      "gender": "non-binary",
+      "background": "Works from home and is sensitive to chemicals and smells, preferring materials that don\u2019t off-gas or cause headaches.",
+      "ground_truth_need": "They need a desk with low odor and low off-gassing materials, because strong chemical smells are a dealbreaker. They prefer solid wood, bamboo, or verified low-VOC finishes and want to avoid strong adhesives. The desk must still be stable for daily work and fit a monitor and laptop. They want a simple design that\u2019s easy to clean and doesn\u2019t require complicated assembly. Budget target is $500 with a hard max of $900, prioritizing low-odor materials and stability over storage and aesthetic trends.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[low odor materials that won\u2019t off-gas strongly]].",
+        "I prefer [[solid wood or low-VOC finishes over strong adhesives]].",
+        "I need [[a stable desk for daily typing and monitor use]].",
+        "It should [[fit a monitor and laptop comfortably]].",
+        "I\u2019d like [[a simple design that\u2019s easy to wipe clean]].",
+        "I want [[assembly that isn\u2019t overly complicated]].",
+        "I\u2019m aiming for [[around $500, with a max of $900]]."
+      ]
+    },
+    {
+      "id": "desk_036",
+      "gender": "male",
+      "background": "Works on a laptop all day and often eats at the desk, so spills and stains are a regular risk.",
+      "ground_truth_need": "He needs a desk with a highly stain-resistant, easy-to-clean surface because spills are common and cleanup convenience is his top requirement. The desk should still be sturdy enough for daily typing and a monitor stand, with a medium surface area for a laptop, mouse, and occasional notebook. He prefers rounded edges for comfort and wants a design that doesn\u2019t trap crumbs in crevices. Storage is optional. Target budget is $200 with a hard max of $450, prioritizing cleanability and durability over fancy materials and extra features.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a surface that resists stains and cleans up easily]].",
+        "I need [[a sturdy desk for daily typing and monitor use]].",
+        "I want [[a medium-sized top for laptop, mouse, and notes]].",
+        "I prefer [[rounded edges that feel comfortable on my arms]].",
+        "I\u2019d like [[a design without lots of crevices that trap crumbs]].",
+        "I don\u2019t really need [[extra shelves or drawers]].",
+        "I\u2019m trying to spend [[around $200, with a max of $450]]."
+      ]
+    },
+    {
+      "id": "desk_037",
+      "gender": "female",
+      "background": "Photographer who edits photos at home and wants a desk that supports color-critical work without distracting vibration or glare.",
+      "ground_truth_need": "She needs a desk that is rock-stable for precise editing and doesn\u2019t transmit vibration to her monitor, because micro-shake is her top frustration. She wants a surface that minimizes glare and reflections, and she needs enough space for a large monitor, calibration tools, and a laptop. Cable management matters to keep the workspace clean and prevent snagging. She prefers sturdy materials and a frame that doesn\u2019t flex. Target budget is $700 with a hard max of $1,300, prioritizing stability and a low-glare surface over storage and decorative details.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[rock-solid stability so my monitor doesn\u2019t shake]].",
+        "I prefer [[a low-glare surface for editing in bright light]].",
+        "I need [[enough space for a large monitor and laptop]].",
+        "I want [[a frame that doesn\u2019t flex when I move around]].",
+        "I\u2019d like [[cable management to keep things tidy and snag-free]].",
+        "I prefer [[durable materials rather than flimsy lightweight builds]].",
+        "I\u2019m aiming for [[around $700, with a max of $1,300]]."
+      ]
+    },
+    {
+      "id": "desk_038",
+      "gender": "male",
+      "background": "Runs a small apartment office that doubles as a dining space, so the desk has to look good and transition between uses.",
+      "ground_truth_need": "He needs a desk that can double as a dining table, so appearance and easy cleaning are high priorities. It should have a sturdy build and a surface that won\u2019t get damaged by plates, cups, or frequent wiping. Size should be medium-large to seat one or two people occasionally but still function as a workstation for a laptop and monitor. He prefers a warm wood tone and dislikes overly industrial frames. Target budget is $550 with a hard max of $1,000, prioritizing dual-purpose usability, durability, and looks over office-specific storage.",
+      "context_trail": [
+        "I need a desk.",
+        "The most important thing is [[it has to work as both a desk and a small dining table]].",
+        "I need [[a surface that handles frequent wiping and normal spills]].",
+        "It should [[feel sturdy enough for daily use and occasional dining]].",
+        "I want [[a medium-large size that can seat one or two people]].",
+        "I prefer [[a warm wood tone rather than an industrial look]].",
+        "I don\u2019t really need [[office drawers or file storage]].",
+        "I\u2019m aiming for [[around $550, with a max of $1,000]]."
+      ]
+    },
+    {
+      "id": "desk_039",
+      "gender": "non-binary",
+      "background": "Works with lots of peripherals and hates cable clutter, aiming for a clean minimalist setup with everything hidden.",
+      "ground_truth_need": "They need excellent cable management because keeping a clean, hidden-wire setup is the top priority. The desk should have integrated channels, a tray, or other routing that can handle multiple power bricks and cords. It must still be stable for typing and a dual-monitor setup, with enough surface area for peripherals. They prefer a minimalist design with a durable, easy-to-clean surface. Storage is less important than cable control. Target budget is $450 with a hard max of $900, prioritizing cable management and stability over brand and premium materials.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[strong cable management to hide cords and power bricks]].",
+        "I need [[enough surface for monitors and multiple peripherals]].",
+        "It has to [[stay stable during typing and daily use]].",
+        "I prefer [[a minimalist design without bulky add-ons]].",
+        "I want [[a durable surface that\u2019s easy to clean]].",
+        "I don\u2019t really need [[lots of drawers or storage]].",
+        "I\u2019m aiming for [[around $450, with a max of $900]]."
+      ]
+    },
+    {
+      "id": "desk_040",
+      "gender": "female",
+      "background": "Early-career professional furnishing on a tight budget, upgrading from a folding table and prioritizing value and basic sturdiness.",
+      "ground_truth_need": "She needs an affordable desk that still feels stable, because her main constraint is cost and she\u2019s coming from a temporary folding setup. The desk should fit a laptop and one monitor with a bit of writing space, and it must not wobble during typing. She prefers straightforward assembly and a finish that won\u2019t scratch instantly. She doesn\u2019t need drawers if it keeps the price down, and she\u2019s flexible on style as long as it looks clean. Target budget is $120 with a hard max of $200, prioritizing price and stability over size and premium materials.",
+      "context_trail": [
+        "I need a desk.",
+        "The most important thing is [[keeping the price low since I'm on a tight budget]].",
+        "I still need [[a desk that doesn\u2019t wobble when I type]].",
+        "It should [[fit a laptop, one monitor, and a little writing space]].",
+        "I prefer [[simple assembly with clear instructions]].",
+        "I\u2019d like [[a finish that won\u2019t scratch immediately]].",
+        "I can skip [[drawers or extra storage to save money]].",
+        "My budget is [[around $120, and I can\u2019t go over $200]]."
+      ]
+    },
+    {
+      "id": "desk_041",
+      "gender": "male",
+      "background": "Runs a small home lab setup with networking gear and wants a desk that can hold heavy equipment and stay rigid.",
+      "ground_truth_need": "He needs a desk with high load capacity and a rigid frame because he plans to place a small server tower, UPS, and dual monitors on it, making weight tolerance the top priority. The desk must not sag and should remain stable when he plugs and unplugs devices. He wants a wide surface with decent depth, and he prefers a thick top with a strong metal frame. Cable management is important to organize power and Ethernet lines. Budget target is $600 with a hard max of $1,000, prioritizing load capacity and rigidity over looks and storage.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[high load capacity so it won\u2019t sag under heavy equipment]].",
+        "I need [[a rigid frame that stays stable when I\u2019m plugging things in]].",
+        "I want [[a wide surface with enough depth for monitors and gear]].",
+        "I prefer [[a thick desktop rather than a thin hollow top]].",
+        "I\u2019d like [[a sturdy metal frame for long-term durability]].",
+        "It would help to have [[cable management for power and network cords]].",
+        "I\u2019m aiming for [[around $600, with a max of $1,000]]."
+      ]
+    },
+    {
+      "id": "desk_042",
+      "gender": "female",
+      "background": "Works part-time from a kitchen corner and needs a desk that can be tucked away visually when guests come over.",
+      "ground_truth_need": "She needs a desk with a small visual footprint and a tidy look because blending into a shared living space is her top concern. The desk should be compact but still usable for a laptop and notebook, and it must be stable enough for daily typing. She prefers light colors or airy designs that don\u2019t make the room feel crowded. Easy assembly is important, and she wants a surface that wipes clean. Budget target is $150 with a hard max of $300, prioritizing compactness and aesthetics over storage and premium materials.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a compact desk that looks unobtrusive in a shared space]].",
+        "I need [[enough room for a laptop and a notebook]].",
+        "It has to [[feel stable for daily typing]].",
+        "I prefer [[a light, airy look that doesn\u2019t dominate the room]].",
+        "I\u2019d like [[a surface that wipes clean easily]].",
+        "I want [[simple assembly with minimal tools]].",
+        "I\u2019m trying to spend [[around $150, with a max of $300]]."
+      ]
+    },
+    {
+      "id": "desk_043",
+      "gender": "non-binary",
+      "background": "Works long hours in a tiny home office and is sensitive to desk height, trying to avoid shoulder pain and wrist strain.",
+      "ground_truth_need": "They need a desk that supports proper ergonomics, with the correct height being the top driver to prevent shoulder pain. Ideally it offers adjustable height or a lower-than-standard fixed height, and it must be stable for typing. The surface should fit a monitor and laptop with space for writing. They prefer a comfortable edge and enough leg clearance without a bulky crossbar hitting knees. Budget target is $400 with a hard max of $800, prioritizing ergonomic height and comfort over storage and style.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[a desk height that prevents shoulder and wrist strain]].",
+        "I\u2019d prefer [[adjustable height or a lower-than-standard desk]].",
+        "I need [[a stable surface for lots of typing]].",
+        "It should [[fit a monitor and laptop with some writing space]].",
+        "I want [[good leg clearance without a crossbar hitting my knees]].",
+        "I\u2019d like [[a comfortable edge that doesn\u2019t dig into my arms]].",
+        "I\u2019m aiming for [[around $400, with a max of $800]]."
+      ]
+    },
+    {
+      "id": "desk_044",
+      "gender": "female",
+      "background": "Runs a small online shop and uses the desk for packing orders, labeling, and occasional computer work.",
+      "ground_truth_need": "She needs a desk that doubles as a packing station, so durability and easy cleaning are the top priorities. The surface must resist scratches, tape residue, and minor spills, and the desk must be stable when she presses down for labeling and cutting. She wants a wide top with enough depth for bins and a laptop, plus optional storage like shelves for supplies. A simple, workmanlike look is fine. Budget target is $350 with a hard max of $650, prioritizing durable work surface and stability over premium aesthetics.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a durable surface that can handle packing and daily wear]].",
+        "I need [[a desk that stays stable when I press down while labeling]].",
+        "I want [[a wide top with enough depth for bins and a laptop]].",
+        "I\u2019d like [[a surface that\u2019s easy to clean and doesn\u2019t hold tape residue]].",
+        "Storage would help, like [[shelves or space for packing supplies]].",
+        "I\u2019m fine with [[a simple utilitarian look]].",
+        "I\u2019m aiming for [[around $350, with a max of $650]]."
+      ]
+    },
+    {
+      "id": "desk_045",
+      "gender": "male",
+      "background": "Tall remote worker who finds most desks too low and wants a setup that feels comfortable without stacking risers.",
+      "ground_truth_need": "He needs a desk that can be higher than standard because correct height for a tall user is his top priority. Ideally it\u2019s an adjustable sit-stand desk with a higher max height, but a tall fixed desk could also work if stable. He needs a large surface for dual monitors and a laptop dock and wants minimal wobble at height. Cable management is desirable. Budget target is $750 with a hard max of $1,300, prioritizing height range and stability over storage and flashy finishes.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[a desk height that works for a tall person without hacks]].",
+        "I\u2019d prefer [[a higher max height, ideally adjustable]].",
+        "I need [[a stable desk even when set high]].",
+        "I want [[enough surface for dual monitors and a dock]].",
+        "I\u2019d like [[basic cable management to keep it tidy]].",
+        "I don\u2019t really need [[drawers or built-in storage]].",
+        "I\u2019m aiming for [[around $750, with a max of $1,300]]."
+      ]
+    },
+    {
+      "id": "desk_046",
+      "gender": "unspecified",
+      "background": "Lives in a humid climate and has had furniture warp, so they want materials that hold up and don\u2019t peel.",
+      "ground_truth_need": "They need a desk that resists warping in humidity because previous furniture swelling and peeling is their main pain point. The desk should use materials and finishes that won\u2019t bubble, delaminate, or rust quickly, and it must remain stable for daily laptop work. They want a medium-size top with simple assembly and easy cleaning. They\u2019re flexible on style but want something that feels sturdy. Budget target is $320 with a hard max of $600, prioritizing humidity-resistant materials and durability over storage and premium looks.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[materials that won\u2019t warp or peel in a humid environment]].",
+        "I want [[a finish that won\u2019t bubble or delaminate over time]].",
+        "I need [[a stable desk for daily laptop work]].",
+        "I\u2019d like [[a medium-size surface that doesn\u2019t feel cramped]].",
+        "I prefer [[simple assembly with durable hardware]].",
+        "I want [[a surface that\u2019s easy to wipe clean]].",
+        "I\u2019m aiming for [[around $320, with a max of $600]]."
+      ]
+    },
+    {
+      "id": "desk_047",
+      "gender": "female",
+      "background": "Plays piano and studies music theory at home, switching between computer work and handwritten practice sheets.",
+      "ground_truth_need": "She needs a desk that supports both computer work and writing practice, with a large, flat writing area being the top priority. The surface should be stable and smooth for handwriting, with enough room for a laptop, a monitor, and open sheet music. She prefers a comfortable edge and a finish that doesn\u2019t snag paper. Storage for notebooks is a plus but not required. Budget target is $250 with a hard max of $500, prioritizing a large writing-friendly surface and stability over premium materials and built-in storage.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[a big flat surface that\u2019s comfortable for writing practice]].",
+        "I need [[enough room for a laptop, monitor, and open sheet music]].",
+        "I want [[a stable desk that doesn\u2019t wobble while I write]].",
+        "I prefer [[a smooth finish that won\u2019t snag paper]].",
+        "A bonus would be [[some place to stash notebooks nearby]].",
+        "I\u2019d like [[a comfortable edge for long sessions]].",
+        "I\u2019m aiming for [[around $250, with a max of $500]]."
+      ]
+    },
+    {
+      "id": "desk_048",
+      "gender": "non-binary",
+      "background": "Uses assistive devices and needs furniture that accommodates wheelchairs and provides clear space underneath.",
+      "ground_truth_need": "They need a desk with excellent wheelchair accessibility, making under-desk clearance the top constraint. The desk must have enough knee space, minimal obstructions, and an appropriate height or adjustability. It should be stable for daily computer work and have a surface large enough for a monitor and input devices. They prefer rounded corners for safety and a finish that cleans easily. Storage is less important than clearance. Budget target is $600 with a hard max of $1,200, prioritizing accessibility fit and stability over looks and extra features.",
+      "context_trail": [
+        "I need a desk.",
+        "The most important thing is [[wheelchair-friendly clearance with no bars blocking my knees]].",
+        "I\u2019d prefer [[a height that works well or can adjust to my setup]].",
+        "I need [[a stable surface for daily computer work]].",
+        "It should [[have enough space for a monitor and input devices]].",
+        "I\u2019d like [[rounded corners for safety]].",
+        "I want [[a finish that\u2019s easy to clean]].",
+        "I\u2019m aiming for [[around $600, with a max of $1,200]]."
+      ]
+    },
+    {
+      "id": "desk_049",
+      "gender": "male",
+      "background": "Runs a dual-purpose station for work and 3D printing, and wants a desk that can handle vibration and occasional mess.",
+      "ground_truth_need": "He needs a desk that remains stable under vibration because a 3D printer runs on it and wobble causes print issues, making rigidity the top priority. The surface must be durable and easy to clean from filament scraps and dust, and it should have enough space for a printer plus a laptop or monitor. He prefers a sturdy frame and a top that won\u2019t dent easily. Some storage for tools is helpful. Budget target is $450 with a hard max of $800, prioritizing vibration stability and durable surface over aesthetics.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[stability against vibration for a 3D printer]].",
+        "I need [[enough space for the printer plus my computer setup]].",
+        "I want [[a durable surface that\u2019s easy to clean]].",
+        "I prefer [[a sturdy frame that won\u2019t flex under load]].",
+        "It would help to have [[some storage for tools and parts]].",
+        "I don\u2019t really care about [[a fancy look as long as it works]].",
+        "I\u2019m aiming for [[around $450, with a max of $800]]."
+      ]
+    },
+    {
+      "id": "desk_050",
+      "gender": "female",
+      "background": "Interior-design minded renter who wants a cohesive look, but still needs a desk that can take daily use and not wobble.",
+      "ground_truth_need": "She needs a desk that matches a specific aesthetic\u2014light wood and minimal lines\u2014because visual cohesion is her top priority. It must still be stable for daily work with a laptop and monitor and should have a surface that won\u2019t scratch easily. She prefers hidden cable solutions to keep the look clean and dislikes bulky industrial frames. Size is medium, suitable for a small office corner. Budget target is $400 with a hard max of $750, prioritizing style and stability over storage and premium materials.",
+      "context_trail": [
+        "I need a desk.",
+        "The most important thing is [[a light-wood, minimal look that matches my room]].",
+        "I still need [[a stable desk that doesn\u2019t wobble]].",
+        "It should [[fit a laptop and monitor without feeling cramped]].",
+        "I want [[a surface that won\u2019t scratch easily]].",
+        "I\u2019d like [[hidden cable routing to keep it looking clean]].",
+        "I want to avoid [[bulky industrial frames]].",
+        "I\u2019m aiming for [[around $400, with a max of $750]]."
+      ]
+    },
+    {
+      "id": "desk_051",
+      "gender": "male",
+      "background": "Lives with roommates and moves furniture often, wanting a desk that\u2019s easy to reposition but still feels solid.",
+      "ground_truth_need": "He needs a desk that is easy to move and reposition because he frequently rearranges his room, making manageable weight and mobility the top priority. Despite being movable, it must remain stable for typing and a monitor. He wants a medium-size surface that fits a laptop and a 27-inch monitor and prefers a durable top that won\u2019t chip in moves. Assembly should be straightforward and not require retightening weekly. Budget target is $250 with a hard max of $450, prioritizing mobility and stability over storage and premium finishes.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[a desk that\u2019s easy to move around without being flimsy]].",
+        "I need [[stability for typing and a monitor]].",
+        "I want [[a medium-size top for laptop and a 27-inch monitor]].",
+        "I prefer [[a durable surface that won\u2019t chip during moves]].",
+        "I want [[assembly that doesn\u2019t require constant retightening]].",
+        "I don\u2019t really need [[drawers or lots of storage]].",
+        "I\u2019m aiming for [[around $250, with a max of $450]]."
+      ]
+    },
+    {
+      "id": "desk_052",
+      "gender": "female",
+      "background": "Runs a small tutoring business from home and needs a desk that can comfortably host two people across from each other.",
+      "ground_truth_need": "She needs a desk that accommodates two people comfortably because tutoring sessions happen at the desk, making seating space the top priority. The desk should have enough depth and legroom on both sides and remain stable when someone leans on it. She prefers a simple, welcoming look and a surface that cleans easily. Storage is secondary, but a small drawer is helpful for pens and worksheets. Target budget is $500 with a hard max of $900, prioritizing two-person comfort and stability over premium materials and built-in shelving.",
+      "context_trail": [
+        "I need a desk.",
+        "The most important thing is [[enough space for two people to sit and work comfortably]].",
+        "I need [[good legroom on both sides]].",
+        "It has to [[stay stable when someone leans on the desk]].",
+        "I prefer [[a surface that\u2019s easy to clean between sessions]].",
+        "I\u2019d like [[a simple, welcoming style]].",
+        "A small bonus is [[a drawer for pens and worksheets]].",
+        "I\u2019m aiming for [[around $500, with a max of $900]]."
+      ]
+    },
+    {
+      "id": "desk_053",
+      "gender": "non-binary",
+      "background": "Works with a lot of physical reference books and wants a desk that can support stacks without sagging or bowing.",
+      "ground_truth_need": "They need a desk that won\u2019t sag under heavy book stacks because structural strength is the top requirement. The surface should be wide enough for a laptop and open books simultaneously, and the desk must feel stable when they slide stacks around. They prefer a thick top and sturdy supports, with optional shelving for reference materials. Finish should be durable and easy to wipe. Budget target is $380 with a hard max of $700, prioritizing anti-sag strength and usable surface over sleek aesthetics.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[a desk that won\u2019t sag under heavy stacks of books]].",
+        "I need [[a stable surface when I move book piles around]].",
+        "I want [[enough space for a laptop plus open books]].",
+        "I prefer [[a thick desktop with sturdy supports]].",
+        "It would help to have [[optional shelving for reference materials]].",
+        "I\u2019d like [[a durable finish that\u2019s easy to wipe]].",
+        "I\u2019m aiming for [[around $380, with a max of $700]]."
+      ]
+    },
+    {
+      "id": "desk_054",
+      "gender": "male",
+      "background": "Works in software but does weekend woodworking, and wants a desk that can be a clean office surface during the week and a project surface on weekends.",
+      "ground_truth_need": "He needs a desk that is durable enough for occasional project work, with surface toughness as the top priority. It must resist dents and scratches and be stable when he applies pressure during small tasks. During weekdays it should still function as a clean workstation for dual monitors and typing. He prefers a thick top, sturdy frame, and easy-to-clean finish. Storage is optional but useful for tools. Budget target is $550 with a hard max of $950, prioritizing rugged surface durability and stability over premium looks.",
+      "context_trail": [
+        "I need a desk.",
+        "The most important thing is [[a tough surface that won\u2019t dent or scratch easily]].",
+        "I need [[stability when I apply pressure doing small projects]].",
+        "It should [[still work well as a weekday workstation]].",
+        "I want [[enough room for dual monitors and typing]].",
+        "I prefer [[a thick top and sturdy frame]].",
+        "It would help to have [[some storage space for small tools]].",
+        "I\u2019m aiming for [[around $550, with a max of $950]]."
+      ]
+    },
+    {
+      "id": "desk_055",
+      "gender": "female",
+      "background": "Remote employee in a company that reimburses office furniture, trying to optimize value while staying within an allowance.",
+      "ground_truth_need": "She needs a desk that fits a reimbursement cap, so budget compliance is the top constraint. The desk must be stable for daily work with dual monitors and should have enough surface area to spread out notes. She prefers a clean, modern look and wants decent cable management to keep the setup tidy. She values a reliable warranty since she expects heavy daily use. Target budget is $700 with a strict max of $800, prioritizing staying within allowance and stability over extra storage or premium wood.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[staying within my reimbursement cap of $800]].",
+        "I need [[a stable desk for dual monitors]].",
+        "I want [[enough surface to spread out notes while working]].",
+        "I prefer [[a clean modern style]].",
+        "I\u2019d like [[cable management to keep things tidy]].",
+        "I care about [[a solid warranty for heavy daily use]].",
+        "Ideally I\u2019d spend [[around $700, but $800 is the hard max]]."
+      ]
+    },
+    {
+      "id": "desk_056",
+      "gender": "unspecified",
+      "background": "Lives in a rental with strict wall rules and wants a desk that supports accessories without needing wall-mounted shelves or drilling.",
+      "ground_truth_need": "They need a desk that can support organization and accessories without wall mounting, making built-in or desk-based support options the top priority. The desk should have enough surface area and stability for a monitor and laptop, and it should allow attaching a monitor arm or desk shelf clamp securely. Cable management matters to keep everything contained. They prefer a sturdy frame and a durable surface. Budget target is $420 with a hard max of $800, prioritizing self-contained organization and clamp compatibility over style and drawers.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a setup that doesn\u2019t require wall mounting or drilling]].",
+        "I need [[good stability for a monitor and laptop]].",
+        "It should [[support clamp-on accessories like a monitor arm]].",
+        "I want [[enough surface area for daily work]].",
+        "I\u2019d like [[cable management to keep everything contained]].",
+        "I prefer [[a durable top and sturdy frame]].",
+        "I\u2019m aiming for [[around $420, with a max of $800]]."
+      ]
+    },
+    {
+      "id": "desk_057",
+      "gender": "male",
+      "background": "Has a long commute and sometimes works from home only occasionally, so he wants a desk that\u2019s functional but not a huge commitment.",
+      "ground_truth_need": "He needs a simple, budget-friendly desk that meets basic needs without being bulky, because he only works from home occasionally and doesn\u2019t want an expensive investment. It must still be stable for a laptop and one monitor and have a comfortable amount of writing space. He prefers easy assembly and a clean, neutral look. Durability matters, but he\u2019s fine with midrange materials if the desk doesn\u2019t wobble. Target budget is $140 with a hard max of $250, prioritizing low cost and basic stability over large size and premium finishes.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[keeping it inexpensive since I only use it occasionally]].",
+        "I still need [[a desk that doesn\u2019t wobble for basic work]].",
+        "It should [[fit a laptop and one monitor]].",
+        "I want [[some writing space for notes]].",
+        "I prefer [[easy assembly that doesn\u2019t take all day]].",
+        "I\u2019d like [[a clean neutral look]].",
+        "I\u2019m aiming for [[around $140, with a max of $250]]."
+      ]
+    },
+    {
+      "id": "desk_058",
+      "gender": "female",
+      "background": "Shares a room with a baby and needs a desk that won\u2019t have sharp corners and is easy to baby-proof.",
+      "ground_truth_need": "She needs a desk with safety-friendly design, making rounded corners the top requirement because a baby will be in the room. The desk must be stable and not tip easily, and it should have a surface that\u2019s easy to wipe clean. Cable management is important to reduce hazards, and she prefers a sturdy build that won\u2019t wobble if bumped. Size should be medium for a laptop and monitor. Target budget is $300 with a hard max of $550, prioritizing safety and stability over storage and premium materials.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[rounded corners and a safer shape for a baby in the room]].",
+        "I need [[a desk that\u2019s stable and not easy to tip]].",
+        "I want [[a surface that wipes clean easily]].",
+        "Cable hazards worry me, so [[cable management]] matters.",
+        "I prefer [[a sturdy build that won\u2019t wobble if bumped]].",
+        "I need [[a medium size for a laptop and monitor]].",
+        "I\u2019m aiming for [[around $300, with a max of $550]]."
+      ]
+    },
+    {
+      "id": "desk_059",
+      "gender": "non-binary",
+      "background": "Works on a laptop and likes to sit cross-legged, needing a desk with enough knee space and no annoying supports.",
+      "ground_truth_need": "They need a desk with unobstructed leg room because sitting cross-legged is their main comfort requirement. Any under-desk crossbars that hit knees are dealbreakers. The desk should be stable for typing and have a surface large enough for a laptop, mouse, and notebook. They prefer a simple design with a comfortable edge and a finish that\u2019s easy to clean. Storage is optional. Target budget is $260 with a hard max of $500, prioritizing leg clearance and comfort over storage and premium aesthetics.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[open leg space with no bars that hit my knees]].",
+        "I need [[a stable surface for typing]].",
+        "It should [[fit a laptop, mouse, and notebook comfortably]].",
+        "I prefer [[a simple design without bulky under-structures]].",
+        "I want [[a comfortable edge for my arms]].",
+        "I\u2019d like [[a finish that\u2019s easy to wipe clean]].",
+        "I\u2019m aiming for [[around $260, with a max of $500]]."
+      ]
+    },
+    {
+      "id": "desk_060",
+      "gender": "male",
+      "background": "Runs a small coding setup in a basement and worries about desk shake and long-term durability because he tends to keep furniture for years.",
+      "ground_truth_need": "He needs a desk that will last many years, making durability and long-term sturdiness the top priority. The desk must be stable for daily typing and support a monitor arm without wobble. He wants a medium-large surface for dual monitors and prefers solid materials or a thick engineered top that won\u2019t bow. Cable management is a plus, and he prefers a simple style that won\u2019t look dated quickly. Target budget is $500 with a hard max of $900, prioritizing longevity and stability over drawers and trendy design.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[long-term durability so I won\u2019t replace it in a couple years]].",
+        "I need [[a desk that stays stable for daily typing]].",
+        "It should [[support a monitor arm without wobbling]].",
+        "I want [[enough surface for dual monitors and work space]].",
+        "I prefer [[a thick top that won\u2019t bow or sag]].",
+        "A bonus would be [[simple cable management]].",
+        "I\u2019m aiming for [[around $500, with a max of $900]]."
+      ]
+    },
+    {
+      "id": "desk_061",
+      "gender": "female",
+      "background": "Lives in a walk-up apartment and needs to carry furniture up stairs, prioritizing manageable pieces and simple setup.",
+      "ground_truth_need": "She needs a desk that ships and moves easily in manageable parts because carrying it up multiple flights is the top constraint. Even if modular, it must assemble into a stable desk that doesn\u2019t wobble for daily laptop-and-monitor work. She wants a medium-size surface with enough depth for comfortable posture and prefers a durable finish that won\u2019t chip during moves. Easy assembly with clear instructions matters since she\u2019ll do it alone. Target budget is $250 with a hard max of $450, prioritizing transportability and stability over storage and premium materials.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[it needs to be easy to carry upstairs in manageable pieces]].",
+        "I still need [[a stable desk that doesn\u2019t wobble once assembled]].",
+        "It should [[fit a laptop and monitor comfortably]].",
+        "I want [[enough depth for comfortable posture]].",
+        "I prefer [[a finish that won\u2019t chip during moves]].",
+        "I\u2019d like [[simple assembly with clear instructions]].",
+        "I\u2019m aiming for [[around $250, with a max of $450]]."
+      ]
+    },
+    {
+      "id": "desk_062",
+      "gender": "male",
+      "background": "Works as a developer and likes to mount accessories everywhere, wanting a desk that supports clamps without crushing or cracking.",
+      "ground_truth_need": "He needs a desk with a strong edge and thick top suitable for clamping, because he uses a monitor arm and microphone boom and has cracked thinner tops before. The desk must remain stable under load and have enough width for dual monitors and peripherals. He prefers a sturdy metal frame and a finish that resists scratches. Cable management is important to keep the setup clean. Target budget is $550 with a hard max of $950, prioritizing clamp compatibility and stability over storage and aesthetics.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a thick, clamp-friendly top that won\u2019t crack at the edge]].",
+        "I need [[stability with a monitor arm and accessories attached]].",
+        "It should [[have enough width for dual monitors and gear]].",
+        "I prefer [[a sturdy metal frame for rigidity]].",
+        "I want [[a surface that resists scratches]].",
+        "I\u2019d like [[cable management to keep the setup tidy]].",
+        "I\u2019m aiming for [[around $550, with a max of $950]]."
+      ]
+    },
+    {
+      "id": "desk_063",
+      "gender": "non-binary",
+      "background": "Works from home in a quiet household and is very sensitive to wobble, looking for a desk that feels anchored and solid.",
+      "ground_truth_need": "They need a desk with minimal wobble because even slight rocking is distracting, making stability the top requirement. The desk should support a monitor and laptop and remain steady when leaning or typing quickly. They want a medium-large surface but prefer a simple, understated design. Durable materials and solid hardware matter more than storage. They\u2019d like adjustable feet if possible. Target budget is $400 with a hard max of $750, prioritizing stability and build quality over aesthetics and built-in drawers.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[near-zero wobble when I type or lean]].",
+        "I need [[a rigid frame that feels anchored and solid]].",
+        "It should [[support a monitor and laptop without shaking]].",
+        "I want [[a medium-large surface for daily work]].",
+        "I prefer [[durable hardware and solid materials]].",
+        "A bonus would be [[adjustable feet for leveling]].",
+        "I\u2019m aiming for [[around $400, with a max of $750]]."
+      ]
+    },
+    {
+      "id": "desk_064",
+      "gender": "female",
+      "background": "Works in a sunny loft and wants a desk that won\u2019t show every fingerprint, aiming for a clean and calm visual space.",
+      "ground_truth_need": "She needs a desk surface that hides fingerprints and smudges because keeping the workspace looking clean is her top priority. The desk must be stable for daily work with a monitor and laptop and should have enough surface area for writing. She prefers a matte finish and neutral colors, and she likes cable management to reduce visual clutter. Storage is optional but she would take a small drawer. Target budget is $350 with a hard max of $650, prioritizing a low-maintenance surface and stability over premium materials.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a surface that doesn\u2019t show fingerprints and smudges]].",
+        "I need [[a stable desk for everyday typing and monitor use]].",
+        "I want [[enough space for writing and planning]].",
+        "I prefer [[a matte finish rather than glossy]].",
+        "I\u2019d like [[neutral colors that feel calm in the room]].",
+        "A bonus would be [[basic cable management]].",
+        "I\u2019m aiming for [[around $350, with a max of $650]]."
+      ]
+    },
+    {
+      "id": "desk_065",
+      "gender": "male",
+      "background": "Runs a dual-monitor setup and wants to minimize desk clutter, preferring a desk that supports add-ons without taking extra floor space.",
+      "ground_truth_need": "He needs a desk that supports vertical organization\u2014monitor arm compatibility and cable routing\u2014because reducing clutter is his top goal. The desk must be stable with dual monitors and should have enough depth to keep the keyboard and mouse comfortable. He prefers a sturdy top that can take clamp pressure and a frame that doesn\u2019t wobble. Storage is less important than a clean surface. Target budget is $450 with a hard max of $850, prioritizing organization support and stability over premium finishes and drawers.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[support for a monitor arm and a clutter-free setup]].",
+        "I need [[good cable routing to keep the desktop clean]].",
+        "It must [[stay stable with dual monitors attached]].",
+        "I want [[enough depth for comfortable keyboard and mouse space]].",
+        "I prefer [[a top that can handle clamp pressure]].",
+        "I don\u2019t really need [[drawers if the surface stays clear]].",
+        "I\u2019m aiming for [[around $450, with a max of $850]]."
+      ]
+    },
+    {
+      "id": "desk_066",
+      "gender": "female",
+      "background": "Works from home and frequently changes rooms, wanting a desk that folds or can be stored away when not in use.",
+      "ground_truth_need": "She needs a desk that can be folded or stored easily because space flexibility is her top requirement. Even if collapsible, it must feel stable enough for a laptop and typing without excessive wobble. She prefers a lightweight design with a surface that\u2019s easy to wipe clean, and she wants setup to be quick. Size can be compact, but it should still fit a laptop and mouse. Target budget is $120 with a hard max of $220, prioritizing foldability and ease of use over durability and storage.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a desk that folds or stores away easily]].",
+        "I still need [[reasonable stability for typing on a laptop]].",
+        "It should [[set up quickly without tools]].",
+        "I want [[a lightweight design that\u2019s easy to move]].",
+        "I need [[enough space for a laptop and mouse]].",
+        "I\u2019d like [[a surface that wipes clean easily]].",
+        "I\u2019m aiming for [[around $120, with a max of $220]]."
+      ]
+    },
+    {
+      "id": "desk_067",
+      "gender": "non-binary",
+      "background": "Has a small ergonomic chair and wants a desk that pairs well without forcing awkward arm positions during long writing sessions.",
+      "ground_truth_need": "They need a desk with a comfortable typing height relative to their chair because preventing arm and shoulder strain is the top priority. They prefer a desk that is slightly lower than standard or adjustable, and it must have enough knee clearance. The desk should be stable for long writing sessions and have a comfortable edge. Surface size can be modest but must fit a monitor and notebook. Target budget is $300 with a hard max of $600, prioritizing ergonomic height and comfort over storage and premium aesthetics.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[a comfortable typing height that won\u2019t strain my shoulders]].",
+        "I\u2019d prefer [[a slightly lower-than-standard or adjustable desk]].",
+        "I need [[good knee clearance under the desk]].",
+        "It must [[stay stable for long writing sessions]].",
+        "I want [[a comfortable edge for my forearms]].",
+        "I need [[enough space for a monitor and notebook]].",
+        "I\u2019m aiming for [[around $300, with a max of $600]]."
+      ]
+    },
+    {
+      "id": "desk_068",
+      "gender": "male",
+      "background": "Works from a garage office and wants a desk that can handle dust and rough use without looking destroyed quickly.",
+      "ground_truth_need": "He needs a desk with a rugged, easy-to-maintain surface because dust and rough use are unavoidable, making durability the top priority. The desk must be stable and not wobble, with a surface that can be wiped down easily. He wants enough space for a monitor and tools and prefers a sturdy frame. A simple industrial look is fine; he cares more about function. Target budget is $280 with a hard max of $550, prioritizing rugged surface durability and stability over storage and refined appearance.",
+      "context_trail": [
+        "I need a desk.",
+        "The most important thing is [[a rugged surface that won\u2019t get ruined by rough use]].",
+        "I need [[easy cleaning since the space gets dusty]].",
+        "It has to [[stay stable and not wobble]].",
+        "I want [[enough space for a monitor and some tools]].",
+        "I prefer [[a sturdy frame that can take abuse]].",
+        "I\u2019m fine with [[a basic industrial look]].",
+        "I\u2019m aiming for [[around $280, with a max of $550]]."
+      ]
+    },
+    {
+      "id": "desk_069",
+      "gender": "female",
+      "background": "Works in accounting and needs to keep paper files organized, preferring a desk that integrates with filing rather than separate furniture.",
+      "ground_truth_need": "She needs a desk with integrated filing storage because organizing paper documents is her top priority. She wants at least one file drawer that fits common folders and keeps paperwork off the desktop. The desk must be stable for daily computer work and have enough surface area for a monitor and adding machine. She prefers a professional, simple look and a surface that wipes clean. Budget target is $500 with a hard max of $900, prioritizing integrated filing and stability over premium wood and extra features.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[a desk with a real file drawer for organizing paperwork]].",
+        "I need [[storage that fits standard folders without jamming]].",
+        "It must [[be stable for daily computer work]].",
+        "I want [[enough surface for a monitor and paperwork]] .",
+        "I prefer [[a professional, simple look]].",
+        "I\u2019d like [[a surface that wipes clean easily]].",
+        "I\u2019m aiming for [[around $500, with a max of $900]]."
+      ]
+    },
+    {
+      "id": "desk_070",
+      "gender": "male",
+      "background": "Enjoys minimalism and hates visual clutter, wanting a desk that looks almost empty even with a full setup.",
+      "ground_truth_need": "He needs a desk designed for hidden cable routing because an uncluttered look is the top requirement. The desk should include an integrated tray, channels, or a way to conceal power strips and bricks. It must still be stable for a monitor arm and daily typing, and he wants a medium-large surface for a monitor and laptop. He prefers a clean, modern aesthetic and a durable top. Target budget is $600 with a hard max of $1,100, prioritizing cable concealment and stability over storage and premium wood.",
+      "context_trail": [
+        "I need a desk.",
+        "The most important thing is [[built-in cable concealment so the desk looks clean]].",
+        "I need [[space to hide a power strip and power bricks]].",
+        "It has to [[stay stable for typing and monitor use]].",
+        "I want [[a medium-large surface for a monitor and laptop]].",
+        "I prefer [[a clean modern style]].",
+        "I want [[a durable top that won\u2019t scratch easily]].",
+        "I\u2019m aiming for [[around $600, with a max of $1,100]]."
+      ]
+    },
+    {
+      "id": "desk_071",
+      "gender": "non-binary",
+      "background": "Works from home and frequently uses a treadmill desk setup, needing compatibility with a walking pad and stable posture.",
+      "ground_truth_need": "They need a desk that works with a walking pad setup, making clearance and stability while moving the top priority. The desk should be height-adjustable with a stable frame and minimal wobble at standing height. The surface needs enough depth for a monitor and keyboard, and cable management matters to avoid snagging while walking. They prefer a simple, functional look. Target budget is $800 with a hard max of $1,500, prioritizing walking compatibility and stability over storage and premium aesthetics.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[compatibility with a walking pad/treadmill setup]].",
+        "I need [[a stable standing height that doesn\u2019t wobble while I move]].",
+        "I want [[height adjustability for different walking speeds and posture]].",
+        "It should [[have enough depth for monitor and keyboard placement]].",
+        "I\u2019d like [[cable management to prevent snagging while walking]].",
+        "I prefer [[a simple functional look over fancy design]].",
+        "I\u2019m aiming for [[around $800, with a max of $1,500]]."
+      ]
+    },
+    {
+      "id": "desk_072",
+      "gender": "female",
+      "background": "Works in a small bedroom and wants a desk that includes storage but doesn\u2019t feel bulky or closed-in.",
+      "ground_truth_need": "She needs a desk with smart, compact storage because reducing clutter is her top priority in a tight room. She wants drawers or shelves that hold office supplies without taking up knee space. The desk must be stable and have enough surface area for a monitor and laptop. She prefers a light, not-too-bulky look and a surface that cleans easily. Target budget is $280 with a hard max of $550, prioritizing compact storage and stability over premium materials and oversized dimensions.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[compact built-in storage so my small room stays tidy]].",
+        "I need [[storage that doesn\u2019t steal my legroom]].",
+        "It has to [[stay stable for a monitor and laptop]].",
+        "I want [[enough surface for daily work without feeling cramped]].",
+        "I prefer [[a lighter look that doesn\u2019t feel bulky]].",
+        "I\u2019d like [[a surface that wipes clean easily]].",
+        "I\u2019m aiming for [[around $280, with a max of $550]]."
+      ]
+    },
+    {
+      "id": "desk_073",
+      "gender": "male",
+      "background": "Works nights and sleeps days, wanting a desk that minimizes noise and doesn\u2019t transmit vibrations to the floor in a shared building.",
+      "ground_truth_need": "He needs a desk that stays quiet and doesn\u2019t transmit vibrations because he works at odd hours and noise complaints are a big concern. The desk must not squeak, should be stable for typing, and ideally has feet that dampen vibration on hard floors. He wants a medium-sized surface for a laptop and monitor and prefers a simple design. Budget target is $320 with a hard max of $600, prioritizing quietness and stability over storage and premium finishes.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[a desk that stays quiet with no squeaks or rattles]].",
+        "I need [[low vibration transfer so it doesn\u2019t thump on the floor]].",
+        "It has to [[be stable for typing and daily work]].",
+        "I want [[feet that help dampen vibration on hard floors]].",
+        "I need [[enough space for a laptop and monitor]].",
+        "I prefer [[a simple design without extra bulk]].",
+        "I\u2019m aiming for [[around $320, with a max of $600]]."
+      ]
+    },
+    {
+      "id": "desk_074",
+      "gender": "female",
+      "background": "Works in a creative role and frequently rearranges her workspace, wanting a desk with a reversible layout for different room configurations.",
+      "ground_truth_need": "She needs an L-shaped desk with a reversible configuration because room flexibility is her top priority. She wants to be able to swap the return side depending on layout changes. The desk must be stable and have enough surface for dual monitors and a sketch area. She prefers a durable surface and basic cable management. Storage is helpful but not critical. Target budget is $450 with a hard max of $800, prioritizing reversible layout and stability over premium materials and heavy built-in storage.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a reversible L-shaped design so I can switch the layout]].",
+        "I need [[enough surface for dual monitors and a sketch area]].",
+        "It has to [[stay stable and not wobble]].",
+        "I prefer [[a durable top that won\u2019t scratch easily]].",
+        "A bonus would be [[basic cable management]].",
+        "I don\u2019t really need [[tons of built-in storage]].",
+        "I\u2019m aiming for [[around $450, with a max of $800]]."
+      ]
+    },
+    {
+      "id": "desk_075",
+      "gender": "non-binary",
+      "background": "Wants a sustainable home office setup and is trying to avoid disposable furniture, focusing on longevity and repairability.",
+      "ground_truth_need": "They need a desk that is durable and repairable, because avoiding disposable furniture is their top priority. They prefer solid materials and construction that can be tightened, maintained, or refinished rather than glued-on laminates that fail. The desk must be stable for daily work and fit a monitor and laptop, with a medium surface area. They prefer a timeless design and would like replaceable parts or a good warranty. Target budget is $700 with a hard max of $1,200, prioritizing longevity and repairability over style trends and built-in storage.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[a desk that\u2019s built to last and not disposable]].",
+        "I prefer [[repairable construction with parts that can be tightened or replaced]].",
+        "I need [[stable daily use with no wobble]].",
+        "It should [[fit a monitor and laptop comfortably]].",
+        "I\u2019d like [[materials that can be refinished instead of peeling]].",
+        "I prefer [[a timeless design rather than a trendy look]].",
+        "I\u2019m aiming for [[around $700, with a max of $1,200]]."
+      ]
+    },
+    {
+      "id": "desk_076",
+      "gender": "male",
+      "background": "Works in a shared co-living space and wants a desk that offers privacy and focus without adding large partitions.",
+      "ground_truth_need": "He needs a desk that supports focused work in a shared space, making modest privacy features the top priority. He wants a desk with a hutch, raised shelf, or integrated panel that reduces visual distractions without taking much extra floor space. The desk must be stable for daily typing and fit a monitor and laptop. Cable management is helpful to keep things tidy. He prefers a simple look that doesn\u2019t feel like bulky cubicle furniture. Target budget is $300 with a hard max of $650, prioritizing focus support and stability over premium materials and large size.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a desk setup that helps me focus in a shared space]].",
+        "I\u2019d like [[a small hutch or shelf that blocks some visual distractions]].",
+        "I need [[enough space for a monitor and laptop]].",
+        "It has to [[stay stable for daily typing]].",
+        "I prefer [[something not bulky like cubicle furniture]].",
+        "A bonus would be [[basic cable management]].",
+        "I\u2019m aiming for [[around $300, with a max of $650]]."
+      ]
+    },
+    {
+      "id": "desk_077",
+      "gender": "female",
+      "background": "Works from home and cares about quick delivery and easy returns because she\u2019s on a tight timeline for starting a new job.",
+      "ground_truth_need": "She needs a desk that can arrive quickly and has an easy return policy, making delivery timeline the top constraint. The desk must be stable enough for daily work with a monitor and laptop and have a medium-sized surface for notes. She prefers simple assembly and a clean look. Durability matters, but she\u2019s prioritizing certainty and speed. Target budget is $350 with a hard max of $650, prioritizing fast delivery/returns and stability over premium materials and storage.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[fast delivery with an easy return option]].",
+        "I need [[a stable desk for daily work]].",
+        "It should [[fit a monitor, laptop, and some note space]].",
+        "I prefer [[assembly that\u2019s straightforward and not confusing]].",
+        "I\u2019d like [[a clean look that works in a home office]].",
+        "I don\u2019t need [[lots of storage built in]].",
+        "I\u2019m aiming for [[around $350, with a max of $650]]."
+      ]
+    },
+    {
+      "id": "desk_078",
+      "gender": "non-binary",
+      "background": "Uses a mechanical keyboard and types heavily, wanting a desk that feels solid and has a comfortable edge for forearms.",
+      "ground_truth_need": "They need a desk that feels solid under heavy typing, making stability and rigidity the top priority. They want minimal bounce and no rattling, with a comfortable front edge for forearms. The surface should fit a monitor, laptop, and a wide keyboard/mouse setup, with enough depth for good posture. They prefer a durable top that resists scratches. Cable management is a small plus. Target budget is $420 with a hard max of $800, prioritizing typing stability and comfort over drawers and premium aesthetics.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a desk that feels rock-solid under heavy typing]].",
+        "I want [[a comfortable front edge for my forearms]].",
+        "I need [[enough space for a monitor and wide keyboard/mouse setup]].",
+        "It should [[have enough depth for good posture]].",
+        "I prefer [[a durable top that resists scratches]].",
+        "A small bonus is [[basic cable management]].",
+        "I\u2019m aiming for [[around $420, with a max of $800]]."
+      ]
+    },
+    {
+      "id": "desk_079",
+      "gender": "male",
+      "background": "Has limited hand strength and wants a desk that\u2019s easy to assemble and adjust without struggling with tiny hardware.",
+      "ground_truth_need": "He needs a desk that is easy to assemble with minimal force because difficult assembly is his top concern. He wants clear instructions, fewer fasteners, and hardware that\u2019s easy to grip and tighten. The desk still needs to be stable for typing and a monitor, with a medium surface area. He prefers a simple design and a surface that cleans easily. Target budget is $280 with a hard max of $550, prioritizing ease of assembly and stability over storage and premium materials.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[very easy assembly without fiddly tiny hardware]].",
+        "I need [[clear instructions and fewer steps]].",
+        "It has to [[be stable for typing and monitor use]].",
+        "I want [[a medium surface for daily work]].",
+        "I prefer [[simple design without complicated add-ons]].",
+        "I\u2019d like [[a surface that\u2019s easy to wipe clean]].",
+        "I\u2019m aiming for [[around $280, with a max of $550]]."
+      ]
+    },
+    {
+      "id": "desk_080",
+      "gender": "female",
+      "background": "Works from home with a large desktop PC and wants a desk that includes a safe place for the tower without reducing legroom.",
+      "ground_truth_need": "She needs a desk that accommodates a desktop tower safely, making tower placement the top requirement. She wants the PC off the floor but also doesn\u2019t want a tower stand that steals knee space. The desk must be stable for a monitor and daily typing and have enough surface for accessories. Cable management is important to keep wires controlled. She prefers a durable top and a simple style. Target budget is $450 with a hard max of $850, prioritizing tower accommodation and stability over drawers and premium finishes.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a safe, sensible place for my desktop tower without stealing legroom]].",
+        "I need [[a stable desk for monitor and daily typing]].",
+        "It should [[have enough surface for accessories and notes]].",
+        "I\u2019d like [[cable management to keep wires under control]].",
+        "I prefer [[a durable top that won\u2019t scratch easily]].",
+        "I want [[a simple style that works in a home office]].",
+        "I\u2019m aiming for [[around $450, with a max of $850]]."
+      ]
+    },
+    {
+      "id": "desk_081",
+      "gender": "male",
+      "background": "Lives in a historic apartment with slanted floors and wants furniture that feels stable without constant shimming.",
+      "ground_truth_need": "He needs a desk that can compensate for uneven floors, making built-in leveling or adjustability the top priority. The desk must feel solid and not rock during typing or when leaning. He wants enough surface for a laptop, monitor, and papers, with a durable finish that won\u2019t chip easily. Style can be simple and modern, but sturdiness matters more. Budget target is $300 with a hard max of $550, prioritizing stability on uneven floors over storage and premium aesthetics.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[built-in leveling so it doesn\u2019t rock on uneven floors]].",
+        "I need [[a desk that feels solid when I type or lean]].",
+        "It should [[fit a laptop, monitor, and some papers]].",
+        "I want [[a finish that won\u2019t chip easily]].",
+        "I prefer [[a simple, modern look]].",
+        "I don\u2019t really need [[lots of storage or add-ons]].",
+        "I\u2019m aiming for [[around $300, with a max of $550]]."
+      ]
+    },
+    {
+      "id": "desk_082",
+      "gender": "female",
+      "background": "Works from a small guest room and wants a desk that can also serve as a vanity when visitors stay over.",
+      "ground_truth_need": "She needs a desk that can double as a vanity, making versatility the top requirement. The surface should be smooth and easy to clean, with enough space for a laptop during workdays and makeup on other days. The desk must be stable and have a comfortable height for sitting. She prefers a lighter, elegant look and minimal visible hardware. Budget target is $280 with a hard max of $500, prioritizing dual-use versatility and appearance over storage and heavy-duty build.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a desk that can double as a vanity when needed]].",
+        "I want [[a smooth surface that\u2019s easy to clean]].",
+        "It has to [[feel stable for daily sitting and typing]].",
+        "I need [[enough space for a laptop or makeup setup]].",
+        "I prefer [[a lighter, more elegant look]].",
+        "I don\u2019t need [[bulky storage built in]].",
+        "I\u2019m aiming for [[around $280, with a max of $500]]."
+      ]
+    },
+    {
+      "id": "desk_083",
+      "gender": "non-binary",
+      "background": "Works long hours coding and uses a large external keyboard, wanting a desk that doesn\u2019t flex under constant pressure.",
+      "ground_truth_need": "They need a desk with exceptional rigidity, because flex and bounce while typing is their top frustration. The desk must stay completely stable under constant pressure and support a monitor and peripherals. They want a deep surface for good posture and a comfortable edge. They prefer durable materials and a no-nonsense design. Cable management is optional. Budget target is $450 with a hard max of $800, prioritizing rigidity and typing comfort over storage and decorative finishes.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[zero flex or bounce while typing for long hours]].",
+        "I need [[a very rigid frame and top]].",
+        "It should [[support a monitor and peripherals without shaking]].",
+        "I want [[enough depth for good typing posture]].",
+        "I prefer [[a comfortable front edge]].",
+        "I\u2019m fine without [[extra storage or shelves]].",
+        "I\u2019m aiming for [[around $450, with a max of $800]]."
+      ]
+    },
+    {
+      "id": "desk_084",
+      "gender": "female",
+      "background": "Works remotely from a cabin with limited deliveries, needing furniture that\u2019s easy to source and assemble alone.",
+      "ground_truth_need": "She needs a desk that is easy to source and assemble independently, making availability and simplicity the top priorities. The desk must be stable for daily laptop and monitor use and have a surface that can handle some humidity and temperature changes. She prefers straightforward materials and a design that doesn\u2019t rely on fragile parts. Size can be moderate. Budget target is $350 with a hard max of $600, prioritizing availability, ease of assembly, and stability over premium looks.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[easy availability and simple solo assembly]].",
+        "I need [[a stable desk for daily laptop and monitor work]].",
+        "It should [[handle some humidity and temperature changes]].",
+        "I want [[straightforward materials without fragile parts]].",
+        "I prefer [[a moderate size that fits the space]].",
+        "I don\u2019t need [[fancy design details]].",
+        "I\u2019m aiming for [[around $350, with a max of $600]]."
+      ]
+    },
+    {
+      "id": "desk_085",
+      "gender": "male",
+      "background": "Uses multiple laptops for consulting work and wants a desk that keeps devices organized and accessible.",
+      "ground_truth_need": "He needs a desk that can accommodate multiple laptops at once, making surface organization the top priority. The desk should have enough width and depth for two or three open laptops plus a monitor, and it must remain stable under shifting loads. He prefers a clean surface with cable routing to keep chargers organized. Storage is optional, but stability is non-negotiable. Budget target is $400 with a hard max of $750, prioritizing usable surface and stability over premium materials and aesthetics.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[enough space for multiple laptops open at once]].",
+        "I need [[a stable desk that won\u2019t wobble as devices move]].",
+        "It should [[fit a monitor alongside the laptops]].",
+        "I want [[cable routing to manage multiple chargers]].",
+        "I prefer [[a clean surface without built-in clutter]].",
+        "I don\u2019t really need [[drawers or shelves]].",
+        "I\u2019m aiming for [[around $400, with a max of $750]]."
+      ]
+    },
+    {
+      "id": "desk_086",
+      "gender": "female",
+      "background": "Works in marketing and wants a desk that looks good in social media photos without sacrificing daily functionality.",
+      "ground_truth_need": "She needs a desk that photographs well for social media, making visual appeal the top priority. The desk should have clean lines, a nice surface finish, and minimal visible cables. It must still be stable for daily laptop and monitor use and provide enough surface for work tasks. She prefers neutral or trendy tones and dislikes bulky designs. Budget target is $380 with a hard max of $700, prioritizing aesthetics and stability over storage and heavy-duty construction.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a desk that looks great in photos and videos]].",
+        "I need [[a stable surface for daily work]].",
+        "It should [[fit a laptop and monitor comfortably]].",
+        "I want [[clean lines and minimal visual clutter]].",
+        "I prefer [[neutral or trendy color tones]].",
+        "I\u2019d like [[hidden cables where possible]].",
+        "I\u2019m aiming for [[around $380, with a max of $700]]."
+      ]
+    },
+    {
+      "id": "desk_087",
+      "gender": "non-binary",
+      "background": "Shares a small apartment and needs a desk that can be pushed against a wall without ugly rear supports.",
+      "ground_truth_need": "They need a desk designed to sit flush against a wall, making rear clearance and cable exit placement the top priority. The desk must look finished from the front while hiding cords neatly at the back. It should be stable for a monitor and laptop and have enough depth for comfortable use. They prefer a simple, modern look and durable materials. Budget target is $330 with a hard max of $600, prioritizing wall-fit design and neat cable exit over storage and premium finishes.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[a design that sits flush against the wall cleanly]].",
+        "I need [[cable exits at the back that don\u2019t force a gap]].",
+        "It has to [[be stable for a monitor and laptop]].",
+        "I want [[enough depth for comfortable daily use]].",
+        "I prefer [[a simple modern look]].",
+        "I don\u2019t need [[extra storage attached]].",
+        "I\u2019m aiming for [[around $330, with a max of $600]]."
+      ]
+    },
+    {
+      "id": "desk_088",
+      "gender": "male",
+      "background": "Works as a student tutor and frequently moves between apartments, wanting furniture that can survive repeated moves.",
+      "ground_truth_need": "He needs a desk that holds up through repeated moves, making durability and reassembly strength the top priority. The desk should use solid fasteners that can be tightened multiple times without stripping. It must be stable for a laptop and monitor and have a surface that resists chips. Size can be medium. Budget target is $260 with a hard max of $500, prioritizing move-proof construction and stability over storage and aesthetics.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a desk that can be taken apart and reassembled many times]].",
+        "I need [[hardware that won\u2019t strip or loosen over moves]].",
+        "It should [[stay stable for laptop and monitor use]].",
+        "I want [[a surface that won\u2019t chip easily]].",
+        "I prefer [[a medium size that\u2019s easy to transport]].",
+        "I don\u2019t need [[built-in storage]].",
+        "I\u2019m aiming for [[around $260, with a max of $500]]."
+      ]
+    },
+    {
+      "id": "desk_089",
+      "gender": "female",
+      "background": "Works from home with frequent video meetings and wants a desk that keeps her posture upright and camera-ready.",
+      "ground_truth_need": "She needs a desk that supports good posture and a professional video-call setup, making ergonomic height and camera alignment the top priority. The desk must be stable and fit a monitor at eye level with space for a keyboard and notes. She prefers a clean look and integrated cable management to avoid visual clutter. Storage is optional. Budget target is $500 with a hard max of $900, prioritizing ergonomics and stability over premium finishes and extra features.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "My main priority is [[a height that supports good posture for video calls]].",
+        "I need [[a stable surface for monitor and keyboard placement]].",
+        "It should [[allow my camera to sit at a flattering eye level]].",
+        "I want [[enough space for notes during meetings]].",
+        "I\u2019d like [[cable management to keep the background clean]].",
+        "I don\u2019t really need [[lots of storage]].",
+        "I\u2019m aiming for [[around $500, with a max of $900]]."
+      ]
+    },
+    {
+      "id": "desk_090",
+      "gender": "non-binary",
+      "background": "Works in a creative tech role and alternates between seated work and sketching on the desk surface.",
+      "ground_truth_need": "They need a desk that works well for both typing and sketching, making surface feel and stability the top priority. The desk must be stable when leaning forward and have a smooth, consistent surface for drawing. It should fit a monitor and leave room for sketchbooks. They prefer a simple design and a comfortable edge. Budget target is $420 with a hard max of $800, prioritizing surface quality and stability over storage and aesthetic extras.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[a surface that feels good for both typing and sketching]].",
+        "I need [[a desk that stays stable when I lean forward]].",
+        "It should [[fit a monitor and sketchbooks together]].",
+        "I want [[a smooth, consistent surface finish]].",
+        "I prefer [[a comfortable front edge]].",
+        "I don\u2019t need [[built-in storage]].",
+        "I\u2019m aiming for [[around $420, with a max of $800]]."
+      ]
+    },
+    {
+      "id": "desk_091",
+      "gender": "male",
+      "background": "Works remotely from a coastal area and wants furniture that won\u2019t rust or degrade from salty air.",
+      "ground_truth_need": "He needs a desk that resists corrosion in salty coastal air, making material choice the top priority. The desk should avoid exposed steel that rusts easily or use treated finishes. It must be stable for daily work with a laptop and monitor and have a surface that cleans easily. He prefers a simple design and moderate size. Budget target is $350 with a hard max of $650, prioritizing corrosion resistance and stability over storage and premium looks.",
+      "context_trail": [
+        "I need a desk.",
+        "The most important thing is [[materials that won\u2019t rust or corrode in salty air]].",
+        "I want [[a finish that holds up in a coastal environment]].",
+        "It has to [[stay stable for daily work]].",
+        "I need [[enough space for a laptop and monitor]].",
+        "I prefer [[a simple, easy-to-clean design]].",
+        "I don\u2019t need [[extra storage features]].",
+        "I\u2019m aiming for [[around $350, with a max of $650]]."
+      ]
+    },
+    {
+      "id": "desk_092",
+      "gender": "female",
+      "background": "Uses a laptop while standing occasionally and wants a desk that\u2019s comfortable at both seated and slightly raised heights.",
+      "ground_truth_need": "She needs a desk that works comfortably for both sitting and occasional standing, making height versatility the top priority. Ideally the desk has adjustability or is tall enough to stand at briefly. It must remain stable and have a surface that fits a laptop and mouse. She prefers a lightweight look and easy setup. Budget target is $300 with a hard max of $600, prioritizing height flexibility and stability over storage and heavy-duty build.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a desk height that works for sitting and occasional standing]].",
+        "I need [[a stable surface even when raised]].",
+        "It should [[fit a laptop and mouse comfortably]].",
+        "I prefer [[a lighter, not bulky look]].",
+        "I want [[easy setup without complex tools]].",
+        "I don\u2019t need [[built-in drawers]].",
+        "I\u2019m aiming for [[around $300, with a max of $600]]."
+      ]
+    },
+    {
+      "id": "desk_093",
+      "gender": "non-binary",
+      "background": "Works in animation and uses a large pen tablet, needing a desk that supports heavy arm movement without shifting.",
+      "ground_truth_need": "They need a desk that stays perfectly stable during wide arm movements, making anti-shift stability the top requirement. The desk must support a large pen tablet and monitor without sliding or wobbling. It should have enough depth for tablet placement and a comfortable edge. They prefer a durable surface and minimal distractions. Budget target is $550 with a hard max of $1,000, prioritizing movement stability and surface size over storage and aesthetic flourishes.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[stability during wide arm movements with a pen tablet]].",
+        "I need [[a desk that doesn\u2019t slide or wobble at all]].",
+        "It should [[support a large tablet and monitor together]].",
+        "I want [[enough depth for comfortable tablet placement]].",
+        "I prefer [[a durable surface that won\u2019t wear quickly]].",
+        "I don\u2019t need [[extra storage or shelves]].",
+        "I\u2019m aiming for [[around $550, with a max of $1,000]]."
+      ]
+    },
+    {
+      "id": "desk_094",
+      "gender": "male",
+      "background": "Works in sales and often hosts clients on video, wanting a desk that looks professional but isn\u2019t overly large.",
+      "ground_truth_need": "He needs a desk that looks professional on camera without dominating the room, making balanced appearance the top priority. The desk must be stable for a laptop and monitor and have enough surface for notes. He prefers clean lines, neutral colors, and a tidy cable setup. Storage is optional but not required. Budget target is $450 with a hard max of $800, prioritizing professional appearance and stability over storage and luxury materials.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a professional look that doesn\u2019t overwhelm the room]].",
+        "I need [[a stable surface for laptop and monitor use]].",
+        "It should [[have space for notes during calls]].",
+        "I prefer [[clean lines and neutral colors]].",
+        "I want [[cable management to keep things tidy]].",
+        "I don\u2019t need [[large storage features]].",
+        "I\u2019m aiming for [[around $450, with a max of $800]]."
+      ]
+    },
+    {
+      "id": "desk_095",
+      "gender": "female",
+      "background": "Lives in a rental with thin walls and wants furniture that doesn\u2019t creak or amplify movement noise.",
+      "ground_truth_need": "She needs a desk that stays quiet under movement, making noise reduction the top requirement. The desk must not creak, squeak, or transmit vibration when typing or shifting position. It should be stable and fit a laptop and monitor comfortably. She prefers a simple design and a surface that cleans easily. Budget target is $280 with a hard max of $550, prioritizing quiet operation and stability over storage and premium aesthetics.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[a desk that doesn\u2019t creak or make noise when I move]].",
+        "I need [[a stable build that doesn\u2019t transmit vibration]].",
+        "It should [[fit a laptop and monitor comfortably]].",
+        "I want [[a simple, no-frills design]].",
+        "I prefer [[a surface that wipes clean easily]].",
+        "I don\u2019t need [[built-in storage]].",
+        "I\u2019m aiming for [[around $280, with a max of $550]]."
+      ]
+    },
+    {
+      "id": "desk_096",
+      "gender": "non-binary",
+      "background": "Works from home and uses assistive tech that requires clear space and careful cable routing.",
+      "ground_truth_need": "They need a desk that accommodates assistive technology, making clear space and cable routing the top priority. The desk must have unobstructed under-desk space and good cable paths that don\u2019t interfere with devices. It should be stable for daily computer use and have a medium-sized surface. They prefer a simple, functional design. Budget target is $600 with a hard max of $1,100, prioritizing accessibility and stability over storage and aesthetics.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[clear space and routing for assistive technology]].",
+        "I need [[unobstructed space under the desk]].",
+        "It has to [[stay stable for daily computer work]].",
+        "I want [[good cable paths that don\u2019t interfere with devices]].",
+        "I prefer [[a simple functional design]].",
+        "I don\u2019t need [[extra storage features]].",
+        "I\u2019m aiming for [[around $600, with a max of $1,100]]."
+      ]
+    },
+    {
+      "id": "desk_097",
+      "gender": "male",
+      "background": "Works from a shared family room and wants a desk that can be moved aside for gatherings without hassle.",
+      "ground_truth_need": "He needs a desk that can be moved or repositioned easily, making mobility the top priority. The desk should not be overly heavy but must still feel stable for laptop and monitor use. He wants a medium-size surface and a durable top that won\u2019t scratch during moves. Easy assembly and disassembly are a plus. Budget target is $240 with a hard max of $450, prioritizing mobility and basic stability over storage and premium materials.",
+      "context_trail": [
+        "I need a desk.",
+        "The most important thing is [[being able to move the desk easily for family gatherings]].",
+        "I need [[a balance between light weight and stability]].",
+        "It should [[fit a laptop and monitor comfortably]].",
+        "I want [[a surface that won\u2019t scratch during moves]].",
+        "I prefer [[simple assembly and disassembly]].",
+        "I don\u2019t need [[lots of storage]].",
+        "I\u2019m aiming for [[around $240, with a max of $450]]."
+      ]
+    },
+    {
+      "id": "desk_098",
+      "gender": "female",
+      "background": "Works remotely and decorates carefully, wanting a desk that aligns with eco-friendly values and materials.",
+      "ground_truth_need": "She needs a desk made with environmentally conscious materials, making sustainability the top priority. She prefers solid wood, bamboo, or certified materials and wants to avoid disposable particleboard. The desk must still be stable for daily work and have enough surface for a laptop and monitor. She likes a natural look and simple design. Budget target is $600 with a hard max of $1,100, prioritizing sustainable materials and durability over storage and trendy aesthetics.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[eco-friendly materials and sustainable construction]].",
+        "I prefer [[solid wood or bamboo over disposable particleboard]].",
+        "I need [[a stable desk for daily work]].",
+        "It should [[fit a laptop and monitor comfortably]].",
+        "I like [[a natural, simple aesthetic]].",
+        "I don\u2019t need [[built-in storage]].",
+        "I\u2019m aiming for [[around $600, with a max of $1,100]]."
+      ]
+    },
+    {
+      "id": "desk_099",
+      "gender": "non-binary",
+      "background": "Uses a standing mat and frequently leans on the desk, wanting something that doesn\u2019t shift or tip forward.",
+      "ground_truth_need": "They need a desk that stays put when leaned on, making forward stability the top priority. The desk must not tip or slide when weight is applied to the front edge. It should be stable for daily standing work and fit a monitor and keyboard. They prefer a sturdy frame and a durable top. Budget target is $500 with a hard max of $900, prioritizing anti-tip stability and standing support over storage and decorative design.",
+      "context_trail": [
+        "I'm looking for a desk.",
+        "The most important thing is [[a desk that won\u2019t tip or slide when I lean on it]].",
+        "I need [[strong forward stability for standing work]].",
+        "It should [[fit a monitor and keyboard comfortably]].",
+        "I want [[a sturdy frame that feels anchored]].",
+        "I prefer [[a durable top]].",
+        "I don\u2019t need [[extra storage]].",
+        "I\u2019m aiming for [[around $500, with a max of $900]]."
+      ]
+    },
+    {
+      "id": "desk_100",
+      "gender": "female",
+      "background": "Just starting a home office and wants a safe, reliable first desk that won\u2019t need replacing anytime soon.",
+      "ground_truth_need": "She needs a dependable, all-around desk for a first home office, making reliability and stability the top priority. The desk should feel solid, support a laptop and monitor, and have enough surface for basic work tasks. She prefers a neutral design that will still look good if she moves. Durability matters more than fancy features. Budget target is $300 with a hard max of $600, prioritizing long-term reliability and stability over storage and premium aesthetics.",
+      "context_trail": [
+        "I need a desk.",
+        "My main priority is [[a reliable desk that won\u2019t need replacing soon]].",
+        "I need [[a stable surface for laptop and monitor use]].",
+        "It should [[have enough space for basic work tasks]].",
+        "I prefer [[a neutral design that works in many spaces]].",
+        "I want [[durable construction over fancy features]].",
+        "I don\u2019t really need [[built-in storage]].",
+        "I\u2019m aiming for [[around $300, with a max of $600]]."
+      ]
+    }
+  ]
+}

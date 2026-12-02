@@ -1,0 +1,37 @@
+category: briefcase
+display_name: Briefcase
+
+catalog_path: data/categories/briefcase/products.jsonl
+questions_path: data/categories/briefcase/questions.yaml
+index_dir: data/categories/briefcase/index
+
+# Fixed turn-zero assortment shown before any preferences are elicited.
+default_slate:
+  - B004CK5QQM
+  - B093T4QTH6
+  - B07Z4RSZ53
+
+scrape:
+  # Collect from Amazon.com in USD.
+  # Broad categories first; specialized persona needs follow.
+  seed_queries:
+    - "briefcase"
+    - "laptop briefcase"
+    - "leather briefcase"
+    - "rolling briefcase"
+    - "slim lightweight briefcase"
+    - "water resistant briefcase"
+    - "hard sided attache case"
+    - "canvas briefcase"
+    # - "affordable briefcase"  # General laptop query covers budget models.
+    - "full grain leather briefcase"
+    - "expandable travel briefcase luggage sleeve"
+    # - "heavy duty lawyer briefcase"  # Revisit only if document-capacity gap remains.
+    # - "zip top crossbody briefcase"
+    - "vegan leather briefcase"
+    # - "minimalist black briefcase"  # Slim/leather searches and cached bag products cover this.
+    # - "13 inch laptop briefcase"
+    # - "15 inch laptop briefcase"
+    - "Briggs Riley expandable briefcase"
+  target_products: 250
+  reviews_per_product: 8

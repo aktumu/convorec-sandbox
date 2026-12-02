@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "pillow_001",
+      "gender": "female",
+      "background": "Frequent international traveler who tries to sleep upright and arrives with a stiff neck after long-haul flights. ",
+      "ground_truth_need": "She needs a travel neck pillow for 10\u201318 hour flights that prevents head-bob and neck strain while seated upright. The top priority is stable 360\u00b0 neck/jaw support that works when she leans sideways or forward; she can\u2019t tolerate flimsy U-shapes that collapse. Second is compact packability (compressible into a carry-on) without losing structure. She prefers breathable, sweat-resistant fabric with a removable washable cover. She dislikes bulky rigid frames that press into her jaw. Budget: target $60, hard max $90; she\u2019ll pay more only if durability is clearly better.",
+      "context_trail": [
+        "I\u2019m looking for a travel pillow.",
+        "My main priority is [[serious neck support that stops my head from flopping while I sleep sitting up]].",
+        "Next, I need [[something that packs down small for a carry-on]].",
+        "After that, I want [[a breathable cover so I don\u2019t overheat on flights]].",
+        "I also need [[a removable cover that I can machine wash]].",
+        "I\u2019d strongly prefer [[a design that supports leaning to the side without collapsing]].",
+        "I\u2019m trying to keep it around [[$60 with a hard max of $90]].",
+        "If possible, avoid [[anything that feels like a stiff frame digging into my jaw]]."
+      ]
+    },
+    {
+      "id": "pillow_002",
+      "gender": "male",
+      "background": "Hot sleeper in a warm apartment who wakes up multiple times nightly flipping the pillow to find a cool side.",
+      "ground_truth_need": "He wants a bed pillow that stays cool through the night, because heat buildup wakes him up. Cooling performance is the dealbreaker; he\u2019s tried \u201ccooling\u201d foams and gels that still got hot. Second priority is being washable or having a washable outer shell because he sweats and doesn\u2019t want odor. He prefers medium loft and medium-firm support for back/side sleeping but won\u2019t sacrifice cooling to get it. He\u2019s open to alternative fills like buckwheat or latex if they genuinely sleep cooler. Budget: target $80, hard max $140; he\u2019ll pay up if it actually doesn\u2019t heat-soak.",
+      "context_trail": [
+        "I need a new pillow for sleep.",
+        "The biggest thing is [[it has to stay cool all night, not just for five minutes]].",
+        "I also need [[something that won\u2019t get gross from sweat, ideally washable]].",
+        "I prefer [[medium loft so my neck isn\u2019t craned up]].",
+        "I\u2019m looking for [[medium-firm support for back and side sleeping]].",
+        "I\u2019m open to [[non-foam materials if that\u2019s what actually runs cooler]].",
+        "I can spend [[around $80, with a hard max of $140]].",
+        "Please avoid [[\u201ccooling gel\u201d marketing that still sleeps hot]]."
+      ]
+    },
+    {
+      "id": "pillow_003",
+      "gender": "female",
+      "background": "Side sleeper with recurring neck stiffness who has burned through cheap pillows that go flat and lumpy fast.",
+      "ground_truth_need": "She needs a side-sleeper pillow that maintains loft and alignment over time; the dealbreaker is flattening or lumping within months. Second priority is consistent neck and shoulder support without feeling like a rock\u2014she likes \u201cplush but supportive.\u201d She prefers an adjustable fill (like shredded latex or fiber) so she can tune height. She wants hypoallergenic materials and a washable cover since dust irritates her. She dislikes strong chemical odors and anything that traps heat. Budget: target $55, hard max $85; durability matters more than brand hype.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "I can\u2019t deal with [[a pillow that goes flat or lumpy after a few months]].",
+        "I need [[good side-sleeper neck and shoulder support]].",
+        "I\u2019d like [[a plush feel without losing support]].",
+        "Ideally it has [[adjustable fill so I can change the loft]].",
+        "I need [[hypoallergenic materials because dust bothers me]].",
+        "My budget is [[about $55, and I won\u2019t go over $85]].",
+        "Please avoid [[anything with a strong \u201cnew foam\u201d smell]]."
+      ]
+    },
+    {
+      "id": "pillow_004",
+      "gender": "male",
+      "background": "Back sleeper who reads in bed nightly and wakes with upper-back soreness from poor posture and bad pillow height.",
+      "ground_truth_need": "He wants a back-support pillow for reading in bed that reduces upper-back strain; the dealbreaker is anything wedge-shaped that forces an awkward angle and worsens pain. Priority two is firm, stable support that doesn\u2019t slump after 20 minutes. He wants a tall enough backrest to support mid-back and shoulders, with arms/bolsters that help keep him upright. Fabric should be breathable and durable, with a removable washable cover. He prefers a carry handle and the ability to sit on it without compressing permanently. Budget: target $90, hard max $140; he\u2019ll pay for structure and longevity.",
+      "context_trail": [
+        "I\u2019m looking for a pillow for sitting up in bed.",
+        "The most important thing is [[it has to actually reduce my back pain while reading]].",
+        "I can\u2019t use [[a wedge style that locks me into a weird angle]].",
+        "I need [[firm support that won\u2019t slump after a short time]].",
+        "Ideally it\u2019s [[tall enough to support my shoulders and mid-back]].",
+        "I want [[a removable cover that I can wash]].",
+        "I\u2019m aiming for [[around $90, with a hard max of $140]].",
+        "A nice bonus is [[a built-in handle so it\u2019s easy to move]]."
+      ]
+    },
+    {
+      "id": "pillow_005",
+      "gender": "female",
+      "background": "Multi-position sleeper curious about natural materials and trying to reduce plastic-based bedding in a small home.",
+      "ground_truth_need": "She wants a natural-fill bed pillow (no synthetic foam) that can handle side/back/stomach shifts. The dealbreaker is synthetic odor or polyurethane foam; she prefers cotton, wool, feather, down, or buckwheat, with a breathable cover. Second priority is adjustability\u2014she wants to change loft by removing fill or choosing a low-profile option, because too-high pillows strain her neck. She wants durability and easy maintenance, ideally with a washable outer case, and she prefers products made in the USA when possible. Budget: target $120, hard max $180; she\u2019ll pay more for verified materials and construction.",
+      "context_trail": [
+        "I want to buy a pillow.",
+        "My dealbreaker is [[no synthetic foam or plasticky smell]].",
+        "I prefer [[natural materials like cotton, wool, feathers, or buckwheat]].",
+        "I need [[adjustable or low loft so my neck isn\u2019t bent]].",
+        "It should work for [[switching between side, back, and stomach]].",
+        "I\u2019d love [[made-in-USA options if available]].",
+        "My budget is [[around $120, with a hard max of $180]].",
+        "I also want [[an outer case that\u2019s easy to clean]]."
+      ]
+    },
+    {
+      "id": "pillow_006",
+      "gender": "male",
+      "background": "College student in a dorm who needs a firm pillow that won\u2019t pancake during the semester and hates frequent replacements.",
+      "ground_truth_need": "He needs a firm king-size bed pillow that holds loft and doesn\u2019t flatten quickly, since replacing bedding mid-semester is a pain. Durability is the dealbreaker\u2014he wants it to last at least a full academic year, ideally two. Second priority is firm support for side/back sleeping, with enough thickness to keep his neck aligned. He prefers something easy to wash or at least a washable cover because dorm laundry is unavoidable. He\u2019s open to synthetic or latex but wants minimal fuss. Budget: target $35, hard max $55; he\u2019ll stretch slightly only for proven longevity.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "I need [[a pillow that won\u2019t go flat in a few months]].",
+        "It should be [[firm support for side and back sleeping]].",
+        "I\u2019m specifically looking for [[king size]].",
+        "I\u2019d prefer [[something that can handle regular washing]].",
+        "I want [[good loft so my neck stays aligned]].",
+        "I\u2019m trying to keep it [[around $35, with a hard max of $55]].",
+        "I don\u2019t care about brand, just [[no \u201cpancake\u201d flattening]]."
+      ]
+    },
+    {
+      "id": "pillow_007",
+      "gender": "female",
+      "background": "Side sleeper with dust-mite allergies updating old bedding and trying to build a low-allergen sleep setup.",
+      "ground_truth_need": "She needs two bed pillows that work for side sleeping and fit within a strict allergy-control routine. The top priority is compatibility with dust-mite encasements and materials that won\u2019t trap allergens; she needs hypoallergenic fill and a tightly woven, washable cover. Second is proper loft for side sleeping because she uses a two-pillow setup (base plus head pillow) and needs consistent height. She prefers memory-foam-like gentleness but dislikes heat buildup, so breathability matters. Durability is important but secondary to allergy management. Budget: target $110 for both, hard max $160 total; she\u2019ll spend more only if it significantly reduces symptoms.",
+      "context_trail": [
+        "I\u2019m looking for new bed pillows.",
+        "My main priority is [[hypoallergenic materials that work well with dust-mite covers]].",
+        "I need [[enough loft for side sleeping without my neck dipping]].",
+        "I\u2019m buying [[two pillows to use as a layered setup]].",
+        "I prefer [[a gentle, contouring feel rather than a stiff block]].",
+        "I\u2019d like [[better breathability so it doesn\u2019t sleep hot]].",
+        "My budget is [[about $110 for both, with a hard max of $160]].",
+        "I also want [[a cover that can be washed frequently]]."
+      ]
+    },
+    {
+      "id": "pillow_008",
+      "gender": "non-binary",
+      "background": "Homebody who loves a \u201chotel pillow\u201d feel and is tired of marketing claims after several disappointing purchases.",
+      "ground_truth_need": "They want a hotel-style pillow that feels fluffy on top but still supports the neck\u2014no collapsing, no brick-like hardness. The dealbreaker is a pillow that looks lofty at first but compresses into nothing during the night. Second priority is a balanced medium-firm feel suitable for combination side/back sleeping. They prefer a down-alternative or feather-free option due to sensitivity to quills and mess, and they want a breathable build to reduce heat. They want it to last several years with regular fluffing. Budget: target $70, hard max $110; willing to pay more only if longevity is documented.",
+      "context_trail": [
+        "I need a pillow for sleeping.",
+        "The dealbreaker is [[it can\u2019t collapse flat once I actually sleep on it]].",
+        "I\u2019m aiming for [[a hotel-like fluffy feel but still supportive]].",
+        "It should suit [[side and back sleeping]].",
+        "I want [[no feathers or quills at all]].",
+        "I\u2019d like [[breathability so it doesn\u2019t trap heat]].",
+        "I\u2019m trying to spend [[around $70, max $110]].",
+        "I want [[a pillow that can realistically last a few years]]."
+      ]
+    },
+    {
+      "id": "pillow_009",
+      "gender": "male",
+      "background": "Back sleeper with neck stiffness from detailed desk work who worries high-loft pillows worsen his posture.",
+      "ground_truth_need": "He needs a low-to-medium loft pillow for back sleeping that keeps his head neutral and reduces neck stiffness. The top priority is correct height: too high is a dealbreaker because it pushes his chin forward. Second is consistent support under the neck without a hard pressure point at the back of the head. He\u2019s open to contoured designs, latex, or adjustable fill if it helps fine-tune loft. He prefers breathable materials and minimal heat retention. Durability matters; he wants it to hold shape for at least 2\u20133 years. Budget: target $85, hard max $130, with willingness to pay for adjustability.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main concern is [[low-to-medium loft so my neck stays neutral on my back]].",
+        "I need [[support under my neck without a hard spot on my skull]].",
+        "I\u2019m open to [[a contoured shape if it keeps alignment]].",
+        "I\u2019d like [[adjustability to fine-tune the height]].",
+        "I prefer [[materials that don\u2019t sleep hot]].",
+        "I\u2019m aiming for [[about $85, with a hard max of $130]].",
+        "I want [[shape retention for at least a couple of years]]."
+      ]
+    },
+    {
+      "id": "pillow_010",
+      "gender": "female",
+      "background": "Cold-climate resident who finds warmth soothing and uses heat for comfort during winter evenings at home.",
+      "ground_truth_need": "She wants a microwaveable warming pillow that can cover her abdomen comfortably and stay warm long enough to relax before sleep. The dealbreaker is poor heat retention or uneven heating that creates hot spots. Second is safety and build quality: she wants durable stitching, a cover that won\u2019t scorch, and clear heating instructions. She prefers a soft outer fabric that feels cozy against skin and a removable washable cover. Weight should be comforting but not excessively heavy. She doesn\u2019t have a strict budget but wants value: target $45, hard max $80, prioritizing safety and reliability over novelty.",
+      "context_trail": [
+        "I\u2019m looking for a microwaveable pillow.",
+        "The main thing is [[it needs to hold heat well and warm evenly]].",
+        "I also care about [[safe construction so it won\u2019t scorch or leak filling]].",
+        "I want [[a size that can comfortably cover my belly]].",
+        "The fabric should be [[soft and cozy against skin]].",
+        "Ideally it has [[a removable cover I can wash]].",
+        "I\u2019m thinking [[around $45, with a hard max of $80]].",
+        "I\u2019d like [[a comforting weight without feeling like a brick]]."
+      ]
+    },
+    {
+      "id": "pillow_011",
+      "gender": "unspecified",
+      "background": "Person replacing a beloved feather pillow and frustrated that many modern options feel overly engineered and not moldable.",
+      "ground_truth_need": "They need a genuinely moldable feather pillow that can be fluffed, then flattened under the head into just-right support. The dealbreaker is \u201cshape-retaining\u201d foam or overstuffed down-alternative that won\u2019t compress and conform. Second priority is real feather feel without constant quill pokes, meaning a good inner liner and quality fill blend. They want it to be soft, dense enough to support, and resilient to daily fluffing. They\u2019ll use it atop a base pillow. Cleaning should be practical: at least a washable protector and durable shell. Budget: target $160, hard max $260, because comfort and authenticity matter most.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "I specifically need [[a truly moldable feather-style pillow that compresses under my head]].",
+        "I don\u2019t want [[foam or anything that \u201cholds its shape\u201d rigidly]].",
+        "It has to be [[soft but still dense enough to support]].",
+        "I need [[good construction so quills don\u2019t poke through constantly]].",
+        "I plan to use it [[on top of a second base pillow]].",
+        "I can spend [[around $160, max $260]].",
+        "I\u2019d like [[a durable shell that pairs well with a protector]]."
+      ]
+    },
+    {
+      "id": "pillow_012",
+      "gender": "female",
+      "background": "Pet owner outfitting a new living room and wants couch pillows that survive daily use, shedding fur, and frequent cleaning.",
+      "ground_truth_need": "She wants throw pillow inserts and covers for a couch that look nice but mainly hold shape and stand up to heavy use. The dealbreaker is saggy inserts that become limp or lumpy quickly. Second priority is easy-care fabrics and removable covers that can be washed often, because pet hair and spills are inevitable. She wants inserts with enough fill to look \u201cfull\u201d in the corners and not require constant fluffing. She prefers neutral colors and durable seams, but aesthetics are secondary to structure. Budget: target $35 per pillow all-in, hard max $50 each.",
+      "context_trail": [
+        "I\u2019m looking for throw pillows.",
+        "My main priority is [[inserts that keep their shape and don\u2019t go limp]].",
+        "I need [[covers that can be removed and washed easily]].",
+        "I want [[enough fill for that full, not-sad corner look]].",
+        "It should handle [[pet hair and everyday wear]].",
+        "I prefer [[durable stitching so seams don\u2019t pop]].",
+        "I\u2019m trying to stay at [[about $35 each, with a hard max of $50]].",
+        "A bonus is [[neutral styling that won\u2019t clash with my couch]]."
+      ]
+    },
+    {
+      "id": "pillow_013",
+      "gender": "male",
+      "background": "Side sleeper who loves very firm pillows and is annoyed that pillowcases never fit thick, extra-firm loft properly.",
+      "ground_truth_need": "He needs an extra-firm bed pillow that stays thick and supportive, plus pillowcases that actually fit without bunching or sliding off. The dealbreaker is softness that collapses; he wants a firm, high-loft feel that doesn\u2019t require stacking two pillows. Second priority is long-term resilience\u2014he\u2019s tired of replacing pillows frequently. He prefers standard or king sizing but wants clear dimensions so cases match. He\u2019s open to foam, latex, or dense fiber as long as it\u2019s supportive and not overly hot. Budget: target $70 for pillow + cases, hard max $110; fit and firmness matter most.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The key thing is [[extra-firm support that stays thick]].",
+        "I also need [[pillowcases that actually fit the loft properly]].",
+        "I\u2019m tired of [[having to stack pillows to get enough height]].",
+        "I want [[something that won\u2019t need replacing all the time]].",
+        "I\u2019d like [[clear sizing specs so I can buy matching cases]].",
+        "My budget is [[around $70 total, with a hard max of $110]].",
+        "Please avoid [[anything that sleeps extremely hot]]."
+      ]
+    },
+    {
+      "id": "pillow_014",
+      "gender": "female",
+      "background": "Budget-conscious shopper wanting one good pillow and a cover, upgrading from bargain bedding that wears out quickly.",
+      "ground_truth_need": "She needs one bed pillow plus a pillow cover/protector within a strict budget. The dealbreaker is spending money on something that becomes flat quickly, so durability-to-price is her top driver. Second priority is comfort across mixed positions (mostly side, sometimes back) with a medium loft that doesn\u2019t cause neck pain. She\u2019s open to unusual fills like buckwheat if it\u2019s long-lasting and supportive. She wants the cover to help with cleanliness and mild allergies, and she prefers easy washing. Budget: target $60 all-in, hard max $70 total; she will trade luxury feel for longevity and hygiene.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "I need [[a pillow and cover together under $70 total]].",
+        "The next most important thing is [[it can\u2019t go flat quickly]].",
+        "I want [[comfortable support for mostly side sleeping]].",
+        "I\u2019d like [[a medium loft so my neck doesn\u2019t hurt]].",
+        "I\u2019m open to [[buckwheat or other fills if they last longer]].",
+        "I need [[a cover/protector that\u2019s easy to wash]].",
+        "I\u2019m okay sacrificing luxury for [[good value and durability]]."
+      ]
+    },
+    {
+      "id": "pillow_015",
+      "gender": "male",
+      "background": "Combination sleeper who loves memory-foam feel but overheats, and wants a similar contouring sensation without heat buildup.",
+      "ground_truth_need": "He wants a pillow that mimics memory foam\u2019s contouring support but sleeps noticeably cooler. The dealbreaker is heat retention\u2014if it warms up fast, it\u2019s out. Second priority is that \u201cslow contour\u201d feel that cradles his head and neck without collapsing, suitable for side/back sleeping. He prefers medium loft and medium-firm support, with breathable materials and a washable cover. He\u2019s open to latex, aerated foams, or hybrid constructions, but wants less sink and fewer pressure points than dense foam blocks. Budget: target $95, hard max $150; he\u2019ll pay for cooling that actually works.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[it must feel contouring but not sleep hot]].",
+        "I want [[a memory-foam-like cradle for my head and neck]].",
+        "It should work for [[both side and back sleeping]].",
+        "I prefer [[medium loft]].",
+        "I\u2019m looking for [[medium-firm support without a hard block feel]].",
+        "I can spend [[around $95, max $150]].",
+        "I\u2019d like [[a washable cover for easier upkeep]]."
+      ]
+    },
+    {
+      "id": "pillow_016",
+      "gender": "female",
+      "background": "Side sleeper in Canada who struggles to find options available locally and wants to avoid feather fills entirely.",
+      "ground_truth_need": "She needs a side-sleeper pillow with higher loft than the one she tried previously, and it must be readily available in Canada. The dealbreaker is down or feather fill\u2014she doesn\u2019t want any. Second priority is adequate height for shoulder gap despite average shoulder width, plus support that doesn\u2019t compress too much. She prefers breathable, hypoallergenic materials and a durable build that won\u2019t flatten quickly. She\u2019d like an easy return policy because she\u2019s had bad fit experiences. Budget: target $90 CAD, hard max $140 CAD; availability and feather-free construction are more important than brand prestige.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My biggest requirement is [[no down or feather fill at all]].",
+        "I need [[enough loft for side sleeping so my head isn\u2019t too low]].",
+        "It has to be [[easy to buy in Canada]].",
+        "I want [[support that doesn\u2019t compress flat under my head]].",
+        "I\u2019d prefer [[hypoallergenic, breathable materials]].",
+        "My budget is [[about $90 CAD, with a hard max of $140 CAD]].",
+        "I really want [[a good return policy in case the loft is wrong]]."
+      ]
+    },
+    {
+      "id": "pillow_017",
+      "gender": "non-binary",
+      "background": "Person with recurring neck strain who keeps trying new pillows and wants one that finally stabilizes the cervical area.",
+      "ground_truth_need": "They need a cervical/neck-support pillow that keeps the neck aligned and reduces strain, especially when they roll between back and side. The dealbreaker is a pillow that feels good for a week then becomes lumpy or uneven. Second priority is targeted neck support\u2014either a contour or a roll design\u2014without pushing the head too far forward. They prefer a medium loft with consistent firmness and materials that hold shape. They want a washable cover and reasonable durability (at least 18\u201324 months). Budget: target $65, hard max $110; they\u2019ll pay more for shape retention and consistent support.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[it can\u2019t get lumpy or uneven after a short time]].",
+        "I need [[real cervical support for my neck]].",
+        "It should work for [[switching between back and side]].",
+        "I don\u2019t want [[a design that forces my chin forward]].",
+        "I\u2019d like [[a cover I can wash]].",
+        "I\u2019m aiming for [[around $65, max $110]].",
+        "I want [[shape retention for at least 18\u201324 months]]."
+      ]
+    },
+    {
+      "id": "pillow_018",
+      "gender": "male",
+      "background": "Practical shopper replacing an old down pillow that stains and runs hot, and wants a cleaner setup with protection.",
+      "ground_truth_need": "He needs a bed pillow that stays cooler and more supportive than his current down pillow, plus a protection plan that doesn\u2019t ruin breathability. The dealbreaker is waking up sweaty and overheating at the head/neck. Second priority is maintaining hygiene\u2014he wants either a washable pillow or a protector that prevents yellowing without feeling like plastic. He prefers medium-firm support for back sleeping, with a stable shape that doesn\u2019t clump. He\u2019s open to unusual constructions if they\u2019re easy to care for. Budget: target $120 for pillow + protector, hard max $170; he prioritizes cooling and cleanliness over \u201cluxury.\u201d",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My biggest issue is [[it needs to sleep cooler than what I have now]].",
+        "I also need [[a way to prevent staining without a plasticky barrier]].",
+        "I want [[medium-firm support]].",
+        "It should be good for [[back sleeping]].",
+        "I need [[a pillow that won\u2019t clump or shift into lumps]].",
+        "My budget is [[around $120 total, with a hard max of $170]].",
+        "I\u2019d prefer [[easy cleaning, either washable or with a good protector]]."
+      ]
+    },
+    {
+      "id": "pillow_019",
+      "gender": "female",
+      "background": "Latex convert who discovered the feel works for her neck and now wants a legitimately sourced replacement that lasts.",
+      "ground_truth_need": "She wants a latex bed pillow because it provides the best comfort and neck support she\u2019s experienced. The dealbreaker is a latex pillow that crumbles quickly or loses elasticity; she wants durable latex that holds up over years. Second priority is softness with buoyant support\u2014she wants \u201cspringy\u201d rather than sinking foam. She prefers a breathable cover and moderate loft for mixed sleeping positions. Odor should be minimal, and materials should be clearly described (natural latex preferred). She wants the option to wash the cover and keep the pillow clean. Budget: target $110, hard max $180; she\u2019ll pay for verified quality and longevity.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "I specifically want [[a latex pillow with that springy support]].",
+        "The next priority is [[durability so it doesn\u2019t crumble or lose bounce]].",
+        "I want [[softness without the \u201csinky\u201d memory foam feel]].",
+        "I prefer [[moderate loft for changing positions]].",
+        "I\u2019d like [[a breathable outer cover]].",
+        "My budget is [[around $110, with a hard max of $180]].",
+        "I\u2019d prefer [[clear labeling on latex type and materials]]."
+      ]
+    },
+    {
+      "id": "pillow_020",
+      "gender": "unspecified",
+      "background": "Gift-giver trying to replace a parent\u2019s old favorite feather pillow that burst in the wash, with limited details to go on.",
+      "ground_truth_need": "They need a replacement feather pillow that feels old-school: simple construction, substantial feather fill, and a comforting, slightly dense heft. The dealbreaker is modern \u201cdown-like\u201d pillows that feel too airy or uniform and don\u2019t mimic real feathers. Second priority is durability\u2014especially a strong shell and stitching that can tolerate careful washing or at least regular use without leaking feathers. They want king-sized or longer-than-standard dimensions if possible, since the original felt oversized. They\u2019d like minimal decorative gussets and a plain look. Budget: target $120, hard max $200; they\u2019ll pay for authenticity and build quality.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The main goal is [[a real feather pillow feel, not a \u201cdown-alternative\u201d substitute]].",
+        "I need [[a durable shell so it won\u2019t explode or leak feathers]].",
+        "I\u2019m hoping for [[an oversized or king-like size]].",
+        "I prefer [[a simple, plain construction without fancy styling]].",
+        "It should have [[a substantial feather fill that feels slightly dense]].",
+        "My budget is [[around $120, with a hard max of $200]].",
+        "I\u2019d like [[something that can handle careful cleaning over time]]."
+      ]
+    },
+    {
+      "id": "pillow_021",
+      "gender": "female",
+      "background": "New parent doing night feeds who tries to nap in short bursts and wakes up with neck pain from awkward angles.",
+      "ground_truth_need": "She needs a supportive bed pillow that keeps her neck aligned during short, broken sleep, mostly on her side and sometimes semi-upright. The dealbreaker is a pillow that collapses and forces her head downward, triggering neck pain. Second priority is adjustability so she can change loft depending on whether she\u2019s side sleeping or propped slightly. She prefers breathable materials because she runs warm during night feeds, and a removable washable cover for frequent cleanup. She dislikes strong chemical odors and overly tall pillows. Budget: target $75, hard max $120; she\u2019ll pay more only if it reliably prevents neck pain.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The biggest thing is [[it must keep my neck from hurting when I sleep on my side]].",
+        "I also need [[a pillow that won\u2019t collapse flat during the night]].",
+        "Ideally it has [[adjustable loft so I can tweak the height]].",
+        "I\u2019d like [[breathable materials since I get warm easily]].",
+        "I need [[a removable cover I can wash often]].",
+        "I\u2019m aiming for [[around $75, with a hard max of $120]].",
+        "Please avoid [[anything with a strong chemical smell]]."
+      ]
+    },
+    {
+      "id": "pillow_022",
+      "gender": "male",
+      "background": "Runner rehabbing a shoulder issue who sleeps mostly on his back and needs predictable support without extra bulk.",
+      "ground_truth_need": "He wants a low-profile pillow for back sleeping that keeps his head neutral and doesn\u2019t aggravate shoulder/upper-back tension. The dealbreaker is high loft that pushes his chin toward his chest. Second is consistent support that doesn\u2019t shift into lumps, with a gentle cradle rather than hard edges. He prefers a cooler-sleeping construction and a washable cover. He\u2019s open to contoured shapes if they don\u2019t force him into one position. Budget: target $60, hard max $100; he values alignment more than plushness.",
+      "context_trail": [
+        "I need a new pillow.",
+        "My main priority is [[low loft so my head stays neutral on my back]].",
+        "I can\u2019t do [[anything that pushes my chin forward]].",
+        "I want [[support that stays even and doesn\u2019t turn lumpy]].",
+        "I prefer [[a cooler-sleeping material]].",
+        "I\u2019m open to [[a mild contour if it doesn\u2019t lock me in]].",
+        "My budget is [[around $60, max $100]].",
+        "I\u2019d like [[a washable cover for easier upkeep]]."
+      ]
+    },
+    {
+      "id": "pillow_023",
+      "gender": "female",
+      "background": "Apartment dweller sensitive to smells who has returned multiple foam products due to off-gassing headaches.",
+      "ground_truth_need": "She needs a bed pillow that does not have noticeable off-gassing or chemical odor, because it triggers headaches. Odor-free is the dealbreaker; she\u2019d rather choose a different fill than risk smells. Second priority is medium loft for side/back sleeping with enough support to prevent neck stiffness. She prefers breathable, hypoallergenic materials and a removable washable cover. She dislikes anything that sleeps hot or feels plasticky. Budget: target $90, hard max $140; she will pay for verified low-odor materials and a good return policy.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[no chemical smell or off-gassing]].",
+        "I need [[medium loft that works for side and back sleeping]].",
+        "I want [[support that helps avoid neck stiffness]].",
+        "I\u2019d like [[breathable materials so it doesn\u2019t sleep hot]].",
+        "I prefer [[hypoallergenic construction]].",
+        "I\u2019m aiming for [[around $90, with a hard max of $140]].",
+        "A plus would be [[an easy return policy if it doesn\u2019t work out]]."
+      ]
+    },
+    {
+      "id": "pillow_024",
+      "gender": "male",
+      "background": "Frequent road-tripper who naps in the car and wants something portable that won\u2019t leave him with a sore neck.",
+      "ground_truth_need": "He needs a compact travel pillow for car naps that supports his neck when his head tilts to the side. The dealbreaker is a pillow that slides around or doesn\u2019t stabilize his head, leading to a sore neck. Second priority is packability: it should be easy to stash in a backpack or car door pocket. He prefers breathable fabric and a cover that can be cleaned. He dislikes bulky designs that get in the way of seatbelts. Budget: target $35, hard max $60; he wants good support without paying premium prices.",
+      "context_trail": [
+        "I\u2019m looking for a travel pillow.",
+        "My main priority is [[support that keeps my head from tipping sideways in the car]].",
+        "It can\u2019t be [[something that slips around and won\u2019t stay put]].",
+        "I need [[compact size so it\u2019s easy to stash]].",
+        "I\u2019d like [[breathable fabric]].",
+        "I want [[a cover I can clean easily]].",
+        "My budget is [[around $35, max $60]].",
+        "Please avoid [[anything too bulky that interferes with a seatbelt]]."
+      ]
+    },
+    {
+      "id": "pillow_025",
+      "gender": "female",
+      "background": "Decor-focused renter refreshing a bedroom who wants coordinated pillows that look full but aren\u2019t stiff to lounge on.",
+      "ground_truth_need": "She wants decorative bed throw pillows (covers and inserts) that look plump and structured for styling, yet remain comfortable to lean on while reading. The dealbreaker is limp inserts that look deflated or get corner-sag quickly. Second priority is aesthetics: neutral tones with textured fabric, with covers that zip and wash well. She prefers inserts with a full fill for a \u201cdesigner\u201d look, and durable seams. Budget: target $30 per pillow, hard max $45 each; she prioritizes appearance first, then easy maintenance and comfort.",
+      "context_trail": [
+        "I\u2019m looking for decorative pillows.",
+        "The most important thing is [[they must look full and not deflate on the bed]].",
+        "I want [[a more textured, neutral look]].",
+        "I need [[zippered covers that I can wash]].",
+        "I prefer [[inserts that keep crisp corners]].",
+        "I\u2019d like [[seams that feel durable, not flimsy]].",
+        "I\u2019m aiming for [[around $30 each, with a hard max of $45]].",
+        "They should still be [[comfortable enough to lean against]]."
+      ]
+    },
+    {
+      "id": "pillow_026",
+      "gender": "male",
+      "background": "New CPAP user experimenting with sleep positions and frustrated that his current pillow pushes the mask out of place.",
+      "ground_truth_need": "He needs a CPAP-friendly bed pillow that won\u2019t break the mask seal when he sleeps on his side. The dealbreaker is mask shifting or leaks caused by pillow pressure against the mask. Second priority is adequate neck support and loft for side sleeping without forcing him onto his back. He prefers a shape that accommodates the mask\u2014cutouts or a supportive edge\u2014and breathable materials to reduce heat. A washable cover is important for hygiene. Budget: target $85, hard max $140; he\u2019ll pay for fewer leaks and better sleep continuity.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My top priority is [[CPAP compatibility so my mask doesn\u2019t get pushed and leak]].",
+        "I need [[a shape that keeps pressure off the mask when I\u2019m on my side]].",
+        "It should still give [[proper neck support for side sleeping]].",
+        "I\u2019d like [[breathable materials since I get warm]].",
+        "I want [[a cover I can wash regularly]].",
+        "My budget is [[around $85, with a hard max of $140]].",
+        "Please avoid [[pillows that force me to sleep only on my back]]."
+      ]
+    },
+    {
+      "id": "pillow_027",
+      "gender": "female",
+      "background": "Pet owner with mild allergies who wants a body pillow for side sleeping and cuddling that doesn\u2019t turn into a lumpy tube.",
+      "ground_truth_need": "She needs a full-length body pillow that stays evenly filled and supportive for side sleeping, knee support, and hugging. The dealbreaker is clumping or shifting fill that creates thin spots and lumps. Second priority is softness against skin with breathable fabric, plus a washable cover to handle pet hair. She prefers medium firmness and enough length to support her knees and ankles. She dislikes noisy materials and overly slick covers. Budget: target $50, hard max $85; she values even fill and washability over brand.",
+      "context_trail": [
+        "I\u2019m looking for a body pillow.",
+        "The main thing is [[it can\u2019t get lumpy or develop thin spots]].",
+        "I need [[full length so it supports my knees and ankles]].",
+        "I want [[a washable cover because of pet hair]].",
+        "I prefer [[medium firmness for side sleeping support]].",
+        "I\u2019d like [[a breathable fabric that feels soft on skin]].",
+        "My budget is [[around $50, max $85]].",
+        "Please avoid [[noisy or crinkly materials]]."
+      ]
+    },
+    {
+      "id": "pillow_028",
+      "gender": "unspecified",
+      "background": "Thrifty shopper furnishing a guest room who wants decent comfort without overspending on something used occasionally.",
+      "ground_truth_need": "They need two guest-room bed pillows that feel comfortable to a wide range of sleepers and hold up to occasional use. The dealbreaker is pillows that arrive flat or feel cheap and bumpy. Second priority is versatile medium feel\u2014neither too high nor too low\u2014so guests don\u2019t complain. They prefer machine-washable or at least easy-care protectors, and they want standard size for common pillowcases. Budget: target $40 for two, hard max $60 total; value and versatility matter most.",
+      "context_trail": [
+        "I\u2019m looking for pillows for a guest room.",
+        "My main priority is [[keeping the total cost low since they\u2019re for guests]].",
+        "I need [[a medium feel that works for most people]].",
+        "They can\u2019t be [[flat or cheap-feeling out of the box]].",
+        "I want [[standard size so cases fit easily]].",
+        "I\u2019d like [[easy-care washing or protectors]].",
+        "I\u2019m trying to keep it [[around $40 for two, max $60 total]].",
+        "I prefer [[something that won\u2019t lose shape with light use]]."
+      ]
+    },
+    {
+      "id": "pillow_029",
+      "gender": "male",
+      "background": "Broad-shouldered side sleeper who often wakes with a numb arm and thinks his pillow isn\u2019t filling the shoulder gap.",
+      "ground_truth_need": "He needs a high-loft side-sleeper pillow that maintains height to fill a larger shoulder gap and reduce neck strain and arm numbness. The dealbreaker is low loft or fast compression that leaves his head tilted downward. Second priority is firm, supportive structure that still feels comfortable\u2014not rock hard. He prefers breathable materials because he runs warm, and he wants durability and consistent loft over time. He dislikes overly squishy down-alternatives that collapse. Budget: target $95, hard max $150; he\u2019ll pay for stable loft and alignment.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The main priority is [[high loft that fills the gap for broad-shoulder side sleeping]].",
+        "I can\u2019t use [[anything that compresses and leaves my head tilted down]].",
+        "I need [[firm support rather than super-squishy fill]].",
+        "It should help with [[neck alignment to reduce numbness]].",
+        "I prefer [[breathable materials]].",
+        "My budget is [[around $95, with a hard max of $150]].",
+        "I want [[loft that stays consistent over time]]."
+      ]
+    },
+    {
+      "id": "pillow_030",
+      "gender": "female",
+      "background": "Remote worker who lounges on the couch between meetings and wants a supportive lap/desk pillow for a laptop.",
+      "ground_truth_need": "She needs a lap desk pillow that stabilizes a laptop comfortably on the couch without overheating her legs. The dealbreaker is instability\u2014if the surface wobbles or sags, it\u2019s useless. Second priority is comfort: soft underside that doesn\u2019t dig into thighs, with breathable materials to reduce heat buildup. She prefers a size that fits a 13\u201315 inch laptop and a cover that\u2019s easy to clean. She dislikes heavy, bulky designs. Budget: target $45, hard max $75; stability matters most, then comfort and heat management.",
+      "context_trail": [
+        "I\u2019m looking for a lap pillow for my laptop.",
+        "The most important thing is [[a stable surface that doesn\u2019t wobble or sag]].",
+        "I need [[a size that works for a 13\u201315 inch laptop]].",
+        "I want [[a soft underside that\u2019s comfortable on my legs]].",
+        "It should be [[breathable so it doesn\u2019t get too hot]].",
+        "I\u2019d like [[a cover that\u2019s easy to clean]].",
+        "My budget is [[around $45, max $75]].",
+        "Please avoid [[anything super heavy or bulky]]."
+      ]
+    },
+    {
+      "id": "pillow_031",
+      "gender": "male",
+      "background": "Minimalist who dislikes clutter and wants a single versatile pillow that works for sleep and occasional floor lounging.",
+      "ground_truth_need": "He wants one versatile pillow that supports sleep (mostly back, sometimes side) and is sturdy enough for occasional floor lounging. The dealbreaker is a pillow that loses shape quickly or becomes misshapen when used outside the bed. Second priority is medium loft and medium-firm support that won\u2019t strain his neck. He prefers durable, simple materials, easy to keep clean with a washable cover. He dislikes overly plush, decorative options and wants something low-maintenance. Budget: target $55, hard max $90; he values durability and versatility over premium branding.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main priority is [[durability so it keeps its shape even with regular use]].",
+        "I want [[one pillow that works for both sleeping and occasional lounging]].",
+        "I prefer [[medium loft]].",
+        "I\u2019m looking for [[medium-firm support]].",
+        "I\u2019d like [[a washable cover for low maintenance]].",
+        "My budget is [[around $55, with a hard max of $90]].",
+        "Please avoid [[anything overly decorative or fussy]]."
+      ]
+    },
+    {
+      "id": "pillow_032",
+      "gender": "female",
+      "background": "Person with migraines who notices sleep setup can trigger headaches and wants gentler, predictable support.",
+      "ground_truth_need": "She needs a pillow that supports her neck without creating pressure points that can contribute to morning headaches. The dealbreaker is a firm ridge or hard spot that presses into her head/neck. Second priority is consistent alignment for back and side sleeping, with a medium loft that doesn\u2019t overextend her neck. She prefers breathable materials and low-odor construction, plus a washable cover. She is cautious and wants a good return window. Budget: target $85, hard max $140; she\u2019ll pay for comfort predictability and fewer headache mornings.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The main thing is [[no pressure points that can trigger morning headaches]].",
+        "I need [[even neck support that feels gentle, not hard-edged]].",
+        "It should work for [[back and side sleeping]].",
+        "I prefer [[medium loft so my neck isn\u2019t overextended]].",
+        "I\u2019d like [[low-odor materials]].",
+        "My budget is [[around $85, with a hard max of $140]].",
+        "A big plus is [[a solid return window if it doesn\u2019t help]]."
+      ]
+    },
+    {
+      "id": "pillow_033",
+      "gender": "non-binary",
+      "background": "Eco-minded shopper who tries to avoid animal products and wants a pillow that still feels premium and supportive.",
+      "ground_truth_need": "They want a vegan bed pillow with premium feel and reliable neck support for side/back sleeping. The dealbreaker is any animal-derived fill (down, feathers, wool, silk). Second priority is performance: it must hold loft and not flatten quickly, with a medium feel. They prefer certified materials and a breathable cover, plus easy cleaning via washable cover. They dislike overly fluffy pillows that collapse and cheap polyester that clumps. Budget: target $100, hard max $160; they will pay for verified vegan materials and durability.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[it must be fully vegan with no animal-derived materials]].",
+        "I need [[loft that holds up and doesn\u2019t flatten quickly]].",
+        "I\u2019m aiming for [[a medium feel for side and back sleep]].",
+        "I\u2019d like [[breathable materials]].",
+        "I prefer [[some kind of certification or clear material sourcing]].",
+        "My budget is [[around $100, with a hard max of $160]].",
+        "I want [[a washable cover for easier care]]."
+      ]
+    },
+    {
+      "id": "pillow_034",
+      "gender": "female",
+      "background": "Small-stature stomach sleeper who struggles because most pillows are too tall and make her neck feel kinked.",
+      "ground_truth_need": "She needs an ultra-low-loft pillow suitable for stomach sleeping, ideally soft and compressible without springing her head upward. The dealbreaker is any pillow that\u2019s too tall or resilient, which kinks her neck. Second priority is softness that still feels smooth and not lumpy. She prefers breathable materials and minimal heat retention. She wants a washable cover and low-odor materials. Budget: target $45, hard max $75; she cares more about correct loft than premium materials.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The most important thing is [[very low loft for stomach sleeping]].",
+        "I can\u2019t use [[anything that springs back and keeps my head too high]].",
+        "I want [[a soft feel that compresses easily]].",
+        "It should be [[smooth and not lumpy]].",
+        "I prefer [[breathable materials]].",
+        "My budget is [[around $45, max $75]].",
+        "I\u2019d like [[low odor and a washable cover]]."
+      ]
+    },
+    {
+      "id": "pillow_035",
+      "gender": "male",
+      "background": "Side sleeper who hates the \u201clocked-in\u201d feeling of contour pillows and wants classic shape with better support.",
+      "ground_truth_need": "He needs a traditional-shape pillow (not deeply contoured) that still provides strong neck support for side sleeping. The dealbreaker is a sculpted contour that forces his head into one spot. Second priority is supportive loft that stays consistent, preferably adjustable fill so he can fine-tune height. He prefers a cooler-sleeping pillow with a washable cover. He dislikes pillows that feel overly squishy and lose structure. Budget: target $80, hard max $130; he values classic feel with upgraded support.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[no deep contour that locks my head into one position]].",
+        "I need [[strong side-sleeper neck support in a classic shape]].",
+        "I want [[loft that stays consistent through the night]].",
+        "Ideally it has [[adjustable fill so I can tweak the height]].",
+        "I prefer [[something that doesn\u2019t sleep hot]].",
+        "My budget is [[around $80, with a hard max of $130]].",
+        "I\u2019d like [[a washable cover for maintenance]]."
+      ]
+    },
+    {
+      "id": "pillow_036",
+      "gender": "female",
+      "background": "Chronic snorer trying to change sleep position and wants help staying on her side comfortably.",
+      "ground_truth_need": "She needs a pillow setup that encourages side sleeping comfortably, aiming to reduce snoring by avoiding back sleeping. The dealbreaker is sliding onto her back because the pillow doesn\u2019t support her position. Second priority is stable side-sleeper support with enough loft and firmness to keep alignment. She prefers a breathable feel and a washable cover. She\u2019s open to a body pillow if it helps maintain side posture, but she doesn\u2019t want something huge. Budget: target $70, hard max $120; she prioritizes side-sleep stability over luxury fabric.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main goal is [[help staying on my side instead of rolling onto my back]].",
+        "I need [[enough loft and firmness for stable side sleeping]].",
+        "It can\u2019t be [[something that lets me slide out of position easily]].",
+        "I\u2019m open to [[a body pillow if it helps maintain posture]].",
+        "I\u2019d like [[breathable materials]].",
+        "My budget is [[around $70, with a hard max of $120]].",
+        "I want [[a washable cover for easy upkeep]]."
+      ]
+    },
+    {
+      "id": "pillow_037",
+      "gender": "male",
+      "background": "Tall sleeper who uses a weighted blanket and wants a pillow that won\u2019t feel swallowed or flattened under extra bedding pressure.",
+      "ground_truth_need": "He needs a pillow that maintains loft and support even with a heavy blanket and a larger head/neck frame. The dealbreaker is compression that turns the pillow into a flat pad under weight. Second priority is firm, supportive structure for side/back sleeping with adequate height. He prefers breathable construction to avoid heat buildup under the weighted blanket and a durable cover that can be washed. He dislikes overly plush fills that migrate. Budget: target $110, hard max $170; he\u2019ll pay for compression resistance and consistent loft.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The biggest thing is [[it must resist flattening even under heavier bedding]].",
+        "I need [[enough loft and firmness for my larger frame]].",
+        "It should work for [[side and back sleeping]].",
+        "I prefer [[breathable materials since I can overheat]].",
+        "I want [[fill that won\u2019t migrate and leave thin spots]].",
+        "My budget is [[around $110, with a hard max of $170]].",
+        "A plus would be [[a washable cover for long-term care]]."
+      ]
+    },
+    {
+      "id": "pillow_038",
+      "gender": "female",
+      "background": "Athlete who uses icing/heat for recovery and wants a reusable hot/cold pillow pack that\u2019s comfortable to rest on.",
+      "ground_truth_need": "She needs a reusable hot/cold therapy pillow pack that conforms comfortably to sore areas (neck, shoulder, knee) without feeling like a rigid brick. The dealbreaker is a pack that becomes rock-hard when frozen or heats unevenly and feels unsafe. Second priority is a soft, comfortable outer surface and a size that drapes well over joints. She wants a durable, leak-resistant build and an easily washable sleeve. Budget: target $40, hard max $70; she prioritizes comfort and safe temperature behavior over fancy features.",
+      "context_trail": [
+        "I\u2019m looking for a hot/cold pillow pack.",
+        "The dealbreaker is [[it can\u2019t get rock-hard when frozen or heat unevenly]].",
+        "I need [[something that conforms to my neck/shoulder comfortably]].",
+        "I want [[a soft outer surface that feels good on skin]].",
+        "It should be [[durable and not prone to leaking]].",
+        "I\u2019d like [[a washable sleeve or cover]].",
+        "My budget is [[around $40, max $70]].",
+        "I prefer [[a size that drapes over joints instead of sliding off]]."
+      ]
+    },
+    {
+      "id": "pillow_039",
+      "gender": "non-binary",
+      "background": "Person sharing a bed with a light sleeper and wants a pillow that doesn\u2019t require loud fluffing or constant adjustments.",
+      "ground_truth_need": "They need a low-maintenance pillow that stays comfortable without frequent fluffing or noisy material movement, because their partner is a light sleeper. The dealbreaker is a pillow that shifts, crackles, or needs constant re-shaping. Second priority is consistent support for side/back sleeping with a medium feel. They prefer breathable fabrics and a washable cover. They dislike buckwheat-style noise and slippery covers that move around. Budget: target $75, hard max $120; quiet, stable comfort matters more than premium aesthetics.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The main priority is [[quiet, stable comfort that doesn\u2019t need constant fluffing]].",
+        "I can\u2019t do [[noisy fills that rustle or crackle at night]].",
+        "I want [[consistent support for side and back sleeping]].",
+        "I prefer [[a medium feel, not super firm]].",
+        "I\u2019d like [[breathable fabric]].",
+        "My budget is [[around $75, max $120]].",
+        "Please avoid [[slippery covers that slide around]]."
+      ]
+    },
+    {
+      "id": "pillow_040",
+      "gender": "female",
+      "background": "Hair-care enthusiast who sleeps with styled hair and wants a pillowcase-friendly pillow that won\u2019t create dents or frizz.",
+      "ground_truth_need": "She needs a pillow that supports her comfortably while minimizing hair creases and frizz, especially when sleeping on her side. The dealbreaker is a pillow surface that grabs hair or creates harsh dents overnight. Second priority is compatibility with satin/silk pillowcases\u2014she needs a pillow shape and loft that works well with them and doesn\u2019t cause slipping. She prefers medium loft with gentle support, breathable materials, and a removable washable cover under the satin case. Budget: target $90, hard max $140; she prioritizes hair-friendliness and comfort balance.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main priority is [[a surface/feel that won\u2019t mess up my hair with dents and frizz]].",
+        "I need [[it to work well with satin or silk pillowcases]].",
+        "I prefer [[medium loft for side sleeping comfort]].",
+        "I want [[gentle support rather than a super firm block]].",
+        "I\u2019d like [[breathable materials]].",
+        "My budget is [[around $90, with a hard max of $140]].",
+        "I\u2019d like [[a washable cover beneath my pillowcase]]."
+      ]
+    },
+    {
+      "id": "pillow_041",
+      "gender": "male",
+      "background": "Frequent flyer who tries to sleep on planes and is tired of neck pillows that collapse the moment he nods off.",
+      "ground_truth_need": "He needs a travel neck pillow for long flights that keeps his head stable without slumping forward or sideways. The dealbreaker is any pillow that collapses or shifts so his neck snaps into a bad angle. Second priority is comfort against the skin\u2014no scratchy seams\u2014and a shape that supports the jawline without feeling like a hard brace. He wants it compact enough to clip to a backpack and prefers a washable cover because he travels often. Budget: target $50, hard max $85; he\u2019ll pay more only if support is clearly better and durable.",
+      "context_trail": [
+        "I\u2019m looking for a travel pillow.",
+        "The most important thing is [[it must keep my head from flopping around when I sleep sitting up]].",
+        "I can\u2019t use [[anything that collapses or slides out of place]].",
+        "I want [[support that doesn\u2019t feel like a hard brace on my jaw]].",
+        "It should be [[comfortable fabric with no scratchy seams]].",
+        "I\u2019d like [[a cover that I can wash]].",
+        "My budget is [[around $50, with a hard max of $85]].",
+        "Ideally it\u2019s [[easy to carry or clip onto a bag]]."
+      ]
+    },
+    {
+      "id": "pillow_042",
+      "gender": "female",
+      "background": "Side sleeper who keeps buying inexpensive pillows and hates how quickly they flatten and stop supporting her neck.",
+      "ground_truth_need": "She needs a durable bed pillow for side sleeping that maintains loft and doesn\u2019t go flat within a few months. The dealbreaker is rapid flattening, because it leads to neck pain and restless sleep. Second priority is a supportive but not rock-hard feel\u2014she wants her head cradled while keeping alignment. She\u2019s open to down-alternative, latex, or buckwheat if it truly lasts, and she prefers a breathable cover. Budget: target $60, hard max $90; she\u2019s value-focused and prioritizes longevity over premium branding.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[a pillow that goes flat quickly]].",
+        "I need [[good support for side sleeping so my neck stays aligned]].",
+        "I prefer [[supportive but not rock-hard firmness]].",
+        "I\u2019m open to [[different fills if they last longer]].",
+        "I\u2019d like [[something that doesn\u2019t sleep too hot]].",
+        "My budget is [[around $60, with a hard max of $90]].",
+        "I prefer [[a breathable cover]]."
+      ]
+    },
+    {
+      "id": "pillow_043",
+      "gender": "non-binary",
+      "background": "Hot sleeper who wakes up to flip the pillow repeatedly and wants a cooler option without gimmicky marketing.",
+      "ground_truth_need": "They need a bed pillow that stays cool through the night, because heat buildup wakes them up multiple times. The dealbreaker is a pillow that starts cool then traps heat and becomes warm after 20\u201330 minutes. Second priority is medium support for back and side sleeping, with a consistent feel that doesn\u2019t bunch up. They prefer breathable materials and a washable cover. Budget: target $80, hard max $130; they\u2019ll pay more if cooling is truly noticeable and not just a thin \u201ccooling\u201d fabric.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main priority is [[it needs to stay cool all night, not just at first]].",
+        "Please avoid [[anything that heat-soaks and gets warm quickly]].",
+        "I need [[support that works for both back and side sleeping]].",
+        "I prefer [[a consistent feel that doesn\u2019t bunch up]].",
+        "I\u2019d like [[a washable cover]].",
+        "My budget is [[around $80, with a hard max of $130]].",
+        "I want [[breathable materials rather than \u201ccooling\u201d gimmicks]]."
+      ]
+    },
+    {
+      "id": "pillow_044",
+      "gender": "male",
+      "background": "Back sleeper with neck stiffness who wants a pillow that supports the neck without forcing an awkward head tilt.",
+      "ground_truth_need": "He needs a bed pillow with real neck support for back sleeping, keeping his head neutral and reducing morning stiffness. The dealbreaker is a pillow that\u2019s too tall or pushes his chin forward. Second priority is steady support that doesn\u2019t form lumps and holds shape over time. He prefers a cooler-sleeping pillow with a removable washable cover and minimal odor. Budget: target $70, hard max $120; he\u2019s willing to pay for alignment and consistent support.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The main thing is [[proper neck support when I sleep on my back]].",
+        "I can\u2019t use [[a pillow that\u2019s too high and pushes my chin forward]].",
+        "I need [[support that stays even and doesn\u2019t turn lumpy]].",
+        "I\u2019d like [[something that holds its shape over time]].",
+        "I prefer [[minimal odor materials]].",
+        "My budget is [[around $70, max $120]].",
+        "A plus would be [[a removable cover I can wash]]."
+      ]
+    },
+    {
+      "id": "pillow_045",
+      "gender": "female",
+      "background": "Person who loves the feel of down but is tired of feathers poking through and wants something better constructed.",
+      "ground_truth_need": "She wants a down or down-feel pillow that is soft and moldable but built well enough to prevent feather pokes and leakage. The dealbreaker is quills poking through or fill leaking out, since it becomes annoying and messy. Second priority is a balanced loft that works for side and back sleeping, with easy fluffing that rebounds. She prefers a breathable shell and a protector-friendly design for cleanliness. Budget: target $140, hard max $220; she\u2019ll pay for higher-quality construction and comfort that feels like true down.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[no feather pokes or leaking fill]].",
+        "I want [[a down-like soft, moldable feel]].",
+        "It should work for [[side and back sleeping]].",
+        "I\u2019d like [[good loft that fluffs back up]].",
+        "I prefer [[a breathable shell]].",
+        "My budget is [[around $140, with a hard max of $220]].",
+        "I want [[something that pairs well with a protector for cleanliness]]."
+      ]
+    },
+    {
+      "id": "pillow_046",
+      "gender": "male",
+      "background": "Value shopper buying pillows for a new apartment who wants solid sleep quality without getting upsold into luxury pricing.",
+      "ground_truth_need": "He needs two bed pillows for everyday sleep that feel supportive and don\u2019t go flat quickly, but he is price-sensitive. The dealbreaker is paying premium prices for pillows that feel no better than basic ones. Second priority is durable loft retention for side/back sleeping with a medium feel. He prefers easy-care options like washable covers and standard sizing for common pillowcases. Budget: target $80 total, hard max $110 for both; he wants the best quality-per-dollar and is flexible on materials.",
+      "context_trail": [
+        "I\u2019m looking for bed pillows.",
+        "My top priority is [[keeping the total cost reasonable for two pillows]].",
+        "I need [[something that won\u2019t go flat quickly]].",
+        "I prefer [[a medium feel for side and back sleeping]].",
+        "I want [[standard size so cases fit easily]].",
+        "I\u2019d like [[easy-care washing or washable covers]].",
+        "My budget is [[around $80 total, with a hard max of $110]].",
+        "Please avoid [[overpriced \u201cluxury\u201d options with no clear benefit]]."
+      ]
+    },
+    {
+      "id": "pillow_047",
+      "gender": "female",
+      "background": "Combination sleeper who keeps changing positions and wants an adjustable pillow to dial in loft without buying multiple pillows.",
+      "ground_truth_need": "She needs an adjustable-fill bed pillow so she can tune loft for side and back sleeping as she shifts during the night. The dealbreaker is a fixed-height pillow that\u2019s either too tall or too flat, causing neck discomfort. Second priority is a fill that stays evenly distributed and doesn\u2019t clump, with a comfortable medium support. She prefers breathable construction and a washable cover. Budget: target $95, hard max $150; she\u2019ll pay for adjustability that actually works and doesn\u2019t become lumpy.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The main thing is [[I need adjustable loft so I can change the height]].",
+        "I can\u2019t use [[a fixed pillow that\u2019s either too tall or too flat]].",
+        "It should work for [[both side and back sleeping]].",
+        "I want [[fill that stays even and doesn\u2019t clump]].",
+        "I\u2019d like [[a breathable build]].",
+        "My budget is [[around $95, with a hard max of $150]].",
+        "A plus is [[a washable cover]]."
+      ]
+    },
+    {
+      "id": "pillow_048",
+      "gender": "non-binary",
+      "background": "Person curious about buckwheat pillows and willing to try something different if it improves alignment and reduces overheating.",
+      "ground_truth_need": "They want a buckwheat pillow because they\u2019ve heard it can stay cool and provide customizable support for neck alignment. The dealbreaker is excessive noise or shifting that wakes them up when they move. Second priority is adjustability\u2014being able to remove hulls to set the right loft for side/back sleeping. They want a durable inner liner that won\u2019t leak hulls and a washable outer cover. Budget: target $70, hard max $110; they\u2019ll try buckwheat if the construction is solid and the sound is manageable.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The main priority is [[trying a buckwheat pillow for cooler, supportive sleep]].",
+        "I can\u2019t deal with [[a pillow that\u2019s so noisy it wakes me up when I move]].",
+        "I need [[adjustable loft by removing some fill]].",
+        "It should work for [[side and back sleeping]].",
+        "I want [[an inner liner that won\u2019t leak hulls]].",
+        "My budget is [[around $70, max $110]].",
+        "I\u2019d like [[a washable outer cover]]."
+      ]
+    },
+    {
+      "id": "pillow_049",
+      "gender": "female",
+      "background": "Latex fan who liked the feel once and now wants a replacement that\u2019s breathable and long-lasting.",
+      "ground_truth_need": "She wants a latex bed pillow that feels buoyant and supportive while sleeping cooler than dense memory foam. The dealbreaker is a pillow that loses elasticity or breaks down quickly. Second priority is medium loft suitable for side and back sleeping, with a breathable cover to help with temperature. She prefers clear material labeling and minimal odor. Budget: target $120, hard max $180; she\u2019ll pay for durable latex and consistent support.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main priority is [[a latex pillow with buoyant support]].",
+        "I need [[durability so it doesn\u2019t lose bounce or break down fast]].",
+        "I prefer [[medium loft for side and back sleeping]].",
+        "I want [[a cooler-sleeping feel than memory foam]].",
+        "I\u2019d like [[clear labeling on materials]].",
+        "My budget is [[around $120, with a hard max of $180]].",
+        "Please avoid [[strong odors]]."
+      ]
+    },
+    {
+      "id": "pillow_050",
+      "gender": "male",
+      "background": "Guest-room host who wants simple, reliable pillows that won\u2019t embarrass him when visitors complain about flat bedding.",
+      "ground_truth_need": "He needs guest-room bed pillows that feel comfortable to most sleepers and don\u2019t arrive thin or flatten quickly. The dealbreaker is a pillow that feels cheap, flat, or lumpy, leading to guest complaints. Second priority is a middle-of-the-road support level and standard sizing for easy case matching. He prefers easy-care covers or protectors since guests vary, and he wants reasonable durability with occasional use. Budget: target $60 for two, hard max $90 total; he prioritizes broad comfort and value.",
+      "context_trail": [
+        "I\u2019m looking for pillows for a guest room.",
+        "The main thing is [[they can\u2019t feel flat or cheap to guests]].",
+        "I need [[a versatile medium support level]].",
+        "I want [[standard size so cases fit]].",
+        "It should be [[comfortable for different sleep positions]].",
+        "I\u2019d like [[easy-care washing or protectors]].",
+        "My budget is [[around $60 for two, with a hard max of $90 total]].",
+        "I prefer [[something that won\u2019t get lumpy with light use]]."
+      ]
+    },
+    {
+      "id": "pillow_051",
+      "gender": "female",
+      "background": "Side sleeper who likes a plush feel but keeps waking with shoulder soreness when her pillow isn\u2019t supportive enough.",
+      "ground_truth_need": "She needs a side-sleeper pillow that feels plush on top but provides enough underlying support to keep her head and neck aligned and reduce shoulder soreness. The dealbreaker is a pillow that feels soft initially but collapses under her head. Second priority is adequate loft for side sleeping without being excessively tall. She prefers a breathable build to avoid overheating and a washable cover. Budget: target $85, hard max $130; she\u2019ll pay for a plush-but-supportive balance that lasts.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The biggest thing is [[plush comfort that still supports my neck for side sleeping]].",
+        "I can\u2019t use [[a pillow that collapses once I lay on it]].",
+        "I need [[enough loft to prevent shoulder soreness]].",
+        "I prefer [[a breathable feel so I don\u2019t overheat]].",
+        "I\u2019d like [[a washable cover]].",
+        "My budget is [[around $85, with a hard max of $130]].",
+        "I want [[support that stays consistent over time]]."
+      ]
+    },
+    {
+      "id": "pillow_052",
+      "gender": "unspecified",
+      "background": "Person buying a pillow and protector together and wants to avoid spending on extras that don\u2019t improve sleep.",
+      "ground_truth_need": "They need a bed pillow plus a pillow protector/cover purchased together with a clear price limit. The dealbreaker is exceeding budget for a small improvement, so cost control is primary. Second priority is a pillow that doesn\u2019t go flat quickly and provides comfortable support for side/back sleeping. They prefer easy-care washing for the protector and standard sizing. They are flexible on materials and mainly want dependable comfort and durability. Budget: target $65 total, hard max $75 total; they want value and practicality over luxury branding.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main priority is [[a pillow plus a cover/protector under $75 total]].",
+        "I need [[something that won\u2019t go flat quickly]].",
+        "I prefer [[comfortable support for side and back sleeping]].",
+        "I want [[standard size so it\u2019s easy to fit covers]].",
+        "I\u2019d like [[a protector that\u2019s easy to wash]].",
+        "I\u2019m aiming for [[about $65 total, with a hard max of $75]].",
+        "Please avoid [[paying extra for features that don\u2019t change comfort]]."
+      ]
+    },
+    {
+      "id": "pillow_053",
+      "gender": "male",
+      "background": "Stomach sleeper who hates thick pillows and wants something thin and soft that won\u2019t strain his neck.",
+      "ground_truth_need": "He needs a low-loft pillow designed for stomach sleeping that compresses easily and keeps his neck neutral. The dealbreaker is a tall pillow that forces his head to one side and causes neck strain. Second priority is softness without lumpiness, and he prefers a cooler-sleeping pillow with minimal odor. A washable cover is helpful. Budget: target $40, hard max $70; he prioritizes correct loft and comfort over premium materials.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The most important thing is [[very low loft for stomach sleeping]].",
+        "I can\u2019t use [[a thick pillow that strains my neck]].",
+        "I want [[softness that compresses easily]].",
+        "It should be [[smooth and not lumpy]].",
+        "I prefer [[a cooler-sleeping feel]].",
+        "My budget is [[around $40, max $70]].",
+        "Please avoid [[strong chemical smells]]."
+      ]
+    },
+    {
+      "id": "pillow_054",
+      "gender": "female",
+      "background": "Couch lounger who uses throw pillows daily and wants inserts that keep a crisp look instead of turning into sad pancakes.",
+      "ground_truth_need": "She needs throw pillow inserts that stay full and supportive for everyday lounging on the couch. The dealbreaker is inserts that lose volume and look saggy in the corners. Second priority is comfort for leaning against while watching TV, so the fill should be supportive but not stiff. She prefers covers that zip and can be washed, and she wants standard sizes that match common covers. Budget: target $25 per insert, hard max $40 each; she values shape retention most.",
+      "context_trail": [
+        "I\u2019m looking for throw pillow inserts.",
+        "The main thing is [[inserts that stay full and don\u2019t get saggy corners]].",
+        "I need [[shape retention even with daily couch use]].",
+        "They should be [[comfortable enough to lean on]].",
+        "I want [[standard sizes that fit common covers]].",
+        "I\u2019d like [[covers that zip and can be washed]].",
+        "My budget is [[around $25 each, with a hard max of $40]].",
+        "Please avoid [[inserts that feel limp right away]]."
+      ]
+    },
+    {
+      "id": "pillow_055",
+      "gender": "non-binary",
+      "background": "Restless sleeper exploring neck-support options and hoping a more structured pillow reduces morning aches.",
+      "ground_truth_need": "They need a pillow with noticeable neck support that improves alignment and reduces morning aches, especially when switching between back and side. The dealbreaker is a pillow that feels supportive at first but quickly forms dents or uneven spots. Second priority is a medium loft that keeps their head neutral and doesn\u2019t push the chin forward. They prefer breathable materials, a washable cover, and low odor. Budget: target $75, hard max $125; they\u2019ll pay for shape consistency and true neck support.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My top priority is [[real neck support that improves alignment]].",
+        "I can\u2019t deal with [[a pillow that develops dents or uneven spots]].",
+        "I need [[a medium loft that keeps my head neutral]].",
+        "Please avoid [[anything that pushes my chin forward]].",
+        "I prefer [[breathable materials]].",
+        "My budget is [[around $75, with a hard max of $125]].",
+        "I\u2019d like [[a washable cover]]."
+      ]
+    },
+    {
+      "id": "pillow_056",
+      "gender": "female",
+      "background": "Person who dislikes foam pillows and wants an old-school, moldable pillow she can scrunch into shape.",
+      "ground_truth_need": "She wants a moldable, scrunchable pillow that can be shaped under her head and neck, avoiding the rigid feel of foam. The dealbreaker is any foam block that holds a fixed shape and won\u2019t compress. Second priority is a soft feel with enough density to support side/back sleeping when scrunched. She prefers breathable materials and a durable shell that won\u2019t tear or leak. Budget: target $110, hard max $170; she\u2019ll pay for a classic feel and quality construction.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[no foam block that holds a fixed shape]].",
+        "I want [[a truly moldable pillow I can scrunch into position]].",
+        "It should work for [[side and back sleeping]].",
+        "I need [[enough density to support when I shape it]].",
+        "I prefer [[breathable materials]].",
+        "My budget is [[around $110, with a hard max of $170]].",
+        "I want [[a durable shell that won\u2019t leak or rip]]."
+      ]
+    },
+    {
+      "id": "pillow_057",
+      "gender": "male",
+      "background": "Tall side sleeper who needs a king pillow and is annoyed when \u201cking\u201d pillows feel underfilled and floppy.",
+      "ground_truth_need": "He needs a king-size pillow with substantial fill and stable loft for side sleeping, because underfilled pillows feel floppy and cause neck discomfort. The dealbreaker is a king pillow that\u2019s thin or collapses, forcing him to double up. Second priority is firm, supportive structure with decent breathability. He prefers clear measurements and long-term loft retention. Budget: target $90, hard max $140; he\u2019ll pay for a truly full king pillow that stays supportive.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The main thing is [[a king-size pillow that\u2019s actually full and supportive]].",
+        "I can\u2019t use [[a \u201cking\u201d pillow that feels underfilled and floppy]].",
+        "I need [[good side-sleeper neck alignment]].",
+        "I prefer [[firmer support]].",
+        "I want [[loft that stays consistent over time]].",
+        "My budget is [[around $90, with a hard max of $140]].",
+        "I\u2019d like [[clear dimensions so I know what I\u2019m buying]]."
+      ]
+    },
+    {
+      "id": "pillow_058",
+      "gender": "female",
+      "background": "Light sleeper who gets irritated by scratchy fabrics and wants a soft, quiet pillow surface with easy cleaning.",
+      "ground_truth_need": "She needs a comfortable bed pillow where the outer fabric feels soft and non-irritating, because scratchy textures keep her awake. The dealbreaker is any rough cover or seams that rub her face. Second priority is a medium support level for side/back sleeping that stays consistent without constant fluffing. She prefers a washable cover and breathable materials to avoid overheating. Budget: target $65, hard max $105; comfort against skin is her top driver, then stable support and easy upkeep.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[no scratchy fabric or irritating seams on my face]].",
+        "I need [[a soft, comfortable surface to sleep on]].",
+        "I prefer [[medium support for side and back sleeping]].",
+        "I want [[a pillow that doesn\u2019t require constant fluffing]].",
+        "I\u2019d like [[breathable materials]].",
+        "My budget is [[around $65, with a hard max of $105]].",
+        "I\u2019d like [[a washable cover for easy cleaning]]."
+      ]
+    },
+    {
+      "id": "pillow_059",
+      "gender": "non-binary",
+      "background": "Person buying a body pillow for pregnancy support and wants something that stays evenly filled and supportive all night.",
+      "ground_truth_need": "They need a pregnancy-support body pillow that provides consistent support for hips and knees while side sleeping. The dealbreaker is fill shifting that creates gaps and lumps, forcing constant readjustment. Second priority is overall shape and length that comfortably supports between the knees and along the torso without being overly bulky. They prefer a washable cover, breathable fabric, and a medium firmness that feels supportive. Budget: target $70, hard max $120; comfort stability is more important than aesthetics.",
+      "context_trail": [
+        "I\u2019m looking for a body pillow.",
+        "The most important thing is [[even fill that doesn\u2019t shift into lumps or gaps]].",
+        "I need [[support for my hips and knees while side sleeping]].",
+        "I want [[a shape/length that supports my torso comfortably]].",
+        "Please avoid [[something overly bulky that takes over the bed]].",
+        "I\u2019d like [[a washable cover]].",
+        "My budget is [[around $70, with a hard max of $120]].",
+        "I prefer [[breathable fabric]]."
+      ]
+    },
+    {
+      "id": "pillow_060",
+      "gender": "male",
+      "background": "Skeptical shopper who has tried \u201cbest pillow\u201d recommendations before and wants clear, practical criteria like durability and support.",
+      "ground_truth_need": "He needs a high-quality bed pillow focused on durable support and long-term comfort, not hype. The dealbreaker is a pillow that feels great for a week but quickly breaks down, gets lumpy, or loses loft. Second priority is a supportive medium-firm feel that works for back and occasional side sleeping. He wants a cooler-sleeping pillow with a washable cover and minimal odor. Budget: target $100, hard max $160; he\u2019s willing to invest if the construction and longevity are convincing.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main priority is [[a pillow that stays supportive and doesn\u2019t break down quickly]].",
+        "I\u2019m not interested in [[hype\u2014just durable construction and real longevity]].",
+        "I want [[a medium-firm feel]].",
+        "It should work for [[back sleeping and occasional side sleeping]].",
+        "I prefer [[a cooler-sleeping pillow]].",
+        "My budget is [[around $100, with a hard max of $160]].",
+        "I\u2019d like [[a washable cover and minimal odor]]."
+      ]
+    },
+    {
+      "id": "pillow_061",
+      "gender": "female",
+      "background": "Early-shift nurse who sleeps during the day and needs a pillow that stays cool and supportive despite a warm room.",
+      "ground_truth_need": "She needs a bed pillow that stays cool and breathable for daytime sleep, when her room runs warm and heat wakes her up. The dealbreaker is heat retention that makes her sweat and toss. Second priority is reliable neck support for side sleeping, with medium-to-high loft that doesn\u2019t collapse. She prefers a washable cover for hygiene and minimal odor. Durability matters because she sleeps odd hours and uses it heavily. Budget: target $90, hard max $140; she\u2019ll pay more only if cooling and support are clearly better.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main priority is [[a pillow that stays cool and breathable while I sleep]].",
+        "I can\u2019t use [[anything that traps heat and makes me sweat]].",
+        "I need [[good side-sleeper neck support]].",
+        "I want [[loft that doesn\u2019t collapse overnight]].",
+        "I\u2019d like [[a washable cover]].",
+        "My budget is [[around $90, with a hard max of $140]].",
+        "Please avoid [[strong odors]]."
+      ]
+    },
+    {
+      "id": "pillow_062",
+      "gender": "male",
+      "background": "Budget-focused shopper furnishing a first apartment who wants one dependable pillow without spending on premium branding.",
+      "ground_truth_need": "He needs a solid everyday bed pillow with decent support that won\u2019t flatten quickly, but price is his main constraint. The dealbreaker is paying too much for a pillow that feels no better than basic ones. Second priority is durability and loft retention for side/back sleeping, with a medium feel. He prefers standard sizing and a washable cover for easy maintenance. He\u2019s flexible on materials as long as it\u2019s comfortable and not overly hot. Budget: target $35, hard max $50; he wants the best value-per-dollar.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The biggest thing is [[keeping it under $50]].",
+        "I need [[something that won\u2019t go flat quickly]].",
+        "I prefer [[a medium feel for side and back sleeping]].",
+        "I want [[standard size so my cases fit]].",
+        "I\u2019d like [[a washable cover]].",
+        "Please avoid [[premium pricing without clear benefits]].",
+        "I\u2019d prefer [[a pillow that doesn\u2019t sleep super hot]]."
+      ]
+    },
+    {
+      "id": "pillow_063",
+      "gender": "non-binary",
+      "background": "Sensitive sleeper who gets irritated by scratchy fabrics and wants a soft, skin-friendly pillow surface.",
+      "ground_truth_need": "They need a bed pillow with a genuinely soft, non-irritating surface because rough fabric and seams keep them awake. The dealbreaker is scratchy material or abrasive stitching against their face. Second priority is a consistent medium support for side/back sleeping without constant fluffing. They prefer breathable materials and a washable cover for hygiene. They dislike loud or crinkly protectors. Budget: target $70, hard max $110; comfort against skin matters more than fancy features.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[no scratchy fabric or irritating seams]].",
+        "I need [[a soft surface that feels good on my face]].",
+        "I prefer [[medium support for side and back sleeping]].",
+        "I want [[a pillow that stays consistent without constant fluffing]].",
+        "I\u2019d like [[breathable materials]].",
+        "My budget is [[around $70, with a hard max of $110]].",
+        "Please avoid [[crinkly or noisy covers]]."
+      ]
+    },
+    {
+      "id": "pillow_064",
+      "gender": "female",
+      "background": "Side sleeper with allergies who is rebuilding bedding and wants a cleaner setup with washable layers.",
+      "ground_truth_need": "She needs a hypoallergenic bed pillow that supports side sleeping while minimizing allergens. The dealbreaker is a pillow that traps dust or can\u2019t be kept clean with regular washing. Second priority is loft and support that keep her neck aligned and reduce morning stiffness. She prefers a removable washable cover and compatibility with protectors. Breathability matters because she runs warm, and she wants low odor. Budget: target $95, hard max $150; she prioritizes allergy control and support over luxury feel.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main priority is [[hypoallergenic materials that help with allergies]].",
+        "I need [[easy cleaning, ideally a removable washable cover]].",
+        "It should provide [[good side-sleeper neck alignment]].",
+        "I can\u2019t use [[anything that traps dust and feels impossible to keep clean]].",
+        "I prefer [[breathable construction]].",
+        "My budget is [[around $95, with a hard max of $150]].",
+        "Please avoid [[strong chemical smells]]."
+      ]
+    },
+    {
+      "id": "pillow_065",
+      "gender": "male",
+      "background": "CPAP user who side-sleeps and keeps battling mask leaks when his pillow presses into the mask.",
+      "ground_truth_need": "He needs a CPAP-friendly pillow that reduces mask leaks while side sleeping by keeping pressure off the mask and maintaining a stable seal. The dealbreaker is any pillow that pushes the mask out of place and causes leaks. Second priority is neck support and suitable loft for side sleeping, without forcing him onto his back. He prefers breathable materials and a washable cover. He wants durability and an easy return option in case fit is wrong. Budget: target $100, hard max $160; he\u2019ll pay for fewer leaks and better sleep.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The top priority is [[CPAP compatibility so my mask seal doesn\u2019t break]].",
+        "I need [[a shape that keeps pressure off the mask when I\u2019m on my side]].",
+        "I can\u2019t use [[anything that causes leaks by pushing the mask around]].",
+        "It should still give [[proper neck support for side sleeping]].",
+        "I\u2019d like [[a washable cover]].",
+        "My budget is [[around $100, with a hard max of $160]].",
+        "A plus is [[an easy return policy]]."
+      ]
+    },
+    {
+      "id": "pillow_066",
+      "gender": "female",
+      "background": "Stomach sleeper who\u2019s petite and keeps buying pillows that are too tall and twist her neck uncomfortably.",
+      "ground_truth_need": "She needs an ultra-low-loft pillow made for stomach sleeping that compresses easily and keeps her neck neutral. The dealbreaker is any pillow that\u2019s thick or springy, because it forces her head to one side and causes neck strain. Second priority is a smooth, non-lumpy feel with breathable fabric so she doesn\u2019t overheat. She prefers minimal odor and a washable cover. Budget: target $40, hard max $70; correct loft matters more than premium materials.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The most important thing is [[very low loft for stomach sleeping]].",
+        "I can\u2019t use [[a thick or springy pillow that twists my neck]].",
+        "I want [[a soft feel that compresses easily]].",
+        "It should be [[smooth and not lumpy]].",
+        "I prefer [[breathable fabric]].",
+        "My budget is [[around $40, max $70]].",
+        "Please avoid [[strong chemical smells]]."
+      ]
+    },
+    {
+      "id": "pillow_067",
+      "gender": "male",
+      "background": "Broad-shouldered side sleeper who wakes up with neck pain and thinks he needs more loft than standard pillows provide.",
+      "ground_truth_need": "He needs a high-loft pillow for side sleeping to fill a larger shoulder gap and improve neck alignment. The dealbreaker is low loft or quick compression that leaves his head tilted downward. Second priority is firm support that holds height without feeling rock-hard. He prefers breathable materials to avoid overheating and wants durable loft retention over time. Budget: target $110, hard max $170; he\u2019ll invest if it truly maintains loft and reduces pain.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main priority is [[high loft that supports broad-shoulder side sleeping]].",
+        "I can\u2019t use [[anything that compresses flat and drops my head]].",
+        "I need [[firm support that holds height]].",
+        "It should help with [[better neck alignment to reduce pain]].",
+        "I\u2019d like [[breathable materials]].",
+        "My budget is [[around $110, with a hard max of $170]].",
+        "I want [[loft that stays consistent for a long time]]."
+      ]
+    },
+    {
+      "id": "pillow_068",
+      "gender": "female",
+      "background": "Decor-minded homeowner updating a living room and wants throw pillows that look full and keep shape with daily use.",
+      "ground_truth_need": "She needs throw pillow inserts and covers that maintain a full, structured look and don\u2019t sag in the corners with everyday lounging. The dealbreaker is limp inserts that look deflated quickly. Second priority is easy-care covers that zip off and wash well, since kids and snacks are involved. She prefers inserts that are slightly overfilled for a crisp look and durable seams. Comfort matters but is secondary to shape retention and style. Budget: target $35 per pillow all-in, hard max $55 each.",
+      "context_trail": [
+        "I\u2019m looking for throw pillows.",
+        "The most important thing is [[they need to look full and keep their shape]].",
+        "I can\u2019t stand [[inserts that go limp and sag in the corners]].",
+        "I want [[zippered covers that I can wash]].",
+        "I prefer [[a slightly overfilled, structured look]].",
+        "I\u2019d like [[durable seams that won\u2019t pop]].",
+        "My budget is [[around $35 each, with a hard max of $55]].",
+        "They should still be [[comfortable enough to lean on]]."
+      ]
+    },
+    {
+      "id": "pillow_069",
+      "gender": "non-binary",
+      "background": "Eco-conscious shopper trying to avoid animal products and wants a supportive pillow that doesn\u2019t feel like cheap polyester.",
+      "ground_truth_need": "They need a vegan bed pillow with reliable loft and support for side/back sleeping. The dealbreaker is any animal-derived material (down, feathers, wool), so it must be fully vegan. Second priority is durability: it can\u2019t clump or flatten quickly like low-quality polyester. They prefer breathable construction and a washable cover, with clear materials labeling. Budget: target $110, hard max $170; they\u2019ll pay for verified materials and longevity rather than bargain fill.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[it must be fully vegan with no animal-derived materials]].",
+        "I need [[loft that won\u2019t clump or flatten quickly]].",
+        "I want [[support for side and back sleeping]].",
+        "I\u2019d like [[breathable materials]].",
+        "I prefer [[clear labeling on what it\u2019s made of]].",
+        "My budget is [[around $110, with a hard max of $170]].",
+        "I\u2019d like [[a washable cover]]."
+      ]
+    },
+    {
+      "id": "pillow_070",
+      "gender": "female",
+      "background": "Migraine-prone sleeper who wakes with headaches when her pillow creates pressure points on the back of her head.",
+      "ground_truth_need": "She needs a pillow that avoids pressure points and supports her neck gently to reduce morning headaches. The dealbreaker is a firm ridge or hard spot that presses into her head or neck. Second priority is consistent alignment for back and side sleeping with medium loft that doesn\u2019t push her chin forward. She prefers breathable materials, low odor, and a washable cover. Budget: target $95, hard max $150; she\u2019ll pay for comfort predictability and fewer headache mornings.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The main priority is [[no pressure points that leave me with morning headaches]].",
+        "I can\u2019t use [[a pillow with a hard ridge pressing into my head or neck]].",
+        "I need [[gentle neck support that still keeps alignment]].",
+        "It should work for [[back and side sleeping]].",
+        "I prefer [[low-odor materials]].",
+        "My budget is [[around $95, with a hard max of $150]].",
+        "I\u2019d like [[a washable cover]]."
+      ]
+    },
+    {
+      "id": "pillow_071",
+      "gender": "male",
+      "background": "Runner who sleeps hot and wants a pillow that feels supportive but doesn\u2019t trap heat like his current foam one.",
+      "ground_truth_need": "He needs a supportive pillow that sleeps cooler than dense memory foam, because overheating wakes him up. The dealbreaker is heat-trapping foam that becomes warm quickly. Second priority is medium-firm support for back and side sleeping, with consistent shape that doesn\u2019t lump. He prefers breathable materials and a washable cover. Budget: target $85, hard max $135; he\u2019ll pay for cooling that noticeably improves sleep.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[it can\u2019t sleep hot like dense memory foam]].",
+        "I need [[cooler airflow or materials that don\u2019t trap heat]].",
+        "I prefer [[medium-firm support]].",
+        "It should work for [[back and side sleeping]].",
+        "I want [[a consistent feel that doesn\u2019t get lumpy]].",
+        "My budget is [[around $85, with a hard max of $135]].",
+        "A plus would be [[a washable cover]]."
+      ]
+    },
+    {
+      "id": "pillow_072",
+      "gender": "female",
+      "background": "Bookworm who reads propped up in bed nightly and wants a backrest pillow that won\u2019t slump halfway through a chapter.",
+      "ground_truth_need": "She needs a bed backrest pillow for reading that provides firm, upright support without slumping. The dealbreaker is a backrest that collapses or loses structure after short use. Second priority is comfort: a supportive but not stiff feel, with arms/bolsters that help her relax. She wants a removable washable cover and breathable fabric. She prefers a tall back for shoulder support and an easy-to-move handle. Budget: target $80, hard max $130; she\u2019ll pay for structure and durability.",
+      "context_trail": [
+        "I\u2019m looking for a reading pillow for bed.",
+        "The most important thing is [[firm support that won\u2019t slump while I\u2019m reading]].",
+        "I can\u2019t use [[a backrest that collapses after a few minutes]].",
+        "I\u2019d like [[arm bolsters for extra comfort]].",
+        "I want [[enough height to support my shoulders]].",
+        "I prefer [[a removable cover I can wash]].",
+        "My budget is [[around $80, with a hard max of $130]].",
+        "A bonus is [[a handle so it\u2019s easy to move]]."
+      ]
+    },
+    {
+      "id": "pillow_073",
+      "gender": "non-binary",
+      "background": "Person who naps on the couch between classes and wants a compact pillow that stays supportive without taking up space.",
+      "ground_truth_need": "They need a compact pillow suitable for couch naps that still supports the neck and doesn\u2019t flatten immediately. The dealbreaker is a pillow that becomes a thin pad after a few uses. Second priority is portability\u2014easy to store in a small apartment or backpack. They prefer a washable cover and materials that don\u2019t feel hot against the face. Budget: target $35, hard max $60; they want practical comfort and easy care.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The main priority is [[something that stays supportive and doesn\u2019t flatten fast]].",
+        "I need [[a compact size that\u2019s easy to store]].",
+        "I can\u2019t use [[a pillow that turns into a thin pad quickly]].",
+        "I\u2019d like [[a washable cover]].",
+        "I prefer [[a cooler feel against my face]].",
+        "My budget is [[around $35, max $60]].",
+        "I want [[something that\u2019s easy to carry around]]."
+      ]
+    },
+    {
+      "id": "pillow_074",
+      "gender": "female",
+      "background": "Person with long hair who sleeps on her side and wants a pillow setup that\u2019s friendly to satin cases and reduces frizz.",
+      "ground_truth_need": "She needs a bed pillow that works well with satin pillowcases and reduces hair frizz and creases, without sacrificing comfort. The dealbreaker is a surface or feel that causes hair dents and roughness overnight. Second priority is medium loft for side sleeping with gentle support that doesn\u2019t feel like a stiff block. She prefers breathable materials and a washable cover underneath her satin case. Budget: target $100, hard max $150; she prioritizes hair-friendliness first, then support and easy maintenance.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main priority is [[a setup that won\u2019t mess up my hair with frizz or dents]].",
+        "I need [[it to pair well with satin pillowcases]].",
+        "I prefer [[medium loft for side sleeping]].",
+        "I want [[gentle support rather than a rigid block]].",
+        "I\u2019d like [[breathable materials]].",
+        "My budget is [[around $100, with a hard max of $150]].",
+        "I\u2019d like [[a washable cover underneath the satin case]]."
+      ]
+    },
+    {
+      "id": "pillow_075",
+      "gender": "male",
+      "background": "Person replacing an old feather pillow and craving a classic, moldable feel without modern \u201cengineered\u201d rigidity.",
+      "ground_truth_need": "He needs a classic feather-style pillow that\u2019s genuinely moldable and can be scrunched to support his neck, with a traditional feel. The dealbreaker is rigid foam or overstuffed alternatives that won\u2019t compress and shape. Second priority is better construction so feathers don\u2019t poke through constantly, with a durable shell and stitching. He prefers a medium loft and breathable fabric. Budget: target $150, hard max $230; he\u2019ll pay for authenticity and reduced quill pokes.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The main thing is [[a truly moldable feather-style feel I can scrunch into shape]].",
+        "I can\u2019t use [[rigid foam or pillows that won\u2019t compress]].",
+        "I need [[better construction so feathers don\u2019t poke through]].",
+        "I prefer [[a medium loft]].",
+        "I want [[breathable fabric]].",
+        "My budget is [[around $150, with a hard max of $230]].",
+        "I\u2019d like [[a durable shell that won\u2019t leak fill]]."
+      ]
+    },
+    {
+      "id": "pillow_076",
+      "gender": "female",
+      "background": "Pet owner buying couch pillows who wants washable covers and inserts that don\u2019t get misshapen from constant fluffing.",
+      "ground_truth_need": "She needs couch throw pillows that stand up to pet hair, frequent washing, and daily lounging without losing their shape. The dealbreaker is inserts that become lumpy or misshapen after a few weeks. Second priority is removable washable covers with zippers for easy cleaning. She prefers inserts that look full in the corners and don\u2019t require constant fluffing. Budget: target $40 per pillow all-in, hard max $60 each; durability and easy maintenance matter most.",
+      "context_trail": [
+        "I\u2019m looking for throw pillows.",
+        "The dealbreaker is [[inserts that get lumpy or misshapen quickly]].",
+        "I need [[zippered covers that I can wash often]].",
+        "They should handle [[pet hair and everyday wear]].",
+        "I want [[a full look with good corners]].",
+        "I\u2019d like [[less need for constant fluffing]].",
+        "My budget is [[around $40 each, with a hard max of $60]].",
+        "I prefer [[durable stitching that holds up]]."
+      ]
+    },
+    {
+      "id": "pillow_077",
+      "gender": "non-binary",
+      "background": "Night sweats sufferer who wants a pillow that\u2019s easy to keep clean and doesn\u2019t trap heat near the head and neck.",
+      "ground_truth_need": "They need a pillow that manages heat and moisture to reduce night sweats, with materials that feel breathable and don\u2019t trap warmth. The dealbreaker is overheating at the head/neck that wakes them up drenched. Second priority is easy hygiene: a removable washable cover and materials that don\u2019t hold odor. They prefer medium support for back/side sleeping and minimal chemical smell. Budget: target $90, hard max $150; they\u2019ll pay for real cooling and washable layers.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The main priority is [[reducing overheating and night sweats]].",
+        "I can\u2019t use [[a pillow that traps heat around my head and neck]].",
+        "I need [[a removable cover I can wash frequently]].",
+        "I want [[materials that don\u2019t hold odor]].",
+        "I prefer [[medium support for back and side sleeping]].",
+        "My budget is [[around $90, with a hard max of $150]].",
+        "Please avoid [[strong chemical smells]]."
+      ]
+    },
+    {
+      "id": "pillow_078",
+      "gender": "female",
+      "background": "Frequent car commuter who naps in the passenger seat and wants a neck pillow that stays put and doesn\u2019t feel bulky.",
+      "ground_truth_need": "She needs a travel neck pillow for car naps that stabilizes her head when it tilts to the side, without being bulky or interfering with the seatbelt. The dealbreaker is slipping around so her head still drops and her neck hurts. Second priority is compactness and easy carry, with breathable fabric and a washable cover. Budget: target $30, hard max $55; she wants practical support and easy storage.",
+      "context_trail": [
+        "I\u2019m looking for a travel pillow.",
+        "The main priority is [[a neck pillow that stays put so my head doesn\u2019t drop sideways]].",
+        "I can\u2019t use [[anything that slides around and loses support]].",
+        "I need [[a compact size for easy storage]].",
+        "I prefer [[breathable fabric]].",
+        "I\u2019d like [[a washable cover]].",
+        "My budget is [[around $30, with a hard max of $55]].",
+        "Please avoid [[bulky designs that get in the way of a seatbelt]]."
+      ]
+    },
+    {
+      "id": "pillow_079",
+      "gender": "male",
+      "background": "Skeptical online shopper who wants a pillow that lasts and is tired of returns from misleading \u201cbest pillow\u201d claims.",
+      "ground_truth_need": "He needs a durable pillow with consistent support that holds up beyond the first few weeks, because he\u2019s tired of hype and returns. The dealbreaker is rapid breakdown\u2014dents, lumps, or loss of loft that makes it unusable. Second priority is medium-firm support for back and side sleeping, with a cooler feel and washable cover. He prefers clear specs and a reasonable trial/return policy. Budget: target $110, hard max $170; he\u2019s willing to invest for proven longevity.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The biggest thing is [[it has to stay supportive long-term and not break down quickly]].",
+        "I can\u2019t deal with [[dents, lumps, or loss of loft after a short time]].",
+        "I want [[medium-firm support]].",
+        "It should work for [[back and side sleeping]].",
+        "I\u2019d like [[a cooler-sleeping feel]].",
+        "My budget is [[around $110, with a hard max of $170]].",
+        "I want [[a solid trial/return policy]]."
+      ]
+    },
+    {
+      "id": "pillow_080",
+      "gender": "unspecified",
+      "background": "Guest-room upgrader who wants pillows that please most people and stay presentable without constant fluffing or fuss.",
+      "ground_truth_need": "They need two guest-room pillows that feel broadly comfortable and look presentable with minimal maintenance. The dealbreaker is pillows that arrive flat, feel cheap, or get lumpy, since guests will notice immediately. Second priority is a versatile medium feel and standard sizing for easy pillowcases. They prefer easy-care covers or protectors and reasonable durability with occasional use. Budget: target $70 for two, hard max $100 total; they prioritize broad comfort and value.",
+      "context_trail": [
+        "I\u2019m looking for pillows for a guest room.",
+        "The main priority is [[pillows that won\u2019t feel flat or cheap to guests]].",
+        "I need [[a versatile medium feel that suits most sleepers]].",
+        "I can\u2019t use [[anything that gets lumpy quickly]].",
+        "I want [[standard size for easy pillowcases]].",
+        "I\u2019d like [[easy-care washing or protectors]].",
+        "My budget is [[around $70 for two, with a hard max of $100 total]].",
+        "I prefer [[something that stays presentable without constant fluffing]]."
+      ]
+    },
+    {
+      "id": "pillow_081",
+      "gender": "female",
+      "background": "Remote worker who spends evenings reading in bed and wants a supportive backrest that stays upright without constant re-fluffing.",
+      "ground_truth_need": "She needs a bed reading/backrest pillow that provides stable upright support for long reading sessions without slumping. The dealbreaker is a backrest that collapses or loses structure after 10\u201320 minutes. Second priority is comfortable support across the mid-back and shoulders, ideally with arm bolsters for relaxing posture. She prefers breathable fabric and a removable washable cover for everyday use. She dislikes bulky designs that are hard to move around the apartment. Budget: target $85, hard max $135; she\u2019ll pay more for structural durability over plushness.",
+      "context_trail": [
+        "I\u2019m looking for a reading pillow for bed.",
+        "The most important thing is [[firm structure that won\u2019t slump while I\u2019m sitting up]].",
+        "I need [[support high enough to reach my shoulders and mid-back]].",
+        "I\u2019d like [[arm bolsters for a more comfortable posture]].",
+        "I prefer [[breathable fabric so it doesn\u2019t feel stuffy]].",
+        "I want [[a removable cover that I can wash]].",
+        "I\u2019m aiming for [[around $85, with a hard max of $135]].",
+        "Please avoid [[anything overly bulky and hard to move]]."
+      ]
+    },
+    {
+      "id": "pillow_082",
+      "gender": "male",
+      "background": "Side sleeper who wakes with neck stiffness and wants a pillow that holds loft instead of flattening into a thin pad.",
+      "ground_truth_need": "He needs a side-sleeper pillow that maintains loft and keeps his neck aligned through the night. The dealbreaker is flattening or permanent compression that causes his head to drop and triggers neck stiffness. Second priority is supportive firmness without feeling like a rock, with a consistent feel that doesn\u2019t get lumpy. He prefers breathable materials and a washable cover for easy care. Budget: target $75, hard max $120; he\u2019ll spend more for proven loft retention and comfort consistency.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[a pillow that goes flat and makes my neck hurt]].",
+        "I need [[enough loft for side sleeping alignment]].",
+        "I want [[support that\u2019s firm without feeling rock-hard]].",
+        "It can\u2019t be [[something that turns lumpy or uneven]].",
+        "I\u2019d like [[breathable materials]].",
+        "My budget is [[around $75, with a hard max of $120]].",
+        "A plus would be [[a washable cover]]."
+      ]
+    },
+    {
+      "id": "pillow_083",
+      "gender": "non-binary",
+      "background": "Hot sleeper who runs warm year-round and wants a pillow that stays cool without relying on gimmicky \u201ccooling gel\u201d hype.",
+      "ground_truth_need": "They need a pillow that genuinely stays cool all night, because heat buildup wakes them up repeatedly. The dealbreaker is heat-soaking materials that start cool but become warm quickly. Second priority is comfortable medium support for back and side sleeping, with a consistent feel that doesn\u2019t clump. They prefer breathable construction and a washable cover. Budget: target $90, hard max $145; they\u2019ll pay more if cooling is consistently noticeable and not just a slick cover.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main priority is [[it has to stay cool through the whole night]].",
+        "I can\u2019t use [[anything that heat-soaks and gets warm fast]].",
+        "I need [[medium support for back and side sleeping]].",
+        "I want [[a consistent feel that doesn\u2019t clump up]].",
+        "I\u2019d like [[breathable construction]].",
+        "My budget is [[around $90, with a hard max of $145]].",
+        "I\u2019d prefer [[a washable cover]]."
+      ]
+    },
+    {
+      "id": "pillow_084",
+      "gender": "female",
+      "background": "Allergy-prone renter who wants a cleaner sleep setup and is strict about washability and low odor.",
+      "ground_truth_need": "She needs a hypoallergenic pillow that can be kept clean with frequent washing and doesn\u2019t have noticeable chemical odor. The dealbreaker is a pillow that traps allergens or can\u2019t be laundered/covered effectively, worsening symptoms. Second priority is supportive loft for side/back sleeping to prevent neck pain. She prefers breathable materials and a removable washable cover, and she values an easy return option if it triggers irritation. Budget: target $100, hard max $160; she prioritizes allergy control over luxury feel.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The most important thing is [[hypoallergenic materials that won\u2019t aggravate my allergies]].",
+        "I need [[washable layers so I can keep it really clean]].",
+        "Please avoid [[any noticeable chemical smell]].",
+        "I want [[supportive loft for side and back sleeping]].",
+        "I\u2019d like [[breathable materials]].",
+        "My budget is [[around $100, with a hard max of $160]].",
+        "A plus is [[an easy return policy]]."
+      ]
+    },
+    {
+      "id": "pillow_085",
+      "gender": "male",
+      "background": "CPAP user who side-sleeps and is frustrated by mask leaks caused by pillow pressure on the mask.",
+      "ground_truth_need": "He needs a CPAP-friendly pillow that reduces mask leaks by keeping pressure off the mask while side sleeping. The dealbreaker is any pillow shape that pushes the mask and breaks the seal. Second priority is proper neck support and loft for side sleeping so he doesn\u2019t feel forced onto his back. He prefers breathable materials, a washable cover, and a durable build. Budget: target $95, hard max $155; he\u2019ll pay for fewer leaks and more consistent sleep.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The top priority is [[a CPAP-friendly shape that doesn\u2019t break my mask seal]].",
+        "I can\u2019t use [[anything that presses into the mask and causes leaks]].",
+        "I need [[loft and support for side sleeping]].",
+        "I\u2019d prefer [[breathable materials]].",
+        "I want [[a cover I can wash regularly]].",
+        "My budget is [[around $95, with a hard max of $155]].",
+        "I want [[something that holds up and doesn\u2019t lose shape]]."
+      ]
+    },
+    {
+      "id": "pillow_086",
+      "gender": "female",
+      "background": "Small-stature stomach sleeper who keeps returning pillows because even \u201clow loft\u201d options feel too tall for her.",
+      "ground_truth_need": "She needs an ultra-low-loft pillow specifically suitable for stomach sleeping that compresses easily and keeps her neck neutral. The dealbreaker is any pillow that\u2019s too tall or springy, which twists her neck and causes soreness. Second priority is a smooth, non-lumpy feel and breathable fabric so she doesn\u2019t overheat. She prefers low-odor materials and easy cleaning via washable cover. Budget: target $45, hard max $80; loft correctness matters most, with comfort texture second.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The most important thing is [[ultra-low loft for stomach sleeping]].",
+        "I can\u2019t use [[anything tall or springy that twists my neck]].",
+        "I want [[a soft, easily compressible feel]].",
+        "It should be [[smooth and not lumpy]].",
+        "I\u2019d like [[breathable fabric]].",
+        "My budget is [[around $45, with a hard max of $80]].",
+        "Please avoid [[strong chemical odors]]."
+      ]
+    },
+    {
+      "id": "pillow_087",
+      "gender": "non-binary",
+      "background": "Eco-minded shopper trying to cut animal products and wants a supportive pillow that doesn\u2019t clump like cheap polyester.",
+      "ground_truth_need": "They need a fully vegan pillow with reliable support for side/back sleeping and good loft retention. The dealbreaker is any animal-derived material (down, feathers, wool). Second priority is durability: it can\u2019t clump, flatten, or feel flimsy after a short time. They prefer breathable construction, a washable cover, and clear labeling of materials. Budget: target $105, hard max $165; they\u2019ll pay for verified vegan materials and longevity over bargain pricing.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[it must be vegan with no animal-based materials]].",
+        "I need [[loft that won\u2019t clump or flatten quickly]].",
+        "It should work for [[side and back sleeping]].",
+        "I\u2019d like [[breathable materials]].",
+        "I prefer [[clear labeling about what it\u2019s made of]].",
+        "My budget is [[around $105, with a hard max of $165]].",
+        "A plus would be [[a washable cover]]."
+      ]
+    },
+    {
+      "id": "pillow_088",
+      "gender": "male",
+      "background": "Broad-shouldered side sleeper who wants a higher-loft pillow and is tired of doubling up to avoid neck strain.",
+      "ground_truth_need": "He needs a high-loft side-sleeper pillow that fills his shoulder gap and keeps his neck aligned without stacking two pillows. The dealbreaker is low loft or fast compression that makes his head drop and causes strain. Second priority is firm support that holds height while still feeling comfortable. He prefers breathable materials and long-term loft retention. Budget: target $110, hard max $175; he\u2019ll pay for a pillow that stays tall and supportive over time.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main priority is [[high loft for broad-shoulder side sleeping]].",
+        "I can\u2019t use [[anything that compresses and makes me stack pillows]].",
+        "I need [[firm support that holds its height]].",
+        "It should help with [[neck alignment to reduce strain]].",
+        "I\u2019d like [[breathable materials]].",
+        "My budget is [[around $110, with a hard max of $175]].",
+        "I want [[loft retention that stays consistent long-term]]."
+      ]
+    },
+    {
+      "id": "pillow_089",
+      "gender": "female",
+      "background": "Decorator upgrading a couch setup and wants inserts and covers that stay full, wash easily, and survive daily lounging.",
+      "ground_truth_need": "She needs throw pillow inserts that keep a full, structured look and don\u2019t sag in the corners, plus washable covers for everyday mess. The dealbreaker is limp inserts that lose volume quickly. Second priority is easy-care zippered covers that can be machine-washed. She prefers inserts that look plump in the corners and seams that hold up to frequent use. Comfort is important but secondary to shape and maintenance. Budget: target $40 per pillow all-in, hard max $60 each.",
+      "context_trail": [
+        "I\u2019m looking for throw pillows.",
+        "The dealbreaker is [[inserts that go limp and look deflated]].",
+        "I need [[a full, structured look that holds up daily]].",
+        "I want [[zippered covers that can be machine-washed]].",
+        "I prefer [[plump corners that don\u2019t sag]].",
+        "I\u2019d like [[durable seams for frequent lounging]].",
+        "My budget is [[around $40 each, with a hard max of $60]].",
+        "They should still be [[comfortable enough to lean on]]."
+      ]
+    },
+    {
+      "id": "pillow_090",
+      "gender": "unspecified",
+      "background": "Guest-room host trying to buy two decent pillows on a tight budget and worried about guests complaining about flat bedding.",
+      "ground_truth_need": "They need two guest-room pillows that feel reasonably comfortable and don\u2019t arrive flat or cheap, but cost is the primary constraint. The dealbreaker is overspending on guest bedding that\u2019s used occasionally. Second priority is a versatile medium feel that suits most sleepers, with standard sizing for easy cases. They prefer easy-care options like washable covers or protectors and decent shape retention with light use. Budget: target $45 for two, hard max $65 total; value and broad comfort matter most.",
+      "context_trail": [
+        "I\u2019m looking for pillows for a guest room.",
+        "The main priority is [[keeping the cost low for two pillows]].",
+        "I can\u2019t use [[pillows that arrive flat and feel cheap]].",
+        "I need [[a medium feel that works for most guests]].",
+        "I want [[standard size for easy pillowcases]].",
+        "I\u2019d like [[easy-care washing or protectors]].",
+        "My budget is [[around $45 for two, with a hard max of $65 total]].",
+        "I prefer [[something that won\u2019t get lumpy with light use]]."
+      ]
+    },
+    {
+      "id": "pillow_091",
+      "gender": "female",
+      "background": "Migraine-prone sleeper who wakes with headaches when her pillow creates pressure points or pushes her neck out of alignment.",
+      "ground_truth_need": "She needs a pillow that minimizes pressure points and supports her neck gently to reduce morning headaches. The dealbreaker is a firm ridge or hard spot that presses into her head/neck. Second priority is neutral alignment for back and side sleeping with moderate loft that doesn\u2019t push her chin forward. She prefers breathable materials, low odor, and a washable cover. Budget: target $90, hard max $150; she\u2019ll invest for comfort predictability and fewer headache mornings.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The most important thing is [[avoiding pressure points that trigger morning headaches]].",
+        "I can\u2019t use [[a pillow with a hard ridge pressing into my head or neck]].",
+        "I need [[gentle neck support that keeps alignment]].",
+        "It should work for [[back and side sleeping]].",
+        "I\u2019d like [[low-odor materials]].",
+        "My budget is [[around $90, with a hard max of $150]].",
+        "I want [[a washable cover for hygiene]]."
+      ]
+    },
+    {
+      "id": "pillow_092",
+      "gender": "male",
+      "background": "Latex fan who dislikes the sinking feel of memory foam and wants a buoyant pillow that stays supportive for years.",
+      "ground_truth_need": "He needs a latex pillow with buoyant, springy support that maintains shape and doesn\u2019t develop permanent dents. The dealbreaker is breakdown\u2014loss of bounce or crumbling that ruins support. Second priority is medium loft that works for side/back sleeping with a cooler feel than dense foam. He prefers a breathable cover, minimal odor, and clear material labeling. Budget: target $120, hard max $190; he\u2019ll pay for durable latex and consistent long-term support.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "My main priority is [[a latex pillow with springy, buoyant support]].",
+        "I can\u2019t use [[anything that loses bounce or gets permanent dents]].",
+        "I prefer [[medium loft for side and back sleeping]].",
+        "I want [[a cooler feel than dense memory foam]].",
+        "I\u2019d like [[a breathable cover]].",
+        "My budget is [[around $120, with a hard max of $190]].",
+        "I prefer [[clear labeling on latex type and materials]]."
+      ]
+    },
+    {
+      "id": "pillow_093",
+      "gender": "female",
+      "background": "Person who sweats at night and wants a pillow that\u2019s easy to keep clean and doesn\u2019t hold odor between washes.",
+      "ground_truth_need": "She needs a pillow that manages moisture and stays hygienic, with materials that don\u2019t retain odor and a cover that can be washed frequently. The dealbreaker is a pillow that holds sweat smell and feels gross quickly. Second priority is a cooler, breathable feel to reduce overheating, with comfortable medium support for back/side sleeping. She prefers minimal chemical odor. Budget: target $80, hard max $130; she\u2019ll pay for washability and odor control over fancy branding.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[a pillow that holds odor and gets gross fast]].",
+        "I need [[easy washing, ideally a removable washable cover]].",
+        "I want [[a breathable, cooler feel]].",
+        "I prefer [[medium support for back and side sleeping]].",
+        "Please avoid [[strong chemical smells]].",
+        "My budget is [[around $80, with a hard max of $130]].",
+        "I\u2019d like [[materials that don\u2019t trap moisture]]."
+      ]
+    },
+    {
+      "id": "pillow_094",
+      "gender": "male",
+      "background": "Student who naps on a dorm bed and couch and wants one cheap but durable pillow that won\u2019t pancake mid-semester.",
+      "ground_truth_need": "He needs an affordable pillow that holds its loft through heavy daily use in a dorm, since he naps and sleeps on it constantly. The dealbreaker is a pillow that pancakes flat within weeks. Second priority is firm-enough support for side/back sleeping without needing to stack pillows. He wants easy care, ideally a washable cover, and he doesn\u2019t care about brand. Budget: target $30, hard max $45; he values durability-to-price above everything else.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The main priority is [[a cheap pillow that won\u2019t pancake flat fast]].",
+        "I need [[loft that holds up with everyday dorm use]].",
+        "I prefer [[firmer support for side and back sleeping]].",
+        "I want [[something I don\u2019t need to stack]].",
+        "I\u2019d like [[a washable cover for easy care]].",
+        "My budget is [[around $30, with a hard max of $45]].",
+        "I don\u2019t care about brand, just [[basic comfort and durability]]."
+      ]
+    },
+    {
+      "id": "pillow_095",
+      "gender": "non-binary",
+      "background": "Couch napper who wants a compact pillow that stores easily but still supports the neck and doesn\u2019t flatten quickly.",
+      "ground_truth_need": "They need a compact pillow for couch naps that provides real neck support and stays resilient despite frequent use and storage. The dealbreaker is flattening into a thin pad after a short time. Second priority is portability\u2014easy to tuck into a small closet or carry between rooms. They prefer breathable materials and a washable cover. Budget: target $40, hard max $70; they prioritize shape retention first, then portability and easy care.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The dealbreaker is [[a pillow that flattens into a thin pad quickly]].",
+        "I need [[good neck support for short naps]].",
+        "I want [[a compact size that stores easily]].",
+        "I\u2019d like [[breathable materials]].",
+        "I prefer [[a washable cover]].",
+        "My budget is [[around $40, with a hard max of $70]].",
+        "Please avoid [[anything bulky that takes up lots of space]]."
+      ]
+    },
+    {
+      "id": "pillow_096",
+      "gender": "female",
+      "background": "Gift-giver replacing an older relative\u2019s favorite pillow and wants a classic feel with strong construction to avoid leaks.",
+      "ground_truth_need": "She needs a classic-feel pillow that\u2019s soft and moldable but built with a strong shell and stitching to prevent fill leakage. The dealbreaker is a pillow that leaks fill or falls apart after cleaning or regular use. Second priority is a traditional \u201cscrunchable\u201d feel suitable for side/back sleeping, with breathable fabric. She wants a plain, simple look and easy care via a washable cover or protector. Budget: target $130, hard max $210; she\u2019ll pay for construction quality and a familiar, classic feel.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The most important thing is [[durable construction so it won\u2019t leak fill or fall apart]].",
+        "I want [[a classic, moldable feel rather than rigid foam]].",
+        "It should work for [[side and back sleeping]].",
+        "I prefer [[breathable fabric]].",
+        "I\u2019d like [[a simple, plain look]].",
+        "My budget is [[around $130, with a hard max of $210]].",
+        "A plus would be [[easy care with a washable cover or protector]]."
+      ]
+    },
+    {
+      "id": "pillow_097",
+      "gender": "male",
+      "background": "Noise-sensitive sleeper sharing a bed with a light sleeper and wants a quiet pillow that doesn\u2019t need constant reshaping.",
+      "ground_truth_need": "He needs a quiet, low-maintenance pillow that stays comfortable without frequent fluffing or noisy shifting, because movement wakes his partner. The dealbreaker is a pillow that rustles, crackles, or requires constant re-shaping. Second priority is consistent medium support for side/back sleeping. He prefers breathable materials and a washable cover, and he dislikes slippery fabrics that make the pillowcase slide. Budget: target $85, hard max $135; quiet stability is more important than fancy materials.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The main priority is [[quiet comfort that doesn\u2019t need constant fluffing]].",
+        "I can\u2019t use [[noisy fills or covers that rustle at night]].",
+        "I want [[consistent medium support]].",
+        "It should work for [[side and back sleeping]].",
+        "I\u2019d like [[breathable materials]].",
+        "My budget is [[around $85, with a hard max of $135]].",
+        "Please avoid [[slippery fabric that makes the pillowcase slide off]]."
+      ]
+    },
+    {
+      "id": "pillow_098",
+      "gender": "female",
+      "background": "Pregnant side sleeper seeking steady hip and knee support and wants a body pillow that doesn\u2019t take over the whole bed.",
+      "ground_truth_need": "She needs a pregnancy-support body pillow that stays evenly filled and supports hips and knees reliably through the night. The dealbreaker is fill shifting into lumps and gaps that forces constant repositioning. Second priority is a shape that supports the knees and belly without being excessively bulky. She prefers a washable cover and breathable fabric for comfort. Budget: target $75, hard max $125; she\u2019ll pay for stable support and easy cleaning over aesthetic features.",
+      "context_trail": [
+        "I\u2019m looking for a body pillow.",
+        "The dealbreaker is [[fill that shifts into lumps and leaves gaps]].",
+        "I need [[steady hip and knee support for side sleeping]].",
+        "I want [[a shape that supports my belly without being huge]].",
+        "Please avoid [[something that takes over the entire bed]].",
+        "I\u2019d like [[a washable cover]].",
+        "My budget is [[around $75, with a hard max of $125]].",
+        "I prefer [[breathable fabric]]."
+      ]
+    },
+    {
+      "id": "pillow_099",
+      "gender": "non-binary",
+      "background": "Neck-pain sufferer who\u2019s tried multiple pillows and wants an adjustable option to fine-tune loft without buying several models.",
+      "ground_truth_need": "They need an adjustable-fill pillow that lets them dial in loft precisely to reduce neck pain, since fixed-height pillows haven\u2019t worked. The dealbreaker is being stuck with the wrong height that strains the neck. Second priority is even distribution\u2014fill shouldn\u2019t clump or migrate into thin spots. They prefer medium support for back/side sleeping, breathable materials, and a washable cover. Budget: target $95, hard max $155; they\u2019ll pay for adjustability and consistent support rather than brand name.",
+      "context_trail": [
+        "I\u2019m looking for a pillow.",
+        "The most important thing is [[adjustable loft so I can fine-tune the height]].",
+        "I can\u2019t use [[a fixed-height pillow that strains my neck]].",
+        "I need [[fill that stays evenly distributed and doesn\u2019t clump]].",
+        "It should work for [[back and side sleeping]].",
+        "I\u2019d like [[breathable materials]].",
+        "My budget is [[around $95, with a hard max of $155]].",
+        "A plus would be [[a washable cover]]."
+      ]
+    },
+    {
+      "id": "pillow_100",
+      "gender": "male",
+      "background": "Couch-based remote worker who wants a lap desk pillow that keeps a laptop stable and doesn\u2019t overheat his legs during long sessions.",
+      "ground_truth_need": "He needs a lap desk pillow that provides a stable, flat surface for a laptop while sitting on the couch, without heat buildup on his thighs. The dealbreaker is wobbling or sagging that makes typing uncomfortable and unsafe for the laptop. Second priority is size compatibility for a 15-inch laptop, with a comfortable underside and breathable materials. He wants an easy-to-clean cover and prefers a design that\u2019s not overly heavy. Budget: target $50, hard max $85; he prioritizes stability and heat comfort over extra features.",
+      "context_trail": [
+        "I\u2019m looking for a lap pillow for my laptop.",
+        "The most important thing is [[a stable surface that doesn\u2019t wobble or sag]].",
+        "I need [[a size that fits a 15-inch laptop]].",
+        "I can\u2019t use [[anything that traps heat on my legs]].",
+        "I want [[a comfortable underside that doesn\u2019t dig in]].",
+        "I\u2019d like [[a cover that\u2019s easy to clean]].",
+        "My budget is [[around $50, with a hard max of $85]].",
+        "Please avoid [[overly heavy or bulky designs]]."
+      ]
+    }
+  ]
+}

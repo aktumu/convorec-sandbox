@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "shirt_001",
+      "gender": "female",
+      "background": "Weekend woodworker and casual office worker who wants versatile tops that look put-together without fuss.",
+      "ground_truth_need": "She wants two flannel long-sleeve shirts for layering in cool weather, comfortable enough for chores and casual outings. The top priority is a durable flannel that won\u2019t pill, thin out at elbows, or lose shape after repeated washing; she\u2019s fine with a men\u2019s cut if the shoulders aren\u2019t overly boxy. Second is softness against skin with minimal itch, and third is sizing consistency for online ordering. She prefers midweight 100% cotton or cotton-blend flannel, chest pocket optional, and muted plaids. Target budget is $55 per shirt with a hard max of $85; she\u2019ll pay more only if durability is clearly better. ",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[a flannel that stays durable and doesn\u2019t pill or thin out after lots of washes]].",
+        "Right after that, I want [[soft fabric that won\u2019t feel scratchy on bare skin]].",
+        "I also need [[reliable sizing online so I\u2019m not stuck returning it]].",
+        "If possible, I\u2019d prefer [[a slightly roomier cut, even a men\u2019s cut, as long as it\u2019s not super boxy]].",
+        "I\u2019m leaning toward [[midweight cotton or a cotton-blend flannel, not something flimsy]].",
+        "Color-wise, I\u2019m happiest with [[muted plaids rather than loud patterns]].",
+        "Please keep it around [[$55 per shirt, and I can\u2019t go over $85 each]]."
+      ]
+    },
+    {
+      "id": "shirt_002",
+      "gender": "male",
+      "background": "New consultant traveling weekly who needs work shirts that survive carry-on packing and long days.",
+      "ground_truth_need": "He needs wrinkle-resistant collared shirts for business travel, ideally button-downs that look crisp straight from a suitcase. The dealbreaker is true wrinkle resistance with minimal ironing; he wants a fabric and finish that don\u2019t crease badly at elbows or along the placket. Next priority is breathability because he runs warm in meetings, then easy laundering without special care. Fit should be modern but not restrictive in shoulders. He prefers solid colors beyond basic white/light blue and dislikes shiny, plastic-feeling fabrics. Target is $60\u2013$90 per shirt with a hard max of $130 if performance is noticeably better.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[a truly wrinkle-resistant collared shirt that looks crisp out of a suitcase]].",
+        "Second, I need [[breathable fabric because I run warm in meetings]].",
+        "I also want [[easy care laundering with no special washing routine]].",
+        "Fit-wise, I\u2019m after [[a modern cut that isn\u2019t tight in the shoulders]].",
+        "I\u2019d really like [[more color options than just white and light blue]].",
+        "Please avoid [[that shiny, synthetic feel that looks cheap under lights]].",
+        "Budget-wise, I\u2019m aiming for [[$60\u2013$90 each, with a hard cap at $130]]."
+      ]
+    },
+    {
+      "id": "shirt_003",
+      "gender": "male",
+      "background": "Detail-oriented professional who wears dress shirts daily and hates constant readjusting during presentations.",
+      "ground_truth_need": "He wants a set of shirt stays (garters) to keep dress shirts tucked and smooth during long standing presentations. The primary requirement is comfort: no pinching, chafing, or restricting circulation while walking or sitting. Second is secure hold that prevents the shirt from billowing or untucking, and third is durability of clips/straps so they don\u2019t snap or rust. He prefers discreet designs that don\u2019t show through trousers and quick on/off for restroom breaks. He\u2019s fine with elastic but wants strong hardware and replaceable clips. Target budget is $20\u2013$35 with a hard max of $55 if comfort is significantly better.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[shirt stays that are comfortable and don\u2019t pinch or chafe all day]].",
+        "Next, they must [[hold securely so my shirt stays tucked and smooth]].",
+        "I also need [[durable straps and clips that won\u2019t snap or rust quickly]].",
+        "Ideally they\u2019re [[discreet so nothing shows through dress pants]].",
+        "I\u2019d like [[quick on/off since I don\u2019t want a struggle in the restroom]].",
+        "If possible, I prefer [[strong hardware with replaceable clips]].",
+        "Price-wise, I\u2019m aiming for [[$20\u2013$35, and I can\u2019t go above $55]]."
+      ]
+    },
+    {
+      "id": "shirt_004",
+      "gender": "male",
+      "background": "Tall, slim tech worker who lives in basic tees and wants consistent fit without hunting brand-to-brand.",
+      "ground_truth_need": "He needs slim-fit crew neck T-shirts that actually fit a tall, lean frame without being boxy or short. The dealbreaker is consistent slim/tall proportions: longer torso length, narrow waist, and sleeves that don\u2019t flare. Second is fabric that holds shape at the collar and hem over many washes, and third is quality stitching so seams don\u2019t twist or unravel. He prefers lightweight to midweight cotton or cotton/poly blends that breathe, in neutral colors including white and heather gray. He dislikes thick undershirt-style packs that feel stiff. Target is $15\u2013$25 per tee when buying multiples, hard max $35 each.",
+      "context_trail": [
+        "I want a shirt.",
+        "The key thing is [[a slim-fit crew tee that\u2019s cut properly for a tall, lean build]].",
+        "Next, I need [[collars and hems that keep their shape after lots of washing]].",
+        "I also care about [[solid stitching so seams don\u2019t twist or unravel]].",
+        "Material-wise, I\u2019m after [[lightweight to midweight fabric that breathes]].",
+        "I\u2019d prefer [[neutral colors like white, heather gray, and black]].",
+        "Please avoid [[thick, stiff undershirt-style multipacks]].",
+        "I\u2019m trying to keep it [[around $15\u2013$25 per tee, max $35 each]]."
+      ]
+    },
+    {
+      "id": "shirt_005",
+      "gender": "unspecified",
+      "background": "Hands-on homeowner who spends weekends gardening and painting outdoors in hot sun.",
+      "ground_truth_need": "They want rugged button-down work shirts for hard labor that can handle abrasion, frequent washing, and occasional snags. The top priority is durability: strong fabric and reinforced seams that won\u2019t rip at elbows, shoulders, or cuffs. Second is sun protection while still allowing airflow, and third is practical pocketing for tools or a phone. They prefer long sleeves with roll-tab capability and a fit that allows full arm movement. Fabrics like ripstop blends or tough cotton are ideal; they dislike delicate, dressy weaves. Target budget is $50\u2013$80 per shirt, hard max $120 for clearly tougher performance.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My biggest need is [[a durable button-down that can take abrasion and frequent washing without ripping]].",
+        "Next, I want [[sun coverage that still lets me air out outdoors]].",
+        "I also need [[useful pockets for small tools or a phone]].",
+        "Fit matters because I need [[full range of motion in the shoulders and arms]].",
+        "I\u2019d prefer [[long sleeves with an easy roll-up/roll-tab option]].",
+        "Material-wise, I\u2019m leaning toward [[tough ripstop or sturdy cotton, not dressy thin fabric]].",
+        "Budget is [[$50\u2013$80 each, with a hard cap at $120]]."
+      ]
+    },
+    {
+      "id": "shirt_006",
+      "gender": "female",
+      "background": "Beachgoer and casual swimmer who burns easily and spends hours outside during summer weekends.",
+      "ground_truth_need": "She needs a sun shirt/rash guard for long days in the water and on the sand. The dealbreaker is strong UPF protection that doesn\u2019t fade or lose effectiveness, paired with coverage that prevents shoulder and back burns. Second is comfort when wet\u2014no scratchy seams or clingy feel that causes chafing. Third is quick-dry performance so she isn\u2019t cold after getting out of the water. She prefers a slightly relaxed athletic fit and high neckline, and she dislikes see-through fabric when wet. Target budget is $35\u2013$60 with a hard max of $90 for top-tier comfort and UPF reliability.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[reliable UPF sun protection so I don\u2019t get burned again]].",
+        "Next, I need [[comfort when it\u2019s wet, especially seams that won\u2019t chafe]].",
+        "I also want [[quick-dry fabric so I\u2019m not freezing after a swim]].",
+        "Fit-wise, I prefer [[a slightly relaxed athletic cut, not skin-tight compression]].",
+        "I\u2019d like [[a higher neckline for better chest and neck coverage]].",
+        "Please avoid [[fabric that turns see-through when wet]].",
+        "I\u2019m aiming for [[$35\u2013$60, with a hard max of $90]]."
+      ]
+    },
+    {
+      "id": "shirt_007",
+      "gender": "male",
+      "background": "Recent graduate starting a physically active job with a strict uniform and long shifts.",
+      "ground_truth_need": "He needs black uniform shirts\u2014either polos or button-downs\u2014that can handle lots of movement and sweating while still looking professional. The primary requirement is sweat management: breathable fabric that doesn\u2019t trap odor and doesn\u2019t show obvious sweat marks. Second is durability and colorfastness so the black stays black after frequent washing. Third is easy cleaning with minimal wrinkles. He prefers a comfortable fit that won\u2019t bind at the shoulders and a fabric that doesn\u2019t feel plasticky. Target budget is $25\u2013$45 per shirt with a hard max of $70 if they last much longer.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[a black work shirt that breathes and handles sweat without smelling fast]].",
+        "Next, I need [[colorfast fabric so it doesn\u2019t fade to gray after lots of washes]].",
+        "I also want [[easy cleaning with minimal wrinkles]].",
+        "Comfort-wise, it should [[move well and not bind in the shoulders]].",
+        "I\u2019d prefer [[a fabric feel that isn\u2019t overly plasticky]].",
+        "Style-wise, I\u2019m okay with [[either polo or button-down as long as it looks neat]].",
+        "Budget is [[$25\u2013$45 each, and I can\u2019t go above $70]]."
+      ]
+    },
+    {
+      "id": "shirt_008",
+      "gender": "male",
+      "background": "Music collector who wears band tees constantly and cares about prints lasting through years of washing.",
+      "ground_truth_need": "He wants vintage-style graphic/band T-shirts that keep their color and print integrity over time. The dealbreaker is a print that doesn\u2019t crack, peel, or flake after repeated washes, and fabric dye that resists fading in dark colors. Second is a durable knit that won\u2019t twist or stretch out at the neck. Third is a tag/label with clear brand and material composition for repeat purchases. He prefers heavier tees than ultra-thin fashion blanks, in black or dark green, and dislikes overly soft tees that feel fragile. Target budget is $30\u2013$55 per tee, hard max $80 for exceptional longevity.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[a graphic tee print that won\u2019t crack or peel after lots of washes]].",
+        "Next, I need [[dark colors that resist fading over time]].",
+        "I also want [[a collar and fabric that don\u2019t stretch out or twist]].",
+        "It helps if there\u2019s [[a clear label with brand and material info]].",
+        "I\u2019d prefer [[a slightly heavier-weight tee, not super thin]].",
+        "Color-wise, I\u2019m mainly looking for [[black or dark green options]].",
+        "I\u2019m aiming for [[$30\u2013$55 each, max $80 for truly long-lasting]]."
+      ]
+    },
+    {
+      "id": "shirt_009",
+      "gender": "male",
+      "background": "Office worker who wears a tie most days and hates dress shirts that feel flimsy or see-through.",
+      "ground_truth_need": "He wants heavyweight men\u2019s dress shirts ordered online, suitable for wearing with a tie. The dealbreaker is opacity and substance: fabric must not be see-through and should feel durable, not papery thin. Second is accurate sizing and consistent measurements online to avoid returns. Third is a collar that stays structured and doesn\u2019t collapse under a tie. He prefers classic fits with enough room to move, in solids and subtle patterns, and dislikes overly stretchy \u201cperformance\u201d weaves that look shiny. Target budget is $70\u2013$110 per shirt with a hard max of $160 if quality is clearly superior.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[a heavyweight dress shirt that isn\u2019t thin or see-through]].",
+        "Next, I need [[accurate online sizing so the measurements match what arrives]].",
+        "I also want [[a structured collar that holds up under a tie]].",
+        "Comfort-wise, I prefer [[enough room to move without feeling baggy]].",
+        "Style-wise, I\u2019m looking for [[solids and subtle patterns that read professional]].",
+        "Please avoid [[shiny, overly stretchy \u201cperformance\u201d fabrics]].",
+        "Budget is [[$70\u2013$110 each, with a hard cap at $160]]."
+      ]
+    },
+    {
+      "id": "shirt_010",
+      "gender": "female",
+      "background": "Creative professional who loves retro aesthetics and wears graphic tees under jackets year-round.",
+      "ground_truth_need": "She wants high-quality vintage-looking graphic T-shirts that keep their fit and print after frequent washing. The dealbreaker is minimal shrinkage: the tee must not noticeably shorten or tighten after a few cycles. Second is a soft-yet-sturdy handfeel that doesn\u2019t get thin or develop holes. Third is a flattering cut that works tucked or untucked, ideally slightly fitted but not clingy. She prefers muted, worn-in prints rather than high-gloss graphics, and she dislikes scratchy tags and collars that bacon. Target budget is $28\u2013$50 per tee with a hard max of $75 for exceptional fabric and print quality.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[a graphic tee that won\u2019t shrink noticeably after washing]].",
+        "Next, I need [[fabric that stays sturdy and doesn\u2019t get thin or holey]].",
+        "I also want [[a flattering cut that works tucked or untucked]].",
+        "Aesthetically, I prefer [[vintage-style prints that look worn-in, not glossy]].",
+        "Comfort-wise, I\u2019d like [[no scratchy tag situation]].",
+        "Please avoid [[collars that stretch or get wavy over time]].",
+        "I\u2019m aiming for [[$28\u2013$50 each, with a hard max of $75]]."
+      ]
+    },
+    {
+      "id": "shirt_011",
+      "gender": "non-binary",
+      "background": "Petite person who layers basics and struggles to find small sizes that don\u2019t overwhelm their frame.",
+      "ground_truth_need": "They want V-neck T-shirts in XS that fit proportionally without long sleeves/shoulders or a droopy neckline. The dealbreaker is true XS sizing with narrow shoulders and a V that isn\u2019t too deep or stretched out. Second is fabric that holds shape at the neck and doesn\u2019t warp after washing. Third is softness for everyday wear without being too thin or clingy. They prefer solid colors and minimal branding, and they dislike stiff, heavy tees. Target budget is $18\u2013$30 per tee with a hard max of $45 if fit is consistently excellent.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "The main thing I need is [[a true XS V-neck with proportional shoulders and a not-too-deep V]].",
+        "Next, I want [[a neckline that keeps its shape and doesn\u2019t stretch out]].",
+        "I also care about [[soft fabric that\u2019s comfortable for daily wear]].",
+        "I\u2019d prefer [[solid colors with minimal or no logos]].",
+        "Please avoid [[super thin material that clings to everything]].",
+        "I also don\u2019t want [[stiff, heavy tees that feel restrictive]].",
+        "Budget-wise, I\u2019m aiming for [[$18\u2013$30 each, with a hard max of $45]]."
+      ]
+    },
+    {
+      "id": "shirt_012",
+      "gender": "male",
+      "background": "Minimalist dresser who wants a small rotation of tees that look sharp for casual dinners and errands.",
+      "ground_truth_need": "He wants \u201cnice\u201d T-shirts that look elevated\u2014clean drape, solid collar, and consistent fit\u2014without feeling like undershirts. The dealbreaker is a premium appearance: a collar that stays crisp and a fabric that doesn\u2019t look cheap or translucent. Second is durability through frequent washing, with minimal pilling and no side-seam twisting. Third is comfort in warm weather, preferring breathable midweight cotton or cotton-modal blends. He dislikes loud branding and wants neutrals plus one or two colors. Target budget is $25\u2013$45 per tee, hard max $65 for standout quality.",
+      "context_trail": [
+        "I want a shirt.",
+        "The top priority is [[a T-shirt that looks premium, with a collar that stays crisp and not see-through fabric]].",
+        "Next, I need [[durability so it doesn\u2019t pill or twist after frequent washing]].",
+        "I also want [[breathable comfort for warm weather]].",
+        "Branding-wise, I prefer [[minimal logos or none at all]].",
+        "I\u2019d like [[a consistent fit so I can reorder the same tee]].",
+        "Color-wise, I\u2019m mainly after [[neutrals plus maybe one or two muted colors]].",
+        "Budget is [[$25\u2013$45 each, max $65 for exceptional quality]]."
+      ]
+    },
+    {
+      "id": "shirt_013",
+      "gender": "female",
+      "background": "Fashion-conscious commuter who wears button-downs to work but wants more color without sacrificing easy care.",
+      "ground_truth_need": "She needs non-iron dress/button-down shirts that are office-appropriate yet offer more interesting colors and patterns than basic pastels. The dealbreaker is true low-wrinkle performance that still looks polished at the end of a commute. Second is fabric quality that doesn\u2019t feel flimsy or overly shiny. Third is broader style variety: richer colors, subtle prints, and seasonal options. She prefers a tailored-but-not-skinny silhouette and dislikes overly slim cuts that pull at the bust. Target budget is $55\u2013$90 on sale with a hard max of $140 if the non-iron performance and fabric quality are excellent.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "The most important thing is [[a non-iron button-down that still looks polished after commuting]].",
+        "Next, I need [[fabric that feels substantial and not shiny or flimsy]].",
+        "I also want [[more color and pattern variety than basic pastels]].",
+        "Fit-wise, I prefer [[tailored but not super slim through the chest]].",
+        "I\u2019d like [[options that still read professional for the office]].",
+        "Please avoid [[cuts that pull or gape at the bust]].",
+        "Budget is [[$55\u2013$90 on sale, with a hard cap at $140]]."
+      ]
+    },
+    {
+      "id": "shirt_014",
+      "gender": "female",
+      "background": "Remote worker who loves graphic tees and wants a few dependable staples for video calls and weekends.",
+      "ground_truth_need": "She wants high-quality women\u2019s graphic T-shirts in both short and long sleeve for daily wear. The dealbreaker is print durability: designs that don\u2019t crack, peel, or get fuzzy after washing. Second is fit and comfort\u2014soft fabric with sleeves that don\u2019t twist and a neckline that lays flat. Third is fabric weight that holds structure without being hot. She prefers tasteful graphics and avoids oversized boxy cuts. She dislikes shirts that shrink in length. Target budget is $20\u2013$40 per tee with a hard max of $60 for especially durable prints and fabric.",
+      "context_trail": [
+        "I want a shirt.",
+        "The biggest thing for me is [[a graphic tee where the print won\u2019t crack or peel after washing]].",
+        "Next, I need [[a comfortable fit with a neckline that lays flat]].",
+        "I also want [[fabric weight that keeps structure without feeling heavy]].",
+        "I\u2019d like [[both short-sleeve and long-sleeve options]].",
+        "Please avoid [[overly boxy, oversized cuts]].",
+        "I also can\u2019t deal with [[noticeable shrinkage in length]].",
+        "Budget-wise, I\u2019m aiming for [[$20\u2013$40 each, max $60]]."
+      ]
+    },
+    {
+      "id": "shirt_015",
+      "gender": "male",
+      "background": "Beginner fitness enthusiast who walks and hikes daily and wants shirts that work for workouts and errands.",
+      "ground_truth_need": "He wants casual-to-activewear T-shirts that can handle sweating during walks/jogs/hikes while still looking normal for daily life. The dealbreaker is durability: no unraveling hems, stretched collars, or loss of structure after frequent wash cycles. Second is moisture handling and breathability so he doesn\u2019t feel clammy. Third is a fit that\u2019s moderately athletic\u2014neither oversized nor compression-tight. He\u2019s open to cotton/poly blends and wants easy care. He dislikes heavy 100% cotton tees that stay wet. Target budget is $25\u2013$45 per shirt with a hard max of $70 for standout longevity.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[a tee that holds up to frequent washing without hems unraveling or collars stretching out]].",
+        "Next, I need [[breathable, sweat-friendly fabric so I don\u2019t feel clammy on walks and hikes]].",
+        "I also want [[a moderately athletic fit that isn\u2019t baggy or compression-tight]].",
+        "I\u2019m open to [[cotton/poly blends if they perform better]].",
+        "Please avoid [[heavy 100% cotton that stays wet]].",
+        "I\u2019d like [[easy care with no delicate washing rules]].",
+        "Budget is [[$25\u2013$45 each, with a hard cap at $70]]."
+      ]
+    },
+    {
+      "id": "shirt_016",
+      "gender": "male",
+      "background": "Serious runner who trains year-round and prioritizes performance fabrics over price when dialing in gear.",
+      "ground_truth_need": "He wants dry-fit performance shirts for workouts, especially running and gym sessions. The dealbreaker is sweat-wicking performance that stays comfortable during long runs, without getting heavy or sticky. Second is odor resistance so he can re-wear between washes when traveling. Third is chafe-free construction with smooth seams. He prefers a standard athletic fit and lightweight fabric that dries fast. He\u2019s flexible on color and brand, and budget is not a concern, though he still expects premium longevity for the price. Target budget is $50\u2013$90 with a hard max of $140 per shirt.",
+      "context_trail": [
+        "I need a shirt.",
+        "My top priority is [[a true sweat-wicking dry-fit shirt that stays comfortable on long runs]].",
+        "Next, I want [[strong odor resistance so it doesn\u2019t stink immediately]].",
+        "I also need [[smooth, chafe-free seams]].",
+        "I prefer [[lightweight fabric that dries fast]].",
+        "Fit-wise, I want [[a standard athletic cut, not super tight]].",
+        "I\u2019m flexible on [[colors and brand as long as performance is excellent]].",
+        "Price isn\u2019t the driver, but I still want [[roughly $50\u2013$90 each and won\u2019t go over $140]]."
+      ]
+    },
+    {
+      "id": "shirt_017",
+      "gender": "male",
+      "background": "Practical shopper replacing worn basics who wants the longest-lasting tees possible with minimal fuss.",
+      "ground_truth_need": "He\u2019s looking for the most long-lasting plain T-shirts for everyday wear. The dealbreaker is longevity through heavy rotation: fabric that resists pilling, holes, and thinning, plus seams that don\u2019t twist. Second is a collar that doesn\u2019t stretch or ripple. Third is comfort\u2014soft enough without being fragile. He prefers midweight cotton or cotton-blend tees in neutral colors, and he dislikes shirts that lose shape quickly. He\u2019s willing to buy fewer, better tees but doesn\u2019t want luxury pricing. Target budget is $20\u2013$35 per tee, hard max $55 if the durability gap is clear.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "The biggest thing is [[a T-shirt that lasts a long time without pilling, thinning, or getting holes]].",
+        "Next, I need [[a collar that won\u2019t stretch out or get wavy]].",
+        "I also want [[seams that don\u2019t twist after washing]].",
+        "Comfort matters, so I\u2019d like [[soft fabric that still feels sturdy]].",
+        "I prefer [[midweight material rather than super thin]].",
+        "Color-wise, I\u2019m mostly after [[neutral basics]].",
+        "Budget is [[$20\u2013$35 each, with a hard cap at $55]]."
+      ]
+    },
+    {
+      "id": "shirt_018",
+      "gender": "male",
+      "background": "Warm-climate traveler who likes relaxed, classic styles for dinners and vacations.",
+      "ground_truth_need": "He wants a high-quality guayabera shirt meant to last for many summers, suitable for humid weather and dressier casual settings. The dealbreaker is craftsmanship: neat stitching, durable buttons, and fabric that won\u2019t warp or fray around pleats and pockets. Second is breathability in heat, preferably linen or a linen-cotton blend that stays comfortable. Third is a fit that drapes well without looking sloppy. He prefers subtle, traditional styling and dislikes overly stiff or overly sheer fabric. Target budget is $90\u2013$140 with a hard max of $220 for exceptional construction and fabric.",
+      "context_trail": [
+        "I want a shirt.",
+        "My main priority is [[a guayabera with excellent construction that won\u2019t fray or fall apart over time]].",
+        "Next, I need [[breathable fabric that\u2019s comfortable in humid heat]].",
+        "I also want [[a drape and fit that looks polished, not sloppy]].",
+        "Material-wise, I prefer [[linen or a linen-cotton blend]].",
+        "Style-wise, I\u2019m after [[traditional, subtle detailing rather than trendy twists]].",
+        "Please avoid [[fabric that feels stiff or turns see-through]].",
+        "Budget is [[$90\u2013$140, with a hard cap at $220]]."
+      ]
+    },
+    {
+      "id": "shirt_019",
+      "gender": "female",
+      "background": "Outdoor commuter who cycles to work and needs a shirt that transitions from activity to casual social plans.",
+      "ground_truth_need": "She wants a versatile T-shirt that can handle light workouts and daily wear, without smelling or losing shape. The dealbreaker is sweat performance while still looking casual\u2014fabric must dry quickly and not cling uncomfortably. Second is odor control so it stays wearable for a full day. Third is durability at common failure points like collar and hem. She prefers a slightly fitted silhouette and hates scratchy synthetic feel. Neutral or earthy colors are best. Target budget is $30\u2013$55 with a hard max of $85 if comfort and odor control are exceptional.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "The most important thing is [[a tee that dries fast and stays comfortable when I sweat, but still looks casual]].",
+        "Next, I want [[odor control so it doesn\u2019t smell halfway through the day]].",
+        "I also need [[durability at the collar and hem so it doesn\u2019t fall apart quickly]].",
+        "Fit-wise, I prefer [[a slightly fitted shape rather than oversized]].",
+        "Please avoid [[scratchy, plasticky fabric feel]].",
+        "Color-wise, I\u2019m happiest with [[neutral or earthy tones]].",
+        "Budget is [[$30\u2013$55, with a hard cap at $85]]."
+      ]
+    },
+    {
+      "id": "shirt_020",
+      "gender": "unspecified",
+      "background": "Style-driven city dweller who loves plaid shirts but is frustrated by trendy cuts and poor quality.",
+      "ground_truth_need": "They want casual plaid button-down shirts that look good but don\u2019t sacrifice durability. The dealbreaker is quality: fabric that doesn\u2019t pill quickly, buttons that stay attached, and seams that don\u2019t separate after regular washing. Second is a non-slim fit option with room through the torso, since many stylish brands run too tight. Third is interesting plaid patterns and colorways that feel modern without being loud. They prefer soft brushed cotton and dislike stiff, scratchy weaves. Target budget is $45\u2013$75 with a hard max of $110 if the quality is clearly better.",
+      "context_trail": [
+        "I want a shirt.",
+        "My main priority is [[a plaid button-down with solid quality that won\u2019t pill or fall apart after washing]].",
+        "Next, I need [[a non-slim fit with room through the torso]].",
+        "I also want [[plaid patterns and colors that feel more interesting than basic defaults]].",
+        "Fabric-wise, I prefer [[soft brushed cotton over stiff material]].",
+        "Please avoid [[scratchy weaves that feel uncomfortable]].",
+        "I\u2019d like [[buttons and stitching that hold up with regular wear]].",
+        "Budget is [[$45\u2013$75, with a hard cap at $110]]."
+      ]
+    },
+    {
+      "id": "shirt_021",
+      "gender": "female",
+      "background": "Graduate student balancing classes and a part-time job, dressing casually but wanting reliable basics.",
+      "ground_truth_need": "She wants everyday short-sleeve T-shirts that are comfortable for long days and don\u2019t look worn out quickly. The dealbreaker is affordability because she needs multiple shirts within a tight student budget. Second is durability, especially fabric that doesn\u2019t pill or thin after frequent washing. Third is comfort against skin, avoiding scratchy or stiff materials. She prefers simple crew necks in neutral colors that layer easily. Fit should be relaxed but not oversized. Target budget is $12\u2013$20 per tee with a hard max of $30 if the quality difference is clear.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My biggest priority is [[keeping the price low since I need several shirts]].",
+        "Next, I want [[fabric that doesn\u2019t pill or wear out fast]].",
+        "I also care about [[soft comfort for long days]].",
+        "Style-wise, I prefer [[simple crew neck basics]].",
+        "Fit should be [[relaxed but not oversized]].",
+        "I\u2019m mainly looking for [[neutral colors that layer easily]].",
+        "Ideally I\u2019d keep it [[$12\u2013$20 per tee, max $30]]."
+      ]
+    },
+    {
+      "id": "shirt_022",
+      "gender": "male",
+      "background": "Suburban dad replacing worn polos for casual office days and family outings.",
+      "ground_truth_need": "He needs durable polo shirts that look neat enough for work but can handle weekend wear. The dealbreaker is durability: collars that don\u2019t curl and fabric that doesn\u2019t fade or stretch out. Second is comfort in warm weather, since he\u2019s often active. Third is easy maintenance with no ironing required. He prefers classic colors and a regular fit. Logos should be minimal. Target budget is $35\u2013$60 per polo with a hard max of $90 for noticeably better longevity.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[a polo that holds its shape and doesn\u2019t fade or curl at the collar]].",
+        "Next, I want [[comfortable fabric that works in warm weather]].",
+        "I also need [[easy care with no ironing]].",
+        "Fit-wise, I prefer [[a regular, not slim, cut]].",
+        "I\u2019m mainly looking for [[classic, versatile colors]].",
+        "Please keep [[logos minimal or subtle]].",
+        "Budget-wise, I\u2019m aiming for [[$35\u2013$60, max $90]]."
+      ]
+    },
+    {
+      "id": "shirt_023",
+      "gender": "female",
+      "background": "Yoga instructor who layers lightweight tops before and after classes.",
+      "ground_truth_need": "She wants lightweight long-sleeve shirts that work for warming up, cooling down, and casual wear. The dealbreaker is breathability without being see-through. Second is stretch and freedom of movement. Third is softness that feels good directly on skin. She prefers fitted silhouettes and solid colors. She dislikes heavy seams and stiff cuffs. Target budget is $30\u2013$55 per shirt with a hard max of $80 if fabric performance is clearly better.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[lightweight fabric that breathes without being see-through]].",
+        "Next, I need [[good stretch so it moves easily with me]].",
+        "I also want [[soft material that feels good on bare skin]].",
+        "Fit-wise, I prefer [[a more fitted silhouette]].",
+        "I\u2019m happiest with [[simple solid colors]].",
+        "Please avoid [[heavy seams or stiff cuffs]].",
+        "Budget is [[$30\u2013$55 each, max $80]]."
+      ]
+    },
+    {
+      "id": "shirt_024",
+      "gender": "male",
+      "background": "Frequent online shopper frustrated by inconsistent sizing across brands.",
+      "ground_truth_need": "He wants casual button-down shirts ordered online with dependable sizing. The dealbreaker is measurement accuracy so what arrives matches the size chart. Second is overall quality of fabric and stitching. Third is comfort for all-day wear. He prefers casual patterns and dislikes ultra-slim cuts. Easy returns are a plus but not a requirement. Target budget is $40\u2013$70 with a hard max of $100 if sizing consistency is proven.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[accurate sizing so the shirt matches the measurements online]].",
+        "Next, I want [[solid fabric and stitching quality]].",
+        "I also care about [[comfort for all-day wear]].",
+        "Style-wise, I prefer [[casual patterns over formal looks]].",
+        "Please avoid [[ultra-slim cuts]].",
+        "I\u2019d appreciate [[reliable consistency if I reorder later]].",
+        "Budget is [[$40\u2013$70, with a hard cap at $100]]."
+      ]
+    },
+    {
+      "id": "shirt_025",
+      "gender": "female",
+      "background": "Office administrator who stands and moves most of the day and values comfort over trends.",
+      "ground_truth_need": "She needs breathable blouses or shirts suitable for work that don\u2019t restrict movement. The dealbreaker is comfort during long shifts, especially around shoulders and arms. Second is wrinkle resistance so she looks presentable all day. Third is fabric opacity so she doesn\u2019t need layering. She prefers modest necklines and simple designs. Target budget is $45\u2013$75 per shirt with a hard max of $110 for noticeably better comfort.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[all-day comfort that doesn\u2019t restrict my arms or shoulders]].",
+        "Next, I want [[wrinkle resistance so it stays neat]].",
+        "I also need [[fabric that isn\u2019t see-through]].",
+        "I prefer [[modest necklines]].",
+        "Style-wise, I like [[simple, clean designs]].",
+        "I don\u2019t want [[anything overly trendy or fussy]].",
+        "Budget-wise, I\u2019m aiming for [[$45\u2013$75, max $110]]."
+      ]
+    },
+    {
+      "id": "shirt_026",
+      "gender": "male",
+      "background": "Casual dresser who spends summers outdoors and hates overheating in heavy fabrics.",
+      "ground_truth_need": "He wants lightweight short-sleeve button-down shirts for hot weather. The dealbreaker is airflow and breathability so he stays cool. Second is quick-dry fabric for sweat or humidity. Third is durability through washing. He prefers relaxed fits and subtle patterns. He dislikes stiff collars and heavy materials. Target budget is $35\u2013$65 with a hard max of $95 for noticeably cooler fabrics.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[maximum breathability so I don\u2019t overheat]].",
+        "Next, I want [[quick-dry fabric for sweat and humidity]].",
+        "I also need [[material that holds up after washing]].",
+        "Fit-wise, I prefer [[a relaxed, easy cut]].",
+        "I\u2019m looking for [[subtle patterns rather than loud prints]].",
+        "Please avoid [[stiff collars or heavy fabric]].",
+        "Budget is [[$35\u2013$65, max $95]]."
+      ]
+    },
+    {
+      "id": "shirt_027",
+      "gender": "female",
+      "background": "Busy parent who wants low-maintenance clothes that survive constant laundry.",
+      "ground_truth_need": "She wants everyday shirts that can handle frequent washing without losing shape or color. The dealbreaker is durability in the wash, since clothes are laundered constantly. Second is easy care with no special instructions. Third is comfort for active days. She prefers casual styles and flexible fits. She dislikes fabrics that wrinkle badly. Target budget is $20\u2013$40 per shirt with a hard max of $65 if they last much longer.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[shirts that survive lots of washing without fading or stretching]].",
+        "Next, I need [[easy care with no special washing rules]].",
+        "I also want [[comfortable fabric for active days]].",
+        "Style-wise, I prefer [[casual, everyday looks]].",
+        "Fit should be [[flexible and forgiving]].",
+        "Please avoid [[materials that wrinkle easily]].",
+        "Budget is [[$20\u2013$40 each, max $65]]."
+      ]
+    },
+    {
+      "id": "shirt_028",
+      "gender": "male",
+      "background": "Retail worker who needs consistent black shirts that look professional under store lighting.",
+      "ground_truth_need": "He needs black shirts for work that maintain a clean, professional appearance. The dealbreaker is deep black color that doesn\u2019t fade quickly. Second is comfort during long shifts on his feet. Third is fit consistency so replacements match. He prefers simple styles with minimal logos. Target budget is $25\u2013$45 per shirt with a hard max of $70 if fading is significantly reduced.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[black fabric that stays dark and doesn\u2019t fade]].",
+        "Next, I want [[comfort for long shifts on my feet]].",
+        "I also need [[consistent fit so replacements match]].",
+        "Style-wise, I prefer [[simple, professional designs]].",
+        "Please keep [[logos minimal or none]].",
+        "I want [[fabric that doesn\u2019t look shiny under lights]].",
+        "Budget is [[$25\u2013$45, max $70]]."
+      ]
+    },
+    {
+      "id": "shirt_029",
+      "gender": "female",
+      "background": "Traveler who packs light and wants versatile tops for multiple outfits.",
+      "ground_truth_need": "She wants versatile shirts that can be dressed up or down while traveling. The dealbreaker is wrinkle resistance in a suitcase. Second is comfort for long travel days. Third is versatility in style and color. She prefers breathable fabrics and avoids heavy materials. Target budget is $40\u2013$70 with a hard max of $110 if wrinkle performance is excellent.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[wrinkle resistance for packing and travel]].",
+        "Next, I need [[comfort for long days of walking and sitting]].",
+        "I also want [[styles that work dressed up or down]].",
+        "Fabric-wise, I prefer [[breathable material]].",
+        "I want [[colors that mix easily with other clothes]].",
+        "Please avoid [[heavy, bulky fabrics]].",
+        "Budget is [[$40\u2013$70, max $110]]."
+      ]
+    },
+    {
+      "id": "shirt_030",
+      "gender": "male",
+      "background": "Style-conscious professional who wears shirts untucked and cares about proportions.",
+      "ground_truth_need": "He wants button-down shirts designed to be worn untucked. The dealbreaker is proper length that doesn\u2019t look sloppy. Second is clean tailoring that looks intentional. Third is fabric quality that drapes well. He prefers modern styles and dislikes boxy cuts. Target budget is $60\u2013$95 with a hard max of $140 if fit is excellent.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[a button-down with the right length to wear untucked]].",
+        "Next, I need [[tailoring that looks intentional, not sloppy]].",
+        "I also want [[fabric that drapes cleanly]].",
+        "Style-wise, I prefer [[modern designs]].",
+        "Please avoid [[boxy or oversized cuts]].",
+        "I want [[consistent fit across colors]].",
+        "Budget is [[$60\u2013$95, max $140]]."
+      ]
+    },
+    {
+      "id": "shirt_031",
+      "gender": "female",
+      "background": "Art student who values self-expression and unique graphics on everyday clothing.",
+      "ground_truth_need": "She wants graphic T-shirts with distinctive artwork that doesn\u2019t feel mass-produced. The dealbreaker is originality in design. Second is print durability so artwork lasts. Third is comfortable fabric. She prefers relaxed fits and softer colors. She dislikes scratchy inks. Target budget is $25\u2013$45 per tee with a hard max of $70 if prints are truly unique.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My biggest priority is [[unique graphic designs that don\u2019t feel generic]].",
+        "Next, I want [[prints that hold up without cracking]].",
+        "I also care about [[comfortable fabric for daily wear]].",
+        "Fit-wise, I like [[a relaxed silhouette]].",
+        "I prefer [[softer, muted colors]].",
+        "Please avoid [[thick, scratchy print inks]].",
+        "Budget is [[$25\u2013$45 each, max $70]]."
+      ]
+    },
+    {
+      "id": "shirt_032",
+      "gender": "male",
+      "background": "Older professional replacing shirts with ones that feel higher quality and more substantial.",
+      "ground_truth_need": "He wants high-quality dress shirts with a substantial feel. The dealbreaker is fabric weight and durability, avoiding thin, flimsy shirts. Second is classic styling that won\u2019t date. Third is comfort through the shoulders. He prefers neutral colors and standard fits. Target budget is $80\u2013$120 per shirt with a hard max of $180 if craftsmanship is excellent.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[substantial fabric that feels durable and not flimsy]].",
+        "Next, I want [[classic styling that stays timeless]].",
+        "I also need [[comfortable room in the shoulders]].",
+        "I prefer [[neutral, professional colors]].",
+        "Fit-wise, I like [[standard cuts rather than slim]].",
+        "I want [[quality construction details]].",
+        "Budget is [[$80\u2013$120, max $180]]."
+      ]
+    },
+    {
+      "id": "shirt_033",
+      "gender": "female",
+      "background": "Athleisure fan who wears tees for light workouts and casual errands.",
+      "ground_truth_need": "She wants performance-influenced T-shirts that still look casual. The dealbreaker is moisture control without a sporty look. Second is stretch and comfort. Third is fabric recovery so it keeps shape. She prefers fitted styles and neutral tones. Target budget is $30\u2013$55 with a hard max of $85.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[moisture control without looking like workout gear]].",
+        "Next, I want [[stretchy, comfortable fabric]].",
+        "I also need [[material that snaps back and keeps its shape]].",
+        "Fit-wise, I prefer [[a fitted silhouette]].",
+        "I like [[neutral, athleisure-friendly colors]].",
+        "Please avoid [[obvious athletic logos]].",
+        "Budget is [[$30\u2013$55, max $85]]."
+      ]
+    },
+    {
+      "id": "shirt_034",
+      "gender": "male",
+      "background": "Remote worker who lives in T-shirts and wants maximum comfort at home.",
+      "ground_truth_need": "He wants ultra-comfortable T-shirts for lounging and working from home. The dealbreaker is softness above all else. Second is breathability. Third is a relaxed fit. He prefers simple styles and doesn\u2019t care about branding. Target budget is $20\u2013$35 per tee with a hard max of $55.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[extreme softness for all-day comfort at home]].",
+        "Next, I want [[breathable fabric so I don\u2019t overheat]].",
+        "I also prefer [[a relaxed, easy fit]].",
+        "Style-wise, I\u2019m fine with [[very simple designs]].",
+        "I don\u2019t care about [[branding or logos]].",
+        "I want [[fabric that feels good directly on skin]].",
+        "Budget is [[$20\u2013$35, max $55]]."
+      ]
+    },
+    {
+      "id": "shirt_035",
+      "gender": "female",
+      "background": "Professional who wears white shirts often and is picky about opacity and quality.",
+      "ground_truth_need": "She wants white shirts suitable for work that aren\u2019t see-through. The dealbreaker is opacity so she doesn\u2019t need extra layers. Second is fabric quality that doesn\u2019t yellow quickly. Third is a flattering but professional fit. She prefers smooth fabrics and classic styling. Target budget is $50\u2013$80 with a hard max of $120.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[white fabric that isn\u2019t see-through]].",
+        "Next, I want [[material that resists yellowing over time]].",
+        "I also care about [[a professional but flattering fit]].",
+        "I prefer [[smooth, polished fabric]].",
+        "Style-wise, I like [[classic, clean designs]].",
+        "Please avoid [[cheap-looking thin material]].",
+        "Budget is [[$50\u2013$80, max $120]]."
+      ]
+    },
+    {
+      "id": "shirt_036",
+      "gender": "male",
+      "background": "Outdoor enthusiast who camps and hikes frequently in varied conditions.",
+      "ground_truth_need": "He wants versatile long-sleeve shirts for outdoor use. The dealbreaker is durability against snags and abrasion. Second is sun protection. Third is breathability. He prefers neutral outdoor colors and functional designs. Target budget is $45\u2013$75 with a hard max of $110.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[durable fabric that won\u2019t snag or tear easily]].",
+        "Next, I want [[good sun protection]].",
+        "I also need [[breathable material for active use]].",
+        "I prefer [[neutral, outdoor-friendly colors]].",
+        "Fit should be [[comfortable for movement]].",
+        "I want [[practical design details]].",
+        "Budget is [[$45\u2013$75, max $110]]."
+      ]
+    },
+    {
+      "id": "shirt_037",
+      "gender": "female",
+      "background": "Trend-aware shopper who wants stylish tops without sacrificing comfort.",
+      "ground_truth_need": "She wants fashionable shirts that are still comfortable for everyday wear. The dealbreaker is comfort, especially around the neckline and arms. Second is modern style. Third is fabric quality. She prefers versatile pieces and dislikes stiff materials. Target budget is $40\u2013$70 with a hard max of $100.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[comfortable wear, especially around the neckline and arms]].",
+        "Next, I want [[modern, stylish designs]].",
+        "I also care about [[good fabric quality]].",
+        "I prefer [[pieces that work in multiple outfits]].",
+        "Please avoid [[stiff or scratchy materials]].",
+        "I want [[a flattering silhouette]].",
+        "Budget is [[$40\u2013$70, max $100]]."
+      ]
+    },
+    {
+      "id": "shirt_038",
+      "gender": "male",
+      "background": "Minimalist who wants a single perfect shirt he can reorder repeatedly.",
+      "ground_truth_need": "He wants a go-to everyday shirt with consistent quality and fit. The dealbreaker is repeatability: same fit and feel every time he reorders. Second is durability. Third is comfort. He prefers plain designs and neutral colors. Target budget is $25\u2013$45 with a hard max of $70.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[consistent fit and quality every time I reorder]].",
+        "Next, I need [[durability through frequent wear]].",
+        "I also want [[comfortable fabric]].",
+        "Style-wise, I prefer [[very plain designs]].",
+        "I\u2019m looking for [[neutral colors only]].",
+        "I don\u2019t need [[any branding or extras]].",
+        "Budget is [[$25\u2013$45, max $70]]."
+      ]
+    },
+    {
+      "id": "shirt_039",
+      "gender": "female",
+      "background": "Eco-conscious shopper trying to build a more sustainable wardrobe.",
+      "ground_truth_need": "She wants shirts made with sustainable materials. The dealbreaker is eco-friendly sourcing and production. Second is durability so items last longer. Third is comfort. She prefers simple styles and natural colors. Target budget is $40\u2013$70 with a hard max of $110.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[sustainably made materials and ethical production]].",
+        "Next, I want [[durability so it lasts longer]].",
+        "I also care about [[comfortable fabric]].",
+        "Style-wise, I prefer [[simple, timeless designs]].",
+        "I like [[natural or muted colors]].",
+        "I want [[clear information about materials]].",
+        "Budget is [[$40\u2013$70, max $110]]."
+      ]
+    },
+    {
+      "id": "shirt_040",
+      "gender": "male",
+      "background": "Weekend hobbyist who enjoys woodworking and needs tough but comfortable clothing.",
+      "ground_truth_need": "He wants sturdy work shirts that can handle dust, movement, and wear. The dealbreaker is toughness against abrasion. Second is comfort for long projects. Third is ease of cleaning. He prefers button-downs with a relaxed fit. Target budget is $45\u2013$75 with a hard max of $110.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[a tough shirt that stands up to abrasion and wear]].",
+        "Next, I want [[comfort for long hours of work]].",
+        "I also need [[easy cleaning without special care]].",
+        "I prefer [[button-down styles]].",
+        "Fit should be [[relaxed for movement]].",
+        "I like [[practical, no-frills designs]].",
+        "Budget is [[$45\u2013$75, max $110]]."
+      ]
+    },
+    {
+      "id": "shirt_041",
+      "gender": "female",
+      "background": "Healthcare worker on long shifts who values comfort and durability over fashion trends.",
+      "ground_truth_need": "She wants comfortable, durable tops for long hospital shifts that still look presentable. The dealbreaker is comfort over many hours, especially avoiding tightness at the neck and arms. Second is durability through frequent hot washing and drying. Third is breathability so she doesn\u2019t overheat. She prefers simple styles in darker colors that hide wear. Target budget is $25\u2013$45 per shirt with a hard max of $70 if longevity is clearly better.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[all-day comfort with no tightness at the neck or arms]].",
+        "Next, I need [[fabric that survives frequent hot washing and drying]].",
+        "I also want [[breathable material so I don\u2019t overheat]].",
+        "Style-wise, I prefer [[simple, practical designs]].",
+        "I\u2019m leaning toward [[darker colors that hide wear]].",
+        "I want [[shirts that still look presentable at work]].",
+        "Budget is [[$25\u2013$45 each, max $70]]."
+      ]
+    },
+    {
+      "id": "shirt_042",
+      "gender": "male",
+      "background": "Corporate employee who wears dress shirts daily and cycles through them heavily.",
+      "ground_truth_need": "He wants everyday dress shirts that balance durability and professional appearance. The dealbreaker is fabric strength that doesn\u2019t thin or tear at stress points like elbows and cuffs. Second is easy maintenance with minimal wrinkles. Third is consistent sizing for repeat purchases. He prefers classic colors and avoids trendy cuts. Target budget is $60\u2013$95 per shirt with a hard max of $140 if durability is proven.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[durable fabric that won\u2019t thin or tear at elbows and cuffs]].",
+        "Next, I want [[easy care with minimal wrinkling]].",
+        "I also need [[consistent sizing so reorders match]].",
+        "Style-wise, I prefer [[classic professional colors]].",
+        "Fit should be [[traditional rather than trendy]].",
+        "I want [[shirts that look polished all day]].",
+        "Budget is [[$60\u2013$95, max $140]]."
+      ]
+    },
+    {
+      "id": "shirt_043",
+      "gender": "female",
+      "background": "Petite commuter who layers shirts under jackets year-round.",
+      "ground_truth_need": "She wants lightweight tops that layer well without bunching or excess fabric. The dealbreaker is proportional fit for a petite frame, especially shorter lengths and narrower shoulders. Second is thin-but-opaque fabric. Third is softness for daily wear. She prefers neutral colors and simple necklines. Target budget is $20\u2013$40 with a hard max of $65.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[a fit that\u2019s proportioned correctly for a petite frame]].",
+        "Next, I want [[lightweight fabric that still isn\u2019t see-through]].",
+        "I also care about [[softness for everyday wear]].",
+        "I prefer [[styles that layer smoothly under jackets]].",
+        "Color-wise, I like [[neutral basics]].",
+        "I want [[simple necklines without extra bulk]].",
+        "Budget is [[$20\u2013$40, max $65]]."
+      ]
+    },
+    {
+      "id": "shirt_044",
+      "gender": "male",
+      "background": "Music venue staffer who needs black shirts that hold up through active nights.",
+      "ground_truth_need": "He needs black work shirts suitable for long, active shifts in crowded venues. The dealbreaker is durability under movement and sweat, including seams and hems that don\u2019t fail. Second is breathability. Third is color retention so black stays dark. He prefers simple tees or polos with comfortable fits. Target budget is $25\u2013$45 per shirt with a hard max of $70.",
+      "context_trail": [
+        "I need a shirt.",
+        "The biggest priority is [[durable construction that holds up through active, sweaty shifts]].",
+        "Next, I want [[breathable fabric for crowded indoor spaces]].",
+        "I also need [[black color that doesn\u2019t fade quickly]].",
+        "Style-wise, I\u2019m fine with [[simple tees or polos]].",
+        "Fit should be [[comfortable for lots of movement]].",
+        "I want [[shirts that still look professional at work]].",
+        "Budget is [[$25\u2013$45, max $70]]."
+      ]
+    },
+    {
+      "id": "shirt_045",
+      "gender": "female",
+      "background": "Marketing professional who dresses business casual and travels occasionally for conferences.",
+      "ground_truth_need": "She wants business-casual tops that travel well and look polished. The dealbreaker is wrinkle resistance straight out of a suitcase. Second is professional styling appropriate for meetings. Third is comfort for long days. She prefers subtle colors and lightweight fabrics. Target budget is $50\u2013$85 with a hard max of $130.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[wrinkle resistance for packing and travel]].",
+        "Next, I need [[professional-looking styles for meetings]].",
+        "I also want [[comfort for long conference days]].",
+        "I prefer [[lightweight fabrics]].",
+        "Color-wise, I like [[subtle, versatile tones]].",
+        "I want [[tops that look polished without effort]].",
+        "Budget is [[$50\u2013$85, max $130]]."
+      ]
+    },
+    {
+      "id": "shirt_046",
+      "gender": "male",
+      "background": "College athlete who wants casual shirts that don\u2019t restrict his build.",
+      "ground_truth_need": "He wants casual T-shirts that fit an athletic build without feeling tight in the chest or shoulders. The dealbreaker is proper fit for broader shoulders. Second is stretch and comfort. Third is durability through frequent washing. He prefers simple styles and midweight fabric. Target budget is $20\u2013$40 per tee with a hard max of $65.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[a fit that accommodates broad shoulders without tightness]].",
+        "Next, I want [[stretchy, comfortable fabric]].",
+        "I also need [[durability through frequent washing]].",
+        "Style-wise, I prefer [[simple, clean looks]].",
+        "I like [[midweight material]].",
+        "I don\u2019t need [[extra design details]].",
+        "Budget is [[$20\u2013$40, max $65]]."
+      ]
+    },
+    {
+      "id": "shirt_047",
+      "gender": "female",
+      "background": "Creative freelancer who values fabric feel and hates scratchy textures.",
+      "ground_truth_need": "She wants soft everyday shirts that feel good against skin. The dealbreaker is softness with no itch or scratch. Second is breathability. Third is a flattering cut. She prefers relaxed styles and neutral colors. Target budget is $25\u2013$45 with a hard max of $70.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[exceptional softness with zero scratchiness]].",
+        "Next, I want [[breathable fabric for daily wear]].",
+        "I also care about [[a flattering, easy cut]].",
+        "Style-wise, I prefer [[relaxed silhouettes]].",
+        "Color-wise, I like [[soft neutral tones]].",
+        "I want [[shirts that feel good directly on skin]].",
+        "Budget is [[$25\u2013$45, max $70]]."
+      ]
+    },
+    {
+      "id": "shirt_048",
+      "gender": "male",
+      "background": "Frequent gym-goer who also wears performance shirts casually.",
+      "ground_truth_need": "He wants performance T-shirts that work both in and out of the gym. The dealbreaker is moisture-wicking performance. Second is odor control. Third is casual appearance. He prefers athletic fits and lightweight fabric. Target budget is $30\u2013$55 with a hard max of $85.",
+      "context_trail": [
+        "I need a shirt.",
+        "The top priority is [[strong moisture-wicking for workouts]].",
+        "Next, I want [[odor resistance so it stays wearable longer]].",
+        "I also care about [[a look that works casually outside the gym]].",
+        "Fit-wise, I prefer [[an athletic cut]].",
+        "I like [[lightweight fabric]].",
+        "I want [[quick-dry performance]].",
+        "Budget is [[$30\u2013$55, max $85]]."
+      ]
+    },
+    {
+      "id": "shirt_049",
+      "gender": "female",
+      "background": "Retail buyer who evaluates clothing quality professionally.",
+      "ground_truth_need": "She wants well-constructed shirts that reflect strong manufacturing standards. The dealbreaker is stitching quality and seam integrity. Second is fabric consistency. Third is fit accuracy. She prefers classic designs and neutral palettes. Target budget is $60\u2013$95 with a hard max of $150.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[excellent stitching and seam construction]].",
+        "Next, I want [[consistent fabric quality]].",
+        "I also need [[accurate fit based on sizing]].",
+        "Style-wise, I prefer [[classic designs]].",
+        "I like [[neutral color palettes]].",
+        "I want [[details that signal good manufacturing]].",
+        "Budget is [[$60\u2013$95, max $150]]."
+      ]
+    },
+    {
+      "id": "shirt_050",
+      "gender": "male",
+      "background": "Young professional building a small, high-quality work wardrobe.",
+      "ground_truth_need": "He wants versatile shirts that transition from office to evening. The dealbreaker is polished appearance without being stiff. Second is comfort. Third is durability. He prefers modern fits and versatile colors. Target budget is $55\u2013$85 with a hard max of $130.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[a polished look that still feels comfortable]].",
+        "Next, I need [[comfort for long workdays]].",
+        "I also want [[durable fabric that holds up over time]].",
+        "Fit-wise, I prefer [[modern but not tight cuts]].",
+        "Color-wise, I like [[versatile, mix-and-match tones]].",
+        "I want [[shirts that work from day to night]].",
+        "Budget is [[$55\u2013$85, max $130]]."
+      ]
+    },
+    {
+      "id": "shirt_051",
+      "gender": "female",
+      "background": "Teacher who needs practical, professional tops for daily classroom wear.",
+      "ground_truth_need": "She wants classroom-appropriate shirts that are comfortable and durable. The dealbreaker is ease of movement and comfort during teaching. Second is durability through frequent washing. Third is modest styling. She prefers breathable fabrics and calm colors. Target budget is $35\u2013$60 with a hard max of $90.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[comfortable movement for teaching all day]].",
+        "Next, I want [[durability through frequent washing]].",
+        "I also need [[modest, classroom-appropriate styling]].",
+        "Fabric-wise, I prefer [[breathable material]].",
+        "I like [[calm, non-distracting colors]].",
+        "I want [[shirts that look professional but feel easy]].",
+        "Budget is [[$35\u2013$60, max $90]]."
+      ]
+    },
+    {
+      "id": "shirt_052",
+      "gender": "male",
+      "background": "Fashion minimalist replacing fast-fashion items with fewer, better pieces.",
+      "ground_truth_need": "He wants high-quality everyday shirts with longevity. The dealbreaker is durability over many years of wear. Second is timeless style. Third is comfort. He prefers neutral colors and minimal branding. Target budget is $45\u2013$75 with a hard max of $120.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[long-term durability that justifies buying fewer pieces]].",
+        "Next, I want [[timeless style that won\u2019t date]].",
+        "I also care about [[everyday comfort]].",
+        "I prefer [[neutral, minimalist designs]].",
+        "I don\u2019t want [[visible branding]].",
+        "I want [[quality materials and construction]].",
+        "Budget is [[$45\u2013$75, max $120]]."
+      ]
+    },
+    {
+      "id": "shirt_053",
+      "gender": "female",
+      "background": "Traveler living out of a carry-on for weeks at a time.",
+      "ground_truth_need": "She wants shirts that pack small and work across climates. The dealbreaker is wrinkle resistance and packability. Second is odor resistance. Third is comfort in varied temperatures. She prefers simple designs and versatile colors. Target budget is $40\u2013$70 with a hard max of $110.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[wrinkle resistance and easy packability]].",
+        "Next, I want [[odor resistance for extended travel]].",
+        "I also need [[comfort across different temperatures]].",
+        "Style-wise, I prefer [[simple, versatile designs]].",
+        "Color-wise, I like [[colors that mix easily]].",
+        "I want [[low-maintenance travel-friendly fabric]].",
+        "Budget is [[$40\u2013$70, max $110]]."
+      ]
+    },
+    {
+      "id": "shirt_054",
+      "gender": "male",
+      "background": "Warehouse worker who needs shirts that won\u2019t tear or restrict movement.",
+      "ground_truth_need": "He wants tough work shirts that handle physical labor. The dealbreaker is tear resistance and strong seams. Second is freedom of movement. Third is breathability. He prefers relaxed fits and dark colors. Target budget is $30\u2013$55 with a hard max of $85.",
+      "context_trail": [
+        "I need a shirt.",
+        "The biggest priority is [[tear-resistant fabric with strong seams]].",
+        "Next, I want [[freedom of movement for physical work]].",
+        "I also need [[breathable material]].",
+        "Fit-wise, I prefer [[a relaxed cut]].",
+        "I like [[darker colors that hide dirt]].",
+        "I want [[shirts that can take abuse]].",
+        "Budget is [[$30\u2013$55, max $85]]."
+      ]
+    },
+    {
+      "id": "shirt_055",
+      "gender": "female",
+      "background": "Office worker who sits most of the day and values comfort at the waist and bust.",
+      "ground_truth_need": "She wants comfortable office shirts that don\u2019t pull or feel tight when sitting. The dealbreaker is comfort at the bust and waist. Second is professional appearance. Third is breathable fabric. She prefers simple silhouettes and solid colors. Target budget is $45\u2013$75 with a hard max of $110.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[comfort at the bust and waist when sitting]].",
+        "Next, I need [[a professional look for the office]].",
+        "I also want [[breathable fabric]].",
+        "Style-wise, I prefer [[simple silhouettes]].",
+        "Color-wise, I like [[solid, versatile colors]].",
+        "I want [[shirts that don\u2019t pull or gape]].",
+        "Budget is [[$45\u2013$75, max $110]]."
+      ]
+    },
+    {
+      "id": "shirt_056",
+      "gender": "male",
+      "background": "Style-focused urbanite who wants statement shirts without sacrificing quality.",
+      "ground_truth_need": "He wants visually interesting shirts that still feel well-made. The dealbreaker is fabric quality despite bold design. Second is durability. Third is fit. He prefers unique patterns and modern cuts. Target budget is $55\u2013$90 with a hard max of $140.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[high-quality fabric even in bold designs]].",
+        "Next, I want [[durability so it lasts beyond a season]].",
+        "I also need [[a good fit that looks intentional]].",
+        "Style-wise, I like [[unique patterns]].",
+        "I prefer [[modern cuts]].",
+        "I want [[shirts that feel premium]].",
+        "Budget is [[$55\u2013$90, max $140]]."
+      ]
+    },
+    {
+      "id": "shirt_057",
+      "gender": "female",
+      "background": "Part-time barista who moves constantly and needs practical tops.",
+      "ground_truth_need": "She wants comfortable shirts for active shifts. The dealbreaker is freedom of movement. Second is durability through frequent washing. Third is breathability. She prefers simple styles and darker colors. Target budget is $20\u2013$40 with a hard max of $65.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[freedom of movement for active shifts]].",
+        "Next, I want [[durability through frequent washing]].",
+        "I also need [[breathable fabric]].",
+        "Style-wise, I prefer [[simple, no-fuss designs]].",
+        "I like [[darker colors]].",
+        "I want [[shirts that hold up at work]].",
+        "Budget is [[$20\u2013$40, max $65]]."
+      ]
+    },
+    {
+      "id": "shirt_058",
+      "gender": "male",
+      "background": "Home renovator who spends weekends doing DIY projects.",
+      "ground_truth_need": "He wants sturdy casual shirts for hands-on home projects. The dealbreaker is durability against snags and stains. Second is comfort. Third is easy cleaning. He prefers relaxed fits and practical styles. Target budget is $30\u2013$55 with a hard max of $85.",
+      "context_trail": [
+        "I need a shirt.",
+        "The biggest priority is [[durable fabric that can handle snags and mess]].",
+        "Next, I want [[comfort for long DIY sessions]].",
+        "I also need [[easy cleaning]].",
+        "Fit-wise, I prefer [[relaxed cuts]].",
+        "Style-wise, I like [[practical designs]].",
+        "I want [[shirts I\u2019m not afraid to beat up]].",
+        "Budget is [[$30\u2013$55, max $85]]."
+      ]
+    },
+    {
+      "id": "shirt_059",
+      "gender": "female",
+      "background": "Startup employee dressing casual but presentable for client calls.",
+      "ground_truth_need": "She wants casual tops that still look good on video calls. The dealbreaker is a flattering neckline and upper fit. Second is comfort. Third is fabric quality. She prefers solid colors and soft fabrics. Target budget is $35\u2013$60 with a hard max of $95.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[a flattering neckline and upper fit for video calls]].",
+        "Next, I want [[comfortable wear for long days]].",
+        "I also care about [[good fabric quality]].",
+        "Style-wise, I prefer [[solid colors]].",
+        "I like [[soft materials]].",
+        "I want [[shirts that look good on camera]].",
+        "Budget is [[$35\u2013$60, max $95]]."
+      ]
+    },
+    {
+      "id": "shirt_060",
+      "gender": "male",
+      "background": "Casual dresser who hates shopping and wants reliable basics quickly.",
+      "ground_truth_need": "He wants straightforward basic shirts with no fuss. The dealbreaker is simplicity and reliability. Second is comfort. Third is durability. He prefers plain designs and neutral colors. Target budget is $20\u2013$35 with a hard max of $55.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[simple, reliable basics with no fuss]].",
+        "Next, I want [[comfortable fabric]].",
+        "I also need [[durability through regular wear]].",
+        "Style-wise, I prefer [[plain designs]].",
+        "I like [[neutral colors]].",
+        "I don\u2019t need [[extra features or branding]].",
+        "Budget is [[$20\u2013$35, max $55]]."
+      ]
+    },
+    {
+      "id": "shirt_061",
+      "gender": "female",
+      "background": "Nonprofit worker who bikes to the office and needs clothes that balance activity and professionalism.",
+      "ground_truth_need": "She wants versatile shirts that can handle a bike commute and still look appropriate at work. The dealbreaker is breathability during physical activity without looking sporty. Second is wrinkle resistance so the shirt still looks neat on arrival. Third is comfort through long days. She prefers simple, professional silhouettes and darker or muted colors. Target budget is $40\u2013$70 per shirt with a hard max of $110 if performance is clearly better.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[breathable fabric that works for biking without looking athletic]].",
+        "Next, I want [[wrinkle resistance so it still looks neat at work]].",
+        "I also need [[comfort for wearing it all day]].",
+        "Style-wise, I prefer [[simple, professional silhouettes]].",
+        "Color-wise, I like [[muted or darker tones]].",
+        "I want [[shirts that transition easily from commute to office]].",
+        "Budget is [[$40\u2013$70, max $110]]."
+      ]
+    },
+    {
+      "id": "shirt_062",
+      "gender": "male",
+      "background": "Former athlete who sweats easily and wants everyday shirts that don\u2019t show it.",
+      "ground_truth_need": "He wants casual shirts that minimize visible sweat and dry quickly. The dealbreaker is sweat management, especially avoiding obvious sweat marks. Second is breathability. Third is comfort for daily wear. He prefers darker colors and relaxed fits. He dislikes heavy cotton that stays damp. Target budget is $25\u2013$45 with a hard max of $70.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[fabric that doesn\u2019t show sweat easily]].",
+        "Next, I want [[breathable material that dries fast]].",
+        "I also need [[comfort for everyday wear]].",
+        "Fit-wise, I prefer [[a relaxed cut]].",
+        "Color-wise, I like [[darker shades]].",
+        "Please avoid [[heavy cotton that stays wet]].",
+        "Budget is [[$25\u2013$45, max $70]]."
+      ]
+    },
+    {
+      "id": "shirt_063",
+      "gender": "female",
+      "background": "Remote manager who appears on video calls daily and wants polished-looking tops.",
+      "ground_truth_need": "She wants tops that look sharp on video calls while still being comfortable at home. The dealbreaker is a flattering neckline and upper-body fit on camera. Second is fabric drape that doesn\u2019t wrinkle or bunch. Third is comfort for all-day wear. She prefers solid colors and avoids busy prints. Target budget is $45\u2013$75 with a hard max of $120.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[a neckline and upper fit that looks good on video calls]].",
+        "Next, I want [[fabric that drapes smoothly without wrinkling]].",
+        "I also care about [[all-day comfort at home]].",
+        "Style-wise, I prefer [[solid, camera-friendly colors]].",
+        "Please avoid [[busy or distracting prints]].",
+        "I want [[tops that look polished with minimal effort]].",
+        "Budget is [[$45\u2013$75, max $120]]."
+      ]
+    },
+    {
+      "id": "shirt_064",
+      "gender": "male",
+      "background": "New homeowner doing constant maintenance and chores around the house.",
+      "ground_truth_need": "He wants casual shirts for home projects that don\u2019t fall apart quickly. The dealbreaker is durability against wear, snags, and repeated washing. Second is comfort during physical tasks. Third is ease of cleaning. He prefers relaxed fits and practical designs. Target budget is $30\u2013$55 with a hard max of $85.",
+      "context_trail": [
+        "I want a shirt.",
+        "The biggest priority is [[durable fabric that holds up to home projects]].",
+        "Next, I want [[comfort for physical chores]].",
+        "I also need [[easy cleaning without special care]].",
+        "Fit-wise, I prefer [[relaxed, roomy cuts]].",
+        "Style-wise, I like [[practical, no-frills designs]].",
+        "I want [[shirts I don\u2019t worry about ruining]].",
+        "Budget is [[$30\u2013$55, max $85]]."
+      ]
+    },
+    {
+      "id": "shirt_065",
+      "gender": "female",
+      "background": "Corporate analyst who dresses business casual and hates itchy fabrics.",
+      "ground_truth_need": "She wants office-appropriate shirts that feel soft and comfortable. The dealbreaker is fabric feel, specifically avoiding itchiness or stiffness. Second is professional appearance. Third is wrinkle resistance. She prefers tailored silhouettes and neutral colors. Target budget is $50\u2013$85 with a hard max of $130.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[soft, non-itchy fabric that feels comfortable all day]].",
+        "Next, I need [[a professional look suitable for the office]].",
+        "I also want [[wrinkle resistance]].",
+        "Fit-wise, I prefer [[a tailored silhouette]].",
+        "Color-wise, I like [[neutral, work-friendly tones]].",
+        "Please avoid [[stiff or scratchy materials]].",
+        "Budget is [[$50\u2013$85, max $130]]."
+      ]
+    },
+    {
+      "id": "shirt_066",
+      "gender": "male",
+      "background": "Digital nomad who rotates a small wardrobe across many climates.",
+      "ground_truth_need": "He wants versatile shirts that work across temperature changes. The dealbreaker is adaptability, meaning fabric that layers well and stays comfortable in varied weather. Second is odor resistance. Third is packability. He prefers simple styles and neutral colors. Target budget is $40\u2013$70 with a hard max of $110.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[fabric that works well across different temperatures]].",
+        "Next, I want [[odor resistance for extended wear]].",
+        "I also care about [[easy packability]].",
+        "Style-wise, I prefer [[simple, versatile designs]].",
+        "Color-wise, I like [[neutral tones]].",
+        "I want [[shirts that layer easily]].",
+        "Budget is [[$40\u2013$70, max $110]]."
+      ]
+    },
+    {
+      "id": "shirt_067",
+      "gender": "female",
+      "background": "Boutique retail employee who stands all day and wants stylish comfort.",
+      "ground_truth_need": "She wants stylish tops that remain comfortable during long shifts. The dealbreaker is comfort for standing and moving all day. Second is style that looks current. Third is fabric quality. She prefers flattering fits and avoids heavy materials. Target budget is $35\u2013$60 with a hard max of $95.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[comfort for standing and moving all day]].",
+        "Next, I want [[stylish designs that feel current]].",
+        "I also care about [[good fabric quality]].",
+        "Fit-wise, I prefer [[flattering silhouettes]].",
+        "Please avoid [[heavy or stiff materials]].",
+        "I want [[tops that still look polished by the end of a shift]].",
+        "Budget is [[$35\u2013$60, max $95]]."
+      ]
+    },
+    {
+      "id": "shirt_068",
+      "gender": "male",
+      "background": "IT professional who prefers understated clothing and hates flashy branding.",
+      "ground_truth_need": "He wants understated everyday shirts with reliable quality. The dealbreaker is minimal branding or logos. Second is comfort. Third is durability. He prefers neutral colors and simple cuts. Target budget is $25\u2013$45 with a hard max of $70.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[little to no visible branding]].",
+        "Next, I want [[comfortable fabric]].",
+        "I also need [[durability through regular wear]].",
+        "Color-wise, I prefer [[neutral shades]].",
+        "Fit-wise, I like [[simple, straightforward cuts]].",
+        "I want [[shirts that blend in easily]].",
+        "Budget is [[$25\u2013$45, max $70]]."
+      ]
+    },
+    {
+      "id": "shirt_069",
+      "gender": "female",
+      "background": "Event coordinator who needs clothes that survive long, hectic days.",
+      "ground_truth_need": "She wants shirts that stay comfortable and presentable through long, active days. The dealbreaker is durability under stress and movement. Second is wrinkle resistance. Third is comfort. She prefers darker colors and simple styles. Target budget is $40\u2013$70 with a hard max of $110.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[durability through long, active days]].",
+        "Next, I want [[wrinkle resistance so it still looks neat]].",
+        "I also care about [[comfort for extended wear]].",
+        "Style-wise, I prefer [[simple, professional designs]].",
+        "Color-wise, I like [[darker shades]].",
+        "I want [[shirts that don\u2019t require fussing]].",
+        "Budget is [[$40\u2013$70, max $110]]."
+      ]
+    },
+    {
+      "id": "shirt_070",
+      "gender": "male",
+      "background": "Sales representative who travels locally and meets clients daily.",
+      "ground_truth_need": "He wants professional shirts that stay neat throughout the day. The dealbreaker is wrinkle resistance and shape retention. Second is comfort. Third is fabric quality. He prefers classic styles and versatile colors. Target budget is $55\u2013$90 with a hard max of $140.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[wrinkle resistance and shape retention all day]].",
+        "Next, I want [[comfortable wear during long days]].",
+        "I also care about [[good fabric quality]].",
+        "Style-wise, I prefer [[classic professional looks]].",
+        "Color-wise, I like [[versatile business colors]].",
+        "I want [[shirts that look sharp for clients]].",
+        "Budget is [[$55\u2013$90, max $140]]."
+      ]
+    },
+    {
+      "id": "shirt_071",
+      "gender": "female",
+      "background": "College lecturer who stands, gestures, and moves a lot while teaching.",
+      "ground_truth_need": "She wants teaching-friendly tops that allow free movement. The dealbreaker is unrestricted movement in the arms and shoulders. Second is comfort. Third is modest, professional styling. She prefers breathable fabrics and solid colors. Target budget is $35\u2013$60 with a hard max of $95.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[full freedom of movement in the arms and shoulders]].",
+        "Next, I want [[comfortable fabric for long lectures]].",
+        "I also need [[modest, professional styling]].",
+        "Fabric-wise, I prefer [[breathable material]].",
+        "Color-wise, I like [[solid, non-distracting colors]].",
+        "I want [[tops that don\u2019t need constant adjusting]].",
+        "Budget is [[$35\u2013$60, max $95]]."
+      ]
+    },
+    {
+      "id": "shirt_072",
+      "gender": "male",
+      "background": "Startup founder who wants a small set of high-quality everyday shirts.",
+      "ground_truth_need": "He wants versatile everyday shirts that feel premium but understated. The dealbreaker is fabric quality and handfeel. Second is durability. Third is comfort. He prefers minimal designs and neutral colors. Target budget is $45\u2013$75 with a hard max of $120.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[high-quality fabric that feels premium]].",
+        "Next, I want [[durability over frequent wear]].",
+        "I also care about [[everyday comfort]].",
+        "Style-wise, I prefer [[minimalist designs]].",
+        "Color-wise, I like [[neutral tones]].",
+        "I want [[shirts that age well]].",
+        "Budget is [[$45\u2013$75, max $120]]."
+      ]
+    },
+    {
+      "id": "shirt_073",
+      "gender": "female",
+      "background": "Personal trainer who needs shirts that stretch and recover well.",
+      "ground_truth_need": "She wants workout-friendly shirts that maintain shape. The dealbreaker is stretch with good recovery so the shirt doesn\u2019t bag out. Second is breathability. Third is comfort against skin. She prefers fitted styles and simple colors. Target budget is $30\u2013$55 with a hard max of $85.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[stretchy fabric that snaps back and keeps its shape]].",
+        "Next, I want [[breathable material for workouts]].",
+        "I also care about [[comfortable fabric on skin]].",
+        "Fit-wise, I prefer [[a fitted cut]].",
+        "Color-wise, I like [[simple, solid colors]].",
+        "I want [[shirts that don\u2019t sag over time]].",
+        "Budget is [[$30\u2013$55, max $85]]."
+      ]
+    },
+    {
+      "id": "shirt_074",
+      "gender": "male",
+      "background": "Creative director who wants distinctive shirts that still feel high quality.",
+      "ground_truth_need": "He wants shirts with visual interest that still meet high quality standards. The dealbreaker is fabric and construction quality despite bold design. Second is durability. Third is fit. He prefers unique patterns and modern silhouettes. Target budget is $60\u2013$95 with a hard max of $150.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[top-tier fabric quality even with bold design]].",
+        "Next, I want [[durability beyond just one season]].",
+        "I also need [[a fit that looks intentional]].",
+        "Style-wise, I like [[unique, eye-catching patterns]].",
+        "Fit-wise, I prefer [[modern silhouettes]].",
+        "I want [[shirts that feel special, not generic]].",
+        "Budget is [[$60\u2013$95, max $150]]."
+      ]
+    },
+    {
+      "id": "shirt_075",
+      "gender": "female",
+      "background": "Parent who wants durable tops for everyday wear and frequent laundering.",
+      "ground_truth_need": "She wants everyday shirts that can handle constant washing and wear. The dealbreaker is durability through laundry cycles. Second is comfort. Third is easy care. She prefers casual styles and forgiving fits. Target budget is $20\u2013$40 with a hard max of $65.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[shirts that hold up through constant washing]].",
+        "Next, I want [[comfortable fabric for daily wear]].",
+        "I also need [[easy care with no fuss]].",
+        "Style-wise, I prefer [[casual, everyday designs]].",
+        "Fit should be [[forgiving and comfortable]].",
+        "I want [[clothes that last longer than a season]].",
+        "Budget is [[$20\u2013$40, max $65]]."
+      ]
+    },
+    {
+      "id": "shirt_076",
+      "gender": "male",
+      "background": "City commuter who walks a lot and dislikes overheating.",
+      "ground_truth_need": "He wants everyday shirts that stay cool while walking long distances. The dealbreaker is breathability. Second is sweat management. Third is comfort. He prefers lightweight fabrics and simple designs. Target budget is $25\u2013$45 with a hard max of $70.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[high breathability so I don\u2019t overheat]].",
+        "Next, I want [[good sweat management]].",
+        "I also need [[comfortable fabric for walking]].",
+        "I prefer [[lightweight materials]].",
+        "Style-wise, I like [[simple designs]].",
+        "I want [[shirts that feel cool on hot days]].",
+        "Budget is [[$25\u2013$45, max $70]]."
+      ]
+    },
+    {
+      "id": "shirt_077",
+      "gender": "female",
+      "background": "Gallery assistant who needs understated clothing that won\u2019t distract from artwork.",
+      "ground_truth_need": "She wants understated shirts suitable for a gallery environment. The dealbreaker is subtle, non-distracting design. Second is comfort. Third is fabric quality. She prefers neutral colors and clean lines. Target budget is $35\u2013$60 with a hard max of $95.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[subtle design that doesn\u2019t draw attention]].",
+        "Next, I want [[comfortable wear for long days]].",
+        "I also care about [[good fabric quality]].",
+        "Color-wise, I prefer [[neutral tones]].",
+        "Style-wise, I like [[clean, simple lines]].",
+        "I want [[shirts that feel quietly polished]].",
+        "Budget is [[$35\u2013$60, max $95]]."
+      ]
+    },
+    {
+      "id": "shirt_078",
+      "gender": "male",
+      "background": "Finance professional who values consistency and hates replacing clothes often.",
+      "ground_truth_need": "He wants dependable shirts he can wear for years. The dealbreaker is long-term durability. Second is classic styling. Third is comfort. He prefers neutral colors and traditional fits. Target budget is $55\u2013$90 with a hard max of $140.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[long-term durability so I\u2019m not replacing shirts often]].",
+        "Next, I want [[classic styles that don\u2019t go out of fashion]].",
+        "I also care about [[everyday comfort]].",
+        "Color-wise, I prefer [[neutral business colors]].",
+        "Fit-wise, I like [[traditional cuts]].",
+        "I want [[shirts that age well]].",
+        "Budget is [[$55\u2013$90, max $140]]."
+      ]
+    },
+    {
+      "id": "shirt_079",
+      "gender": "female",
+      "background": "Freelance photographer who moves constantly and works in varied lighting.",
+      "ground_truth_need": "She wants shirts that stay comfortable and look good under different lighting conditions. The dealbreaker is fabric that doesn\u2019t become see-through or shiny under lights. Second is comfort. Third is durability. She prefers darker colors and simple styles. Target budget is $30\u2013$55 with a hard max of $85.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[fabric that doesn\u2019t turn see-through or shiny under lights]].",
+        "Next, I want [[comfortable wear while moving a lot]].",
+        "I also need [[durable construction]].",
+        "Color-wise, I prefer [[darker shades]].",
+        "Style-wise, I like [[simple designs]].",
+        "I want [[shirts that look consistent on camera]].",
+        "Budget is [[$30\u2013$55, max $85]]."
+      ]
+    },
+    {
+      "id": "shirt_080",
+      "gender": "male",
+      "background": "Practical shopper who wants the best value without sacrificing key quality points.",
+      "ground_truth_need": "He wants good-value shirts that balance price and quality. The dealbreaker is overall value, meaning solid quality for the money. Second is durability. Third is comfort. He prefers simple styles and neutral colors. Target budget is $25\u2013$45 with a hard max of $70.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[getting strong quality for the price]].",
+        "Next, I want [[durability that justifies the cost]].",
+        "I also care about [[comfortable fabric]].",
+        "Style-wise, I prefer [[simple, versatile designs]].",
+        "Color-wise, I like [[neutral basics]].",
+        "I want [[shirts that feel worth the money]].",
+        "Budget is [[$25\u2013$45, max $70]]."
+      ]
+    },
+    {
+      "id": "shirt_081",
+      "gender": "female",
+      "background": "Museum educator who interacts with visitors all day and needs calm, reliable clothing.",
+      "ground_truth_need": "She wants comfortable, professional tops that hold up through long days of standing and talking. The dealbreaker is comfort without restriction, especially around shoulders and neck. Second is durability through frequent washing. Third is understated style that doesn\u2019t distract. She prefers breathable fabrics and neutral colors. Target budget is $35\u2013$60 per shirt with a hard max of $95 if comfort is noticeably better.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[comfortable wear with no tightness at the shoulders or neck]].",
+        "Next, I want [[durability through frequent washing]].",
+        "I also need [[understated styling that doesn\u2019t distract]].",
+        "Fabric-wise, I prefer [[breathable materials]].",
+        "Color-wise, I like [[neutral, calming tones]].",
+        "I want [[shirts that look professional but feel easy]].",
+        "Budget is [[$35\u2013$60, max $95]]."
+      ]
+    },
+    {
+      "id": "shirt_082",
+      "gender": "male",
+      "background": "Freelance videographer who needs clothes that look consistent under studio lighting.",
+      "ground_truth_need": "He wants shirts that look good on camera and under different lighting setups. The dealbreaker is fabric that doesn\u2019t reflect light or turn sheer. Second is comfort for long shoots. Third is durability. He prefers dark solids and simple cuts. Target budget is $30\u2013$55 with a hard max of $85.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[fabric that doesn\u2019t shine or go see-through on camera]].",
+        "Next, I want [[comfortable wear for long shoots]].",
+        "I also need [[durable construction]].",
+        "Color-wise, I prefer [[dark solid colors]].",
+        "Fit-wise, I like [[simple, clean cuts]].",
+        "I want [[shirts that look consistent across lighting setups]].",
+        "Budget is [[$30\u2013$55, max $85]]."
+      ]
+    },
+    {
+      "id": "shirt_083",
+      "gender": "female",
+      "background": "Nonprofit fundraiser who attends events and needs polished but practical outfits.",
+      "ground_truth_need": "She wants versatile shirts that transition from office work to evening events. The dealbreaker is polished appearance without discomfort. Second is wrinkle resistance. Third is fabric quality. She prefers elegant but simple styles. Target budget is $50\u2013$85 with a hard max of $130.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[a polished look that\u2019s still comfortable for long events]].",
+        "Next, I want [[wrinkle resistance so it stays neat]].",
+        "I also care about [[high-quality fabric]].",
+        "Style-wise, I prefer [[simple but elegant designs]].",
+        "Color-wise, I like [[versatile event-appropriate tones]].",
+        "I want [[tops that move easily from day to evening]].",
+        "Budget is [[$50\u2013$85, max $130]]."
+      ]
+    },
+    {
+      "id": "shirt_084",
+      "gender": "male",
+      "background": "Delivery driver who spends long hours sitting and moving in and out of a vehicle.",
+      "ground_truth_need": "He wants comfortable shirts that don\u2019t bunch or bind while driving and lifting. The dealbreaker is comfort when sitting for long periods. Second is durability. Third is breathability. He prefers relaxed fits and darker colors. Target budget is $25\u2013$45 with a hard max of $70.",
+      "context_trail": [
+        "I want a shirt.",
+        "The biggest priority is [[comfort while sitting for long hours]].",
+        "Next, I want [[durable fabric for daily wear]].",
+        "I also need [[breathable material]].",
+        "Fit-wise, I prefer [[relaxed cuts]].",
+        "Color-wise, I like [[darker shades]].",
+        "I want [[shirts that don\u2019t bunch or ride up]].",
+        "Budget is [[$25\u2013$45, max $70]]."
+      ]
+    },
+    {
+      "id": "shirt_085",
+      "gender": "female",
+      "background": "Interior design assistant who values fabric texture and drape.",
+      "ground_truth_need": "She wants shirts with pleasing texture and good drape. The dealbreaker is fabric handfeel and flow. Second is overall fit. Third is durability. She prefers modern silhouettes and neutral palettes. Target budget is $45\u2013$75 with a hard max of $115.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[fabric with beautiful drape and texture]].",
+        "Next, I want [[a fit that looks intentional and polished]].",
+        "I also care about [[durability over time]].",
+        "Style-wise, I prefer [[modern silhouettes]].",
+        "Color-wise, I like [[neutral palettes]].",
+        "I want [[tops that feel thoughtfully designed]].",
+        "Budget is [[$45\u2013$75, max $115]]."
+      ]
+    },
+    {
+      "id": "shirt_086",
+      "gender": "male",
+      "background": "Hospitality worker who needs shirts that stay neat through fast-paced shifts.",
+      "ground_truth_need": "He wants work shirts that maintain a clean appearance despite constant movement. The dealbreaker is wrinkle resistance and shape retention. Second is breathability. Third is comfort. He prefers classic styles and darker colors. Target budget is $30\u2013$55 with a hard max of $85.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[wrinkle resistance that holds shape through busy shifts]].",
+        "Next, I want [[breathable fabric]].",
+        "I also need [[comfortable wear for long hours]].",
+        "Style-wise, I prefer [[classic, clean looks]].",
+        "Color-wise, I like [[darker professional colors]].",
+        "I want [[shirts that still look neat at the end of a shift]].",
+        "Budget is [[$30\u2013$55, max $85]]."
+      ]
+    },
+    {
+      "id": "shirt_087",
+      "gender": "female",
+      "background": "Lifestyle blogger who photographs outfits frequently.",
+      "ground_truth_need": "She wants shirts that photograph well and hold shape. The dealbreaker is flattering appearance on camera. Second is fabric quality. Third is durability. She prefers versatile colors and clean lines. Target budget is $40\u2013$70 with a hard max of $110.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[a flattering look that photographs well]].",
+        "Next, I want [[high-quality fabric]].",
+        "I also care about [[durability through frequent wear]].",
+        "Style-wise, I prefer [[clean, simple lines]].",
+        "Color-wise, I like [[versatile shades]].",
+        "I want [[shirts that keep their shape on camera]].",
+        "Budget is [[$40\u2013$70, max $110]]."
+      ]
+    },
+    {
+      "id": "shirt_088",
+      "gender": "male",
+      "background": "Graduate teaching assistant juggling classes, teaching, and commuting.",
+      "ground_truth_need": "He wants comfortable shirts that look appropriate for teaching. The dealbreaker is comfort for long days moving between classes. Second is professional appearance. Third is durability. He prefers breathable fabrics and neutral colors. Target budget is $25\u2013$45 with a hard max of $70.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[comfort for long days moving between classes]].",
+        "Next, I want [[a professional look suitable for teaching]].",
+        "I also need [[durable fabric]].",
+        "Fabric-wise, I prefer [[breathable materials]].",
+        "Color-wise, I like [[neutral basics]].",
+        "I want [[shirts that don\u2019t need much upkeep]].",
+        "Budget is [[$25\u2013$45, max $70]]."
+      ]
+    },
+    {
+      "id": "shirt_089",
+      "gender": "female",
+      "background": "Event florist who moves constantly and works in warm environments.",
+      "ground_truth_need": "She wants lightweight shirts that stay comfortable while working with flowers and setups. The dealbreaker is breathability in warm spaces. Second is durability against snags. Third is comfort. She prefers relaxed fits and darker colors. Target budget is $30\u2013$55 with a hard max of $85.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[breathable fabric for warm, active work]].",
+        "Next, I want [[durability against snags and wear]].",
+        "I also care about [[comfortable movement]].",
+        "Fit-wise, I prefer [[relaxed silhouettes]].",
+        "Color-wise, I like [[darker tones]].",
+        "I want [[shirts that handle active setups]].",
+        "Budget is [[$30\u2013$55, max $85]]."
+      ]
+    },
+    {
+      "id": "shirt_090",
+      "gender": "male",
+      "background": "Consultant who rotates between office, travel, and remote work.",
+      "ground_truth_need": "He wants versatile shirts that work across different settings. The dealbreaker is adaptability from office to travel. Second is wrinkle resistance. Third is comfort. He prefers classic styles and neutral colors. Target budget is $55\u2013$90 with a hard max of $140.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[versatility across office, travel, and remote work]].",
+        "Next, I want [[wrinkle resistance]].",
+        "I also care about [[comfortable wear all day]].",
+        "Style-wise, I prefer [[classic designs]].",
+        "Color-wise, I like [[neutral business colors]].",
+        "I want [[shirts that simplify my wardrobe]].",
+        "Budget is [[$55\u2013$90, max $140]]."
+      ]
+    },
+    {
+      "id": "shirt_091",
+      "gender": "female",
+      "background": "Archivist who works in quiet environments and prefers understated clothing.",
+      "ground_truth_need": "She wants quiet, unobtrusive shirts suitable for a formal archive setting. The dealbreaker is understated design. Second is comfort. Third is durability. She prefers breathable fabrics and neutral colors. Target budget is $35\u2013$60 with a hard max of $95.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[understated design that blends into a formal setting]].",
+        "Next, I want [[comfortable fabric for long workdays]].",
+        "I also care about [[durability]].",
+        "Fabric-wise, I prefer [[breathable materials]].",
+        "Color-wise, I like [[neutral tones]].",
+        "I want [[shirts that feel calm and professional]].",
+        "Budget is [[$35\u2013$60, max $95]]."
+      ]
+    },
+    {
+      "id": "shirt_092",
+      "gender": "male",
+      "background": "Startup engineer who wants clothes that require zero thought.",
+      "ground_truth_need": "He wants reliable shirts that always feel the same. The dealbreaker is consistency in fit and fabric. Second is comfort. Third is durability. He prefers plain designs and neutral colors. Target budget is $25\u2013$45 with a hard max of $70.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[consistent fit and feel every time]].",
+        "Next, I want [[comfortable fabric]].",
+        "I also need [[durable construction]].",
+        "Style-wise, I prefer [[plain, simple designs]].",
+        "Color-wise, I like [[neutral basics]].",
+        "I want [[shirts I don\u2019t have to think about]].",
+        "Budget is [[$25\u2013$45, max $70]]."
+      ]
+    },
+    {
+      "id": "shirt_093",
+      "gender": "female",
+      "background": "Small business owner who meets customers and does hands-on work.",
+      "ground_truth_need": "She wants shirts that look presentable but allow movement. The dealbreaker is flexibility and comfort. Second is durability. Third is professional appearance. She prefers breathable fabrics and darker colors. Target budget is $40\u2013$70 with a hard max of $110.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[flexibility and comfort for moving and working]].",
+        "Next, I want [[durable fabric]].",
+        "I also care about [[a professional appearance]].",
+        "Fabric-wise, I prefer [[breathable materials]].",
+        "Color-wise, I like [[darker shades]].",
+        "I want [[shirts that handle mixed tasks]].",
+        "Budget is [[$40\u2013$70, max $110]]."
+      ]
+    },
+    {
+      "id": "shirt_094",
+      "gender": "male",
+      "background": "Night-shift worker who values comfort and easy care.",
+      "ground_truth_need": "He wants shirts that feel comfortable overnight and are easy to maintain. The dealbreaker is comfort during long shifts. Second is easy care. Third is durability. He prefers relaxed fits and darker colors. Target budget is $25\u2013$45 with a hard max of $70.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[comfort during long overnight shifts]].",
+        "Next, I want [[easy care with minimal effort]].",
+        "I also need [[durable fabric]].",
+        "Fit-wise, I prefer [[relaxed cuts]].",
+        "Color-wise, I like [[darker tones]].",
+        "I want [[shirts that don\u2019t irritate my skin]].",
+        "Budget is [[$25\u2013$45, max $70]]."
+      ]
+    },
+    {
+      "id": "shirt_095",
+      "gender": "female",
+      "background": "Interior stylist who builds capsule wardrobes for clients.",
+      "ground_truth_need": "She wants shirts that integrate easily into capsule wardrobes. The dealbreaker is versatility across outfits. Second is fabric quality. Third is durability. She prefers neutral colors and classic silhouettes. Target budget is $45\u2013$75 with a hard max of $120.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[versatility that works across many outfits]].",
+        "Next, I want [[high-quality fabric]].",
+        "I also care about [[durability]].",
+        "Style-wise, I prefer [[classic silhouettes]].",
+        "Color-wise, I like [[neutral palettes]].",
+        "I want [[shirts that anchor a capsule wardrobe]].",
+        "Budget is [[$45\u2013$75, max $120]]."
+      ]
+    },
+    {
+      "id": "shirt_096",
+      "gender": "male",
+      "background": "Field technician who works both indoors and outdoors.",
+      "ground_truth_need": "He wants shirts that adapt to changing work environments. The dealbreaker is durability across varied conditions. Second is breathability. Third is comfort. He prefers practical designs and darker colors. Target budget is $30\u2013$55 with a hard max of $85.",
+      "context_trail": [
+        "I need a shirt.",
+        "The biggest priority is [[durable fabric for indoor and outdoor work]].",
+        "Next, I want [[breathable material]].",
+        "I also need [[comfortable wear]].",
+        "Style-wise, I prefer [[practical designs]].",
+        "Color-wise, I like [[darker work-friendly colors]].",
+        "I want [[shirts that adapt to changing conditions]].",
+        "Budget is [[$30\u2013$55, max $85]]."
+      ]
+    },
+    {
+      "id": "shirt_097",
+      "gender": "female",
+      "background": "Wellness coach who prioritizes comfort and natural fabrics.",
+      "ground_truth_need": "She wants comfortable shirts made from natural-feeling fabrics. The dealbreaker is breathability and comfort against skin. Second is fabric quality. Third is durability. She prefers relaxed fits and calming colors. Target budget is $35\u2013$60 with a hard max of $95.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My top priority is [[breathable fabric that feels good on skin]].",
+        "Next, I want [[high-quality material]].",
+        "I also care about [[durability]].",
+        "Fit-wise, I prefer [[relaxed silhouettes]].",
+        "Color-wise, I like [[calming, natural tones]].",
+        "I want [[shirts that support all-day comfort]].",
+        "Budget is [[$35\u2013$60, max $95]]."
+      ]
+    },
+    {
+      "id": "shirt_098",
+      "gender": "male",
+      "background": "Business owner who wants clothes that look premium without logos.",
+      "ground_truth_need": "He wants premium-feeling shirts with no visible branding. The dealbreaker is fabric quality and finish. Second is durability. Third is comfort. He prefers minimalist styles and neutral colors. Target budget is $55\u2013$90 with a hard max of $140.",
+      "context_trail": [
+        "I want a shirt.",
+        "The most important thing is [[premium fabric quality with no visible logos]].",
+        "Next, I want [[durable construction]].",
+        "I also care about [[comfortable wear]].",
+        "Style-wise, I prefer [[minimalist designs]].",
+        "Color-wise, I like [[neutral tones]].",
+        "I want [[shirts that feel quietly expensive]].",
+        "Budget is [[$55\u2013$90, max $140]]."
+      ]
+    },
+    {
+      "id": "shirt_099",
+      "gender": "female",
+      "background": "Part-time yoga teacher who wants shirts that don\u2019t twist or ride up.",
+      "ground_truth_need": "She wants tops that stay in place during movement. The dealbreaker is fabric and construction that don\u2019t twist or ride up. Second is comfort. Third is breathability. She prefers fitted styles and simple colors. Target budget is $30\u2013$55 with a hard max of $85.",
+      "context_trail": [
+        "I\u2019m looking for a shirt.",
+        "My main priority is [[a shirt that doesn\u2019t twist or ride up when I move]].",
+        "Next, I want [[comfortable fabric]].",
+        "I also need [[breathable material]].",
+        "Fit-wise, I prefer [[a fitted cut]].",
+        "Color-wise, I like [[simple solid colors]].",
+        "I want [[shirts that stay put during activity]].",
+        "Budget is [[$30\u2013$55, max $85]]."
+      ]
+    },
+    {
+      "id": "shirt_100",
+      "gender": "male",
+      "background": "Value-focused shopper replacing an entire drawer of worn-out basics.",
+      "ground_truth_need": "He wants to replace multiple shirts at once with better-quality basics. The dealbreaker is price efficiency when buying several items. Second is durability. Third is comfort. He prefers plain designs and neutral colors. Target budget is $20\u2013$35 per shirt with a hard max of $55.",
+      "context_trail": [
+        "I need a shirt.",
+        "The most important thing is [[keeping the per-shirt price low since I\u2019m buying several]].",
+        "Next, I want [[durability that beats cheap basics]].",
+        "I also care about [[comfortable fabric]].",
+        "Style-wise, I prefer [[plain, everyday designs]].",
+        "Color-wise, I like [[neutral basics]].",
+        "I want [[shirts that make bulk replacement worthwhile]].",
+        "Budget is [[$20\u2013$35 each, max $55]]."
+      ]
+    }
+  ]
+}

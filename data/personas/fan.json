@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "fan_001",
+      "gender": "female",
+      "background": "Lives in a small city apartment and works from home, spending long hours at a desk in a warm room.",
+      "ground_truth_need": "She needs a compact desk or small tower fan to cool a single room during work hours without creating distracting noise. Quiet operation is the top priority because she is on frequent video calls, followed closely by sufficient airflow to feel a real cooling effect at close range. She prefers oscillation to avoid repositioning the fan. Budget matters, with a target around $60 and a hard cap at $80. Durability should be reasonable for daily use, but she is willing to sacrifice premium materials for lower noise. A small footprint and easy controls are secondary preferences.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my room.",
+        "My main priority is [[very quiet operation]] since I\u2019m on calls most of the day.",
+        "I also need [[enough airflow to actually cool me at my desk]].",
+        "It would help a lot if it has [[oscillation so the air isn\u2019t too direct]].",
+        "I\u2019m trying to keep the price [[around $60 and definitely under $80]].",
+        "I prefer [[something compact that won\u2019t clutter my workspace]].",
+        "I\u2019d like [[simple physical controls instead of a complicated app]].",
+        "Easy cleaning would be nice, but [[that\u2019s a lower priority for me]]."
+      ]
+    },
+    {
+      "id": "fan_002",
+      "gender": "male",
+      "background": "Sleeps in a shared apartment near a busy road and values white noise for better sleep.",
+      "ground_truth_need": "He wants a bedside fan primarily for sleep, where consistent white noise is more important than maximum cooling. The fan should be reliable for nightly use and not develop rattling sounds over time. Noise character matters more than silence; a steady hum is ideal. Budget is moderate, targeting $70 with a firm maximum of $100 if durability is proven. He prefers a stable base to avoid tipping and wants basic speed controls. Oscillation is optional, and aesthetics are largely irrelevant compared to sleep quality.",
+      "context_trail": [
+        "I want to buy a fan for my bedroom.",
+        "The most important thing is [[steady white noise that helps me sleep]].",
+        "I need [[something reliable that won\u2019t start rattling after a year]].",
+        "I\u2019m okay if it\u2019s not silent, but [[the sound has to be consistent]].",
+        "My budget is [[around $70, with $100 as a hard limit]].",
+        "I want [[a sturdy base so it doesn\u2019t wobble at night]].",
+        "Basic controls matter, so [[simple speed settings are enough]].",
+        "I don\u2019t really care about looks, so [[a plain design is fine]]."
+      ]
+    },
+    {
+      "id": "fan_003",
+      "gender": "unspecified",
+      "background": "Lives in a humid climate and struggles with hot nights in a poorly ventilated bedroom.",
+      "ground_truth_need": "They need a powerful room fan that can move a lot of air in humid conditions where cooling feels limited. Airflow strength is the primary driver, followed by durability for nightly summer use. Noise should be reasonable but is not a dealbreaker if performance is strong. Budget is flexible, aiming for $120 with a hard ceiling at $180 for noticeably better performance. They want a floor or pedestal fan that can be angled upward. Energy efficiency and brand are secondary concerns.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my bedroom.",
+        "What matters most is [[strong airflow that actually cuts through humidity]].",
+        "I need [[something durable for nightly summer use]].",
+        "I can tolerate noise, so [[it doesn\u2019t have to be whisper quiet]].",
+        "I\u2019m aiming to spend [[about $120, maxing out around $180]].",
+        "I prefer [[a floor or pedestal style I can aim upward]].",
+        "Energy use matters a bit, so [[reasonable efficiency is a plus]].",
+        "Brand isn\u2019t critical, so [[I\u2019m open to lesser-known options]]."
+      ]
+    },
+    {
+      "id": "fan_004",
+      "gender": "female",
+      "background": "Rents a small flat and wants to prepare for summer heat without using air conditioning.",
+      "ground_truth_need": "She is looking for a small, stylish fan that fits into a visible living space while providing gentle cooling. Aesthetics and size are important because the fan will be out all the time. Noise should be low enough for evenings, but extreme power is not required. Budget is a strong constraint, targeting $50 and not exceeding $70. She wants something easy to move between rooms. Durability should be decent for seasonal use, but she prioritizes design and price over industrial strength.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my flat.",
+        "The biggest thing for me is [[a design that looks good in my living space]].",
+        "I also need [[a small size that doesn\u2019t dominate the room]].",
+        "It should be reasonably quiet, so [[low evening noise is important]].",
+        "I\u2019m trying to stay [[around $50 and under $70]].",
+        "I want [[something lightweight I can move easily]].",
+        "I only need moderate airflow, so [[extreme power isn\u2019t necessary]].",
+        "As long as it lasts a few summers, [[durability is secondary]]."
+      ]
+    },
+    {
+      "id": "fan_005",
+      "gender": "male",
+      "background": "Runs a small guesthouse and frequently replaces broken household items after busy seasons.",
+      "ground_truth_need": "He needs robust floor-standing fans that can survive frequent handling by guests and storage between uses. Durability is the top priority, followed by safety and stability to reduce accidents. Noise level is less important since fans are used temporarily during heatwaves. Budget is higher than average, with a target of $150 per unit and a hard cap at $220 if lifespan is clearly longer. Appearance should be neutral and professional. Easy maintenance is a bonus but not critical.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my property.",
+        "My top priority is [[high durability that can handle rough use]].",
+        "Safety matters a lot, so [[a stable and tip-resistant build is important]].",
+        "Noise isn\u2019t critical, so [[it doesn\u2019t need to be especially quiet]].",
+        "I can spend [[around $150 each, up to $220 if it lasts]].",
+        "I prefer [[a neutral look suitable for guest rooms]].",
+        "I\u2019d like [[something that doesn\u2019t need frequent repairs]].",
+        "Easy cleaning would help, but [[it\u2019s not a deciding factor]]."
+      ]
+    },
+    {
+      "id": "fan_006",
+      "gender": "female",
+      "background": "University student living in a dorm room with limited space and a tight budget.",
+      "ground_truth_need": "She wants a compact personal fan for a dorm room that gets stuffy at night. Price is the most important factor, with a target under $30 and a hard maximum of $40. It needs to be small and safe for a crowded desk. Noise should be low enough to sleep, but she accepts some hum. Durability only needs to last a few years. She prefers USB or low-power options and doesn\u2019t care about advanced features.",
+      "context_trail": [
+        "I need a fan for my dorm room.",
+        "The main thing is [[keeping it as cheap as possible]].",
+        "I really need [[a small size that fits on my desk]].",
+        "It should be okay for sleeping, so [[not too loud at night]].",
+        "My budget is [[under $30, with $40 as the absolute max]].",
+        "I\u2019d prefer [[something safe that won\u2019t tip easily]].",
+        "I don\u2019t need fancy features, so [[basic on-off control is fine]].",
+        "As long as it lasts a couple years, [[longevity isn\u2019t critical]]."
+      ]
+    },
+    {
+      "id": "fan_007",
+      "gender": "male",
+      "background": "Works in a garage workshop and needs extra airflow during hot afternoons.",
+      "ground_truth_need": "He is looking for a powerful floor fan to move hot air out of a garage workspace. Airflow strength is the clear priority, followed by durability in a dusty environment. Noise is not a concern. Budget is moderate, aiming for $100 with a maximum of $160 if performance justifies it. He wants metal construction and simple controls. Portability is useful but secondary, and aesthetics do not matter at all.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my workspace.",
+        "What matters most is [[very strong airflow]].",
+        "I also need [[durability in a dusty garage environment]].",
+        "Noise doesn\u2019t bother me, so [[loud operation is fine]].",
+        "I\u2019m planning to spend [[around $100, up to $160 max]].",
+        "I prefer [[metal construction over plastic]].",
+        "Simple controls are enough, so [[no electronics are needed]].",
+        "Looks don\u2019t matter to me, so [[appearance is irrelevant]]."
+      ]
+    },
+    {
+      "id": "fan_008",
+      "gender": "female",
+      "background": "Lives with family and sleeps warmer than others due to shared thermostat settings.",
+      "ground_truth_need": "She needs a bedroom fan to supplement air conditioning she cannot control. Quiet operation during sleep is the top priority, followed by effective room circulation rather than a harsh direct breeze. Budget is mid-range, targeting $90 with a hard stop at $130. She prefers a fan that can run all night without overheating. Size should fit beside a bed, and oscillation is desirable. Ease of use and reliability matter more than brand or design.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my bedroom.",
+        "The most important thing is [[quiet operation for sleeping]].",
+        "I want [[good room circulation instead of a harsh breeze]].",
+        "It needs to be safe for long use, so [[overnight reliability matters]].",
+        "My budget is [[around $90, with $130 as a hard limit]].",
+        "I\u2019d like [[oscillation to spread the air evenly]].",
+        "The size should work by the bed, so [[a compact footprint helps]].",
+        "Brand isn\u2019t crucial, so [[reliability beats name recognition]]."
+      ]
+    },
+    {
+      "id": "fan_009",
+      "gender": "non-binary",
+      "background": "Works from home with multiple computers generating extra heat in a single room.",
+      "ground_truth_need": "They need a fan that can handle sustained heat output from electronics during long workdays. Continuous operation without motor issues is the primary concern, followed by sufficient airflow to prevent heat buildup. Noise should be moderate and not distracting during meetings. Budget is flexible, aiming for $150 with a ceiling of $250 if it prevents overheating problems. They prefer adjustable speeds and a stable base. Energy efficiency and smart features are optional.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my office room.",
+        "My top concern is [[handling continuous use without overheating]].",
+        "I also need [[enough airflow to offset computer heat]].",
+        "It shouldn\u2019t be too distracting, so [[moderate noise is important]].",
+        "I can spend [[around $150, up to $250 if necessary]].",
+        "I\u2019d like [[adjustable speed levels]].",
+        "Stability matters, so [[a solid base is preferred]].",
+        "Extra features are optional, so [[smart controls are low priority]]."
+      ]
+    },
+    {
+      "id": "fan_010",
+      "gender": "male",
+      "background": "Lives in a humid coastal area and cannot install a portable air conditioner.",
+      "ground_truth_need": "He wants a high-performance fan that feels cooling even in high humidity where standard fans fail. Effectiveness in humid conditions is the main driver, followed by airflow reach across a medium-sized room. Noise is acceptable if performance is strong. Budget is high, with a target of $400 and a willingness to go up to $500 for real improvement. He wants modern design and reliable build quality. Size is flexible, but it must fit near a window.",
+      "context_trail": [
+        "I\u2019m looking for a cooling fan for my room.",
+        "The key thing is [[actually feeling cooler in high humidity]].",
+        "I need [[airflow that reaches across the whole room]].",
+        "Noise is secondary, so [[it doesn\u2019t have to be quiet]].",
+        "My budget is [[around $400, with $500 as the upper limit]].",
+        "I want [[a reliable, well-built unit]].",
+        "Modern design matters a bit, so [[I don\u2019t want it to look cheap]].",
+        "As long as it fits by the window, [[size is flexible]]."
+      ]
+    },
+    {
+      "id": "fan_011",
+      "gender": "female",
+      "background": "Lives in a dusty environment and has struggled to keep previous fans clean.",
+      "ground_truth_need": "She is looking for a bedroom fan that can be easily disassembled for cleaning. Ease of maintenance is the top priority, followed by quiet performance suitable for sleep. Budget is moderate, aiming for $80 with a hard cap at $120. She wants a standard size that fits on a dresser. Airflow should be adequate but not extreme. Durability matters mainly in terms of not clogging with dust quickly.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my bedroom.",
+        "My biggest issue is [[being able to take it apart and clean it]].",
+        "I also need [[quiet performance for sleeping]].",
+        "It should be a normal size, so [[dresser-friendly dimensions matter]].",
+        "I\u2019m budgeting [[around $80, with $120 as a hard stop]].",
+        "Airflow just needs to be decent, so [[extreme power isn\u2019t required]].",
+        "I want [[something that won\u2019t clog with dust quickly]].",
+        "Appearance isn\u2019t critical, so [[function matters more than looks]]."
+      ]
+    },
+    {
+      "id": "fan_012",
+      "gender": "male",
+      "background": "Lives in a house near an airport and uses noise to mask outside sounds.",
+      "ground_truth_need": "He wants a loud, powerful fan that doubles as a white noise generator while providing cooling. Noise output is actually a feature, making sound masking the top priority. Airflow strength comes next. Budget is low to moderate, targeting $50 with a maximum of $80. He wants adjustable speeds to tune the noise level. Durability should be acceptable for nightly use, but premium build is unnecessary.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my room.",
+        "The most important thing is [[strong noise for sound masking]].",
+        "I also want [[powerful airflow along with the noise]].",
+        "Adjustable speeds matter, so [[I can tune the sound level]].",
+        "I\u2019m trying to keep it [[around $50, max $80]].",
+        "It needs to handle nightly use, so [[basic durability is needed]].",
+        "I don\u2019t care if it\u2019s bulky, so [[size isn\u2019t a concern]].",
+        "Fancy materials aren\u2019t needed, so [[simple construction is fine]]."
+      ]
+    },
+    {
+      "id": "fan_013",
+      "gender": "unspecified",
+      "background": "Lives in a small bedroom and prefers minimal appliances due to limited outlets.",
+      "ground_truth_need": "They need a compact USB-powered or low-energy fan for a small bedroom. Energy efficiency and low power draw are the main priorities, followed by quiet operation for sleep. Budget is tight, aiming for $40 with a hard limit of $60. Airflow can be modest as long as it provides comfort nearby. They want something lightweight and easy to store. Durability is less important than convenience and efficiency.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my bedroom.",
+        "My top priority is [[low power usage or USB operation]].",
+        "I also need [[quiet performance for sleeping]].",
+        "It\u2019s a small room, so [[modest airflow is enough]].",
+        "I want to spend [[around $40, with $60 as the max]].",
+        "I prefer [[something lightweight and easy to store]].",
+        "I don\u2019t need high power, so [[close-range cooling is fine]].",
+        "Longevity matters less, so [[convenience comes first]]."
+      ]
+    },
+    {
+      "id": "fan_014",
+      "gender": "female",
+      "background": "Owns a home office and values a calm, uncluttered aesthetic while working.",
+      "ground_truth_need": "She wants a modern-looking fan that blends into a minimalist home office. Design is the primary driver, followed by quiet operation to maintain focus. Budget is mid-range, targeting $100 with a hard ceiling of $150. Airflow needs are moderate since the room is small. She prefers a tower or bladeless style. Reliability should be solid, but she is willing to pay more for appearance.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my home office.",
+        "The most important thing is [[a clean, modern design]].",
+        "I also need [[quiet operation so I can focus]].",
+        "It\u2019s a small room, so [[moderate airflow is sufficient]].",
+        "I\u2019m budgeting [[around $100, with $150 as the limit]].",
+        "I prefer [[a tower-style or minimalist form]].",
+        "I want [[reliable performance without constant issues]].",
+        "I\u2019m okay paying more for looks, so [[aesthetic value matters]]."
+      ]
+    },
+    {
+      "id": "fan_015",
+      "gender": "male",
+      "background": "Lives in a rented house and wants to reduce air conditioning costs.",
+      "ground_truth_need": "He is looking for a window or box fan to improve air circulation and reduce AC usage. Air movement efficiency is the top priority, followed by reasonable noise levels. Budget is moderate, targeting $90 with a hard max of $140. He wants something sturdy that can sit in a window securely. Ease of installation matters. He is less concerned about looks and more about long-term savings.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my house.",
+        "My main goal is [[moving a lot of air to reduce AC use]].",
+        "I need [[reasonable noise levels, not total silence]].",
+        "It should work well in a window, so [[secure fit matters]].",
+        "I\u2019m aiming for [[around $90, with $140 as the max]].",
+        "I want [[easy installation without tools]].",
+        "Durability matters, so [[it should last multiple summers]].",
+        "I don\u2019t care about looks, so [[function over style]]."
+      ]
+    },
+    {
+      "id": "fan_016",
+      "gender": "female",
+      "background": "Attends outdoor events and festivals during hot summers.",
+      "ground_truth_need": "She wants a small, portable fan for personal cooling at outdoor events. Portability is the most important factor, followed by durability to survive travel and frequent use. Budget is low, targeting $25 with a hard limit of $40. Airflow only needs to be enough for personal comfort. Rechargeable power is preferred. Noise is not a big concern, and appearance is secondary.",
+      "context_trail": [
+        "I\u2019m looking for a portable fan.",
+        "The biggest thing is [[easy portability for outdoor events]].",
+        "I also need [[something durable that won\u2019t break easily]].",
+        "Airflow just needs to cool me, so [[personal-range power is fine]].",
+        "My budget is [[around $25, with $40 as the max]].",
+        "I prefer [[a rechargeable option instead of batteries]].",
+        "Noise isn\u2019t critical, so [[loudness doesn\u2019t matter much]].",
+        "Looks are secondary, so [[function comes first]]."
+      ]
+    },
+    {
+      "id": "fan_017",
+      "gender": "male",
+      "background": "Lives in Asia and runs a fan continuously in a clean, temperature-controlled room.",
+      "ground_truth_need": "He needs a regular-size oscillating fan that can run 24/7 for months without failure. Safety and continuous operation are the top priorities, followed by reliability from a major brand. Noise should be low enough for constant presence. Budget is moderate, targeting $100 with a hard cap of $150. He wants easy availability locally. Features are secondary as long as it runs safely.",
+      "context_trail": [
+        "I\u2019m looking for an oscillating fan.",
+        "My top concern is [[safe 24/7 continuous operation]].",
+        "I need [[high reliability over many months]].",
+        "Noise should be manageable, so [[low constant noise is important]].",
+        "I\u2019m planning to spend [[around $100, max $150]].",
+        "I prefer [[well-known brands available locally]].",
+        "Features aren\u2019t critical, so [[basic functionality is fine]].",
+        "As long as it\u2019s safe, [[extra options don\u2019t matter]]."
+      ]
+    },
+    {
+      "id": "fan_018",
+      "gender": "female",
+      "background": "Lives in a dry apartment and experiences discomfort during winter heating season.",
+      "ground_truth_need": "She wants a fan that can pair well with a humidifier to improve comfort in dry indoor air. Compatibility with a humidifier setup is important, followed by quiet operation for sleep. Budget is higher due to past failures, targeting $120 with a hard limit of $180. She wants something new and easy to buy online. Durability is a strong concern. Airflow can be gentle.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my apartment.",
+        "The main thing is [[working well alongside a humidifier]].",
+        "I also need [[quiet operation for sleeping]].",
+        "I want something dependable, so [[long-term durability matters]].",
+        "I\u2019m budgeting [[around $120, with $180 as the limit]].",
+        "I need [[something I can buy new online easily]].",
+        "Airflow doesn\u2019t need to be strong, so [[gentle circulation is fine]].",
+        "Brand is less important than trust, so [[reliability matters most]]."
+      ]
+    },
+    {
+      "id": "fan_019",
+      "gender": "unspecified",
+      "background": "Works nights and sleeps during the day in a small, warm room.",
+      "ground_truth_need": "They need a fan that can cool a small room quietly during daytime sleep. Quietness is the top priority, followed by consistent airflow that doesn\u2019t fluctuate. Budget is moderate, aiming for $80 with a hard cap of $120. They want blackout-compatible operation with no bright lights. Size should be compact. Durability is expected for daily use, but advanced features are unnecessary.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my room.",
+        "The most important thing is [[very quiet daytime operation]].",
+        "I also need [[consistent airflow without sudden changes]].",
+        "Light matters, so [[no bright LEDs are important]].",
+        "My budget is [[around $80, max $120]].",
+        "I want [[a compact size for a small room]].",
+        "It needs to handle daily use, so [[reasonable durability is required]].",
+        "Extra features aren\u2019t needed, so [[simplicity is fine]]."
+      ]
+    },
+    {
+      "id": "fan_020",
+      "gender": "male",
+      "background": "Enjoys vintage aesthetics and prefers long-lasting household items.",
+      "ground_truth_need": "He wants a desk fan inspired by vintage metal designs but built with modern reliability. Build quality is the top priority, followed by longevity that justifies a higher upfront cost. Noise should be pleasant and not harsh. Budget is flexible, targeting $120 with a hard max of $200 if it truly lasts. Airflow needs are moderate. He values repairability and classic styling over convenience features.",
+      "context_trail": [
+        "I\u2019m looking for a desk fan.",
+        "My main priority is [[high build quality that lasts for years]].",
+        "I really value [[long-term durability over low price]].",
+        "The sound should be pleasant, so [[no harsh motor noise]].",
+        "I\u2019m willing to spend [[around $120, up to $200 if justified]].",
+        "I want [[a vintage-inspired metal design]].",
+        "Moderate airflow is enough, so [[I don\u2019t need extreme power]].",
+        "I prefer repairability, so [[simple mechanical construction matters]]."
+      ]
+    },
+    {
+      "id": "fan_021",
+      "gender": "female",
+      "background": "Lives in an older apartment where window airflow is limited, and she relies on a fan instead of running AC all day.",
+      "ground_truth_need": "She needs a window-mounted fan to pull in cooler evening air and push out stale indoor heat, with the ability to disassemble it for proper cleaning. Cleanability is the key driver because dust buildup has ruined prior fans. Fit is constrained by a narrow window opening, so adjustable panels and secure mounting are dealbreakers. Noise should be moderate, but she can tolerate some hum if airflow is strong. Budget target is $90 with a hard max of $140, and she\u2019ll pay more only if parts access is truly easy and the build feels sturdy. :contentReference[oaicite:0]{index=0}",
+      "context_trail": [
+        "I\u2019m looking for a window fan.",
+        "My top priority is [[being able to take it apart for real cleaning]].",
+        "It has to fit my setup, so [[it must work in a narrow window opening]].",
+        "I need performance, so [[strong exhaust and intake airflow matters]].",
+        "I\u2019m aiming for [[about $90 and absolutely under $140]].",
+        "I want [[secure mounting so it doesn\u2019t wobble or fall]].",
+        "I can accept some noise, but [[no grinding or rattling sounds]].",
+        "Convenience is secondary, so [[basic controls are fine]]."
+      ]
+    },
+    {
+      "id": "fan_022",
+      "gender": "male",
+      "background": "Owns a small home and wants a quiet fan to run overnight without bothering anyone in nearby rooms.",
+      "ground_truth_need": "He needs the quietest possible room fan for sleeping, prioritizing low noise at the lowest speed over maximum airflow. He still wants enough circulation to prevent the room from feeling stuffy, but silence is the dealbreaker. He prefers a tower fan to save floor space, and a remote is strongly preferred so he can adjust settings from bed. Budget target is $100 with a hard cap of $160; he\u2019ll stretch only if the fan stays quiet long-term and doesn\u2019t develop clicking or rattles.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my bedroom.",
+        "The main thing is [[extremely quiet operation at night]].",
+        "I still need [[enough airflow to keep the room from feeling stale]].",
+        "I\u2019d prefer [[a tower style to save space]].",
+        "I can spend [[around $100, with $160 as my hard limit]].",
+        "I really want [[a remote so I can adjust it from bed]].",
+        "I\u2019m sensitive to bad sounds, so [[no clicking or rattling over time]].",
+        "Looks aren\u2019t important, so [[a plain design is fine]]."
+      ]
+    },
+    {
+      "id": "fan_023",
+      "gender": "female",
+      "background": "Lives in a hot climate and spends evenings on a covered deck during summer.",
+      "ground_truth_need": "She needs an outdoor-rated fan for a covered deck that can handle heat, humidity, and occasional splashes without corroding or failing. Weather resistance is the top priority, followed by strong airflow to feel relief outdoors. Noise is acceptable since it\u2019s outside, but she wants stable mounting and safe grills around kids. Budget target is $180 with a hard maximum of $300, justified if the fan survives multiple summers outdoors. She prefers a fan that\u2019s easy to hose off or wipe down and has simple speed control.",
+      "context_trail": [
+        "I\u2019m looking for an outdoor fan.",
+        "The most important thing is [[being able to live outside all summer without failing]].",
+        "I also need [[strong airflow that you can actually feel outdoors]].",
+        "Safety matters, so [[a sturdy grille that\u2019s kid-friendly is important]].",
+        "My budget is [[around $180, max $300 if it lasts]].",
+        "I want [[materials that won\u2019t rust or corrode quickly]].",
+        "Cleaning should be easy, so [[wipe-down or hose-friendly maintenance helps]].",
+        "Extra features aren\u2019t necessary, so [[simple speed control is enough]]."
+      ]
+    },
+    {
+      "id": "fan_024",
+      "gender": "male",
+      "background": "Works on job sites and also uses the same equipment in his garage at home.",
+      "ground_truth_need": "He wants a heavy-duty 24-inch industrial floor fan that can take bumps, dust, and constant use without the motor burning out. Durability under abuse is the dealbreaker, followed by honest high airflow for cooling large spaces. Noise is irrelevant. He prefers metal blades and a rugged frame with a carry handle. Budget target is $200 with a hard max of $320; he\u2019ll pay more only if the fan has proven longevity and better safety features like thermal protection and stable feet.",
+      "context_trail": [
+        "I\u2019m looking for a big floor fan.",
+        "My top priority is [[industrial durability that can take abuse]].",
+        "I need [[very high airflow for large spaces]].",
+        "Noise doesn\u2019t matter, so [[loud operation is totally fine]].",
+        "I\u2019m budgeting [[around $200, with $320 as the ceiling]].",
+        "I prefer [[metal construction over plastic parts]].",
+        "I want [[a stable base so it won\u2019t tip on uneven floors]].",
+        "Convenience is minor, but [[a carry handle would help]]."
+      ]
+    },
+    {
+      "id": "fan_025",
+      "gender": "unspecified",
+      "background": "Shares a rental with roommates and needs a fan that won\u2019t cause complaints about noise.",
+      "ground_truth_need": "They need a mid-size oscillating fan for a shared living situation where sound travels through thin walls. Quietness is the primary requirement, followed by oscillation to spread airflow across the room without blasting one spot. Budget is tight, targeting $60 with a hard maximum of $90. They want a stable, non-top-heavy build because prior fans have tipped easily. Controls should be simple, and they prefer easy cleaning to reduce dust buildup. They can trade off maximum power for lower noise.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my room.",
+        "The biggest requirement is [[very quiet operation so it won\u2019t bug my roommates]].",
+        "I want [[oscillation to spread air around evenly]].",
+        "I\u2019m trying to keep it [[about $60 and definitely under $90]].",
+        "I need [[a stable design that won\u2019t tip over easily]].",
+        "I can trade power for comfort, so [[gentle airflow is okay if it\u2019s quiet]].",
+        "I\u2019d like [[simple controls that aren\u2019t finicky]].",
+        "Cleaning is a plus, but [[it\u2019s not the main thing]]."
+      ]
+    },
+    {
+      "id": "fan_026",
+      "gender": "male",
+      "background": "Owns a small bedroom with a single wall switch and wants a fan/light setup without complicated wiring.",
+      "ground_truth_need": "He needs a ceiling fan for a bedroom that includes a light kit and works with a single wall switch while still allowing separate control of fan and light at the fixture. Compatibility with the existing wiring and control scheme is the dealbreaker, followed by decent quality to avoid wobble and buzzing. Budget target is $150 with a hard cap of $250. He prefers a neutral finish and a quiet motor on low speed. Installation should be straightforward for a typical homeowner, and replacement parts availability is a bonus.",
+      "context_trail": [
+        "I\u2019m looking for a ceiling fan.",
+        "The most important thing is [[fan and light working off one wall switch with separate control at the fan]].",
+        "I want [[good build quality so it doesn\u2019t wobble or buzz]].",
+        "It needs to include [[an integrated light kit]].",
+        "I can spend [[around $150, with $250 as my hard max]].",
+        "I prefer [[a quiet motor on the lower settings]].",
+        "I\u2019d like [[a neutral finish that fits most rooms]].",
+        "Parts support is nice, but [[it\u2019s a lower priority]]."
+      ]
+    },
+    {
+      "id": "fan_027",
+      "gender": "female",
+      "background": "Works in a small studio and wants a fan that won\u2019t stir up dust or feel harsh on skin.",
+      "ground_truth_need": "She needs a fan that provides smooth, gentle airflow rather than a choppy blast, since she finds direct wind uncomfortable. Comfort of airflow is the top priority, followed by quiet performance for a calm workspace. Budget target is $120 with a hard cap of $200. She prefers multiple speed steps for fine control and oscillation to avoid direct drafts. She dislikes fans that are difficult to clean because dust aggravates her allergies. A compact footprint is preferred but secondary.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my studio.",
+        "My main priority is [[smooth, gentle airflow that doesn\u2019t feel harsh]].",
+        "I also need [[quiet operation while I work]].",
+        "Fine control matters, so [[multiple speed steps are important]].",
+        "My budget is [[around $120, with $200 as the max]].",
+        "I\u2019d like [[oscillation so it\u2019s not blowing directly at me]].",
+        "Dust is an issue for me, so [[easy cleaning helps with allergies]].",
+        "Space is limited, so [[a compact footprint is a bonus]]."
+      ]
+    },
+    {
+      "id": "fan_028",
+      "gender": "male",
+      "background": "Has a small workshop and wants a rugged fan that can run for long stretches without overheating.",
+      "ground_truth_need": "He needs a floor fan that can run for extended periods daily without motor overheating or developing rattles. Continuous-duty reliability is the top priority, followed by durable construction that won\u2019t loosen over time. Airflow should be strong enough for a medium garage, and noise is not a concern. Budget target is $140 with a hard cap of $220. He prefers simple mechanical controls and a design that can be cleaned with compressed air without disassembly.",
+      "context_trail": [
+        "I\u2019m looking for a floor fan.",
+        "The main thing is [[reliable long-run operation without overheating]].",
+        "I need [[a build that won\u2019t loosen and start rattling]].",
+        "I want [[strong airflow for a garage-sized space]].",
+        "I\u2019m aiming for [[about $140, with $220 as the maximum]].",
+        "I prefer [[simple mechanical controls]].",
+        "Maintenance matters, so [[easy cleaning with compressed air helps]].",
+        "Noise isn\u2019t important, so [[loud is fine]]."
+      ]
+    },
+    {
+      "id": "fan_029",
+      "gender": "female",
+      "background": "Commutes by public transit and wants a personal fan for hot platforms and crowded cars.",
+      "ground_truth_need": "She needs a handheld electric fan for commuting and outdoor waiting, prioritizing portability and battery life. Battery longevity is the top driver because she can\u2019t recharge mid-day, followed by enough airflow to feel relief in close range. Budget target is $25 with a hard max of $45. She prefers USB-C charging and a protective grille. Noise should be modest for use in quiet spaces. Durability should handle being tossed in a bag, and weight is a key consideration.",
+      "context_trail": [
+        "I\u2019m looking for a handheld fan.",
+        "My top priority is [[long battery life for a full day out]].",
+        "I also need [[strong close-range airflow]].",
+        "I\u2019m trying to spend [[around $25, with $45 as the max]].",
+        "Charging convenience matters, so [[USB-C would be ideal]].",
+        "I want [[a protective grille that feels safe in a bag]].",
+        "It should travel well, so [[durability for daily carry is important]].",
+        "I\u2019d like it to be discreet, so [[moderate noise is preferred]]."
+      ]
+    },
+    {
+      "id": "fan_030",
+      "gender": "non-binary",
+      "background": "Lives in a tiny bedroom and needs airflow without sacrificing floor space.",
+      "ground_truth_need": "They want a slim tower fan that can fit between furniture while still providing effective airflow for a small room. Space-saving form factor is the dealbreaker, followed by quiet operation for sleep. Budget target is $80 with a hard maximum of $130. They want a remote and a timer for overnight use, but these are secondary to size and noise. They prefer a fan that\u2019s easy to wipe down and doesn\u2019t trap dust. Oscillation is strongly preferred to cover the room evenly.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my room.",
+        "The biggest requirement is [[a slim design that fits in tight spaces]].",
+        "I also need [[quiet operation for sleeping]].",
+        "It would help if it has [[oscillation to cover the whole room]].",
+        "My budget is [[around $80, with $130 as the limit]].",
+        "I\u2019d like [[a remote for convenience]].",
+        "Overnight use matters, so [[a timer would be useful]].",
+        "Cleaning is secondary, but [[easy wipe-down is a plus]]."
+      ]
+    },
+    {
+      "id": "fan_031",
+      "gender": "male",
+      "background": "Lives in a humid apartment and is considering alternatives because AC installation isn\u2019t allowed.",
+      "ground_truth_need": "He needs a room-cooling solution that won\u2019t increase humidity, so he\u2019s avoiding evaporative coolers and wants a high-performance fan instead. Avoiding added humidity is the top priority, followed by strong circulation to prevent heat buildup. Noise should be reasonable for work-from-home calls. Budget target is $150 with a hard max of $250. He prefers multiple speed settings and oscillation. Reliability is important because he plans to run it daily during heat waves.",
+      "context_trail": [
+        "I\u2019m looking for a fan to cool my room.",
+        "My top priority is [[not adding humidity to the room]].",
+        "I need [[strong circulation to prevent heat buildup]].",
+        "It should be workable for calls, so [[reasonable noise matters]].",
+        "I\u2019m budgeting [[around $150, with $250 as the hard max]].",
+        "I want [[multiple speed settings for fine control]].",
+        "I\u2019d like [[oscillation to spread air around]].",
+        "It needs to be dependable, so [[daily-use reliability is important]]."
+      ]
+    },
+    {
+      "id": "fan_032",
+      "gender": "female",
+      "background": "Lives with pets and notices fans quickly become clogged with hair and dust.",
+      "ground_truth_need": "She needs a fan that is easy to clean and resists buildup from pet hair. Maintenance ease is the primary requirement, followed by consistent airflow for a small living room. Noise should be moderate, but she can accept some hum. Budget target is $70 with a hard limit of $110. She prefers a fan with removable grilles or tool-free access. Stability matters because pets bump into things. She dislikes flimsy plastic that cracks during cleaning.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my place.",
+        "The most important thing is [[easy cleaning because of pet hair]].",
+        "I also need [[tool-free access like a removable grille]].",
+        "It should still work well, so [[steady airflow is important]].",
+        "I\u2019m trying to stay [[around $70, with $110 as my max]].",
+        "I need [[a stable base since pets bump things]].",
+        "I\u2019d rather avoid flimsy builds, so [[not-cracky plastic or better materials]].",
+        "Noise matters some, but [[it\u2019s not my top concern]]."
+      ]
+    },
+    {
+      "id": "fan_033",
+      "gender": "male",
+      "background": "Lives in a warm rental and wants a fan that can replace repeated cheap purchases.",
+      "ground_truth_need": "He wants a \u201cbuy once\u201d style room fan that won\u2019t start rattling after a season. Longevity is the top priority, followed by good airflow for a bedroom. Noise should be acceptable for sleep, but not necessarily silent. Budget target is $120 with a hard cap of $200, and he\u2019s willing to spend more upfront to avoid constant replacements. He prefers a model with a reputation for durable motors and sturdy bases. Oscillation is optional.",
+      "context_trail": [
+        "I\u2019m looking for a bedroom fan.",
+        "My main priority is [[long-term durability so I stop replacing fans]].",
+        "I need [[good airflow for a full bedroom]].",
+        "I want to avoid annoying sounds, so [[no rattling over time]].",
+        "I can spend [[around $120, with $200 as the hard cap]].",
+        "I prefer [[a sturdy base that won\u2019t wobble]].",
+        "Noise should be okay for sleep, so [[not overly loud at night]].",
+        "Oscillation is optional, so [[I can live without it]]."
+      ]
+    },
+    {
+      "id": "fan_034",
+      "gender": "female",
+      "background": "Runs warm at night and shares a bedroom, so small sound differences are noticeable.",
+      "ground_truth_need": "She needs a bedside fan that is quiet and has many speed levels for fine-tuning, plus oscillation to avoid dry eyes from direct wind. Quietness is the top priority, followed by granular speed control. Budget target is $90 with a hard maximum of $150. A remote is strongly preferred. She also wants a fan that can be cleaned without breaking clips or tabs. She can trade off maximum airflow for comfort and control.",
+      "context_trail": [
+        "I\u2019m looking for a fan for the bedroom.",
+        "The biggest thing is [[very quiet operation for sleeping]].",
+        "I need [[lots of speed levels for fine control]].",
+        "To avoid direct wind, [[oscillation is important]].",
+        "My budget is [[around $90, with $150 as the limit]].",
+        "I\u2019d really like [[a remote for adjustments in bed]].",
+        "Cleaning matters, so [[it should come apart without breaking]].",
+        "I\u2019m okay sacrificing power, so [[maximum airflow is lower priority]]."
+      ]
+    },
+    {
+      "id": "fan_035",
+      "gender": "male",
+      "background": "Lives in a small flat and wants something functional without paying for luxury branding.",
+      "ground_truth_need": "He wants a modern-looking fan that provides solid cooling without premium-markup pricing. Value for money is the top priority, followed by decent airflow for a small living area. Budget target is $90 with a strict max of $140. He wants to avoid expensive \u201cstatus\u201d brands and prefers straightforward functionality. Noise should be reasonable for TV watching. He prefers a compact unit that\u2019s easy to store after summer.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my flat.",
+        "My top priority is [[good value without paying luxury-brand prices]].",
+        "I still need [[solid airflow for a small living space]].",
+        "I\u2019m trying to keep it [[around $90 and under $140 max]].",
+        "I want to avoid pricey brands, so [[no premium-markup models]].",
+        "It should be usable with the TV on, so [[reasonable noise is important]].",
+        "I prefer [[a compact unit that stores easily]].",
+        "Styling is a bonus, but [[function matters more]]."
+      ]
+    },
+    {
+      "id": "fan_036",
+      "gender": "unspecified",
+      "background": "Lives in a sunny area and spends afternoons on a patio where outlets are inconvenient.",
+      "ground_truth_need": "They need a patio fan setup that can run without relying on indoor outlets, ideally with solar support or long battery operation. Off-grid power is the primary requirement, followed by enough airflow to make outdoor seating comfortable. Budget target is $180 with a hard cap of $300 due to the specialized power needs. Weather resistance is important, and noise is not. They prefer straightforward setup and a fan that won\u2019t be a safety hazard around guests.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my patio.",
+        "The main thing is [[not needing a nearby outlet, ideally solar or battery powered]].",
+        "I need [[enough airflow to feel comfortable outside]].",
+        "My budget is [[around $180, with $300 as the max]].",
+        "It has to handle outdoor conditions, so [[basic weather resistance is important]].",
+        "I want [[a safe setup that won\u2019t be risky around guests]].",
+        "Setup should be simple, so [[no complicated installation]].",
+        "Noise isn\u2019t a concern, so [[loud operation is fine]]."
+      ]
+    },
+    {
+      "id": "fan_037",
+      "gender": "female",
+      "background": "Has a small bedroom with a partially obstructed window opening and wants better ventilation.",
+      "ground_truth_need": "She needs a window fan that works with an unusually small horizontal opening, so fit constraints are the dealbreaker. She wants it primarily for ventilation\u2014bringing in cooler air and exhausting warm air. Noise should be moderate. Budget target is $70 with a hard max of $120, and she\u2019s uncertain about paying extra unless the fit is guaranteed. She prefers an adjustable frame with strong seals to avoid gaps. Ease of removal matters for cleaning and window access.",
+      "context_trail": [
+        "I\u2019m looking for a window fan.",
+        "The main requirement is [[fitting a very small horizontal window opening]].",
+        "I want it for ventilation, so [[good intake and exhaust performance matters]].",
+        "I\u2019m trying to keep it [[around $70, with $120 as my max]].",
+        "I\u2019d like [[an adjustable frame that seals gaps well]].",
+        "It should be manageable to live with, so [[moderate noise is preferred]].",
+        "I want [[easy removal for cleaning and window access]].",
+        "I\u2019m open on brands, so [[availability matters more than name]]."
+      ]
+    },
+    {
+      "id": "fan_038",
+      "gender": "male",
+      "background": "Likes tinkering and wants a fan that feels mechanically solid rather than disposable.",
+      "ground_truth_need": "He wants a modern fan with a vintage-style metal build, prioritizing sturdy materials and long service life. Build quality is the top priority, followed by repair-friendly construction where parts can be accessed rather than sealed. Budget target is $150 with a hard cap of $250, and he will pay more for metal components and a reliable motor. Airflow should be decent for a living room, and noise should be a smooth hum without buzzing. He doesn\u2019t care about smart features.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "My top priority is [[a sturdy metal build that doesn\u2019t feel disposable]].",
+        "I also want [[repair-friendly construction with accessible parts]].",
+        "I\u2019m willing to spend [[around $150, up to $250 max]].",
+        "It should work for a living room, so [[decent whole-room airflow matters]].",
+        "I care about sound quality, so [[a smooth hum with no buzzing]].",
+        "I don\u2019t want apps, so [[no smart features needed]].",
+        "Styling is secondary, but [[a vintage-inspired look is a plus]]."
+      ]
+    },
+    {
+      "id": "fan_039",
+      "gender": "female",
+      "background": "Lives in a warm upstairs room and needs a fan that won\u2019t shake or feel unstable on wood floors.",
+      "ground_truth_need": "She needs a pedestal or mid-height floor fan that\u2019s stable and doesn\u2019t wobble, since her floors transmit vibrations. Stability is the top priority, followed by sufficient airflow to cool a mid-size bedroom. Noise should be low enough for sleep. Budget target is $85 with a hard maximum of $140. She wants oscillation and a tilt head to aim airflow upward. She dislikes cheap plastic bases and wants something that won\u2019t start rattling after a season.",
+      "context_trail": [
+        "I\u2019m looking for a pedestal fan.",
+        "The biggest thing is [[a very stable base with no wobble]].",
+        "I still need [[enough airflow for a mid-size bedroom]].",
+        "It should be sleep-friendly, so [[low noise is important]].",
+        "I\u2019m budgeting [[around $85, with $140 as the max]].",
+        "I want [[oscillation for better coverage]].",
+        "Aiming matters, so [[a tilt head would help]].",
+        "I want to avoid issues later, so [[no rattling after a season]]."
+      ]
+    },
+    {
+      "id": "fan_040",
+      "gender": "non-binary",
+      "background": "Lives in a small apartment and wants better air circulation between rooms without blasting cold air directly.",
+      "ground_truth_need": "They need an air-circulator style fan to improve whole-apartment airflow, especially moving cooler air from one room to another. Circulation effectiveness is the top priority, followed by a quieter low setting for evening use. Budget target is $110 with a hard cap of $170. They prefer a compact floor unit that can be angled and won\u2019t take up much space. Durability matters because they plan to run it daily for months. They can trade off extra features for better airflow performance.",
+      "context_trail": [
+        "I\u2019m looking for a fan for air circulation.",
+        "My main priority is [[moving air between rooms effectively]].",
+        "I also need [[a quiet low setting for evenings]].",
+        "I\u2019m aiming for [[about $110, with $170 as the hard max]].",
+        "I prefer [[a compact unit that doesn\u2019t take much floor space]].",
+        "It should be directional, so [[an adjustable tilt is important]].",
+        "I plan to run it daily, so [[durability for months of use matters]].",
+        "I\u2019m okay skipping extras, so [[features are less important than airflow]]."
+      ]
+    },
+    {
+      "id": "fan_041",
+      "gender": "male",
+      "background": "Lives in a small apartment and works night shifts, sleeping during the daytime.",
+      "ground_truth_need": "He needs a bedroom fan that supports deep daytime sleep, making very low noise the top priority. Any clicking, humming, or oscillation noise would be a dealbreaker. Airflow only needs to be sufficient for comfort at close range, not whole-room cooling. Budget target is $90 with a hard maximum of $140, and he is willing to pay more for proven quiet performance. He prefers a fan without indicator lights and wants reliable operation for daily use throughout the summer. Size should fit beside a bed.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my bedroom.",
+        "The most important thing is [[extremely quiet operation for daytime sleep]].",
+        "I need [[no clicking, humming, or mechanical noises]].",
+        "Airflow can be modest, so [[close-range cooling is enough]].",
+        "My budget is [[around $90, with $140 as a hard limit]].",
+        "I want [[no bright lights or displays on the fan]].",
+        "It needs to handle daily use, so [[reliable summer-long operation matters]].",
+        "Size matters a bit, so [[bedside-friendly dimensions are preferred]]."
+      ]
+    },
+    {
+      "id": "fan_042",
+      "gender": "female",
+      "background": "Lives in a compact studio and values multi-purpose household items.",
+      "ground_truth_need": "She wants a fan that can double as a heater in winter to reduce the number of appliances she owns. Dual functionality is the top priority, followed by safety and ease of switching modes. Cooling performance only needs to be moderate. Budget target is $120 with a hard cap of $180, justified if it replaces two separate devices. Noise should be acceptable for a small space. She prefers a compact, upright design with clear controls and basic safety features like tip-over protection.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "My top priority is [[having both fan and heater functions in one unit]].",
+        "Safety matters a lot, so [[reliable tip-over protection is important]].",
+        "Cooling doesn\u2019t need to be extreme, so [[moderate airflow is fine]].",
+        "I\u2019m budgeting [[around $120, with $180 as the max]].",
+        "I want [[simple controls to switch between modes]].",
+        "Space is limited, so [[a compact upright design is preferred]].",
+        "Noise matters somewhat, but [[it\u2019s not my main concern]]."
+      ]
+    },
+    {
+      "id": "fan_043",
+      "gender": "unspecified",
+      "background": "Works from a shared home office where background noise is noticeable on calls.",
+      "ground_truth_need": "They need a desk or small floor fan that stays quiet during video calls while still preventing the room from overheating. Low noise under load is the top priority, followed by consistent airflow that doesn\u2019t pulse or surge. Budget target is $70 with a hard cap of $120. They prefer a fan with multiple low-speed settings and stable placement on a desk or floor. A small footprint matters, and durability should be adequate for daily workweek use.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my office.",
+        "The most important thing is [[staying quiet during video calls]].",
+        "I also need [[smooth, consistent airflow without surging]].",
+        "I want [[multiple low-speed options]].",
+        "My budget is [[around $70, with $120 as the max]].",
+        "It should fit my space, so [[a small footprint is important]].",
+        "Stability matters, so [[it shouldn\u2019t vibrate on a desk]].",
+        "Durability is useful, but [[not a dealbreaker]]."
+      ]
+    },
+    {
+      "id": "fan_044",
+      "gender": "male",
+      "background": "Lives in a hot region and spends most evenings in the living room watching TV.",
+      "ground_truth_need": "He wants a living-room fan that delivers strong airflow without overpowering TV audio. Balanced performance is key: airflow strength is most important, but noise must stay low enough to avoid raising volume levels. Budget target is $110 with a hard maximum of $180. He prefers a pedestal or tower fan with oscillation. Reliability over multiple summers matters, and he dislikes fans that feel top-heavy or unstable.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my living room.",
+        "My top priority is [[strong airflow that doesn\u2019t drown out the TV]].",
+        "Noise control matters, so [[it shouldn\u2019t force me to raise the volume]].",
+        "I\u2019d like [[oscillation to cover the seating area]].",
+        "I\u2019m budgeting [[around $110, with $180 as the max]].",
+        "I prefer [[a pedestal or tower style]].",
+        "Stability matters, so [[nothing top-heavy or wobbly]].",
+        "Longevity is important, so [[it should last multiple summers]]."
+      ]
+    },
+    {
+      "id": "fan_045",
+      "gender": "female",
+      "background": "Lives with allergies and is sensitive to dust stirred up by household appliances.",
+      "ground_truth_need": "She needs a fan that minimizes dust disturbance while still providing cooling. Gentle airflow is the primary requirement, followed by easy cleaning to prevent allergen buildup. Budget target is $100 with a hard cap of $160. She prefers a design with smooth airflow modes and accessible filters or grilles. Noise should be low enough for relaxation. She is willing to sacrifice maximum airflow and advanced features in exchange for comfort and cleanliness.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "The most important thing is [[not stirring up dust and allergens]].",
+        "I also need [[easy cleaning to manage allergies]].",
+        "Airflow should be comfortable, so [[gentle modes are preferred]].",
+        "My budget is [[around $100, with $160 as the limit]].",
+        "Noise should stay low, so [[quiet operation is important]].",
+        "I don\u2019t need power, so [[maximum airflow isn\u2019t required]].",
+        "Extra features don\u2019t matter, so [[simplicity is fine]]."
+      ]
+    },
+    {
+      "id": "fan_046",
+      "gender": "male",
+      "background": "Uses a fan nonstop in a warm bedroom due to limited AC access.",
+      "ground_truth_need": "He needs a fan that can run continuously for months without overheating, motor failure, or safety issues. Continuous-duty reliability is the top priority, followed by fire safety and thermal protection. Noise should be tolerable for sleep, but not necessarily silent. Budget target is $130 with a hard cap of $200. He prefers a standard-size oscillating fan from a reputable brand and wants peace of mind over flashy features.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my bedroom.",
+        "The main requirement is [[safe continuous 24/7 operation]].",
+        "I need [[strong reliability with no overheating risks]].",
+        "It should be usable for sleep, so [[tolerable noise is important]].",
+        "I\u2019m budgeting [[around $130, with $200 as the max]].",
+        "I want [[oscillation for better coverage]].",
+        "Brand matters here, so [[a reputable manufacturer is preferred]].",
+        "Features don\u2019t matter much, so [[safety over extras]]."
+      ]
+    },
+    {
+      "id": "fan_047",
+      "gender": "female",
+      "background": "Lives in a shared apartment and moves fans between rooms frequently.",
+      "ground_truth_need": "She wants a lightweight fan that is easy to carry between rooms while still providing reasonable airflow. Portability is the top priority, followed by ease of handling and balance. Budget target is $60 with a hard cap of $100. Noise should be moderate, and durability should handle frequent movement. She prefers a built-in handle and dislikes bulky designs. Appearance matters slightly, but function comes first.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "My top priority is [[lightweight portability between rooms]].",
+        "I also need [[easy handling with a built-in carry option]].",
+        "Airflow should be decent, so [[reasonable cooling is important]].",
+        "My budget is [[around $60, with $100 as the max]].",
+        "It should survive moving around, so [[basic durability matters]].",
+        "Noise shouldn\u2019t be annoying, so [[moderate sound levels are preferred]].",
+        "Looks are secondary, so [[function over style]]."
+      ]
+    },
+    {
+      "id": "fan_048",
+      "gender": "male",
+      "background": "Spends time in a garage gym and needs airflow during workouts.",
+      "ground_truth_need": "He needs a powerful fan for exercise sessions, prioritizing high airflow to help with cooling and sweat evaporation. Airflow strength is the top priority, followed by directional control to aim the fan. Noise is irrelevant. Budget target is $120 with a hard cap of $200. He prefers a floor fan with tilt adjustment and a stable base. Durability matters due to frequent use, and he doesn\u2019t care about aesthetics or advanced features.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my garage gym.",
+        "The most important thing is [[very strong airflow for workouts]].",
+        "I need [[directional control to aim the air]].",
+        "Noise doesn\u2019t matter, so [[loud operation is fine]].",
+        "My budget is [[around $120, with $200 as the max]].",
+        "I want [[a stable base that won\u2019t move during use]].",
+        "It should handle heavy use, so [[good durability is important]].",
+        "Looks don\u2019t matter, so [[no concern for aesthetics]]."
+      ]
+    },
+    {
+      "id": "fan_049",
+      "gender": "unspecified",
+      "background": "Lives in a small rental and wants a fan that won\u2019t require assembly tools.",
+      "ground_truth_need": "They need a plug-and-play fan that works well straight out of the box, prioritizing ease of setup. No-assembly convenience is the top priority, followed by acceptable airflow for a small room. Budget target is $70 with a hard cap of $120. Noise should be moderate, and controls should be intuitive. They prefer a compact fan that can be stored easily when not in use. Durability matters but is secondary to simplicity.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "My main priority is [[no complicated assembly or tools required]].",
+        "I still need [[enough airflow for a small room]].",
+        "I want controls to be simple, so [[intuitive operation matters]].",
+        "My budget is [[around $70, with $120 as the max]].",
+        "Noise should be manageable, so [[moderate sound levels are fine]].",
+        "Storage matters, so [[compact size is preferred]].",
+        "Longevity is nice, but [[simplicity comes first]]."
+      ]
+    },
+    {
+      "id": "fan_050",
+      "gender": "female",
+      "background": "Lives in a sunny top-floor apartment that traps heat during summer.",
+      "ground_truth_need": "She wants a fan that can help push hot air out in the evenings and draw in cooler air, focusing on circulation rather than direct cooling. Circulation efficiency is the top priority, followed by adjustable positioning. Budget target is $100 with a hard cap of $160. Noise should be reasonable for evenings. She prefers a compact but powerful unit that can be aimed toward windows or doorways. Durability matters for daily summer use.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my apartment.",
+        "The main thing is [[improving air circulation to move heat out]].",
+        "I need [[adjustable positioning to aim it properly]].",
+        "It should be usable at night, so [[reasonable noise is important]].",
+        "My budget is [[around $100, with $160 as the max]].",
+        "I prefer [[a compact but powerful unit]].",
+        "It\u2019ll be used daily, so [[summer-long durability matters]].",
+        "Style is secondary, so [[function over looks]]."
+      ]
+    },
+    {
+      "id": "fan_051",
+      "gender": "male",
+      "background": "Lives in a shared house and wants a fan that won\u2019t trip breakers or spike power bills.",
+      "ground_truth_need": "He needs an energy-efficient fan that can run for long periods without high electricity use. Low power consumption is the top priority, followed by sufficient airflow for comfort. Budget target is $90 with a hard cap of $140. Noise should be moderate for shared living. He prefers simple mechanical controls and avoids features that add complexity. Reliability matters since it will be used daily.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "My top priority is [[low power consumption for long runtimes]].",
+        "I still need [[enough airflow to stay comfortable]].",
+        "Noise should be acceptable, so [[moderate sound levels matter]].",
+        "I\u2019m budgeting [[around $90, with $140 as the max]].",
+        "I prefer [[simple mechanical controls]].",
+        "It\u2019ll be used daily, so [[reliable performance is important]].",
+        "Extra features aren\u2019t needed, so [[efficiency over bells and whistles]]."
+      ]
+    },
+    {
+      "id": "fan_052",
+      "gender": "female",
+      "background": "Has limited mobility and prefers devices that are easy to adjust remotely.",
+      "ground_truth_need": "She needs a fan that can be fully controlled remotely, minimizing the need to get up to adjust settings. Remote control is the top priority, followed by quiet operation for rest periods. Budget target is $110 with a hard cap of $180. Airflow should be sufficient for a bedroom, and oscillation is preferred. She wants clear, responsive controls and a stable base to avoid accidental tipping.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "The most important thing is [[full remote control for all functions]].",
+        "I also need [[quiet operation for resting]].",
+        "It should cool the room, so [[bedroom-level airflow is important]].",
+        "My budget is [[around $110, with $180 as the max]].",
+        "I\u2019d like [[oscillation for even coverage]].",
+        "Stability matters, so [[a solid base is important]].",
+        "Looks aren\u2019t critical, so [[usability over design]]."
+      ]
+    },
+    {
+      "id": "fan_053",
+      "gender": "unspecified",
+      "background": "Lives in a rented home and avoids buying items that are hard to repair or replace.",
+      "ground_truth_need": "They want a fan with a reputation for easy maintenance and readily available replacement parts. Serviceability is the top priority, followed by reliable airflow for a medium room. Budget target is $100 with a hard cap of $170. Noise should be acceptable for everyday use. They prefer a simple, widely sold model over niche designs. Durability matters, especially for the motor and base.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "My main priority is [[easy maintenance and available replacement parts]].",
+        "I also need [[reliable airflow for a medium room]].",
+        "Noise should be livable, so [[acceptable everyday sound levels]].",
+        "My budget is [[around $100, with $170 as the max]].",
+        "I prefer [[widely available models over niche brands]].",
+        "Durability matters, so [[a solid motor and base are important]].",
+        "Extra features aren\u2019t needed, so [[simplicity is preferred]]."
+      ]
+    },
+    {
+      "id": "fan_054",
+      "gender": "male",
+      "background": "Lives in a warm climate and wants strong airflow without constant repositioning.",
+      "ground_truth_need": "He needs a fan with wide oscillation coverage so the entire room benefits without manual adjustment. Oscillation range is the top priority, followed by strong airflow. Budget target is $95 with a hard cap of $150. Noise should be moderate. He prefers a pedestal fan with height adjustment. Durability matters for daily use, and he wants controls that are easy to reach.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "The most important thing is [[wide oscillation coverage]].",
+        "I also need [[strong airflow across the room]].",
+        "It should be usable daily, so [[moderate noise is acceptable]].",
+        "My budget is [[around $95, with $150 as the max]].",
+        "I prefer [[a pedestal design with height adjustment]].",
+        "Controls should be accessible, so [[easy-to-reach buttons matter]].",
+        "Longevity matters, so [[it should hold up over time]]."
+      ]
+    },
+    {
+      "id": "fan_055",
+      "gender": "female",
+      "background": "Lives in a tiny home and carefully manages clutter and storage.",
+      "ground_truth_need": "She wants a fan that can be folded, collapsed, or easily stored when not in use. Storage efficiency is the top priority, followed by adequate cooling for a small space. Budget target is $80 with a hard cap of $130. Noise should be low enough for daily living. She prefers lightweight construction and simple setup. Durability should be sufficient for seasonal use.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "My top priority is [[easy storage when it\u2019s not in use]].",
+        "I still need [[enough cooling for a small space]].",
+        "Noise should be comfortable, so [[low everyday noise matters]].",
+        "My budget is [[around $80, with $130 as the max]].",
+        "I want [[lightweight construction]].",
+        "Setup should be simple, so [[quick assembly is preferred]].",
+        "Longevity is less critical, so [[seasonal durability is fine]]."
+      ]
+    },
+    {
+      "id": "fan_056",
+      "gender": "male",
+      "background": "Lives in a humid area and sweats heavily even at rest.",
+      "ground_truth_need": "He needs a fan that produces noticeable evaporative cooling, prioritizing high air velocity over quietness. Air speed is the top priority, followed by directional control. Budget target is $140 with a hard cap of $220. Noise is not an issue. He prefers a floor fan with tilt adjustment and strong motor output. Durability matters due to daily use during humid months.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "The most important thing is [[very high air speed for cooling sweat]].",
+        "I need [[directional control to aim airflow]].",
+        "Noise doesn\u2019t bother me, so [[loud operation is fine]].",
+        "My budget is [[around $140, with $220 as the max]].",
+        "I prefer [[a floor fan with tilt adjustment]].",
+        "It\u2019ll be used daily, so [[strong motor durability matters]].",
+        "Looks aren\u2019t important, so [[performance over aesthetics]]."
+      ]
+    },
+    {
+      "id": "fan_057",
+      "gender": "female",
+      "background": "Works long hours at a desk and dislikes direct airflow on her face.",
+      "ground_truth_need": "She needs a fan that circulates air indirectly, prioritizing room circulation over direct blast. Indirect airflow is the top priority, followed by quiet operation for concentration. Budget target is $105 with a hard cap of $170. She prefers adjustable angles and oscillation. Noise should be low on the lowest settings. Durability matters for daily weekday use, and she prefers a compact form factor.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my desk area.",
+        "My main priority is [[indirect airflow instead of a direct blast]].",
+        "I also need [[quiet operation for concentration]].",
+        "Adjustability matters, so [[angle control is important]].",
+        "My budget is [[around $105, with $170 as the max]].",
+        "I\u2019d like [[oscillation to move air around the room]].",
+        "It\u2019ll run daily, so [[weekday durability matters]].",
+        "Space is limited, so [[a compact form factor is preferred]]."
+      ]
+    },
+    {
+      "id": "fan_058",
+      "gender": "unspecified",
+      "background": "Lives in a warm climate and prefers devices with minimal maintenance needs.",
+      "ground_truth_need": "They want a fan that requires very little upkeep, prioritizing sealed components and dust-resistant design. Low maintenance is the top priority, followed by steady airflow for a bedroom. Budget target is $90 with a hard cap of $150. Noise should be moderate. They prefer a design that doesn\u2019t need frequent cleaning or filter changes. Durability is expected for at least several summers.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "The most important thing is [[very low maintenance requirements]].",
+        "I still need [[steady airflow for a bedroom]].",
+        "Noise should be manageable, so [[moderate sound levels are fine]].",
+        "My budget is [[around $90, with $150 as the max]].",
+        "I want [[a dust-resistant or sealed design]].",
+        "I don\u2019t want filters, so [[no frequent part replacements]].",
+        "Longevity matters, so [[it should last several summers]]."
+      ]
+    },
+    {
+      "id": "fan_059",
+      "gender": "male",
+      "background": "Lives in a small bedroom and wants airflow without sacrificing usable space.",
+      "ground_truth_need": "He wants a wall-mountable or clip-style fan to free up floor and desk space. Space-saving mounting is the top priority, followed by adequate airflow for a small room. Budget target is $70 with a hard cap of $120. Noise should be acceptable for sleep. He prefers adjustable direction and secure mounting. Durability matters because the fan will be repositioned occasionally.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "The main requirement is [[mounting it to save floor or desk space]].",
+        "I still need [[enough airflow for a small room]].",
+        "It should be sleep-friendly, so [[acceptable noise levels matter]].",
+        "My budget is [[around $70, with $120 as the max]].",
+        "I want [[adjustable direction once mounted]].",
+        "Mounting needs to be solid, so [[secure attachment is important]].",
+        "Longevity matters, so [[it should handle occasional repositioning]]."
+      ]
+    },
+    {
+      "id": "fan_060",
+      "gender": "female",
+      "background": "Lives in a small bedroom and wants a fan that feels calming rather than industrial.",
+      "ground_truth_need": "She wants a bedroom fan that prioritizes comfort and ambiance, with smooth airflow and a calming sound profile. Comfort is the top priority, followed by quiet, non-mechanical noise. Budget target is $95 with a hard cap of $160. Airflow should be adjustable with fine steps. She prefers soft lighting or no lighting at all and a design that feels home-friendly. Durability matters, but comfort comes first.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my bedroom.",
+        "The most important thing is [[comfortable, calming airflow]].",
+        "I need [[a pleasant sound profile with no harsh noises]].",
+        "Fine adjustment matters, so [[multiple subtle speed levels are important]].",
+        "My budget is [[around $95, with $160 as the max]].",
+        "I don\u2019t want distractions, so [[no bright or harsh lighting]].",
+        "I prefer a softer look, so [[home-friendly design matters]].",
+        "Durability matters, but [[comfort is the top priority]]."
+      ]
+    },
+    {
+      "id": "fan_061",
+      "gender": "male",
+      "background": "Lives in a rented apartment and tries to keep utility costs low during long, hot summers.",
+      "ground_truth_need": "He needs a room fan that can reduce reliance on air conditioning, making energy efficiency the top priority. Airflow should be sufficient to cool a medium bedroom when positioned correctly, but extreme power is unnecessary. Noise should be moderate and acceptable for evenings. Budget target is $80 with a hard maximum of $130, and he is price-sensitive but willing to pay slightly more for proven efficiency. He prefers simple controls, minimal maintenance, and a fan that can run for hours without overheating.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my room.",
+        "The most important thing is [[low energy usage to cut AC costs]].",
+        "I still need [[enough airflow to cool a bedroom]].",
+        "It should be usable at night, so [[moderate noise levels matter]].",
+        "My budget is [[around $80, with $130 as the max]].",
+        "I prefer [[simple, no-frills controls]].",
+        "It needs to run for hours, so [[no overheating during long use]].",
+        "Maintenance isn\u2019t a big deal, but [[low upkeep is preferred]]."
+      ]
+    },
+    {
+      "id": "fan_062",
+      "gender": "female",
+      "background": "Works from a small home office and is sensitive to clutter and visual noise.",
+      "ground_truth_need": "She wants a fan that blends into a minimalist workspace, making visual simplicity the top priority. Quiet operation is nearly as important, since she concentrates for long periods. Airflow only needs to keep the room from feeling stuffy. Budget target is $90 with a hard cap of $150. She prefers a slim desk or tower fan with hidden controls. Durability matters for daily use, but she is willing to sacrifice maximum airflow for aesthetics and quietness.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my office.",
+        "My top priority is [[a clean, minimalist look with no visual clutter]].",
+        "I also need [[quiet operation for focused work]].",
+        "Airflow can be light, so [[just preventing stuffiness is enough]].",
+        "My budget is [[around $90, with $150 as the max]].",
+        "I prefer [[a slim desk or tower design]].",
+        "It\u2019ll be used daily, so [[reliable build quality matters]].",
+        "Power isn\u2019t critical, so [[I can trade airflow for looks]]."
+      ]
+    },
+    {
+      "id": "fan_063",
+      "gender": "unspecified",
+      "background": "Lives in a small bedroom and has had fans fail due to poor internal wiring.",
+      "ground_truth_need": "They need a fan that feels electrically safe and well-built, prioritizing internal quality and fire safety. Safety and electrical reliability are the dealbreakers, followed by adequate airflow for sleep. Budget target is $110 with a hard maximum of $180. Noise should be acceptable at night. They prefer established brands with certifications and avoid ultra-cheap models. Ease of cleaning is secondary, but long-term peace of mind is essential.",
+      "context_trail": [
+        "I\u2019m looking for a bedroom fan.",
+        "The most important thing is [[strong electrical safety and fire protection]].",
+        "I also need [[reliable internals that won\u2019t fail early]].",
+        "It should work for sleep, so [[acceptable nighttime noise matters]].",
+        "My budget is [[around $110, with $180 as the hard cap]].",
+        "I prefer [[well-known brands with safety certifications]].",
+        "Airflow just needs to be decent, so [[extreme power isn\u2019t required]].",
+        "Cleaning is secondary, so [[peace of mind comes first]]."
+      ]
+    },
+    {
+      "id": "fan_064",
+      "gender": "male",
+      "background": "Spends evenings gaming in a warm room with multiple electronics running.",
+      "ground_truth_need": "He needs a fan that can move heat away from his desk area, prioritizing directional airflow. Cooling effectiveness at close range is the top priority, followed by stability so vibrations don\u2019t transfer to the desk. Noise should be tolerable through headphones. Budget target is $100 with a hard maximum of $160. He prefers adjustable tilt and multiple speed settings. Durability matters due to long nightly use.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my room.",
+        "The main thing is [[strong directional airflow toward my desk]].",
+        "I need [[a stable fan that doesn\u2019t vibrate the desk]].",
+        "Noise isn\u2019t a huge issue, so [[moderate sound is fine]].",
+        "My budget is [[around $100, with $160 as the max]].",
+        "I want [[adjustable tilt to aim the airflow]].",
+        "Speed control matters, so [[multiple fan speeds are important]].",
+        "It\u2019ll run nightly, so [[good durability is needed]]."
+      ]
+    },
+    {
+      "id": "fan_065",
+      "gender": "female",
+      "background": "Lives in a humid apartment and struggles with stuffy air at night.",
+      "ground_truth_need": "She needs a bedroom fan that improves air circulation without increasing humidity, prioritizing airflow quality over sheer force. Comfortable circulation is the top priority, followed by quiet nighttime operation. Budget target is $85 with a hard cap of $140. She prefers oscillation and a compact footprint. Durability should be enough for nightly use during summer, and she dislikes fans that blow directly into her face.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my bedroom.",
+        "The most important thing is [[comfortable air circulation without direct blasts]].",
+        "I also need [[quiet operation for sleeping]].",
+        "To spread air evenly, [[oscillation is important]].",
+        "My budget is [[around $85, with $140 as the max]].",
+        "I prefer [[a compact fan that fits by the bed]].",
+        "It\u2019ll run nightly, so [[reliable summer use matters]].",
+        "Strong wind isn\u2019t needed, so [[gentle airflow is fine]]."
+      ]
+    },
+    {
+      "id": "fan_066",
+      "gender": "male",
+      "background": "Lives in a detached house and uses fans seasonally during heatwaves.",
+      "ground_truth_need": "He wants a general-purpose household fan that balances performance and longevity. Overall reliability is the top priority, followed by decent airflow for living areas. Noise should be moderate and non-irritating. Budget target is $95 with a hard maximum of $150. He prefers a standard pedestal fan with oscillation. Ease of storage between seasons matters, and he wants a fan that won\u2019t feel flimsy after a year.",
+      "context_trail": [
+        "I\u2019m looking for a household fan.",
+        "My top priority is [[long-term reliability over flashy features]].",
+        "I need [[decent airflow for living spaces]].",
+        "Noise should be comfortable, so [[no harsh or rattling sounds]].",
+        "My budget is [[around $95, with $150 as the max]].",
+        "I prefer [[a standard pedestal fan with oscillation]].",
+        "Storage matters, so [[easy off-season storage is helpful]].",
+        "Build quality matters, so [[it shouldn\u2019t feel flimsy]]."
+      ]
+    },
+    {
+      "id": "fan_067",
+      "gender": "unspecified",
+      "background": "Lives in a small bedroom and wants a fan that won\u2019t disturb a partner.",
+      "ground_truth_need": "They need a fan that can run all night with minimal audible presence, prioritizing low noise above all else. Airflow only needs to be sufficient to maintain comfort, not aggressively cool the room. Budget target is $90 with a hard cap of $150. They prefer multiple low-speed settings and no mechanical clicking. Size should fit easily beside a bed. Durability matters for nightly use.",
+      "context_trail": [
+        "I\u2019m looking for a fan for sleeping.",
+        "The most important thing is [[near-silent operation all night]].",
+        "I need [[multiple very low speed options]].",
+        "Airflow can be light, so [[gentle cooling is enough]].",
+        "My budget is [[around $90, with $150 as the max]].",
+        "I want [[no clicking or mechanical noises]].",
+        "It should fit the space, so [[bedside-friendly size matters]].",
+        "It\u2019ll run nightly, so [[reliable long-term use is important]]."
+      ]
+    },
+    {
+      "id": "fan_068",
+      "gender": "female",
+      "background": "Works in a shared studio and wants airflow without distracting colleagues.",
+      "ground_truth_need": "She needs a fan that provides personal cooling without being noticeable to others nearby. Low perceived noise is the top priority, followed by directional airflow that can be aimed away from coworkers. Budget target is $75 with a hard cap of $120. She prefers a desk fan with stable footing. Durability matters for daily weekday use, and she values straightforward controls.",
+      "context_trail": [
+        "I\u2019m looking for a fan for work.",
+        "My top priority is [[cooling without distracting nearby people]].",
+        "I also need [[directional airflow I can aim carefully]].",
+        "Noise has to stay low, so [[subtle sound levels matter]].",
+        "My budget is [[around $75, with $120 as the max]].",
+        "I prefer [[a stable desk fan]].",
+        "It\u2019ll be used daily, so [[weekday durability matters]].",
+        "Controls should be simple, so [[no learning curve is preferred]]."
+      ]
+    },
+    {
+      "id": "fan_069",
+      "gender": "male",
+      "background": "Lives in a hot upstairs bedroom and dislikes fans that feel cheaply made.",
+      "ground_truth_need": "He wants a fan that feels solid and well-built, prioritizing construction quality over extra features. Build quality is the top priority, followed by strong enough airflow to cool a bedroom. Noise should be acceptable at night. Budget target is $110 with a hard cap of $180. He prefers metal components where possible and a stable base. Longevity matters more than style.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "The main requirement is [[solid build quality that doesn\u2019t feel cheap]].",
+        "I still need [[enough airflow for a hot bedroom]].",
+        "Noise should be manageable, so [[sleep-friendly sound levels matter]].",
+        "My budget is [[around $110, with $180 as the max]].",
+        "I prefer [[metal parts over flimsy plastic]].",
+        "Stability matters, so [[a heavy, steady base is important]].",
+        "I care more about longevity, so [[style is secondary]]."
+      ]
+    },
+    {
+      "id": "fan_070",
+      "gender": "female",
+      "background": "Lives in a narrow apartment hallway bedroom with limited floor space.",
+      "ground_truth_need": "She needs a slim-profile fan that fits in tight spaces, making footprint the dealbreaker. Quiet operation is also important for sleeping. Budget target is $85 with a hard cap of $140. Airflow should be sufficient for a small room. She prefers oscillation and a design that doesn\u2019t tip easily. Durability matters for seasonal use.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my room.",
+        "The most important thing is [[a very slim footprint for tight spaces]].",
+        "I also need [[quiet operation for sleeping]].",
+        "It should cool the space, so [[enough airflow for a small room]].",
+        "My budget is [[around $85, with $140 as the max]].",
+        "I\u2019d like [[oscillation for better coverage]].",
+        "Stability matters, so [[it shouldn\u2019t tip easily]].",
+        "Longevity is helpful, so [[seasonal durability is important]]."
+      ]
+    },
+    {
+      "id": "fan_071",
+      "gender": "male",
+      "background": "Uses a fan in a workshop where dust and debris are common.",
+      "ground_truth_need": "He needs a fan that can handle dusty conditions without frequent breakdowns, prioritizing ruggedness. Durability in dirty environments is the top priority, followed by strong airflow. Noise is irrelevant. Budget target is $130 with a hard cap of $220. He prefers easy cleaning with compressed air and simple controls. Stability matters due to uneven floors.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my workshop.",
+        "The main thing is [[durability in dusty environments]].",
+        "I need [[strong airflow to move hot air]].",
+        "Noise doesn\u2019t matter, so [[loud operation is fine]].",
+        "My budget is [[around $130, with $220 as the max]].",
+        "I want [[easy cleaning with compressed air]].",
+        "Controls should be simple, so [[no electronics needed]].",
+        "Stability matters, so [[a solid base is important]]."
+      ]
+    },
+    {
+      "id": "fan_072",
+      "gender": "female",
+      "background": "Lives in a small bedroom and prefers soft, indirect cooling at night.",
+      "ground_truth_need": "She wants a fan that circulates air indirectly rather than blowing directly on her, prioritizing comfort. Gentle circulation is the top priority, followed by quiet nighttime operation. Budget target is $90 with a hard cap of $150. She prefers adjustable tilt and oscillation. Airflow doesn\u2019t need to be strong. Durability matters for nightly summer use.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my bedroom.",
+        "My top priority is [[indirect airflow that feels gentle]].",
+        "I also need [[quiet operation for sleeping]].",
+        "Adjustability matters, so [[tilt control is important]].",
+        "My budget is [[around $90, with $150 as the max]].",
+        "I\u2019d like [[oscillation for even circulation]].",
+        "Strong wind isn\u2019t needed, so [[low-to-medium airflow is fine]].",
+        "It\u2019ll run nightly, so [[reliable summer use matters]]."
+      ]
+    },
+    {
+      "id": "fan_073",
+      "gender": "unspecified",
+      "background": "Lives in a rental with old wiring and worries about appliance safety.",
+      "ground_truth_need": "They need a fan that prioritizes electrical safety and low fire risk, making certified safety features the dealbreaker. Airflow only needs to be sufficient for comfort. Budget target is $100 with a hard cap of $170. Noise should be moderate. They prefer well-known brands and avoid experimental designs. Durability matters mainly in terms of safe operation over time.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "The most important thing is [[certified electrical safety and low fire risk]].",
+        "I also need [[reliable operation with old wiring]].",
+        "Airflow just needs to be okay, so [[basic cooling is enough]].",
+        "My budget is [[around $100, with $170 as the max]].",
+        "I prefer [[well-known, trusted brands]].",
+        "Noise should be tolerable, so [[moderate sound levels matter]].",
+        "Longevity matters mainly for safety, so [[stable long-term operation is key]]."
+      ]
+    },
+    {
+      "id": "fan_074",
+      "gender": "male",
+      "background": "Lives in a warm climate and uses fans to cool multiple rooms by moving air.",
+      "ground_truth_need": "He needs a powerful air circulator to move air between rooms, prioritizing circulation efficiency. Directional control is the second priority, followed by reasonable noise. Budget target is $120 with a hard cap of $190. He prefers a compact but powerful unit that can be placed on the floor or table. Durability matters for daily use, and he doesn\u2019t care about extra features.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "My top priority is [[strong air circulation between rooms]].",
+        "I need [[directional control to aim airflow]].",
+        "Noise should be manageable, so [[reasonable sound levels matter]].",
+        "My budget is [[around $120, with $190 as the max]].",
+        "I prefer [[a compact but powerful design]].",
+        "It\u2019ll be used daily, so [[good durability matters]].",
+        "Features aren\u2019t important, so [[performance over extras]]."
+      ]
+    },
+    {
+      "id": "fan_075",
+      "gender": "female",
+      "background": "Lives in a small home and prefers products that are easy to maintain.",
+      "ground_truth_need": "She wants a fan that is easy to clean and doesn\u2019t collect dust quickly. Low-maintenance design is the top priority, followed by acceptable airflow for a living area. Budget target is $85 with a hard cap of $140. Noise should be moderate. She prefers tool-free cleaning access and simple controls. Durability matters, but she mainly wants to avoid constant upkeep.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "My top priority is [[easy, low-effort cleaning]].",
+        "I still need [[enough airflow for a living area]].",
+        "Noise should be okay, so [[moderate sound is acceptable]].",
+        "My budget is [[around $85, with $140 as the max]].",
+        "I want [[tool-free access for cleaning]].",
+        "Controls should be simple, so [[no complicated settings]].",
+        "Durability matters, but [[low maintenance comes first]]."
+      ]
+    },
+    {
+      "id": "fan_076",
+      "gender": "male",
+      "background": "Lives in a compact apartment and dislikes unnecessary smart features.",
+      "ground_truth_need": "He needs a straightforward fan that focuses on core performance, prioritizing reliability over smart features. Simplicity is the top priority, followed by good airflow for a small room. Budget target is $90 with a hard cap of $150. Noise should be reasonable. He prefers physical buttons and avoids apps or Wi-Fi connectivity. Durability matters for daily summer use.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "The most important thing is [[simple, no-smart-features design]].",
+        "I still need [[good airflow for a small room]].",
+        "Noise should be manageable, so [[reasonable sound levels matter]].",
+        "My budget is [[around $90, with $150 as the max]].",
+        "I prefer [[physical buttons instead of apps]].",
+        "It\u2019ll be used daily, so [[reliable summer performance matters]].",
+        "Extras don\u2019t matter, so [[function over tech]]."
+      ]
+    },
+    {
+      "id": "fan_077",
+      "gender": "female",
+      "background": "Lives in a shared apartment and uses a fan mostly at night.",
+      "ground_truth_need": "She needs a night-friendly fan that won\u2019t disturb others, prioritizing quiet operation. Airflow should be sufficient to keep her cool without blasting. Budget target is $80 with a hard cap of $130. She prefers a compact fan with oscillation. Durability matters for nightly use, and she dislikes bright indicator lights.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "The main requirement is [[quiet nighttime operation]].",
+        "I still need [[enough airflow to stay comfortable]].",
+        "I\u2019d like [[oscillation for even coverage]].",
+        "My budget is [[around $80, with $130 as the max]].",
+        "Size matters, so [[a compact fan is preferred]].",
+        "It\u2019ll be used nightly, so [[reliable long-term use matters]].",
+        "Light matters, so [[no bright LEDs are preferred]]."
+      ]
+    },
+    {
+      "id": "fan_078",
+      "gender": "unspecified",
+      "background": "Lives in a warm region and wants a fan that feels sturdy and long-lasting.",
+      "ground_truth_need": "They want a fan that feels durable and well-constructed, prioritizing material quality. Build quality is the top priority, followed by reliable airflow. Budget target is $115 with a hard cap of $190. Noise should be acceptable. They prefer a fan with a solid base and minimal wobble. Longevity matters more than modern styling or extra features.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "The most important thing is [[solid, durable construction]].",
+        "I still need [[reliable airflow for cooling]].",
+        "Noise should be fine, so [[acceptable sound levels matter]].",
+        "My budget is [[around $115, with $190 as the max]].",
+        "Stability matters, so [[a heavy, steady base is preferred]].",
+        "I don\u2019t care about style, so [[function over appearance]].",
+        "Longevity matters most, so [[it should last for years]]."
+      ]
+    },
+    {
+      "id": "fan_079",
+      "gender": "male",
+      "background": "Lives in a very small bedroom and wants cooling without clutter.",
+      "ground_truth_need": "He needs a compact fan that can sit on a desk or shelf without taking up much space. Small size is the dealbreaker, followed by enough airflow for personal cooling. Budget target is $60 with a hard cap of $100. Noise should be acceptable for sleep. He prefers a stable base and simple controls. Durability matters for nightly use during summer.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "The main requirement is [[very compact size for limited space]].",
+        "I still need [[enough airflow for personal cooling]].",
+        "It should be usable at night, so [[sleep-friendly noise levels]].",
+        "My budget is [[around $60, with $100 as the max]].",
+        "Stability matters, so [[it shouldn\u2019t wobble easily]].",
+        "Controls should be simple, so [[basic operation is preferred]].",
+        "It\u2019ll be used nightly, so [[reliable summer use matters]]."
+      ]
+    },
+    {
+      "id": "fan_080",
+      "gender": "female",
+      "background": "Lives in a warm apartment and wants a fan that feels premium without overspending.",
+      "ground_truth_need": "She wants a fan that feels high-quality in daily use, prioritizing smooth operation and solid materials. Perceived quality is the top priority, followed by quiet performance. Budget target is $110 with a hard cap of $180; she wants good value rather than luxury branding. Airflow should be sufficient for a bedroom. She prefers intuitive controls and a design that won\u2019t feel outdated quickly.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "My top priority is [[a premium, well-built feel in everyday use]].",
+        "I also need [[quiet, smooth operation]].",
+        "Airflow should be adequate, so [[bedroom-level cooling is enough]].",
+        "My budget is [[around $110, with $180 as the max]].",
+        "I want [[intuitive, responsive controls]].",
+        "I don\u2019t want trendy gimmicks, so [[timeless design matters]].",
+        "Longevity is important, so [[it should hold up over time]]."
+      ]
+    },
+    {
+      "id": "fan_081",
+      "gender": "female",
+      "background": "Lives in a small apartment with a stuffy bedroom and prefers sleeping cool without changing the shared thermostat.",
+      "ground_truth_need": "She needs a bedroom fan primarily to sleep cooler in a warm room where she can\u2019t adjust the central AC. Quiet nighttime operation is the top priority, and she is especially sensitive to clicking, ticking, or rattling. Second, she needs enough airflow to feel relief from a few feet away. Budget is important: target $85 with a hard maximum of $130, and she won\u2019t exceed it. Oscillation is preferred to avoid a direct blast, and she wants a stable base that won\u2019t wobble on carpet. Easy-to-dim or no indicator lights are a nice-to-have.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my bedroom.",
+        "My main priority is [[very quiet sleep-friendly operation]].",
+        "I can\u2019t stand bad sounds, so [[no clicking or rattling noises]].",
+        "It still needs to cool me, so [[strong enough airflow from a few feet away]].",
+        "I\u2019m trying to spend [[about $85 and definitely under $130]].",
+        "I\u2019d like [[oscillation so it\u2019s not blowing directly on me]].",
+        "Stability matters, so [[a base that won\u2019t wobble is important]].",
+        "Light bothers me, so [[no bright LEDs is preferred]]."
+      ]
+    },
+    {
+      "id": "fan_082",
+      "gender": "male",
+      "background": "Works in a garage workshop and wants a dependable fan for long sessions during hot weather.",
+      "ground_truth_need": "He needs a rugged floor fan for a workshop where dust and bumps are common. Durability is the dealbreaker, especially a motor that won\u2019t overheat during long runs. Next, he wants strong airflow to move hot air away from his work area. Noise is irrelevant. Budget target is $160 with a hard cap at $250, and he\u2019ll pay more only for clearly sturdier construction. He prefers metal construction and a stable, low center of gravity. Simple controls are preferred over electronics.",
+      "context_trail": [
+        "I\u2019m looking for a floor fan.",
+        "The biggest thing is [[industrial durability for a workshop]].",
+        "I need [[safe long-run operation without overheating]].",
+        "Performance matters, so [[very strong airflow is important]].",
+        "I\u2019m budgeting [[around $160, max $250]].",
+        "I prefer [[metal construction over flimsy plastic]].",
+        "It should be steady, so [[a stable base is important]].",
+        "I don\u2019t want complexity, so [[simple controls are preferred]]."
+      ]
+    },
+    {
+      "id": "fan_083",
+      "gender": "unspecified",
+      "background": "Lives in a compact studio and needs a fan that doesn\u2019t take up valuable floor space.",
+      "ground_truth_need": "They need a fan for a small studio where space is tight, so a slim footprint is the top requirement. Quiet operation is next because the fan will run while they work and sleep in the same room. Airflow should be adequate for a small space, but not necessarily high-powered. Budget target is $80 with a firm maximum of $140. They prefer oscillation to avoid direct drafts and would like a remote for convenience. Durability should be decent for daily summer use, but they prioritize size and noise over premium materials.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my studio.",
+        "My top priority is [[a slim footprint that fits in tight spaces]].",
+        "I also need [[quiet operation since I sleep and work in one room]].",
+        "It should still cool me, so [[enough airflow for a small space matters]].",
+        "My budget is [[around $80, with $140 as the max]].",
+        "I\u2019d like [[oscillation for more even coverage]].",
+        "Convenience helps, so [[a remote would be nice]].",
+        "I\u2019m not picky on style, so [[a basic look is fine]]."
+      ]
+    },
+    {
+      "id": "fan_084",
+      "gender": "female",
+      "background": "Lives in an older apartment and wants a window fan to manage stale air without running AC constantly.",
+      "ground_truth_need": "She needs a window fan to pull in cooler air and exhaust warm air in the evenings, prioritizing proper window fit and secure mounting. Fit is the dealbreaker because her window opening is awkward and she wants minimal gaps. Next, she wants a fan that can be disassembled for cleaning, since dust buildup has been a persistent problem. Noise should be moderate. Budget target is $95 with a hard max of $150. She prefers reversible airflow modes and sturdy materials that won\u2019t crack during seasonal removal and reinstallation. :contentReference[oaicite:0]{index=0}",
+      "context_trail": [
+        "I\u2019m looking for a window fan.",
+        "The main requirement is [[a secure fit in my window with minimal gaps]].",
+        "I also need [[a design that can be taken apart for cleaning]].",
+        "I want better ventilation, so [[good intake and exhaust performance matters]].",
+        "My budget is [[around $95, with $150 as the max]].",
+        "I\u2019d like [[reversible airflow modes]].",
+        "It needs to survive seasonal moves, so [[sturdy materials are important]].",
+        "Noise is secondary, so [[moderate sound is acceptable]]."
+      ]
+    },
+    {
+      "id": "fan_085",
+      "gender": "male",
+      "background": "Lives near traffic noise and uses a fan at night mainly for consistent white noise.",
+      "ground_truth_need": "He needs a bedside fan where the sound profile is more important than absolute silence. The top priority is steady, consistent white noise without pulsing or tonal whine. Second, it must stay reliable over time and not develop rattles. Airflow can be moderate. Budget target is $70 with a hard cap of $110. He prefers a stable base and simple controls. Oscillation is optional, and aesthetics don\u2019t matter as long as it helps him sleep.",
+      "context_trail": [
+        "I\u2019m looking for a fan for sleeping.",
+        "My main priority is [[steady white noise that stays consistent]].",
+        "I need [[no rattling or new noises after months of use]].",
+        "Airflow just needs to be decent, so [[moderate cooling is enough]].",
+        "I\u2019m trying to keep it [[around $70 and under $110]].",
+        "I want [[a sturdy base that won\u2019t wobble]].",
+        "I prefer [[simple speed controls]].",
+        "Oscillation isn\u2019t required, so [[I can live without it]]."
+      ]
+    },
+    {
+      "id": "fan_086",
+      "gender": "female",
+      "background": "Commutes daily and wants a portable fan for hot platforms and crowded transit.",
+      "ground_truth_need": "She needs a handheld electric fan for commuting, prioritizing battery life so it lasts a full workday without recharging. Second, she wants strong close-range airflow. Budget target is $30 with a hard max of $55. She prefers USB-C charging and a protective grille that won\u2019t snag in a bag. Noise should be modest for public spaces. Durability matters for daily carry, but she values battery life over premium materials.",
+      "context_trail": [
+        "I\u2019m looking for a handheld fan.",
+        "The most important thing is [[battery life that lasts all day]].",
+        "I also need [[strong close-range airflow]].",
+        "My budget is [[around $30, with $55 as the max]].",
+        "Charging convenience matters, so [[USB-C would be ideal]].",
+        "I want [[a protective grille for safe carrying]].",
+        "It should survive daily use, so [[bag-friendly durability is important]].",
+        "Noise is minor, but [[I\u2019d prefer it not be too loud]]."
+      ]
+    },
+    {
+      "id": "fan_087",
+      "gender": "non-binary",
+      "background": "Lives in a humid area and is shopping for a fan that actually feels cooling in sticky weather.",
+      "ground_truth_need": "They need a fan that provides noticeable relief in high humidity, prioritizing high air velocity and effective circulation over quietness. Second, the fan should reach across a medium room, not just cool at point-blank range. Noise is acceptable if performance is strong. Budget target is $140 with a hard maximum of $220. They prefer adjustable tilt and a stable base. They don\u2019t want evaporative cooling that adds moisture, and they value reliability for daily summer use.",
+      "context_trail": [
+        "I\u2019m looking for a fan to cool my room.",
+        "My top priority is [[strong cooling feel even in high humidity]].",
+        "I need [[airflow that reaches across the room]].",
+        "Noise isn\u2019t a dealbreaker, so [[it doesn\u2019t need to be quiet]].",
+        "My budget is [[around $140, with $220 as the max]].",
+        "I want [[adjustable tilt to aim airflow]].",
+        "Stability matters, so [[a solid base is important]].",
+        "I\u2019m avoiding humidifiers, so [[no evaporative cooling features]]."
+      ]
+    },
+    {
+      "id": "fan_088",
+      "gender": "male",
+      "background": "Has a home office with frequent video calls and is easily distracted by appliance noise.",
+      "ground_truth_need": "He needs a fan for a home office where quiet operation is critical during calls. The top priority is low noise at the settings that provide useful airflow, with no tonal whine. Second, he wants fine-grained speed control so he can dial in comfort. Budget target is $100 with a hard cap of $170. He prefers oscillation and a remote, but those are secondary to quietness and control. He wants a stable unit that won\u2019t vibrate the floor and would like easy cleaning access.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my office.",
+        "The most important thing is [[quiet performance on useful settings]].",
+        "I also need [[fine-grained speed control]].",
+        "My budget is [[around $100, with $170 as the max]].",
+        "I\u2019d like [[oscillation for more even airflow]].",
+        "Convenience matters, so [[a remote would help]].",
+        "I hate vibrations, so [[it shouldn\u2019t vibrate or hum on the floor]].",
+        "Cleaning is a plus, but [[it\u2019s not my top priority]]."
+      ]
+    },
+    {
+      "id": "fan_089",
+      "gender": "female",
+      "background": "Hosts guests occasionally and wants a fan that looks presentable in a guest room.",
+      "ground_truth_need": "She needs a fan for a guest room that balances quiet operation with a polished look. The top priority is a presentable design that doesn\u2019t look cheap, since it will be visible to guests. Second, it should be quiet enough for sleeping. Airflow can be moderate. Budget target is $120 with a hard max of $190. She prefers a tower fan to reduce clutter and wants stable construction to avoid tipping. Ease of use is important, but she doesn\u2019t need advanced smart features.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my guest room.",
+        "My top priority is [[a design that looks nice and not cheap]].",
+        "I also need [[quiet operation for guests sleeping]].",
+        "Airflow can be moderate, so [[basic cooling is enough]].",
+        "My budget is [[around $120, with $190 as the max]].",
+        "I prefer [[a tower style to keep the room tidy]].",
+        "Stability matters, so [[it shouldn\u2019t be easy to tip]].",
+        "I don\u2019t need smart features, so [[simple controls are fine]]."
+      ]
+    },
+    {
+      "id": "fan_090",
+      "gender": "male",
+      "background": "Lives in a hot upstairs room and wants to stop buying disposable fans that fail after a season.",
+      "ground_truth_need": "He needs a floor or mid-height fan that lasts, prioritizing long-term durability and a motor that won\u2019t start rattling. Second, he wants strong enough airflow to cool a bedroom. Noise should be reasonable, but he can tolerate some fan sound. Budget target is $130 with a hard max of $220, and he\u2019s willing to pay more upfront to avoid replacements. He prefers a sturdy base and repair-friendly construction. Oscillation is optional.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my room.",
+        "The most important thing is [[long-term durability so it doesn\u2019t die in a year]].",
+        "I want [[a motor that won\u2019t develop rattles]].",
+        "It needs to cool me, so [[strong airflow for a bedroom matters]].",
+        "My budget is [[around $130, with $220 as the max]].",
+        "I prefer [[a sturdy base that won\u2019t wobble]].",
+        "Repairability is a plus, so [[simple serviceable construction is preferred]].",
+        "Oscillation isn\u2019t critical, so [[I can live without it]]."
+      ]
+    },
+    {
+      "id": "fan_091",
+      "gender": "unspecified",
+      "background": "Lives in a small apartment and wants to improve air circulation between rooms without blasting direct wind.",
+      "ground_truth_need": "They need an air-circulator style fan to move air between rooms, prioritizing circulation effectiveness. Second, they want adjustable direction to aim airflow toward doorways and hallways. Noise should be moderate, since it will run while they\u2019re home. Budget target is $110 with a hard max of $180. They prefer compact size and stable placement. Durability matters for daily summer use, and they don\u2019t care about smart features.",
+      "context_trail": [
+        "I\u2019m looking for a fan for air circulation.",
+        "My top priority is [[moving air effectively between rooms]].",
+        "I also need [[directional control to aim it at doorways]].",
+        "Noise should be livable, so [[moderate sound levels matter]].",
+        "My budget is [[around $110, with $180 as the max]].",
+        "Space is tight, so [[a compact unit is preferred]].",
+        "Stability matters, so [[it should sit solidly without vibration]].",
+        "Extras aren\u2019t needed, so [[no smart features required]]."
+      ]
+    },
+    {
+      "id": "fan_092",
+      "gender": "female",
+      "background": "Lives with pets and is tired of fans becoming hair-and-dust magnets that are hard to clean.",
+      "ground_truth_need": "She needs a fan that is easy to clean and doesn\u2019t trap pet hair, making maintenance the dealbreaker. Second, she wants quiet operation for evenings. Airflow should be adequate for a small living room. Budget target is $75 with a hard max of $125. She prefers tool-free access to the grille and a stable base that won\u2019t tip if bumped. Durability matters mostly in how well it holds up to regular cleaning and moving.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my place.",
+        "The biggest thing is [[easy cleaning with pets in the house]].",
+        "I also need [[tool-free access like a removable grille]].",
+        "Noise matters at home, so [[quiet evening operation is important]].",
+        "My budget is [[around $75, with $125 as the max]].",
+        "It should still work well, so [[decent living-room airflow matters]].",
+        "Stability matters, so [[it shouldn\u2019t tip if bumped]].",
+        "Durability helps, but [[cleanability comes first]]."
+      ]
+    },
+    {
+      "id": "fan_093",
+      "gender": "male",
+      "background": "Runs a small home gym and needs strong airflow during cardio workouts.",
+      "ground_truth_need": "He needs a fan for workouts, prioritizing very strong airflow to help with cooling and sweat evaporation. Second, he wants directional control to aim the breeze where he stands. Noise is irrelevant. Budget target is $120 with a hard max of $190. He prefers a floor fan with tilt adjustment and a stable base so it won\u2019t slide during use. Durability matters for frequent sessions, and he doesn\u2019t care about aesthetics or remote controls.",
+      "context_trail": [
+        "I\u2019m looking for a fan for workouts.",
+        "The most important thing is [[very strong airflow for exercise]].",
+        "I also need [[tilt or directional control to aim it]].",
+        "Noise doesn\u2019t matter, so [[loud is fine]].",
+        "My budget is [[around $120, with $190 as the max]].",
+        "It should stay put, so [[a stable base is important]].",
+        "It\u2019ll be used often, so [[good durability matters]].",
+        "Extras don\u2019t matter, so [[no remote or smart features needed]]."
+      ]
+    },
+    {
+      "id": "fan_094",
+      "gender": "female",
+      "background": "Lives in a tiny home and prefers products that store easily when seasons change.",
+      "ground_truth_need": "She needs a fan that can be stored compactly, prioritizing easy storage and portability. Second, she wants quiet operation for everyday living. Airflow only needs to be enough for personal comfort in a small space. Budget target is $70 with a hard max of $120. She prefers a lightweight design and straightforward setup. Durability should be adequate for a few summers, but she prioritizes storage convenience over heavy-duty build.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "My top priority is [[easy storage when it\u2019s not in use]].",
+        "I also need [[quiet operation for daily living]].",
+        "It\u2019s a small space, so [[moderate airflow is enough]].",
+        "My budget is [[around $70, with $120 as the max]].",
+        "I prefer [[a lightweight design]].",
+        "Setup should be simple, so [[quick plug-and-play is preferred]].",
+        "Longevity is nice, but [[storage convenience comes first]]."
+      ]
+    },
+    {
+      "id": "fan_095",
+      "gender": "non-binary",
+      "background": "Lives in a rental with limited outlets and wants a fan that won\u2019t spike power usage.",
+      "ground_truth_need": "They need an energy-efficient fan that can run for long hours without high electricity use. Low power draw is the top priority, followed by adequate airflow for a bedroom. Budget target is $85 with a hard max of $140. Noise should be moderate for evenings. They prefer physical controls and avoid complicated smart features. Reliability matters for daily summer use, and they\u2019d like a fan that doesn\u2019t require frequent cleaning.",
+      "context_trail": [
+        "I\u2019m looking for a fan.",
+        "The most important thing is [[low power consumption for long runtimes]].",
+        "I still need [[enough airflow for a bedroom]].",
+        "Noise should be livable, so [[moderate sound levels matter]].",
+        "My budget is [[around $85, with $140 as the max]].",
+        "I prefer [[physical controls instead of apps]].",
+        "It\u2019ll run daily, so [[reliable performance matters]].",
+        "Maintenance is secondary, so [[low upkeep is preferred]]."
+      ]
+    },
+    {
+      "id": "fan_096",
+      "gender": "male",
+      "background": "Lives in a humid apartment and is deciding between a fan and an evaporative cooler.",
+      "ground_truth_need": "He wants a cooling solution that won\u2019t add humidity, so he is prioritizing a strong fan over evaporative cooling. Avoiding added humidity is the dealbreaker, followed by strong airflow to prevent the room from feeling stagnant. Noise should be reasonable for work-from-home use. Budget target is $150 with a hard max of $240. He prefers multiple speed levels and oscillation, and he wants stable construction that won\u2019t rattle. He values reliability for long daily use during heatwaves.",
+      "context_trail": [
+        "I\u2019m looking for a fan to cool my room.",
+        "My main priority is [[not increasing humidity in the room]].",
+        "I also need [[strong airflow to keep the room from feeling stagnant]].",
+        "It should work for calls, so [[reasonable noise matters]].",
+        "My budget is [[around $150, with $240 as the max]].",
+        "I want [[multiple speed levels for fine control]].",
+        "I\u2019d like [[oscillation for wider coverage]].",
+        "I want to avoid issues later, so [[no rattling or wobble over time]]."
+      ]
+    },
+    {
+      "id": "fan_097",
+      "gender": "female",
+      "background": "Lives in a small bedroom and wants to avoid fans that tip easily or feel top-heavy.",
+      "ground_truth_need": "She needs a bedroom fan that is stable and tip-resistant, making stability the top priority due to narrow pathways in her room. Second, she wants quiet operation at night. Airflow should be adequate for a small bedroom. Budget target is $80 with a hard cap at $140. She prefers oscillation and a design that feels well-balanced. She also wants simple controls and would like easy cleaning access, though these are secondary.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my room.",
+        "The main requirement is [[a stable, tip-resistant design]].",
+        "I also need [[quiet operation for sleeping]].",
+        "It should cool the space, so [[enough airflow for a small bedroom]].",
+        "My budget is [[around $80, with $140 as the max]].",
+        "I\u2019d like [[oscillation for more even airflow]].",
+        "Controls should be easy, so [[simple operation matters]].",
+        "Cleaning is a bonus, so [[easy access to dusty parts is preferred]]."
+      ]
+    },
+    {
+      "id": "fan_098",
+      "gender": "male",
+      "background": "Prefers classic-looking household items and dislikes disposable plastic appliances.",
+      "ground_truth_need": "He wants a desk fan with vintage-inspired aesthetics and modern reliability. Build quality is the top priority, especially sturdy materials that don\u2019t feel disposable. Second, he wants a smooth sound profile without buzzing. Airflow needs are moderate. Budget target is $140 with a hard max of $230, and he will pay more for metal construction and reliable motors. He prefers repair-friendly designs and doesn\u2019t care about remotes or smart features.",
+      "context_trail": [
+        "I\u2019m looking for a desk fan.",
+        "My top priority is [[solid build quality that doesn\u2019t feel disposable]].",
+        "I also need [[a smooth sound without buzzing or whining]].",
+        "My budget is [[around $140, with $230 as the max]].",
+        "I prefer [[metal construction over plastic]].",
+        "Airflow can be moderate, so [[I don\u2019t need extreme power]].",
+        "I like serviceable products, so [[repair-friendly design is preferred]].",
+        "Extra features don\u2019t matter, so [[no smart controls needed]]."
+      ]
+    },
+    {
+      "id": "fan_099",
+      "gender": "unspecified",
+      "background": "Lives in a small bedroom and wants a fan that\u2019s straightforward with no app setup or connectivity.",
+      "ground_truth_need": "They need a simple, reliable fan without smart features, prioritizing straightforward operation. Simplicity is the dealbreaker: physical buttons and predictable behavior. Second, they want quiet-enough operation for sleeping. Budget target is $75 with a hard max of $125. Airflow should be sufficient for a small bedroom. They prefer a compact unit and value durability for nightly summer use. Oscillation is optional but welcome if it doesn\u2019t add noise or complexity.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my bedroom.",
+        "The most important thing is [[simple operation with no app or Wi-Fi]].",
+        "I also need [[sleep-friendly noise levels]].",
+        "My budget is [[around $75, with $125 as the max]].",
+        "It should cool me, so [[enough airflow for a small room matters]].",
+        "I prefer [[physical buttons over touchy controls]].",
+        "It\u2019ll run nightly, so [[reliable summer durability matters]].",
+        "Oscillation is optional, so [[I can take it or leave it]]."
+      ]
+    },
+    {
+      "id": "fan_100",
+      "gender": "female",
+      "background": "Lives in a warm city apartment and wants a fan that feels like a long-term upgrade from cheap big-box models.",
+      "ground_truth_need": "She wants a fan that\u2019s a clear upgrade in quality and longevity, prioritizing durability and stability over novelty features. The top priority is a fan that won\u2019t start rattling or failing after a season. Second, she needs strong enough airflow to cool a bedroom or small living room. Noise should be reasonable for evenings. Budget target is $120 with a hard maximum of $200, and she will pay more only if the build is demonstrably better. She prefers easy cleaning access and a sturdy base.",
+      "context_trail": [
+        "I\u2019m looking for a fan for my apartment.",
+        "My main priority is [[durability so it won\u2019t fail after one season]].",
+        "I also need [[strong airflow for a bedroom or small living room]].",
+        "I\u2019m trying to spend [[around $120, with $200 as the max]].",
+        "Noise should be reasonable, so [[it shouldn\u2019t be annoyingly loud]].",
+        "I want [[a sturdy base that feels stable]].",
+        "Cleaning matters, so [[easy access for dust removal is preferred]].",
+        "Extras don\u2019t matter much, so [[no fancy features needed]]."
+      ]
+    }
+  ]
+}

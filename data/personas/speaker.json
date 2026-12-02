@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "speaker_001",
+      "gender": "female",
+      "background": "Lives in a busy townhouse and hosts friends on weekends, wanting music that carries through multiple rooms without hassle. ",
+      "ground_truth_need": "She needs a home speaker setup that can comfortably fill a whole first floor (kitchen, living room, hallway) with even coverage for cleaning and casual parties. The top priority is room-filling sound at moderate volumes without harshness or distortion; she dislikes tinny highs and boomy, one-note bass. She wants simple streaming from phone (Bluetooth or Wi-Fi) and the ability to expand later (add another speaker). Reliability matters because she leaves it plugged in often. Budget target is $250, with a hard max of $400 if the sound and coverage are clearly better.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for my home.",
+        "My main priority is [[sound that can fill several rooms without needing max volume]].",
+        "I really need [[easy phone streaming, ideally Wi-Fi or strong Bluetooth]].",
+        "I can\u2019t deal with [[harsh highs or distortion when I turn it up for cleaning]].",
+        "I\u2019d like [[the option to add a second speaker later for wider coverage]].",
+        "I prefer [[a simple, not-flashy design that won\u2019t look like party gear]].",
+        "I\u2019m aiming for [[around $250 with a hard cap at $400]].",
+        "It should be [[reliable enough to stay plugged in and used daily without acting up]]."
+      ]
+    },
+    {
+      "id": "speaker_002",
+      "gender": "male",
+      "background": "College student in a small dorm room who watches movies at a desk and can\u2019t be too loud at night.",
+      "ground_truth_need": "He needs compact powered PC speakers for a laptop/desktop desk setup, mainly for streaming shows and casual gaming. The biggest requirement is clear dialogue and balanced sound at low-to-mid volume; he\u2019s replacing cheap speakers that broke easily and sounded thin. He wants a standard 3.5mm aux input and a front/accessible volume knob, with minimal hiss. Bass is a nice-to-have but not if it overwhelms voices. Space is limited, so a small footprint matters. Budget target is $60, with a hard max of $100 if durability and clarity are significantly better.",
+      "context_trail": [
+        "I need speakers for my computer.",
+        "The most important thing is [[clear dialogue for movies without sounding tinny]].",
+        "I need [[a simple 3.5mm aux connection for laptop and desktop]].",
+        "I really want [[something that won\u2019t break after a small bump or move]].",
+        "I prefer [[a small footprint that fits on a cramped desk]].",
+        "I can\u2019t stand [[noticeable hiss when nothing is playing]].",
+        "My budget is [[around $60 and absolutely under $100]].",
+        "I\u2019d like [[an easy-to-reach volume knob on the front or top]]."
+      ]
+    },
+    {
+      "id": "speaker_003",
+      "gender": "non-binary",
+      "background": "Works from home and plays games after hours, listening mostly to electronic music with a preference for punchy low end.",
+      "ground_truth_need": "They want a powered 2.1 desktop setup (or compact powered monitors) that delivers strong, tight bass for electronic music while still keeping mids clear for games and videos. The main dealbreaker is weak low-frequency impact; they\u2019re willing to sacrifice maximum loudness if bass stays controlled and doesn\u2019t rattle. They need compatibility with a laptop via 3.5mm or USB and would like a subwoofer level control. Build quality matters for multi-year use. Budget target is $140, hard max $200, and they\u2019d rather buy fewer features than accept muddy bass or distorted kick drums.",
+      "context_trail": [
+        "I\u2019m looking for desktop speakers.",
+        "My top priority is [[strong, tight bass that doesn\u2019t get muddy]].",
+        "I need [[powered speakers I can run directly from my laptop]].",
+        "I want [[clear mids for game audio and voices, not just boom]].",
+        "It matters that [[bass stays clean even when I turn it up]].",
+        "I\u2019d like [[a way to adjust sub/bass level without digging in menus]].",
+        "I\u2019m trying to stay [[near $140 with a hard max of $200]].",
+        "I prefer [[solid build quality that feels made for years of daily use]]."
+      ]
+    },
+    {
+      "id": "speaker_004",
+      "gender": "female",
+      "background": "Lives in an apartment and listens to vinyl in the evenings, occasionally routing audio from the TV for movies.",
+      "ground_truth_need": "She needs a living-room speaker solution for a turntable, prioritizing warm, detailed music playback over surround effects. The key requirement is proper connectivity for a turntable (either powered speakers with a phono preamp or a receiver/amp path) and low noise; she hates hum and hiss. She wants something that will last years and feels like a real upgrade from entry-level gear, but she is not chasing ultra-audiophile spending. If possible, she\u2019d like a simple way to connect the TV too. Budget target is $600 all-in, with a hard max of $900 depending on longevity and sound quality.",
+      "context_trail": [
+        "I\u2019m looking for speakers for my living room.",
+        "The dealbreaker is [[good sound for vinyl\u2014warm, detailed, and not fatiguing]].",
+        "I need [[turntable-friendly connectivity, either phono-ready or via a receiver]].",
+        "I can\u2019t deal with [[audible hum or hiss when the volume is low]].",
+        "Ideally it should [[also connect to my TV without a complicated setup]].",
+        "I\u2019m looking for [[gear that will last for years, not something disposable]].",
+        "I\u2019m budgeting [[about $600 total, with a hard ceiling near $900]].",
+        "I prefer [[a clean, living-room-friendly look rather than gamer styling]]."
+      ]
+    },
+    {
+      "id": "speaker_005",
+      "gender": "male",
+      "background": "Rents a small flat and wants better audio for both music and TV without getting pulled into endless marketing claims.",
+      "ground_truth_need": "He wants a straightforward speaker setup that noticeably improves TV and music in a small room, without needing complicated calibration. The primary requirement is good value and easy setup: powered speakers or a simple amp/soundbar-like solution that doesn\u2019t require lots of extra boxes. He needs Bluetooth or an aux input and prefers something that can move to a bigger room later. He dislikes exaggerated \u201cvirtual surround\u201d effects and wants clear mids for dialogue. Budget target is \u00a3160, hard max \u00a3220, and he\u2019s willing to sacrifice deep bass for clarity and simplicity.",
+      "context_trail": [
+        "I want to buy speakers for my TV and music.",
+        "My main priority is [[a simple setup that\u2019s clearly better than built-in TV sound]].",
+        "I need [[Bluetooth or an aux input to play from my phone easily]].",
+        "I want [[clear dialogue and mids, not fake surround effects]].",
+        "It should [[work well in a small room without needing complicated tuning]].",
+        "I\u2019d like [[something I can move to a larger room later]].",
+        "My budget is [[around \u00a3160 and I\u2019d rather not exceed \u00a3220]].",
+        "I\u2019m fine trading deep bass for [[cleaner sound that doesn\u2019t get boomy]]."
+      ]
+    },
+    {
+      "id": "speaker_006",
+      "gender": "female",
+      "background": "Has a covered patio and likes background music outdoors, but doesn\u2019t want to constantly bring speakers in and out.",
+      "ground_truth_need": "She needs outdoor wall-mountable speakers that can stay outside year-round in a mild-to-rainy climate. The top constraint is weather resistance and durability: they must handle rain, humidity, and temperature swings without rusting or failing. Sound should be clear enough for conversation-friendly music on a patio, with decent volume but not \u201cparty cannon\u201d loud. She prefers a neutral look that blends with the exterior. She\u2019s open to powered or passive, but wants a straightforward installation and reliable connections. Budget target is $250 for a pair, hard max $450 including mounting hardware, prioritizing longevity over maximum bass.",
+      "context_trail": [
+        "I\u2019m looking for outdoor speakers.",
+        "The biggest requirement is [[true weather resistance for year-round mounting]].",
+        "I need [[wall-mountable speakers that can stay installed permanently]].",
+        "I want [[clear sound at patio volumes without blasting the neighborhood]].",
+        "I prefer [[a neutral design that won\u2019t look gaudy on the exterior]].",
+        "Installation should be [[straightforward, not a complicated multi-box project]].",
+        "I\u2019m aiming for [[about $250, with a hard max near $450 all-in]].",
+        "I care most about [[longevity and reliability over huge bass output]]."
+      ]
+    },
+    {
+      "id": "speaker_007",
+      "gender": "unspecified",
+      "background": "Frequently works in a garage workshop and wants music without worrying about splashes, dust, or accidental drops.",
+      "ground_truth_need": "They need a rugged portable Bluetooth speaker for workshop and occasional backyard use. The primary dealbreaker is durability: it must survive drops onto concrete, heavy dust, and occasional water splashes. It should get loud enough to be heard over tools while still sounding reasonably balanced; they dislike speakers that distort when pushed. Battery life should comfortably cover a long work session. Controls need to be simple with gloves. Budget target is $120, hard max $200, and they\u2019d accept slightly less bass if it means better build quality and fewer connectivity glitches.",
+      "context_trail": [
+        "I\u2019m looking for a portable Bluetooth speaker.",
+        "My top priority is [[ruggedness\u2014drops and dust shouldn\u2019t kill it]].",
+        "I need [[enough volume to hear it over workshop noise]].",
+        "It should have [[battery life that lasts a full workday]].",
+        "I want [[sound that doesn\u2019t distort badly at higher volume]].",
+        "Controls should be [[easy to use even with dirty hands or gloves]].",
+        "I\u2019m trying to keep it [[around $120 and under $200 max]].",
+        "I prefer [[stable Bluetooth that doesn\u2019t randomly disconnect]]."
+      ]
+    },
+    {
+      "id": "speaker_008",
+      "gender": "male",
+      "background": "Travels for months at a time and wants better audio than a phone speaker for rentals, balconies, and beach days.",
+      "ground_truth_need": "He needs a portable speaker with the best sound quality he can get without becoming too bulky for travel. The main requirement is strong overall fidelity\u2014clear highs and mids with real low-end presence\u2014so music feels full even outdoors. Water resistance is important for beach proximity and poolside splashes. He wants USB-C charging and reliable pairing, plus enough battery for long afternoons. He dislikes overly \u201cprocessed\u201d bass boost modes. Budget target is $250, hard max $300, and he\u2019ll accept a bit more weight if sound quality is meaningfully better than typical compact options.",
+      "context_trail": [
+        "I\u2019m looking for a portable speaker.",
+        "My main priority is [[the best sound quality I can get in a travel-friendly size]].",
+        "I need [[water resistance for beach and poolside use]].",
+        "I want [[balanced sound with clear mids and highs, not just bass boost]].",
+        "Battery should be [[enough for a long afternoon without charging]].",
+        "I prefer [[USB-C charging and reliable Bluetooth pairing]].",
+        "My budget is [[$250 target with a hard max of $300]].",
+        "I\u2019m okay with some extra weight if [[the audio is noticeably fuller outdoors]]."
+      ]
+    },
+    {
+      "id": "speaker_009",
+      "gender": "female",
+      "background": "Uses a bathroom routine to unwind and wants something dependable for podcasts and playlists without fiddly mounting accessories.",
+      "ground_truth_need": "She wants a small Bluetooth speaker for bathroom use, but true waterproofing is optional because she can keep it away from direct spray. The primary requirement is reliability over gimmicks: her last unit failed quickly and the suction mount was useless. She wants clear voice reproduction for podcasts and stable Bluetooth connection through a bathroom wall. Battery life should last several showers between charges, and she prefers a compact speaker that can sit on a shelf. Budget target is $40, hard max $80, prioritizing durability and consistent connection over maximum volume.",
+      "context_trail": [
+        "I\u2019m looking for a shower speaker.",
+        "The most important thing is [[reliability\u2014I don\u2019t want it dying in a few months]].",
+        "I need [[good voice clarity for podcasts and audiobooks]].",
+        "I\u2019d rather avoid [[suction-cup mounting that falls off]].",
+        "I want [[stable Bluetooth that won\u2019t cut out in the bathroom]].",
+        "It should be [[small enough to sit on a shelf without taking space]].",
+        "I\u2019m trying to spend [[around $40 and no more than $80]].",
+        "Battery should be [[enough for multiple showers before needing a recharge]]."
+      ]
+    },
+    {
+      "id": "speaker_010",
+      "gender": "male",
+      "background": "Runs small outdoor get-togethers and wants a portable speaker that actually gets loud without sounding blown out.",
+      "ground_truth_need": "He needs a portable Bluetooth speaker that can get genuinely loud for backyard hangouts, while keeping bass present and controlled. The main dealbreaker is insufficient volume; he previously tried a compact premium speaker that sounded nice but didn\u2019t project outdoors. He wants good low-end for hip-hop and pop, but not at the expense of clarity. Moderate water resistance is preferred for occasional rain or spills. Battery should last an evening. Budget target is $180, hard max $280, and he values loudness and clean output more than fancy lights or app features.",
+      "context_trail": [
+        "I\u2019m looking for a loud Bluetooth speaker.",
+        "My top priority is [[real outdoor volume without sounding distorted]].",
+        "I want [[bass you can actually feel, but still controlled]].",
+        "It should have [[clear sound so vocals don\u2019t get buried]].",
+        "I\u2019d like [[some water resistance for spills or light rain]].",
+        "Battery needs to [[last through an evening hangout]].",
+        "I\u2019m looking to spend [[about $180, with a hard max around $280]].",
+        "I don\u2019t care about gimmicks, so [[no flashy lights is totally fine]]."
+      ]
+    },
+    {
+      "id": "speaker_011",
+      "gender": "female",
+      "background": "Works in a waiting room area and needs background music without running audio wires through walls or across floors.",
+      "ground_truth_need": "She needs a pair of speakers for a small workplace room that can play consistent background music without visible wiring. The top requirement is a clean installation: speakers that plug into outlets and receive audio wirelessly, or a practical alternative that avoids in-wall cables. Reliability and easy daily operation matter more than audiophile detail. Volume should be sufficient for a calm room, not booming. She wants a simple way to control playback from a phone or tablet and prefers equipment that won\u2019t require frequent troubleshooting. Budget target is $300, hard max $500 for a dependable, low-maintenance setup.",
+      "context_trail": [
+        "I\u2019m looking for speakers for a room at work.",
+        "The key requirement is [[no running speaker wires through walls or across the floor]].",
+        "I need [[a setup that plugs into outlets and is easy to keep powered]].",
+        "It has to be [[reliable for daily use with minimal troubleshooting]].",
+        "We want [[simple phone/tablet control for choosing music]].",
+        "The volume should be [[appropriate for calm background music, not thumping]].",
+        "We\u2019re budgeting [[around $300 and can stretch to $500 if it\u2019s dependable]].",
+        "I prefer [[a straightforward system that staff can use without training]]."
+      ]
+    },
+    {
+      "id": "speaker_012",
+      "gender": "male",
+      "background": "Commutes long distances and wants a travel-friendly speaker for a car cabin without replacing the vehicle\u2019s audio system.",
+      "ground_truth_need": "He needs a portable Bluetooth speaker primarily for use inside a car during a long road trip, with occasional hotel-room use. The main priority is stable Bluetooth and the ability to charge from a car outlet; he can\u2019t tolerate dropouts on highways. It should be loud enough to overcome road noise in a small sedan while still sounding clean at moderate volume. Battery life matters but continuous car charging is acceptable. He prefers a compact shape that fits cupholders or a door pocket. Budget target is $90, hard max $150, prioritizing connection stability over extreme bass.",
+      "context_trail": [
+        "I\u2019m looking for a Bluetooth speaker for a trip.",
+        "My main priority is [[stable Bluetooth with no constant dropouts in the car]].",
+        "I need [[easy charging from a car outlet during long drives]].",
+        "It should be [[loud enough to hear over road noise]].",
+        "I prefer [[a compact size that fits in a cupholder or car pocket]].",
+        "Sound should stay [[clean at moderate volume, not crackly]].",
+        "I\u2019m aiming for [[about $90 and under $150 max]].",
+        "I\u2019ll use it in hotels too, so [[simple controls are important]]."
+      ]
+    },
+    {
+      "id": "speaker_013",
+      "gender": "female",
+      "background": "Enjoys hiking and beach days and wants a speaker that can handle sand, water, and being tossed in a backpack.",
+      "ground_truth_need": "She needs a portable Bluetooth speaker for outdoor use that is genuinely waterproof and shock resistant. The dealbreaker is water protection: she wants to not worry about splashes, sand, or accidental drops near water. It should have solid battery life and a secure way to carry or clip it to a bag. Sound should be clear enough outdoors, favoring mids so vocals aren\u2019t lost in open air. She dislikes overly flashy designs. Budget target is $130, hard max $220, and she prioritizes rugged waterproof build over the last bit of bass extension.",
+      "context_trail": [
+        "I\u2019m looking for a portable Bluetooth speaker.",
+        "The biggest need is [[real waterproofing and drop resistance for outdoor use]].",
+        "I want [[a way to clip or carry it securely on hikes]].",
+        "Battery should be [[good enough for a full day outside]].",
+        "I prefer [[clear vocals outdoors rather than only heavy bass]].",
+        "I don\u2019t want [[a flashy, gaudy look]].",
+        "I\u2019m trying to stay [[around $130 with a hard max near $220]].",
+        "I\u2019d like [[a durable charging port that won\u2019t get finicky over time]]."
+      ]
+    },
+    {
+      "id": "speaker_014",
+      "gender": "male",
+      "background": "Lives with roommates and wants better bedroom audio for weekly get-togethers without constantly replacing cheap gear.",
+      "ground_truth_need": "He needs affordable bedroom speakers that connect via aux to a laptop and can play loudly without quickly failing. The main requirement is durability at higher volumes; he\u2019s gone through multiple low-cost sets that crackle or die after a few weeks of use. He wants crisp sound with enough bass presence to feel fun, but clarity matters more than extreme sub-bass. He prefers powered speakers with an easy volume control and a sturdy cable/connector. Budget target is $80, hard max $150 if they can truly handle repeated loud sessions without distortion or breakdown.",
+      "context_trail": [
+        "I\u2019m looking for speakers for my bedroom.",
+        "My top priority is [[surviving regular loud use without crackling or dying]].",
+        "I need [[an aux connection for my laptop]].",
+        "I want [[crisp sound that stays clear when the volume goes up]].",
+        "Some bass would be nice, but [[not if it turns everything boomy]].",
+        "I prefer [[a sturdy cable/connector that won\u2019t get loose]].",
+        "I\u2019m aiming for [[about $80 and I can stretch to $150 max]].",
+        "I\u2019d like [[a straightforward volume control that\u2019s easy to reach]]."
+      ]
+    },
+    {
+      "id": "speaker_015",
+      "gender": "female",
+      "background": "Works on home improvement projects and wants a portable speaker that can handle dust, bumps, and outdoor chores.",
+      "ground_truth_need": "She needs a portable Bluetooth speaker that\u2019s tough enough for jobsite-like use: dust exposure, occasional drops, and being carried around while working. The primary requirement is durability and reliable operation; she\u2019s tired of speakers that fail after a season. She wants decent sound quality for upbeat playlists, with enough volume for a garage or backyard. Water resistance is a plus for sprinklers or light rain. Battery should last through a full afternoon of work. Budget target is $170, hard max $230, focusing on rugged build and consistent performance over brand prestige.",
+      "context_trail": [
+        "I\u2019m looking for a Bluetooth speaker.",
+        "The main priority is [[durability for dusty, bumpy work-around-the-house use]].",
+        "I need [[enough volume for a garage or backyard while I\u2019m working]].",
+        "I\u2019d like [[sound quality that doesn\u2019t feel thin or grating]].",
+        "Water resistance for [[sprinklers or light rain would be a big plus]].",
+        "Battery should [[last a full afternoon without stressing about charging]].",
+        "I\u2019m budgeting [[around $170 with a hard max of $230]].",
+        "I want [[controls that are simple and not app-dependent]]."
+      ]
+    },
+    {
+      "id": "speaker_016",
+      "gender": "unspecified",
+      "background": "Has a small living room and wants wireless audio for TV without running cables, prioritizing low-latency viewing.",
+      "ground_truth_need": "They need wireless speakers for a TV setup to avoid long cable runs, with a key focus on low latency so voices match lips during shows. They\u2019re not chasing surround perfection, but want a clear upgrade over TV speakers with better dialogue intelligibility and fuller sound. Setup should be simple, ideally with a reliable transmitter/receiver approach or a well-supported wireless standard. They dislike frequent dropouts and complicated pairing steps. Budget target is $350, hard max $600, and they\u2019d rather keep it to a stereo setup than buy surround gear that introduces lag or instability.",
+      "context_trail": [
+        "I\u2019m looking for wireless speakers for my TV.",
+        "The dealbreaker is [[low audio delay so lip-sync doesn\u2019t feel off]].",
+        "I need [[a wireless setup that doesn\u2019t require running long cables]].",
+        "I want [[clear dialogue for shows and movies]].",
+        "It has to be [[stable with minimal dropouts]].",
+        "I prefer [[a simple stereo setup rather than complicated surround]].",
+        "I\u2019m aiming for [[about $350 and I can stretch up to $600]].",
+        "Setup should be [[straightforward enough that it\u2019s not a constant project]]."
+      ]
+    },
+    {
+      "id": "speaker_017",
+      "gender": "male",
+      "background": "Tunes car audio for long drives and wants a sensible upgrade from stock speakers without building a competition system.",
+      "ground_truth_need": "He needs replacement car speakers and possibly a subwoofer that improve overall frequency coverage without going fully high-end. The main requirement is balanced sound across lows, mids, and highs so music feels complete; he dislikes harsh tweeters and muddy midbass. Fitment and compatibility with his vehicle\u2019s existing head unit matter, and he prefers components that won\u2019t require extensive custom fabrication. He wants durability in heat and vibration. Budget target is $400 for speakers plus a modest sub option, hard max $800 if the improvement is significant and installation remains straightforward.",
+      "context_trail": [
+        "I\u2019m looking for car speakers.",
+        "My main priority is [[balanced full-range sound, not harsh highs or muddy mids]].",
+        "I need [[compatibility with my current head unit and car fitment]].",
+        "I want [[better low-end presence, potentially with a modest sub]].",
+        "I\u2019d rather avoid [[custom fabrication or complicated installs]].",
+        "They must be [[durable in heat and vibration over years]].",
+        "I\u2019m budgeting [[around $400, with a hard cap near $800]].",
+        "I prefer [[clean sound at normal listening levels over extreme loudness]]."
+      ]
+    },
+    {
+      "id": "speaker_018",
+      "gender": "female",
+      "background": "Lives in a small apartment and wants a budget-friendly Bluetooth speaker mainly for indoor listening and occasional travel.",
+      "ground_truth_need": "She needs an inexpensive Bluetooth speaker for her room to stream music and videos with better clarity than her laptop speakers. The primary dealbreaker is poor sound at higher volume\u2014she hates when speakers get scratchy or lose clarity above about 70% volume. Outdoor performance is not important; she cares more about clean indoor sound and decent volume without distortion. She prefers a simple design and wants reliable build quality after returning a cheap unit with defects. Budget target is \u20ac35, hard max \u20ac50, and she\u2019d rather accept fewer features than pay for branding.",
+      "context_trail": [
+        "I\u2019m looking for a small Bluetooth speaker.",
+        "My top priority is [[clean sound that doesn\u2019t fall apart when I turn it up]].",
+        "I mostly use it indoors, so I want [[good room sound rather than outdoor ruggedness]].",
+        "I\u2019d like [[decent volume without distortion above mid-level]].",
+        "I prefer [[a simple design that doesn\u2019t look flashy]].",
+        "I want [[build quality that doesn\u2019t arrive scratched or feel flimsy]].",
+        "My budget is [[about \u20ac35 with a hard max of \u20ac50]].",
+        "I\u2019m fine skipping extras, but [[Bluetooth connection should be reliable]]."
+      ]
+    },
+    {
+      "id": "speaker_019",
+      "gender": "non-binary",
+      "background": "Organizes small community events and needs a compact waterproof speaker that projects evenly in open spaces.",
+      "ground_truth_need": "They need a portable speaker for small events where people gather around it, so even sound dispersion matters. The primary requirement is a waterproof build that can handle outdoor use and surprise weather, paired with loudness that works for groups without sounding harsh. They want 360-style audio or at least broad coverage so one side isn\u2019t noticeably quieter. Battery life should last an event block, and they want simple controls. Budget target is \u00a385, hard max \u00a3100, prioritizing waterproofing and usable loudness over fancy lighting or voice assistants.",
+      "context_trail": [
+        "I\u2019m looking for a portable speaker for events.",
+        "The biggest need is [[waterproofing so rain or spills aren\u2019t a disaster]].",
+        "I want [[enough loudness for a small crowd without harsh distortion]].",
+        "Coverage matters, so I\u2019d like [[wide or 360-style sound dispersion]].",
+        "Battery has to [[last through an event without constant charging]].",
+        "I prefer [[simple physical controls instead of app-only settings]].",
+        "I\u2019m trying to keep it [[under \u00a3100, ideally around \u00a385]].",
+        "I don\u2019t need extras, but [[pairing should be quick and dependable]]."
+      ]
+    },
+    {
+      "id": "speaker_020",
+      "gender": "male",
+      "background": "Works on a construction site and wants music that survives rough handling, dust, and occasional rain during long shifts.",
+      "ground_truth_need": "He needs a Bluetooth speaker that can survive a construction environment: dust, knocks, drops, and intermittent rain. The main dealbreaker is fragility\u2014he\u2019s replacing speakers that fail when the charging port loosens or after a single drop. It must get loud enough to be heard over jobsite noise, with battery life for most of a workday. He wants a rugged exterior and a secure, durable charging solution (preferably USB-C). Sound quality should be decent but durability and volume are higher priority. Budget target is $140, hard max $220.",
+      "context_trail": [
+        "I\u2019m looking for a Bluetooth speaker.",
+        "My main priority is [[surviving a construction site\u2014drops, dust, and rough handling]].",
+        "It needs [[enough volume to hear it over jobsite noise]].",
+        "I want [[a charging port that won\u2019t get loose or fail quickly]].",
+        "Battery should [[last most of a workday without dying]].",
+        "Some water protection like [[rain and splash resistance is important]].",
+        "I\u2019m aiming for [[around $140 with a hard max of $220]].",
+        "Sound just needs to be solid, but [[durability matters more than audiophile detail]]."
+      ]
+    },
+    {
+      "id": "speaker_021",
+      "gender": "female",
+      "background": "Lives in a studio apartment and listens to podcasts and mellow playlists while working and cooking.",
+      "ground_truth_need": "She needs a compact home speaker for everyday listening in a single-room space, prioritizing clarity at low volumes. The main requirement is intelligible voices for podcasts and audiobooks without needing to turn the speaker up much. She dislikes overly bass-heavy tuning that muddies speech. Bluetooth reliability matters because she moves around the apartment with her phone. She wants something unobtrusive that can sit on a shelf. Budget target is $70, with a hard max of $120 if the sound quality is noticeably cleaner and more natural.",
+      "context_trail": [
+        "I\u2019m looking for a small home speaker.",
+        "My top priority is [[clear voice playback at low volume for podcasts]].",
+        "I don\u2019t want [[heavy bass that makes speech sound muddy]].",
+        "I need [[reliable Bluetooth as I move around my apartment]].",
+        "It should [[work well in a single-room studio space]].",
+        "I prefer [[a compact design that fits on a shelf]].",
+        "I\u2019m budgeting [[around $70 with a hard cap near $120]].",
+        "I want [[sound that stays natural rather than overly processed]]."
+      ]
+    },
+    {
+      "id": "speaker_022",
+      "gender": "male",
+      "background": "Streams games online from a bedroom setup and wants better audio feedback without wearing headphones constantly.",
+      "ground_truth_need": "He needs desktop speakers for gaming and streaming that provide accurate positional cues and clear effects without overwhelming bass. The primary requirement is clean, detailed sound so game audio and alerts are easy to distinguish. He prefers wired connectivity to avoid latency issues and wants a front-facing volume control. Loudness is less important than clarity at moderate levels. Space on the desk is limited. Budget target is $120, hard max $200 if the speakers offer noticeably better imaging and durability than entry-level options.",
+      "context_trail": [
+        "I\u2019m looking for speakers for my gaming setup.",
+        "The main priority is [[clear, detailed game audio without muddy bass]].",
+        "I need [[wired connectivity to avoid any audio lag]].",
+        "I want [[good imaging so sound cues are easy to place]].",
+        "Desk space is tight, so [[a compact footprint matters]].",
+        "I\u2019d like [[a front-facing volume control]].",
+        "I\u2019m aiming for [[around $120 and under $200 max]].",
+        "Durability matters because [[I don\u2019t want to replace them in a year]]."
+      ]
+    },
+    {
+      "id": "speaker_023",
+      "gender": "female",
+      "background": "Hosts yoga and meditation sessions in a small studio and needs calm, consistent background sound.",
+      "ground_truth_need": "She needs a speaker for a small yoga studio that delivers smooth, even sound without sudden volume spikes. The main requirement is a relaxed, non-fatiguing sound signature suitable for ambient music and guided sessions. She wants wireless streaming from a phone or tablet and dependable daily operation. Volume does not need to be loud, but coverage should be even across the room. She prefers a discreet look that blends into the space. Budget target is $300, hard max $450, prioritizing consistency and reliability over maximum output.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for a yoga studio.",
+        "The most important thing is [[calm, non-fatiguing sound for meditation]].",
+        "I need [[even coverage across a small room]].",
+        "I want [[wireless streaming from a phone or tablet]].",
+        "It has to be [[reliable for daily classes]].",
+        "I prefer [[a discreet design that blends into the space]].",
+        "I\u2019m budgeting [[around $300 with a hard max of $450]].",
+        "Loudness isn\u2019t critical, but [[consistency really matters]]."
+      ]
+    },
+    {
+      "id": "speaker_024",
+      "gender": "male",
+      "background": "Plays vinyl casually in a home office and wants better speakers without diving deep into audiophile gear.",
+      "ground_truth_need": "He needs powered bookshelf speakers for a turntable and occasional Bluetooth streaming in a small office. The main requirement is a warm, balanced sound that flatters vinyl without exposing surface noise too harshly. He wants simple connectivity and minimal setup, avoiding separate amps if possible. Volume needs are modest. Build quality and a classic look matter more than cutting-edge features. Budget target is $350, hard max $550 if the speakers feel like a long-term upgrade rather than a temporary solution.",
+      "context_trail": [
+        "I\u2019m looking for speakers for my turntable.",
+        "My main priority is [[warm, balanced sound that suits vinyl]].",
+        "I want [[powered speakers to avoid extra equipment]].",
+        "I need [[simple setup without lots of tweaking]].",
+        "Volume just needs to [[fill a small office comfortably]].",
+        "I care about [[solid build and a classic look]].",
+        "I\u2019m aiming for [[around $350 with a hard max near $550]].",
+        "Bluetooth is a bonus, but [[vinyl sound quality matters more]]."
+      ]
+    },
+    {
+      "id": "speaker_025",
+      "gender": "unspecified",
+      "background": "Lives in shared housing and wants a personal speaker that won\u2019t annoy roommates through walls.",
+      "ground_truth_need": "They need a personal Bluetooth speaker for bedroom use that sounds good at low volume and doesn\u2019t transmit excessive bass through walls. The primary requirement is controlled low-end and clear mids for late-night listening. Portability is helpful but not critical. They want reliable Bluetooth and easy controls. Loudness is less important than sound quality at quieter levels. Budget target is $60, hard max $100, and they\u2019re willing to sacrifice size or brand name to avoid boomy, roommate-annoying sound.",
+      "context_trail": [
+        "I\u2019m looking for a personal Bluetooth speaker.",
+        "The biggest need is [[good sound at low volume without booming bass]].",
+        "I want [[clear mids so music still sounds full quietly]].",
+        "It should [[not carry heavy bass through walls]].",
+        "I need [[reliable Bluetooth for everyday use]].",
+        "Portability is nice, but [[bedroom use comes first]].",
+        "I\u2019m budgeting [[around $60 and under $100 max]].",
+        "I want [[simple controls without app dependence]]."
+      ]
+    },
+    {
+      "id": "speaker_026",
+      "gender": "male",
+      "background": "Runs a food truck and wants music playing outside without fragile consumer gear failing mid-shift.",
+      "ground_truth_need": "He needs a portable speaker that can handle outdoor, semi-commercial use for long shifts. The main requirement is durability and consistent performance in heat, vibration, and light rain. It must be loud enough to create ambience around the truck without distorting. Battery life should last several hours, or allow easy plug-in power. He wants straightforward Bluetooth pairing and no fragile grills or mounts. Budget target is $220, hard max $350, prioritizing rugged reliability over premium sound tuning.",
+      "context_trail": [
+        "I\u2019m looking for a portable speaker.",
+        "My top priority is [[durability for outdoor, workday use]].",
+        "It needs [[enough volume to cover the area around my truck]].",
+        "I want [[sound that stays clean during long shifts]].",
+        "Battery should [[last several hours or allow easy plug-in power]].",
+        "I need [[simple Bluetooth pairing without fuss]].",
+        "I\u2019m aiming for [[around $220 with a hard max of $350]].",
+        "I\u2019d rather skip extras for [[rugged, dependable construction]]."
+      ]
+    },
+    {
+      "id": "speaker_027",
+      "gender": "female",
+      "background": "Decor-focused homeowner who wants speakers that blend into a carefully styled living space.",
+      "ground_truth_need": "She needs living-room speakers that deliver good everyday sound while visually blending into a curated interior. The main requirement is aesthetics: she wants speakers that look intentional and refined, not techy or plastic. Sound quality should be balanced and pleasant for background listening, with enough volume for guests. Wireless streaming is important for convenience. She dislikes visible cables. Budget target is $500, hard max $800, and she\u2019s willing to pay more for design-forward products as long as sound quality remains solid.",
+      "context_trail": [
+        "I\u2019m looking for speakers for my living room.",
+        "My top priority is [[a design that blends into a styled space]].",
+        "I want [[pleasant, balanced sound for everyday listening]].",
+        "Wireless streaming is important, so [[I don\u2019t see cables everywhere]].",
+        "They should [[get loud enough for guests without strain]].",
+        "I prefer [[a minimal, refined look over visible tech features]].",
+        "I\u2019m budgeting [[around $500 and up to $800 max]].",
+        "I\u2019m happy to trade features for [[design and sound harmony]]."
+      ]
+    },
+    {
+      "id": "speaker_028",
+      "gender": "male",
+      "background": "Lives in a rural area and wants music outdoors where Wi-Fi is unreliable and phone signal fluctuates.",
+      "ground_truth_need": "He needs a portable speaker for outdoor use where connectivity can be spotty. The main requirement is stable offline playback via Bluetooth once connected, without constant re-pairing. It should get reasonably loud and have long battery life for yard work. Water resistance is helpful for unexpected weather. He prefers physical controls over app-only interfaces. Budget target is $110, hard max $180, prioritizing reliability and battery life over cutting-edge smart features.",
+      "context_trail": [
+        "I\u2019m looking for an outdoor Bluetooth speaker.",
+        "The biggest priority is [[stable Bluetooth that doesn\u2019t constantly disconnect]].",
+        "I need [[long battery life for yard work]].",
+        "It should [[get loud enough to hear outdoors]].",
+        "Some [[water resistance for weather is important]].",
+        "I prefer [[physical buttons instead of app-only control]].",
+        "I\u2019m aiming for [[around $110 with a hard max of $180]].",
+        "I don\u2019t need smart features, just [[reliable playback]]."
+      ]
+    },
+    {
+      "id": "speaker_029",
+      "gender": "female",
+      "background": "Shares a kitchen with family and wants music during cooking without sacrificing counter space.",
+      "ground_truth_need": "She needs a kitchen speaker that provides clear sound over cooking noise while staying compact. The primary requirement is intelligibility\u2014she wants to hear music and radio clearly even when appliances are running. It should handle occasional splashes and steam without issue. Voice control is optional but nice. She prefers something that can tuck into a corner or shelf. Budget target is $90, hard max $150, focusing on clarity and size rather than deep bass.",
+      "context_trail": [
+        "I\u2019m looking for a kitchen speaker.",
+        "My main priority is [[clear sound over cooking and appliance noise]].",
+        "It needs [[a compact size that doesn\u2019t take counter space]].",
+        "Some [[resistance to splashes or steam is important]].",
+        "I want [[simple daily use without fiddling]].",
+        "Voice control would be nice, but [[not required]].",
+        "I\u2019m budgeting [[around $90 with a hard max near $150]].",
+        "I don\u2019t need heavy bass, just [[clarity and convenience]]."
+      ]
+    },
+    {
+      "id": "speaker_030",
+      "gender": "male",
+      "background": "Owns a small barbershop and wants consistent background music without managing complex audio gear.",
+      "ground_truth_need": "He needs speakers for a small commercial space that can play background music all day reliably. The primary requirement is durability and consistency\u2014equipment must handle long operating hours without overheating or failing. Sound should be even throughout the room, not loud or bass-heavy. He wants simple control from a phone or tablet and minimal visible wiring. Budget target is $400, hard max $650, prioritizing reliability and ease of use over premium sound detail.",
+      "context_trail": [
+        "I\u2019m looking for speakers for my shop.",
+        "The biggest need is [[reliable all-day operation without issues]].",
+        "I want [[even sound coverage throughout the room]].",
+        "Volume should be [[appropriate for background music, not club-level]].",
+        "I need [[simple phone or tablet control]].",
+        "I\u2019d like [[minimal visible wiring]].",
+        "I\u2019m budgeting [[around $400 with a hard max of $650]].",
+        "I care more about consistency than [[audiophile-level detail]]."
+      ]
+    },
+    {
+      "id": "speaker_031",
+      "gender": "female",
+      "background": "Stays in short-term rentals frequently and wants a personal speaker she can rely on anywhere.",
+      "ground_truth_need": "She needs a portable speaker that delivers consistent sound quality across different rooms and rentals. The primary requirement is predictable performance: she wants the speaker to sound familiar no matter where she uses it. Battery life should last a full evening, and Bluetooth pairing must be quick. She values balanced sound for mixed genres and dislikes overly colored tuning. Budget target is $150, hard max $230, prioritizing dependable sound over maximum volume or flashy features.",
+      "context_trail": [
+        "I\u2019m looking for a portable speaker.",
+        "My top priority is [[consistent sound quality in different spaces]].",
+        "I need [[quick, hassle-free Bluetooth pairing]].",
+        "Battery should [[last through a full evening]].",
+        "I want [[balanced sound for many music styles]].",
+        "I don\u2019t want [[overly boosted bass or treble]].",
+        "I\u2019m aiming for [[around $150 with a hard max of $230]].",
+        "Portability matters, but [[sound reliability comes first]]."
+      ]
+    },
+    {
+      "id": "speaker_032",
+      "gender": "male",
+      "background": "Works night shifts and listens to music quietly at home while others sleep.",
+      "ground_truth_need": "He needs a speaker that performs exceptionally well at very low listening levels. The main requirement is clarity and fullness without needing volume; many speakers he tried lose detail when played quietly. He listens mostly to jazz and acoustic music. Bluetooth or aux connectivity is fine, but stability matters. He prefers a small speaker that won\u2019t dominate the room. Budget target is $100, hard max $180, prioritizing low-volume performance over loudness or portability.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for home use.",
+        "My main priority is [[excellent sound at very low volume]].",
+        "I listen to [[jazz and acoustic music that needs detail]].",
+        "I don\u2019t want [[sound that thins out when played quietly]].",
+        "Connectivity can be simple, but [[it must be stable]].",
+        "I prefer [[a small, unobtrusive speaker]].",
+        "I\u2019m budgeting [[around $100 with a hard max near $180]].",
+        "Loudness doesn\u2019t matter as much as [[low-volume clarity]]."
+      ]
+    },
+    {
+      "id": "speaker_033",
+      "gender": "female",
+      "background": "Plays children\u2019s music and audiobooks in a playroom and wants something safe and simple.",
+      "ground_truth_need": "She needs a speaker for a kids\u2019 playroom that is simple, safe, and durable. The main requirement is robustness: it must survive bumps, drops, and curious hands. Volume should be limited enough to avoid being too loud. She wants easy Bluetooth streaming and physical controls. Sound quality just needs to be clear enough for music and stories. Budget target is $70, hard max $120, prioritizing safety and durability over advanced features or deep bass.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for a playroom.",
+        "The most important thing is [[durability for kids handling it]].",
+        "I need [[safe volume levels that aren\u2019t too loud]].",
+        "I want [[simple Bluetooth streaming]].",
+        "Physical controls should be [[easy and obvious]].",
+        "Sound just needs to [[be clear for songs and stories]].",
+        "I\u2019m aiming for [[around $70 with a hard max of $120]].",
+        "I don\u2019t need extras, just [[something tough and simple]]."
+      ]
+    },
+    {
+      "id": "speaker_034",
+      "gender": "male",
+      "background": "Upgrading a home gym and wants motivating sound without rattling the whole house.",
+      "ground_truth_need": "He needs speakers for a home gym that deliver energetic sound without excessive vibration. The primary requirement is punchy, motivating audio that stays controlled, especially in the bass, so it doesn\u2019t shake walls. He wants enough volume for workouts and wireless streaming from a phone. Durability matters due to sweat and temperature changes. Budget target is $200, hard max $350, prioritizing controlled impact and reliability over absolute loudness.",
+      "context_trail": [
+        "I\u2019m looking for speakers for my home gym.",
+        "My top priority is [[motivating sound without excessive vibration]].",
+        "I need [[enough volume for workouts]].",
+        "Bass should be [[punchy but controlled]].",
+        "I want [[wireless streaming from my phone]].",
+        "Durability matters because of [[sweat and temperature changes]].",
+        "I\u2019m budgeting [[around $200 with a hard max near $350]].",
+        "I care more about control than [[extreme loudness]]."
+      ]
+    },
+    {
+      "id": "speaker_035",
+      "gender": "female",
+      "background": "Lives in a rural home and wants a simple speaker for radio and streaming without smart-home complexity.",
+      "ground_truth_need": "She needs a straightforward speaker for listening to radio streams and music without dealing with smart assistants or complex apps. The main requirement is ease of use: she wants it to just work every time. Sound should be pleasant and clear at moderate volumes. She prefers physical controls and minimal setup. Wi-Fi is inconsistent, so Bluetooth reliability matters. Budget target is $85, hard max $140, prioritizing simplicity and reliability over advanced connectivity or premium sound tuning.",
+      "context_trail": [
+        "I\u2019m looking for a simple home speaker.",
+        "My main priority is [[ease of use without smart-home complexity]].",
+        "I want [[pleasant, clear sound at moderate volume]].",
+        "I prefer [[physical buttons instead of app dependence]].",
+        "Bluetooth should be [[reliable even with spotty internet]].",
+        "Setup needs to [[be quick and frustration-free]].",
+        "I\u2019m aiming for [[around $85 with a hard max of $140]].",
+        "I don\u2019t need extras, just [[something dependable]]."
+      ]
+    },
+    {
+      "id": "speaker_036",
+      "gender": "male",
+      "background": "Lives in a camper van and wants compact audio that works off limited power sources.",
+      "ground_truth_need": "He needs a compact speaker for van life that balances good sound with low power demands. The primary requirement is efficient battery use and easy charging from USB power banks or a 12V system. It should sound full enough in a small enclosed space without needing high volume. Durability and portability matter due to frequent movement. Budget target is $130, hard max $200, prioritizing power efficiency and portability over maximum output.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for van life.",
+        "The biggest need is [[efficient battery use and easy charging]].",
+        "It should [[work well in a small enclosed space]].",
+        "I want [[sound that feels full without high volume]].",
+        "Portability matters because [[I move it around a lot]].",
+        "Durability is important for [[constant travel]].",
+        "I\u2019m budgeting [[around $130 with a hard max of $200]].",
+        "I\u2019ll trade loudness for [[power efficiency]]."
+      ]
+    },
+    {
+      "id": "speaker_037",
+      "gender": "female",
+      "background": "Plays background music in a boutique and wants speakers customers don\u2019t notice visually.",
+      "ground_truth_need": "She needs speakers for a small retail space that provide gentle, even background music. The primary requirement is subtlety: the speakers should blend visually and sonically into the environment. Sound should be clear but not attention-grabbing. Reliability during long open hours matters, and she wants simple control from a tablet. Budget target is $450, hard max $700, prioritizing unobtrusive design and consistency over high volume or bass.",
+      "context_trail": [
+        "I\u2019m looking for speakers for a boutique.",
+        "The main priority is [[subtle, unobtrusive sound for background music]].",
+        "They should [[blend visually into the space]].",
+        "Sound needs to [[be clear without drawing attention]].",
+        "I want [[reliable performance during long open hours]].",
+        "Control should be [[simple from a tablet]].",
+        "I\u2019m budgeting [[around $450 with a hard max of $700]].",
+        "Loudness isn\u2019t important compared to [[consistency]]."
+      ]
+    },
+    {
+      "id": "speaker_038",
+      "gender": "male",
+      "background": "Wants to upgrade from a soundbar to better stereo sound for movies in a small apartment.",
+      "ground_truth_need": "He needs speakers that improve movie dialogue and soundstage compared to a basic soundbar. The primary requirement is clearer dialogue and a wider stereo image without needing surround speakers. He wants compatibility with his TV and a straightforward setup. Bass should be present but controlled to avoid bothering neighbors. Budget target is $300, hard max $500, prioritizing clarity and imaging over sheer loudness.",
+      "context_trail": [
+        "I\u2019m looking for speakers for watching movies.",
+        "My top priority is [[clearer dialogue than my current soundbar]].",
+        "I want [[a wider stereo soundstage]].",
+        "Setup should be [[straightforward with my TV]].",
+        "Bass needs to [[stay controlled for apartment living]].",
+        "I don\u2019t need surround, just [[good stereo performance]].",
+        "I\u2019m aiming for [[around $300 with a hard max of $500]].",
+        "Clarity matters more than [[maximum volume]]."
+      ]
+    },
+    {
+      "id": "speaker_039",
+      "gender": "female",
+      "background": "Works remotely and wants background music all day without listener fatigue.",
+      "ground_truth_need": "She needs a speaker for all-day background listening while working from home. The primary requirement is non-fatiguing sound that remains pleasant over long sessions. Volume will be moderate, but clarity and balance matter. She wants wireless streaming and reliable daily operation. A compact footprint is preferred. Budget target is $160, hard max $260, prioritizing comfort and consistency over loudness or heavy bass.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for working from home.",
+        "The main priority is [[non-fatiguing sound for all-day listening]].",
+        "I want [[balanced sound at moderate volume]].",
+        "Wireless streaming should be [[easy and reliable]].",
+        "It needs [[to perform consistently every workday]].",
+        "I prefer [[a compact footprint on my desk or shelf]].",
+        "I\u2019m budgeting [[around $160 with a hard max near $260]].",
+        "Comfort matters more than [[loudness or heavy bass]]."
+      ]
+    },
+    {
+      "id": "speaker_040",
+      "gender": "male",
+      "background": "Hosts movie nights occasionally and wants flexible speakers that can adapt to different room layouts.",
+      "ground_truth_need": "He needs speakers that can adapt to different room setups for casual movie nights and music listening. The primary requirement is flexibility: he wants the option to reposition or expand the setup without replacing everything. Sound should be clear and engaging, with decent bass presence. Wireless options are attractive but stability matters. Budget target is $280, hard max $450, prioritizing adaptability and sound quality over ultra-compact size.",
+      "context_trail": [
+        "I\u2019m looking for speakers for movies and music.",
+        "My main priority is [[flexibility to adapt to different room layouts]].",
+        "I want [[clear, engaging sound for movie nights]].",
+        "Some bass presence is important, but [[not overpowering]].",
+        "Wireless options are nice if [[they\u2019re stable]].",
+        "I\u2019d like [[the option to expand or reconfigure later]].",
+        "I\u2019m aiming for [[around $280 with a hard max of $450]].",
+        "I value adaptability more than [[ultra-compact size]]."
+      ]
+    },
+    {
+      "id": "speaker_041",
+      "gender": "female",
+      "background": "Lives in a compact condo and listens to pop and podcasts while doing chores most evenings.",
+      "ground_truth_need": "She needs a compact home speaker that sounds good at moderate volumes for everyday listening. The most important requirement is balanced, pleasant sound that works well for both music and spoken content without constant EQ tweaks. She wants easy Bluetooth pairing and minimal setup. Space is limited, so size matters, and she dislikes overly bass-heavy tuning that overwhelms vocals. Budget target is $100, with a hard max of $180 if the speaker clearly improves clarity and fullness compared to entry-level options.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for my home.",
+        "My main priority is [[balanced sound that works for both music and podcasts]].",
+        "I need [[easy Bluetooth pairing with my phone]].",
+        "I want [[clear vocals without overpowering bass]].",
+        "It should [[sound good at moderate volume, not just loud]].",
+        "Size matters, so [[it needs to fit easily in a small condo]].",
+        "I\u2019m budgeting [[around $100 with a hard max near $180]].",
+        "I prefer [[simple setup with no constant adjustments]]."
+      ]
+    },
+    {
+      "id": "speaker_042",
+      "gender": "male",
+      "background": "Plays music while working on cars in a driveway and wants sound that carries outdoors.",
+      "ground_truth_need": "He needs a portable Bluetooth speaker that projects sound well in open outdoor spaces. The primary requirement is loud, clear output that remains intelligible even with ambient noise from tools and traffic. Durability matters because it will be moved around and occasionally knocked over. Battery life should cover several hours of work. He wants simple pairing and physical controls. Budget target is $160, hard max $260, prioritizing outdoor loudness and durability over compact size or refined indoor tuning.",
+      "context_trail": [
+        "I\u2019m looking for a Bluetooth speaker.",
+        "The most important thing is [[strong outdoor volume that stays clear]].",
+        "It needs [[to be durable enough for driveway use]].",
+        "Battery should [[last several hours of work]].",
+        "I want [[clear sound even with background noise]].",
+        "Controls should be [[easy to use without looking at a phone]].",
+        "I\u2019m aiming for [[around $160 with a hard max of $260]].",
+        "I care more about projection than [[compact size]]."
+      ]
+    },
+    {
+      "id": "speaker_043",
+      "gender": "unspecified",
+      "background": "Lives with aging parents and wants a speaker that\u2019s easy for everyone to use.",
+      "ground_truth_need": "They need a home speaker that multiple family members can operate without confusion. The main requirement is simplicity: clear buttons, predictable behavior, and no reliance on complex apps. Sound quality should be clear, especially for speech and radio. Volume should be sufficient for a living room without distortion. Reliability is crucial since troubleshooting is frustrating for the household. Budget target is $130, hard max $220, prioritizing ease of use and clarity over advanced features or heavy bass.",
+      "context_trail": [
+        "I\u2019m looking for a home speaker.",
+        "The top priority is [[very simple operation anyone can understand]].",
+        "I need [[clear sound for speech and radio]].",
+        "It should [[behave predictably without app glitches]].",
+        "Volume needs to [[fill a living room comfortably]].",
+        "Reliability matters because [[troubleshooting is a pain]].",
+        "I\u2019m budgeting [[around $130 with a hard max of $220]].",
+        "I\u2019m fine skipping features for [[ease and consistency]]."
+      ]
+    },
+    {
+      "id": "speaker_044",
+      "gender": "female",
+      "background": "Lives in a dorm-like co-living space and listens mostly with friends in common areas.",
+      "ground_truth_need": "She needs a portable speaker that can be shared in common spaces without being fragile. The primary requirement is durability and consistent sound when passed around or moved frequently. It should get loud enough for group listening while staying clear. Battery life should handle an evening hangout. She prefers quick pairing and simple controls. Budget target is $120, hard max $200, focusing on durability and social use rather than premium tuning or brand status.",
+      "context_trail": [
+        "I\u2019m looking for a portable speaker.",
+        "My main priority is [[durability for frequent sharing and moving]].",
+        "It needs [[enough volume for group listening]].",
+        "I want [[clear sound so everyone can enjoy it]].",
+        "Battery should [[last through an evening hangout]].",
+        "Pairing needs to [[be quick and hassle-free]].",
+        "I\u2019m aiming for [[around $120 with a hard max of $200]].",
+        "I care more about toughness than [[premium branding]]."
+      ]
+    },
+    {
+      "id": "speaker_045",
+      "gender": "male",
+      "background": "Lives in a townhouse and wants speakers for light parties without disturbing neighbors too much.",
+      "ground_truth_need": "He needs speakers for casual house gatherings that sound full at moderate volume. The primary requirement is controlled bass that feels satisfying without carrying excessively through walls. Sound should remain clean as volume increases slightly. He wants wireless streaming and simple control. Aesthetics matter since speakers will be visible. Budget target is $240, hard max $400, prioritizing balanced party-friendly sound over extreme loudness or sub-heavy setups.",
+      "context_trail": [
+        "I\u2019m looking for speakers for my home.",
+        "The main priority is [[full sound at moderate volume without booming bass]].",
+        "I want [[clean sound as volume goes up a bit]].",
+        "Wireless streaming should [[work reliably for guests\u2019 phones]].",
+        "I need [[bass that doesn\u2019t travel through walls]].",
+        "They should [[look good in a visible living space]].",
+        "I\u2019m budgeting [[around $240 with a hard max near $400]].",
+        "I prefer balance over [[maximum loudness]]."
+      ]
+    },
+    {
+      "id": "speaker_046",
+      "gender": "female",
+      "background": "Practices language learning daily and listens closely to spoken audio.",
+      "ground_truth_need": "She needs a speaker that excels at speech clarity for language lessons and audiobooks. The most important requirement is intelligibility of voices without strain or muddiness, even at lower volumes. She wants consistent Bluetooth connectivity and minimal background noise or hiss. Portability is secondary. She prefers neutral sound over bass emphasis. Budget target is $90, hard max $150, prioritizing speech performance and low noise over loudness or extra features.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for listening practice.",
+        "My top priority is [[excellent voice clarity for spoken audio]].",
+        "I want [[clean sound even at low volume]].",
+        "Bluetooth should [[stay stable without dropouts]].",
+        "I can\u2019t deal with [[background hiss or noise]].",
+        "I prefer [[neutral sound over heavy bass]].",
+        "I\u2019m aiming for [[around $90 with a hard max of $150]].",
+        "Portability is nice, but [[clarity matters most]]."
+      ]
+    },
+    {
+      "id": "speaker_047",
+      "gender": "male",
+      "background": "Upgrading a basement hangout and wants immersive sound without installing a full theater.",
+      "ground_truth_need": "He needs speakers for a basement space that make movies and games more immersive without complex surround installation. The primary requirement is a wide, engaging soundstage with clear dialogue. Bass should add impact but remain controlled. He wants compatibility with a TV and simple wiring. Budget target is $350, hard max $550, prioritizing immersion and clarity over compact size or portable use.",
+      "context_trail": [
+        "I\u2019m looking for speakers for my basement.",
+        "The main priority is [[a wide, immersive soundstage]].",
+        "I want [[clear dialogue for movies and games]].",
+        "Bass should [[add impact without overwhelming]].",
+        "It needs [[easy compatibility with my TV]].",
+        "I\u2019d rather avoid [[complex surround installations]].",
+        "I\u2019m budgeting [[around $350 with a hard max near $550]].",
+        "Immersion matters more than [[portability]]."
+      ]
+    },
+    {
+      "id": "speaker_048",
+      "gender": "female",
+      "background": "Uses music to motivate home workouts in a spare bedroom.",
+      "ground_truth_need": "She needs speakers that energize workouts without rattling the house. The primary requirement is punchy, motivating sound that feels lively at moderate-to-high volume. She wants wireless streaming and quick startup. Durability matters due to sweat exposure. Budget target is $180, hard max $300, prioritizing energetic sound and reliability over ultra-compact size or smart features.",
+      "context_trail": [
+        "I\u2019m looking for speakers for workouts.",
+        "My top priority is [[energetic sound that keeps me motivated]].",
+        "It needs [[enough volume for workouts]].",
+        "Bass should [[feel punchy but controlled]].",
+        "Wireless streaming should [[start quickly without hassle]].",
+        "Durability matters because of [[sweat and frequent use]].",
+        "I\u2019m aiming for [[around $180 with a hard max of $300]].",
+        "I care more about energy than [[audiophile precision]]."
+      ]
+    },
+    {
+      "id": "speaker_049",
+      "gender": "unspecified",
+      "background": "Lives alone and wants background sound for long reading sessions.",
+      "ground_truth_need": "They need a speaker that provides gentle, non-intrusive sound for long reading periods. The primary requirement is smooth, fatigue-free audio at low-to-moderate volume. They dislike sharp treble or heavy bass. Bluetooth reliability matters, and a compact footprint is preferred. Budget target is $110, hard max $180, prioritizing comfort and tonal smoothness over loudness or portability.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for reading time.",
+        "The most important thing is [[smooth, non-fatiguing sound]].",
+        "I want [[good performance at low-to-moderate volume]].",
+        "I don\u2019t like [[sharp treble or booming bass]].",
+        "Bluetooth should [[work reliably every time]].",
+        "I prefer [[a compact speaker that doesn\u2019t dominate the room]].",
+        "I\u2019m budgeting [[around $110 with a hard max near $180]].",
+        "Comfort matters more than [[loudness]]."
+      ]
+    },
+    {
+      "id": "speaker_050",
+      "gender": "male",
+      "background": "Frequently hosts friends for sports games and wants sound that carries conversation and commentary.",
+      "ground_truth_need": "He needs speakers for watching sports with friends, prioritizing clear commentary and crowd sound without excessive bass rumble. The main requirement is intelligible dialogue at higher volumes. He wants simple TV connectivity and wireless streaming for music during breaks. Budget target is $260, hard max $420, prioritizing clarity and room coverage over deep sub-bass or surround effects.",
+      "context_trail": [
+        "I\u2019m looking for speakers for watching sports.",
+        "My top priority is [[clear commentary even with people talking]].",
+        "I need [[good room coverage for group viewing]].",
+        "It should [[connect easily to my TV]].",
+        "Bass should [[support sound without rumbling]].",
+        "Wireless streaming is useful for [[music between games]].",
+        "I\u2019m aiming for [[around $260 with a hard max of $420]].",
+        "Clarity matters more than [[surround effects]]."
+      ]
+    },
+    {
+      "id": "speaker_051",
+      "gender": "female",
+      "background": "Uses music as background while painting and crafting at home.",
+      "ground_truth_need": "She needs a speaker for creative work sessions that provides consistent, pleasant sound for hours. The primary requirement is even tonal balance without listener fatigue. She wants wireless streaming and a compact design that doesn\u2019t clutter her workspace. Loudness is not important. Budget target is $95, hard max $160, prioritizing comfort and consistency over bass or smart features.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for my workspace.",
+        "The main priority is [[pleasant sound for long creative sessions]].",
+        "I want [[even tonal balance without fatigue]].",
+        "Wireless streaming should [[work reliably]].",
+        "It needs [[a compact design for my desk]].",
+        "Volume doesn\u2019t need to be high, just [[consistent]].",
+        "I\u2019m budgeting [[around $95 with a hard max near $160]].",
+        "I value comfort more than [[extra features]]."
+      ]
+    },
+    {
+      "id": "speaker_052",
+      "gender": "male",
+      "background": "Lives in a shared office and wants low-profile speakers that don\u2019t distract coworkers.",
+      "ground_truth_need": "He needs desktop speakers for a shared office where sound leakage must be minimal. The primary requirement is clean, clear audio at low volume without noticeable bass bleed. He prefers wired connections for stability and wants minimal desk clutter. Budget target is $80, hard max $140, prioritizing subtlety and clarity over loudness or visual flair.",
+      "context_trail": [
+        "I\u2019m looking for speakers for my desk.",
+        "My top priority is [[clean sound at very low volume]].",
+        "I want [[minimal bass that won\u2019t disturb coworkers]].",
+        "Wired connection is preferred for [[stability]].",
+        "Desk clutter matters, so [[small size is important]].",
+        "I don\u2019t need loudness, just [[clarity]].",
+        "I\u2019m aiming for [[around $80 with a hard max of $140]].",
+        "Subtlety matters more than [[style]]."
+      ]
+    },
+    {
+      "id": "speaker_053",
+      "gender": "female",
+      "background": "Lives near the beach and wants a speaker for balcony use with ocean air exposure.",
+      "ground_truth_need": "She needs a speaker suitable for balcony listening near the ocean. The primary requirement is resistance to moisture and salty air, as corrosion has killed past devices. Sound should be clear and enjoyable at moderate volume. Portability is useful, and battery life should cover an evening. Budget target is $170, hard max $280, prioritizing environmental resistance over premium sound tuning.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for my balcony.",
+        "The most important thing is [[resistance to moisture and salty air]].",
+        "It should [[sound clear at moderate volume outdoors]].",
+        "Portability matters because [[I move it inside sometimes]].",
+        "Battery should [[last through an evening]].",
+        "I don\u2019t need extreme loudness, just [[reliable performance]].",
+        "I\u2019m budgeting [[around $170 with a hard max near $280]].",
+        "Durability matters more than [[perfect tuning]]."
+      ]
+    },
+    {
+      "id": "speaker_054",
+      "gender": "male",
+      "background": "Listens to audiobooks while doing long household chores.",
+      "ground_truth_need": "He needs a speaker optimized for spoken-word content across multiple rooms. The primary requirement is intelligible speech that stays clear even when he moves around the house. He wants good Bluetooth range and minimal distortion. Loudness is secondary. Budget target is $120, hard max $200, prioritizing voice clarity and coverage over bass response.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for audiobooks.",
+        "My main priority is [[clear, intelligible speech throughout the house]].",
+        "I need [[good Bluetooth range between rooms]].",
+        "Sound should [[stay clear even at slightly higher volume]].",
+        "I don\u2019t care much about [[heavy bass]].",
+        "Reliability matters because [[I use it daily]].",
+        "I\u2019m aiming for [[around $120 with a hard max of $200]].",
+        "Voice clarity matters more than [[music performance]]."
+      ]
+    },
+    {
+      "id": "speaker_055",
+      "gender": "female",
+      "background": "Uses a speaker in a nursery for gentle music and white noise.",
+      "ground_truth_need": "She needs a speaker for a nursery that produces gentle, soothing sound without harsh frequencies. The primary requirement is smooth, quiet playback suitable for babies. Volume should be easily controlled and limited. Reliability and quiet operation are essential. Budget target is $75, hard max $130, prioritizing safe, calm sound over loudness or bass.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for a nursery.",
+        "The top priority is [[gentle, soothing sound without harshness]].",
+        "Volume needs to [[stay low and controlled]].",
+        "I want [[quiet operation with no hiss]].",
+        "Reliability matters because [[it may run for hours]].",
+        "I prefer [[simple controls]].",
+        "I\u2019m budgeting [[around $75 with a hard max of $130]].",
+        "Calm sound matters more than [[features]]."
+      ]
+    },
+    {
+      "id": "speaker_056",
+      "gender": "male",
+      "background": "Lives in a loft with high ceilings and wants sound that doesn\u2019t feel thin.",
+      "ground_truth_need": "He needs speakers that can fill a loft space with high ceilings without sounding thin or strained. The primary requirement is sufficient output and fullness at moderate volume. Bass should provide body without overwhelming. He wants wireless streaming and solid build quality. Budget target is $420, hard max $700, prioritizing room-filling sound over compact size or portability.",
+      "context_trail": [
+        "I\u2019m looking for speakers for a loft.",
+        "My main priority is [[full sound that fills a high-ceiling space]].",
+        "It should [[sound solid at moderate volume]].",
+        "Bass needs to [[add body without booming]].",
+        "Wireless streaming should [[work reliably]].",
+        "Build quality matters for [[long-term use]].",
+        "I\u2019m budgeting [[around $420 with a hard max near $700]].",
+        "Room coverage matters more than [[compact size]]."
+      ]
+    },
+    {
+      "id": "speaker_057",
+      "gender": "female",
+      "background": "Uses a speaker while cooking for long stretches on weekends.",
+      "ground_truth_need": "She needs a kitchen speaker that stays clear and audible over long cooking sessions. The primary requirement is clarity over background noise and heat. It should handle occasional splashes and steam. She wants easy Bluetooth control and reliable daily use. Budget target is $100, hard max $170, prioritizing clarity and durability over bass or smart features.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for my kitchen.",
+        "The main priority is [[clear sound over cooking noise]].",
+        "It needs [[to handle heat and steam]].",
+        "I want [[reliable Bluetooth control]].",
+        "Sound should [[stay consistent for long sessions]].",
+        "I don\u2019t need heavy bass, just [[clarity]].",
+        "I\u2019m aiming for [[around $100 with a hard max of $170]].",
+        "Durability matters more than [[extra features]]."
+      ]
+    },
+    {
+      "id": "speaker_058",
+      "gender": "male",
+      "background": "Works remotely from different rooms and wants audio that follows him easily.",
+      "ground_truth_need": "He needs a portable speaker that maintains consistent sound quality as he moves between rooms. The primary requirement is stable Bluetooth range and predictable behavior. Sound should be balanced at moderate volume. Battery life should last most of a workday. Budget target is $140, hard max $220, prioritizing mobility and reliability over loudness.",
+      "context_trail": [
+        "I\u2019m looking for a portable speaker.",
+        "My top priority is [[stable Bluetooth range between rooms]].",
+        "I want [[consistent sound quality wherever I place it]].",
+        "Battery should [[last most of a workday]].",
+        "Volume just needs to [[be moderate and clear]].",
+        "Portability matters because [[I move it often]].",
+        "I\u2019m budgeting [[around $140 with a hard max near $220]].",
+        "Reliability matters more than [[loudness]]."
+      ]
+    },
+    {
+      "id": "speaker_059",
+      "gender": "female",
+      "background": "Wants a speaker for casual listening in a guest room that doesn\u2019t dominate the space.",
+      "ground_truth_need": "She needs a speaker for a guest room that provides pleasant sound without taking up much space. The primary requirement is compact size and unobtrusive sound. It should be easy for guests to connect via Bluetooth. Volume needs are modest. Budget target is $85, hard max $140, prioritizing simplicity and size over bass or advanced features.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for a guest room.",
+        "The main priority is [[compact size that doesn\u2019t dominate the room]].",
+        "I want [[pleasant sound for casual listening]].",
+        "It should [[be easy for guests to connect]].",
+        "Volume just needs to [[fill a small room]].",
+        "I prefer [[simple operation]].",
+        "I\u2019m budgeting [[around $85 with a hard max of $140]].",
+        "Convenience matters more than [[power]]."
+      ]
+    },
+    {
+      "id": "speaker_060",
+      "gender": "male",
+      "background": "Enjoys listening to live concert recordings at home in the evenings.",
+      "ground_truth_need": "He needs speakers that capture the atmosphere of live recordings without harshness. The primary requirement is dynamic, engaging sound that preserves crowd ambience and instrument separation. Bass should be present but controlled. He wants wireless streaming and solid build quality. Budget target is $320, hard max $520, prioritizing realism and engagement over compact size or portability.",
+      "context_trail": [
+        "I\u2019m looking for speakers for music listening.",
+        "My main priority is [[dynamic sound that feels like a live performance]].",
+        "I want [[good instrument separation and ambience]].",
+        "Bass should [[support the music without overpowering]].",
+        "Wireless streaming should [[work reliably]].",
+        "Build quality matters for [[long listening sessions]].",
+        "I\u2019m aiming for [[around $320 with a hard max of $520]].",
+        "Engagement matters more than [[portability]]."
+      ]
+    },
+    {
+      "id": "speaker_061",
+      "gender": "female",
+      "background": "Lives in a compact city apartment and uses music as background while doing daily routines.",
+      "ground_truth_need": "She needs a small home speaker that sounds pleasant throughout the day without demanding attention. The primary requirement is smooth, balanced sound that works well at low to moderate volume, since she rarely listens loudly. She dislikes sharp treble and overly boosted bass. Bluetooth reliability matters because she frequently moves between rooms. Size and aesthetics are important because space is limited. Budget target is $95, with a hard max of $160 if the speaker feels like a clear quality upgrade.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for everyday use at home.",
+        "My main priority is [[smooth, balanced sound at low to moderate volume]].",
+        "I don\u2019t want [[harsh treble or overly boosted bass]].",
+        "Bluetooth needs to [[stay reliable as I move around]].",
+        "It should [[fit easily in a small apartment]].",
+        "I prefer [[a simple, clean design]].",
+        "I\u2019m budgeting [[around $95 with a hard max near $160]].",
+        "Comfort matters more than [[getting very loud]]."
+      ]
+    },
+    {
+      "id": "speaker_062",
+      "gender": "male",
+      "background": "Plays music while grilling and hanging out in a backyard on weekends.",
+      "ground_truth_need": "He needs a portable Bluetooth speaker for backyard use that delivers clear sound in open air. The primary requirement is enough volume and projection to be heard outside without distortion. Durability and light water resistance matter for outdoor conditions. Battery life should cover an afternoon. He wants straightforward pairing and physical controls. Budget target is $150, hard max $250, prioritizing outdoor performance and toughness over compact size or smart features.",
+      "context_trail": [
+        "I\u2019m looking for a portable Bluetooth speaker.",
+        "The most important thing is [[clear outdoor volume that doesn\u2019t distort]].",
+        "It needs [[to handle outdoor conditions and light splashes]].",
+        "Battery should [[last through an afternoon]].",
+        "I want [[sound that carries in open air]].",
+        "Controls should be [[simple and physical]].",
+        "I\u2019m aiming for [[around $150 with a hard max of $250]].",
+        "I care more about performance than [[compact size]]."
+      ]
+    },
+    {
+      "id": "speaker_063",
+      "gender": "unspecified",
+      "background": "Works from home and alternates between music and video calls during the day.",
+      "ground_truth_need": "They need a speaker that works well for both music playback and video calls. The primary requirement is clear mids and voices so calls sound natural without echo or muddiness. Volume needs are modest, but clarity is critical. Bluetooth or wired connectivity is acceptable as long as it\u2019s stable. They prefer a compact form that fits on a desk. Budget target is $110, hard max $180, prioritizing voice clarity and reliability over bass or loudness.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for work-from-home use.",
+        "My top priority is [[clear voice reproduction for calls]].",
+        "I want [[balanced sound for music between meetings]].",
+        "Connectivity needs to [[be stable all day]].",
+        "Volume just needs to [[work well at desk levels]].",
+        "I prefer [[a compact desk-friendly size]].",
+        "I\u2019m budgeting [[around $110 with a hard max near $180]].",
+        "Reliability matters more than [[deep bass]]."
+      ]
+    },
+    {
+      "id": "speaker_064",
+      "gender": "female",
+      "background": "Lives in a shared house and wants a speaker that doesn\u2019t dominate common spaces.",
+      "ground_truth_need": "She needs a speaker for shared living areas that provides pleasant sound without overpowering the room. The primary requirement is controlled volume and balanced tuning so it doesn\u2019t annoy housemates. Bluetooth connectivity should be easy for multiple users. She prefers a neutral design that blends in. Budget target is $90, hard max $150, prioritizing balance and social friendliness over loudness or bass impact.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for shared spaces.",
+        "The main priority is [[balanced sound that won\u2019t annoy housemates]].",
+        "Volume should [[stay controlled and reasonable]].",
+        "Bluetooth needs to [[work easily for different people]].",
+        "I prefer [[a neutral, unobtrusive design]].",
+        "It should [[sound good without constant adjustments]].",
+        "I\u2019m aiming for [[around $90 with a hard max of $150]].",
+        "Social use matters more than [[maximum power]]."
+      ]
+    },
+    {
+      "id": "speaker_065",
+      "gender": "male",
+      "background": "Uses music to stay focused during long study sessions.",
+      "ground_truth_need": "He needs a speaker that supports concentration during studying. The primary requirement is clean, even sound that doesn\u2019t distract or fatigue over time. Volume will be low to moderate, and bass should be restrained. Bluetooth reliability matters for uninterrupted sessions. He wants a small footprint for a desk. Budget target is $75, hard max $130, prioritizing clarity and comfort over loudness or extra features.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for studying.",
+        "My top priority is [[clean, non-distracting sound]].",
+        "It should [[work well at low volume]].",
+        "I don\u2019t want [[heavy or boomy bass]].",
+        "Bluetooth needs to [[stay connected for hours]].",
+        "Desk space matters, so [[small size is important]].",
+        "I\u2019m budgeting [[around $75 with a hard max near $130]].",
+        "Comfort matters more than [[loud output]]."
+      ]
+    },
+    {
+      "id": "speaker_066",
+      "gender": "female",
+      "background": "Enjoys background music during dinner with family in a medium-sized dining room.",
+      "ground_truth_need": "She needs speakers for a dining area that provide even, pleasant sound during meals. The primary requirement is smooth coverage without hotspots so everyone hears comfortably. Sound should be warm and not fatiguing. Wireless streaming is preferred for convenience. Budget target is $220, hard max $360, prioritizing even coverage and tonal comfort over loudness or bass emphasis.",
+      "context_trail": [
+        "I\u2019m looking for speakers for my dining room.",
+        "The most important thing is [[even sound coverage for everyone at the table]].",
+        "I want [[warm, pleasant sound for meals]].",
+        "Wireless streaming should [[be easy to use]].",
+        "Volume doesn\u2019t need to be high, just [[comfortable]].",
+        "I prefer [[a setup that blends into the room]].",
+        "I\u2019m aiming for [[around $220 with a hard max of $360]].",
+        "Comfort matters more than [[audio power]]."
+      ]
+    },
+    {
+      "id": "speaker_067",
+      "gender": "male",
+      "background": "Spends weekends in a garage gym lifting weights.",
+      "ground_truth_need": "He needs a speaker for a garage gym that delivers motivating sound without sounding harsh. The primary requirement is punchy audio that cuts through ambient noise. Durability matters due to dust and temperature changes. Battery or wired power is acceptable. Budget target is $190, hard max $320, prioritizing energy and durability over refined tuning or portability.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for my garage gym.",
+        "My main priority is [[punchy sound that motivates workouts]].",
+        "It needs [[enough volume to cut through background noise]].",
+        "Durability matters because of [[dust and temperature swings]].",
+        "Bass should [[feel strong but not sloppy]].",
+        "I want [[simple controls while exercising]].",
+        "I\u2019m budgeting [[around $190 with a hard max near $320]].",
+        "Energy matters more than [[subtle detail]]."
+      ]
+    },
+    {
+      "id": "speaker_068",
+      "gender": "female",
+      "background": "Uses a speaker for relaxation and guided meditation sessions at home.",
+      "ground_truth_need": "She needs a speaker that excels at calm, soothing playback for meditation and relaxation. The primary requirement is soft, smooth sound without sharp transients. Volume will be low, but clarity and tonal balance matter. She wants reliable Bluetooth and quiet operation. Budget target is $85, hard max $140, prioritizing calm sound quality over loudness or features.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for meditation.",
+        "The top priority is [[soft, soothing sound without harshness]].",
+        "It needs [[to sound clear at very low volume]].",
+        "I want [[quiet operation with no hiss]].",
+        "Bluetooth should [[work reliably every session]].",
+        "I prefer [[a simple, calming design]].",
+        "I\u2019m aiming for [[around $85 with a hard max of $140]].",
+        "Calm playback matters more than [[power]]."
+      ]
+    },
+    {
+      "id": "speaker_069",
+      "gender": "male",
+      "background": "Hosts casual board game nights with friends in a living room.",
+      "ground_truth_need": "He needs speakers for background music during board game nights. The primary requirement is clear, even sound that doesn\u2019t overpower conversation. Bass should be restrained. Wireless streaming is important for quick playlist changes. Budget target is $200, hard max $340, prioritizing balance and social usability over loudness or deep bass.",
+      "context_trail": [
+        "I\u2019m looking for speakers for game nights.",
+        "My main priority is [[background sound that doesn\u2019t overpower conversation]].",
+        "I want [[clear, even sound across the room]].",
+        "Bass should [[stay subtle]].",
+        "Wireless streaming should [[be easy for playlists]].",
+        "I prefer [[simple operation for guests]].",
+        "I\u2019m budgeting [[around $200 with a hard max near $340]].",
+        "Social balance matters more than [[volume]]."
+      ]
+    },
+    {
+      "id": "speaker_070",
+      "gender": "female",
+      "background": "Listens to radio and talk shows while cleaning and organizing the house.",
+      "ground_truth_need": "She needs a speaker that emphasizes voice clarity for talk radio and spoken content. The primary requirement is intelligible speech even when moving between rooms. Bluetooth range and consistency matter. Loudness is secondary. Budget target is $105, hard max $170, prioritizing speech performance over bass or music fidelity.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for radio and talk shows.",
+        "The most important thing is [[clear, intelligible speech]].",
+        "I need [[good Bluetooth range around the house]].",
+        "Sound should [[stay clear even when I\u2019m moving]].",
+        "I don\u2019t care much about [[strong bass]].",
+        "Reliability matters for [[daily use]].",
+        "I\u2019m aiming for [[around $105 with a hard max of $170]].",
+        "Voice clarity matters more than [[music depth]]."
+      ]
+    },
+    {
+      "id": "speaker_071",
+      "gender": "male",
+      "background": "Lives in a small cabin and wants a single speaker for all listening needs.",
+      "ground_truth_need": "He needs one versatile speaker that handles music, radio, and occasional movie audio in a small cabin. The primary requirement is balanced performance across uses without needing adjustments. It should fill a modest space without strain. Wireless streaming is preferred. Budget target is $180, hard max $300, prioritizing versatility and reliability over specialization.",
+      "context_trail": [
+        "I\u2019m looking for a single all-purpose speaker.",
+        "My main priority is [[balanced sound for many types of listening]].",
+        "It should [[fill a small cabin comfortably]].",
+        "Wireless streaming should [[work reliably]].",
+        "I don\u2019t want [[constant tweaking or EQ]].",
+        "Build quality matters for [[long-term use]].",
+        "I\u2019m budgeting [[around $180 with a hard max near $300]].",
+        "Versatility matters more than [[specialized features]]."
+      ]
+    },
+    {
+      "id": "speaker_072",
+      "gender": "female",
+      "background": "Lives in a student apartment and wants a speaker mainly for casual music listening.",
+      "ground_truth_need": "She needs an affordable speaker for casual music listening in a student apartment. The primary requirement is good value: sound should be clearly better than a laptop speaker without costing much. Volume should be sufficient for a small room. Bluetooth reliability matters. Budget target is $55, hard max $90, prioritizing affordability and basic sound quality over advanced features.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for my apartment.",
+        "The main priority is [[good value for the price]].",
+        "It should [[sound noticeably better than my laptop]].",
+        "Volume needs to [[fill a small room]].",
+        "Bluetooth should [[work reliably]].",
+        "I don\u2019t need [[extra features]].",
+        "I\u2019m budgeting [[around $55 with a hard max of $90]].",
+        "Affordability matters more than [[premium sound]]."
+      ]
+    },
+    {
+      "id": "speaker_073",
+      "gender": "male",
+      "background": "Wants a speaker for listening to news and music while showering.",
+      "ground_truth_need": "He needs a speaker suitable for bathroom use that prioritizes reliability and clarity. The primary requirement is moisture resistance so it survives steam and splashes. Voice clarity matters for news and podcasts. Battery life should cover several showers. Budget target is $45, hard max $80, prioritizing durability and speech clarity over loudness or bass.",
+      "context_trail": [
+        "I\u2019m looking for a shower speaker.",
+        "The most important thing is [[moisture resistance for bathroom use]].",
+        "I want [[clear sound for news and podcasts]].",
+        "Battery should [[last multiple showers]].",
+        "Bluetooth should [[stay connected in the bathroom]].",
+        "I don\u2019t need [[high volume]].",
+        "I\u2019m aiming for [[around $45 with a hard max of $80]].",
+        "Reliability matters more than [[bass]]."
+      ]
+    },
+    {
+      "id": "speaker_074",
+      "gender": "female",
+      "background": "Decorates carefully and wants a speaker that blends into a minimalist bedroom.",
+      "ground_truth_need": "She needs a speaker that complements a minimalist bedroom aesthetic. The primary requirement is visual subtlety paired with pleasant, balanced sound. Volume needs are modest. Wireless streaming is preferred for convenience. Budget target is $160, hard max $260, prioritizing design harmony and sound balance over loudness.",
+      "context_trail": [
+        "I\u2019m looking for a bedroom speaker.",
+        "My top priority is [[a design that blends into a minimalist room]].",
+        "I want [[pleasant, balanced sound]].",
+        "Volume just needs to [[be moderate]].",
+        "Wireless streaming should [[be convenient]].",
+        "I don\u2019t want [[visual clutter]].",
+        "I\u2019m budgeting [[around $160 with a hard max near $260]].",
+        "Aesthetics matter more than [[raw power]]."
+      ]
+    },
+    {
+      "id": "speaker_075",
+      "gender": "male",
+      "background": "Plays background music while cooking for large family meals.",
+      "ground_truth_need": "He needs a speaker that provides consistent background music during cooking and family meals. The primary requirement is clear sound that cuts through kitchen noise without distortion. It should handle heat and occasional splashes. Budget target is $130, hard max $210, prioritizing clarity and durability over bass emphasis.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for cooking.",
+        "The main priority is [[clear sound over kitchen noise]].",
+        "It needs [[to handle heat and occasional splashes]].",
+        "Sound should [[stay clear at moderate volume]].",
+        "I want [[reliable Bluetooth streaming]].",
+        "I don\u2019t care much about [[heavy bass]].",
+        "I\u2019m aiming for [[around $130 with a hard max of $210]].",
+        "Practicality matters more than [[features]]."
+      ]
+    },
+    {
+      "id": "speaker_076",
+      "gender": "female",
+      "background": "Lives alone and listens to music quietly in the evenings.",
+      "ground_truth_need": "She needs a speaker that excels at quiet evening listening. The primary requirement is fullness and clarity at very low volume. She dislikes speakers that sound thin unless turned up. Bluetooth stability matters. Budget target is $115, hard max $190, prioritizing low-volume performance over loudness or portability.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for quiet listening.",
+        "My top priority is [[full sound at very low volume]].",
+        "I don\u2019t want [[sound that thins out quietly]].",
+        "Bluetooth should [[stay stable]].",
+        "Volume rarely goes high, just [[consistent clarity]].",
+        "I prefer [[a simple, unobtrusive speaker]].",
+        "I\u2019m budgeting [[around $115 with a hard max near $190]].",
+        "Low-volume quality matters more than [[power]]."
+      ]
+    },
+    {
+      "id": "speaker_077",
+      "gender": "male",
+      "background": "Hosts casual outdoor gatherings in a park or open field.",
+      "ground_truth_need": "He needs a portable speaker that performs well in open outdoor spaces. The primary requirement is projection and clarity so music doesn\u2019t get lost. Battery life should last several hours. Durability matters for transport. Budget target is $210, hard max $340, prioritizing outdoor projection over refined indoor sound.",
+      "context_trail": [
+        "I\u2019m looking for a portable speaker for outdoors.",
+        "The main priority is [[strong projection in open spaces]].",
+        "It should [[stay clear outdoors]].",
+        "Battery needs to [[last several hours]].",
+        "Durability matters for [[frequent transport]].",
+        "I want [[simple setup and pairing]].",
+        "I\u2019m aiming for [[around $210 with a hard max near $340]].",
+        "Outdoor performance matters more than [[compact size]]."
+      ]
+    },
+    {
+      "id": "speaker_078",
+      "gender": "female",
+      "background": "Uses music during yoga practice at home in a quiet room.",
+      "ground_truth_need": "She needs a speaker that delivers smooth, calming sound for yoga sessions. The primary requirement is gentle, even playback without sudden dynamic jumps. Volume will be low to moderate. Bluetooth reliability matters. Budget target is $90, hard max $150, prioritizing calm tonal balance over loudness or bass impact.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for yoga.",
+        "My main priority is [[smooth, calming sound]].",
+        "It should [[stay even without sudden volume jumps]].",
+        "Volume just needs to [[work at low to moderate levels]].",
+        "Bluetooth should [[be reliable every session]].",
+        "I prefer [[a simple, peaceful design]].",
+        "I\u2019m budgeting [[around $90 with a hard max near $150]].",
+        "Calm matters more than [[energy]]."
+      ]
+    },
+    {
+      "id": "speaker_079",
+      "gender": "male",
+      "background": "Wants background music while doing detailed hobby work at a bench.",
+      "ground_truth_need": "He needs a speaker for hobby work that provides clear background music without distracting detail. The primary requirement is even, non-fatiguing sound at low volume. Bluetooth stability matters for long sessions. Budget target is $100, hard max $170, prioritizing comfort and clarity over loudness or bass.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for hobby work.",
+        "The top priority is [[even, non-fatiguing sound]].",
+        "It should [[work well at low volume]].",
+        "I don\u2019t want [[distracting bass or treble]].",
+        "Bluetooth needs to [[stay stable for long sessions]].",
+        "I prefer [[simple controls]].",
+        "I\u2019m aiming for [[around $100 with a hard max near $170]].",
+        "Comfort matters more than [[power]]."
+      ]
+    },
+    {
+      "id": "speaker_080",
+      "gender": "female",
+      "background": "Lives in a compact loft and wants one speaker for music, radio, and occasional TV use.",
+      "ground_truth_need": "She needs a versatile speaker that works for music, radio, and light TV audio in a compact loft. The primary requirement is balanced performance across uses without noticeable weaknesses. It should fill the space without distortion at moderate volume. Wireless streaming is preferred. Budget target is $240, hard max $380, prioritizing versatility and sound balance over specialization or portability.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for multiple uses at home.",
+        "My main priority is [[balanced performance for music, radio, and TV]].",
+        "It should [[fill a compact loft without distortion]].",
+        "Wireless streaming should [[work reliably]].",
+        "Volume will be [[moderate, not extreme]].",
+        "I don\u2019t want [[noticeable weaknesses in any use case]].",
+        "I\u2019m budgeting [[around $240 with a hard max near $380]].",
+        "Versatility matters more than [[portability]]."
+      ]
+    },
+    {
+      "id": "speaker_081",
+      "gender": "male",
+      "background": "Lives in a quiet suburb and listens to classical music in the evenings after work.",
+      "ground_truth_need": "He needs speakers that reproduce classical music with clarity and balance in a small living room. The primary requirement is natural midrange and treble detail so strings and piano sound realistic. He listens at moderate volume and dislikes exaggerated bass. He wants reliable wireless streaming from his phone or tablet. Budget target is $350, hard max $550, prioritizing tonal accuracy and detail over loudness or portability.",
+      "context_trail": [
+        "I\u2019m looking for speakers for music listening.",
+        "My main priority is [[natural, detailed sound for classical music]].",
+        "I want [[clear mids and treble without harshness]].",
+        "Volume will be [[moderate, not loud]].",
+        "I don\u2019t want [[exaggerated or boomy bass]].",
+        "Wireless streaming should [[work reliably]].",
+        "I\u2019m budgeting [[around $350 with a hard max near $550]].",
+        "Accuracy matters more than [[power]]."
+      ]
+    },
+    {
+      "id": "speaker_082",
+      "gender": "female",
+      "background": "Runs online fitness classes from home and needs consistent background music.",
+      "ground_truth_need": "She needs speakers that provide energetic but controlled sound for streaming fitness classes. The primary requirement is consistent output so music levels don\u2019t fluctuate during sessions. Sound should be motivating without distortion. Wireless connectivity and easy volume control matter. Budget target is $260, hard max $420, prioritizing consistency and reliability over refined audiophile tuning.",
+      "context_trail": [
+        "I\u2019m looking for speakers for online classes.",
+        "The most important thing is [[consistent sound levels during sessions]].",
+        "I need [[motivating audio without distortion]].",
+        "Wireless streaming should [[be stable]].",
+        "Volume control needs to [[be quick and easy]].",
+        "They should [[handle frequent daily use]].",
+        "I\u2019m aiming for [[around $260 with a hard max of $420]].",
+        "Reliability matters more than [[fine detail]]."
+      ]
+    },
+    {
+      "id": "speaker_083",
+      "gender": "unspecified",
+      "background": "Lives in a multi-story house and wants music that follows them around easily.",
+      "ground_truth_need": "They need a portable speaker that maintains stable connectivity across multiple floors. The primary requirement is strong Bluetooth range and predictable reconnection when moving between rooms. Sound should remain balanced at moderate volume. Battery life should last most of a day. Budget target is $170, hard max $280, prioritizing connectivity and mobility over loudness.",
+      "context_trail": [
+        "I\u2019m looking for a portable speaker.",
+        "My main priority is [[strong Bluetooth range across floors]].",
+        "I want [[predictable reconnection when moving rooms]].",
+        "Sound should [[stay balanced at moderate volume]].",
+        "Battery needs to [[last most of the day]].",
+        "Portability matters because [[I carry it often]].",
+        "I\u2019m budgeting [[around $170 with a hard max near $280]].",
+        "Connectivity matters more than [[maximum loudness]]."
+      ]
+    },
+    {
+      "id": "speaker_084",
+      "gender": "female",
+      "background": "Uses a speaker in a home office for light music and notification sounds.",
+      "ground_truth_need": "She needs a speaker for a home office that delivers clear, unobtrusive sound. The primary requirement is clarity at low volume so notifications and background music are audible without distraction. She prefers wired or very stable Bluetooth connectivity. Size should be small to fit a desk. Budget target is $85, hard max $140, prioritizing clarity and subtlety over bass or loudness.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for my home office.",
+        "My top priority is [[clear sound at low volume]].",
+        "I want [[unobtrusive background music]].",
+        "Connectivity needs to [[be very stable]].",
+        "It should [[fit easily on a desk]].",
+        "I don\u2019t need [[strong bass]].",
+        "I\u2019m aiming for [[around $85 with a hard max near $140]].",
+        "Subtlety matters more than [[power]]."
+      ]
+    },
+    {
+      "id": "speaker_085",
+      "gender": "male",
+      "background": "Hosts occasional karaoke nights in a large living room.",
+      "ground_truth_need": "He needs speakers that can handle louder playback for karaoke without distortion. The primary requirement is clean output at higher volume so vocals and backing tracks stay intelligible. Bass should be present but controlled. He wants easy connectivity for microphones and music sources. Budget target is $480, hard max $750, prioritizing headroom and clarity over compact size.",
+      "context_trail": [
+        "I\u2019m looking for speakers for karaoke nights.",
+        "The main priority is [[clean sound at higher volumes]].",
+        "I need [[clear vocals without distortion]].",
+        "Bass should [[support tracks without overpowering]].",
+        "Connectivity should [[handle mics and music easily]].",
+        "They need [[enough headroom for a large room]].",
+        "I\u2019m budgeting [[around $480 with a hard max near $750]].",
+        "Loud clarity matters more than [[compact design]]."
+      ]
+    },
+    {
+      "id": "speaker_086",
+      "gender": "female",
+      "background": "Listens to calming playlists while caring for an elderly family member at home.",
+      "ground_truth_need": "She needs a speaker that produces gentle, soothing sound suitable for a calm household environment. The primary requirement is soft, non-intrusive playback without sharp frequencies. Volume will stay low. Reliability is important for daily use. Budget target is $95, hard max $150, prioritizing comfort and smoothness over loudness or bass.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for calm listening at home.",
+        "My main priority is [[gentle, non-intrusive sound]].",
+        "It should [[sound comfortable at very low volume]].",
+        "I don\u2019t want [[sharp or sudden sounds]].",
+        "Reliability matters for [[daily use]].",
+        "I prefer [[simple operation]].",
+        "I\u2019m budgeting [[around $95 with a hard max near $150]].",
+        "Comfort matters more than [[features]]."
+      ]
+    },
+    {
+      "id": "speaker_087",
+      "gender": "male",
+      "background": "Works on DIY projects and wants music that stays audible over tools.",
+      "ground_truth_need": "He needs a speaker for DIY projects that stays audible over power tools. The primary requirement is strong midrange and volume so music cuts through noise without distortion. Durability matters due to dust and bumps. Battery or wired power is acceptable. Budget target is $200, hard max $330, prioritizing audibility and toughness over refined tuning.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for DIY projects.",
+        "My top priority is [[audible sound over power tools]].",
+        "It needs [[strong mids that cut through noise]].",
+        "Durability matters because of [[dust and bumps]].",
+        "Volume should [[stay clean when pushed]].",
+        "Controls should [[be easy to use while working]].",
+        "I\u2019m aiming for [[around $200 with a hard max near $330]].",
+        "Toughness matters more than [[sound finesse]]."
+      ]
+    },
+    {
+      "id": "speaker_088",
+      "gender": "female",
+      "background": "Enjoys listening to playlists while gardening in a small yard.",
+      "ground_truth_need": "She needs a portable speaker for gardening that performs well outdoors at moderate volume. The primary requirement is clarity in open air and resistance to light moisture. Battery life should cover a gardening session. Budget target is $120, hard max $200, prioritizing outdoor clarity and durability over bass depth.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for gardening.",
+        "The main priority is [[clear sound outdoors]].",
+        "It should [[handle light moisture]].",
+        "Battery needs to [[last a full gardening session]].",
+        "Volume should [[be enough for open air]].",
+        "I want [[simple Bluetooth pairing]].",
+        "I\u2019m budgeting [[around $120 with a hard max near $200]].",
+        "Outdoor reliability matters more than [[bass]]."
+      ]
+    },
+    {
+      "id": "speaker_089",
+      "gender": "male",
+      "background": "Lives in a shared dorm and listens mostly late at night.",
+      "ground_truth_need": "He needs a speaker that sounds good at very low volume for late-night listening. The primary requirement is clarity and fullness without turning the volume up. He dislikes bass bleed through walls. Bluetooth stability matters. Budget target is $65, hard max $110, prioritizing quiet performance over loudness or portability.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for dorm use.",
+        "My main priority is [[good sound at very low volume]].",
+        "I don\u2019t want [[bass that travels through walls]].",
+        "Bluetooth should [[stay stable at night]].",
+        "Sound should [[remain full quietly]].",
+        "Size should [[fit on a small desk]].",
+        "I\u2019m aiming for [[around $65 with a hard max near $110]].",
+        "Quiet quality matters more than [[power]]."
+      ]
+    },
+    {
+      "id": "speaker_090",
+      "gender": "female",
+      "background": "Uses a speaker for guided workouts and stretching in a spare room.",
+      "ground_truth_need": "She needs a speaker that provides clear instructions and music for guided workouts. The primary requirement is voice clarity so cues are easy to follow. Volume should be moderate and consistent. Wireless streaming matters. Budget target is $140, hard max $220, prioritizing intelligibility and reliability over bass or loudness.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for guided workouts.",
+        "My top priority is [[clear voice cues]].",
+        "Sound should [[stay consistent during sessions]].",
+        "Volume will be [[moderate]].",
+        "Wireless streaming should [[work reliably]].",
+        "I don\u2019t need [[heavy bass]].",
+        "I\u2019m budgeting [[around $140 with a hard max near $220]].",
+        "Clarity matters more than [[power]]."
+      ]
+    },
+    {
+      "id": "speaker_091",
+      "gender": "male",
+      "background": "Enjoys ambient music while writing late at night.",
+      "ground_truth_need": "He needs a speaker that excels at subtle, ambient playback for late-night writing. The primary requirement is smooth, immersive sound at low volume without hiss. Bluetooth stability matters. Budget target is $125, hard max $200, prioritizing atmosphere and low-volume quality over loudness.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for ambient music.",
+        "My main priority is [[immersive sound at low volume]].",
+        "I want [[smooth playback without hiss]].",
+        "Sound should [[support focus and calm]].",
+        "Bluetooth needs to [[be stable]].",
+        "I prefer [[a compact speaker]].",
+        "I\u2019m aiming for [[around $125 with a hard max near $200]].",
+        "Atmosphere matters more than [[loudness]]."
+      ]
+    },
+    {
+      "id": "speaker_092",
+      "gender": "female",
+      "background": "Hosts book club meetings in a living room.",
+      "ground_truth_need": "She needs speakers for light background music during book club meetings. The primary requirement is even, subtle sound that doesn\u2019t interfere with conversation. Wireless streaming should be easy for playlists. Budget target is $210, hard max $340, prioritizing balance and subtlety over bass or volume.",
+      "context_trail": [
+        "I\u2019m looking for speakers for book club.",
+        "The main priority is [[subtle background sound for conversation]].",
+        "I want [[even coverage across the room]].",
+        "Volume should [[stay low and controlled]].",
+        "Wireless streaming should [[be easy to manage]].",
+        "I don\u2019t need [[strong bass]].",
+        "I\u2019m budgeting [[around $210 with a hard max near $340]].",
+        "Subtlety matters more than [[impact]]."
+      ]
+    },
+    {
+      "id": "speaker_093",
+      "gender": "male",
+      "background": "Plays music while cleaning large spaces at work.",
+      "ground_truth_need": "He needs a speaker that can fill larger spaces with sound while cleaning. The primary requirement is sufficient volume without distortion. Durability matters due to frequent movement. Budget target is $230, hard max $380, prioritizing coverage and loudness over refined tuning.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for work use.",
+        "My main priority is [[filling large spaces with sound]].",
+        "It needs [[enough volume without distortion]].",
+        "Durability matters for [[frequent movement]].",
+        "Sound should [[stay clear when loud]].",
+        "Controls should [[be simple]].",
+        "I\u2019m aiming for [[around $230 with a hard max near $380]].",
+        "Coverage matters more than [[detail]]."
+      ]
+    },
+    {
+      "id": "speaker_094",
+      "gender": "female",
+      "background": "Uses music for light stretching and relaxation before bed.",
+      "ground_truth_need": "She needs a speaker for bedtime listening that delivers calm, comfortable sound. The primary requirement is smooth playback at very low volume. She dislikes hiss or sudden dynamic jumps. Budget target is $90, hard max $145, prioritizing low-volume comfort over loudness or bass.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for bedtime.",
+        "My top priority is [[smooth sound at very low volume]].",
+        "I don\u2019t want [[hiss or sudden loud moments]].",
+        "Volume should [[stay gentle]].",
+        "Bluetooth needs to [[be reliable]].",
+        "I prefer [[simple controls]].",
+        "I\u2019m budgeting [[around $90 with a hard max near $145]].",
+        "Calm matters more than [[features]]."
+      ]
+    },
+    {
+      "id": "speaker_095",
+      "gender": "male",
+      "background": "Wants a speaker for casual listening in a guest house.",
+      "ground_truth_need": "He needs a speaker for a guest house that\u2019s easy to use and sounds pleasant. The primary requirement is straightforward operation so guests can connect easily. Sound quality should be balanced at moderate volume. Budget target is $110, hard max $180, prioritizing simplicity and reliability over loudness.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for a guest house.",
+        "The main priority is [[easy operation for guests]].",
+        "Sound should [[be pleasant at moderate volume]].",
+        "Bluetooth should [[pair quickly]].",
+        "I don\u2019t need [[high volume]].",
+        "Reliability matters for [[low maintenance]].",
+        "I\u2019m aiming for [[around $110 with a hard max near $180]].",
+        "Simplicity matters more than [[features]]."
+      ]
+    },
+    {
+      "id": "speaker_096",
+      "gender": "female",
+      "background": "Works in a shared studio space and wants background music without distraction.",
+      "ground_truth_need": "She needs a speaker for a shared studio that provides consistent background music. The primary requirement is non-intrusive sound that supports focus. Volume will be low to moderate. Budget target is $150, hard max $250, prioritizing balance and comfort over loudness.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for a studio.",
+        "My main priority is [[non-intrusive background sound]].",
+        "Volume should [[stay low to moderate]].",
+        "Sound needs to [[be consistent throughout the day]].",
+        "Bluetooth should [[be reliable]].",
+        "I don\u2019t want [[distracting bass]].",
+        "I\u2019m budgeting [[around $150 with a hard max near $250]].",
+        "Comfort matters more than [[power]]."
+      ]
+    },
+    {
+      "id": "speaker_097",
+      "gender": "male",
+      "background": "Plays podcasts while doing yard work around the house.",
+      "ground_truth_need": "He needs a portable speaker for yard work that emphasizes voice clarity. The primary requirement is intelligible speech outdoors. Battery life should last a full yard session. Budget target is $130, hard max $210, prioritizing voice clarity and portability over bass.",
+      "context_trail": [
+        "I\u2019m looking for a portable speaker for yard work.",
+        "My top priority is [[clear speech outdoors]].",
+        "Battery should [[last a full yard session]].",
+        "Sound needs to [[cut through outdoor noise]].",
+        "Portability matters for [[moving around the yard]].",
+        "I don\u2019t need [[strong bass]].",
+        "I\u2019m aiming for [[around $130 with a hard max near $210]].",
+        "Voice clarity matters more than [[music depth]]."
+      ]
+    },
+    {
+      "id": "speaker_098",
+      "gender": "female",
+      "background": "Lives in a modern apartment and wants a speaker that complements contemporary decor.",
+      "ground_truth_need": "She needs a speaker that matches a modern interior while delivering balanced everyday sound. The primary requirement is clean design paired with pleasant audio. Volume needs are modest. Wireless streaming is preferred. Budget target is $280, hard max $450, prioritizing design and balance over loudness.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for my apartment.",
+        "My main priority is [[a clean, modern design]].",
+        "I want [[pleasant, balanced sound]].",
+        "Volume will be [[moderate]].",
+        "Wireless streaming should [[be convenient]].",
+        "I don\u2019t want [[visual clutter]].",
+        "I\u2019m budgeting [[around $280 with a hard max near $450]].",
+        "Design matters more than [[raw output]]."
+      ]
+    },
+    {
+      "id": "speaker_099",
+      "gender": "male",
+      "background": "Uses music to stay energized during long cleaning shifts.",
+      "ground_truth_need": "He needs a speaker that stays loud and clear for extended cleaning sessions. The primary requirement is sustained volume without distortion or overheating. Durability matters due to frequent transport. Budget target is $260, hard max $420, prioritizing endurance and loudness over refined sound.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for long shifts.",
+        "My main priority is [[staying loud and clear for hours]].",
+        "It needs [[to avoid distortion over time]].",
+        "Durability matters for [[frequent transport]].",
+        "Sound should [[keep energy up]].",
+        "Controls should [[be simple]].",
+        "I\u2019m aiming for [[around $260 with a hard max near $420]].",
+        "Endurance matters more than [[finesse]]."
+      ]
+    },
+    {
+      "id": "speaker_100",
+      "gender": "female",
+      "background": "Wants one reliable speaker for daily music, podcasts, and casual TV listening.",
+      "ground_truth_need": "She needs a single reliable speaker that handles music, podcasts, and occasional TV audio well. The primary requirement is balanced, versatile sound without obvious weaknesses. Volume should fill a small living space without distortion. Wireless streaming should be stable. Budget target is $200, hard max $320, prioritizing versatility and reliability over specialization or extreme loudness.",
+      "context_trail": [
+        "I\u2019m looking for a speaker for everyday use.",
+        "My top priority is [[balanced sound across music, podcasts, and TV]].",
+        "It should [[fill a small space without distortion]].",
+        "Wireless streaming needs to [[work reliably]].",
+        "Volume will be [[moderate]].",
+        "I don\u2019t want [[noticeable weaknesses]].",
+        "I\u2019m budgeting [[around $200 with a hard max near $320]].",
+        "Versatility matters more than [[specialized features]]."
+      ]
+    }
+  ]
+}

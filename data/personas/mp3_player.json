@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "mp3 player_001",
+      "gender": "male",
+      "background": "Regular gym-goer who prefers dedicated devices over phones to avoid distractions during intense cardio sessions.",
+      "ground_truth_need": "He wants a compact MP3 player primarily for sweaty workouts on machines, where durability and moisture resistance are critical. The top priority is compatibility with truly waterproof earphones that won\u2019t fail with heavy sweat. Second, the player itself must survive drops and rough handling. He prefers physical buttons for blind operation and minimal UI complexity. Storage needs are modest for playlists, and battery should last several long workouts. A radio feature would be nice but not essential. His target budget is around $60, with a hard cap at $100, and he\u2019s willing to skip premium audio features to stay within that range.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[working reliably with waterproof earphones during very sweaty workouts]].",
+        "It also needs to [[handle drops and rough handling without breaking]].",
+        "I strongly prefer [[physical buttons instead of a full touchscreen]].",
+        "I only need [[enough storage for a few playlists, not huge capacity]].",
+        "I want [[battery life that lasts several long gym sessions]].",
+        "If possible, I\u2019d like [[an FM radio feature, though it\u2019s optional]].",
+        "I\u2019m trying to keep the price [[around $60 and absolutely under $100]]."
+      ]
+    },
+    {
+      "id": "mp3 player_002",
+      "gender": "female",
+      "background": "Commutes daily by car and listens to downloaded music rather than streaming services.",
+      "ground_truth_need": "She needs a simple MP3 player dedicated for car use, mainly connected through an AUX input. Sound output strength is her primary concern, as she dislikes weak volume compared to older players. Reliability and consistent playback matter more than advanced features. Storage should be sufficient for a large offline library, and battery life should last multiple days since charging is infrequent. She wants to avoid Apple ecosystems entirely. Her target budget is $80, with a maximum of $150 if audio quality is noticeably better.",
+      "context_trail": [
+        "I want to buy an mp3 player.",
+        "What matters most is [[strong, clean audio output for car speakers]].",
+        "I don\u2019t want [[anything tied to Apple or iTunes]].",
+        "I need [[enough storage for a large offline music library]].",
+        "It should have [[battery life that lasts several days between charges]].",
+        "I prefer [[simple controls without apps or extra features]].",
+        "I\u2019ll mainly use it via [[a standard AUX connection in my car]].",
+        "I\u2019m aiming to spend [[around $80 but no more than $150]]."
+      ]
+    },
+    {
+      "id": "mp3 player_003",
+      "gender": "unspecified",
+      "background": "Older adult buying a device for a family member who dislikes modern smartphones.",
+      "ground_truth_need": "They need an MP3 player that is extremely simple to operate, intended for audiobooks and spoken content. Ease of use is the main driver, with large buttons and a clear screen being essential. File management must be straightforward via drag-and-drop without proprietary software. Audio quality only needs to be adequate for voice. Long battery life and durability are important to avoid frequent troubleshooting. Storage requirements are low. Budget is modest, targeting $40\u2013$60, with a firm maximum of $80.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[very simple controls that are easy to understand]].",
+        "It must support [[easy drag-and-drop file transfers without special software]].",
+        "I need [[large buttons and a clear, readable screen]].",
+        "It should have [[long battery life to avoid frequent charging]].",
+        "I want [[decent durability so it won\u2019t break easily]].",
+        "I only need [[basic audio quality suitable for audiobooks]].",
+        "I need to keep the cost [[under $80, ideally closer to $50]]."
+      ]
+    },
+    {
+      "id": "mp3 player_004",
+      "gender": "male",
+      "background": "Runner who dislikes carrying a smartphone while wearing lightweight clothing.",
+      "ground_truth_need": "He wants a tiny, lightweight MP3 player for running, prioritizing portability and stability over advanced features. The top requirement is a clip-on or ultra-light design that doesn\u2019t bounce during movement. Bluetooth support is necessary to pair with wireless headphones. Battery life must comfortably last a full day of intermittent use. He values FM radio but considers it secondary. Storage needs are moderate. His target budget is $70, with a hard limit of $120, as he views this as a utility device.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My top priority is [[a very small and lightweight design for running]].",
+        "It must have [[Bluetooth for wireless headphones]].",
+        "I want [[battery life that lasts a full day]].",
+        "A [[clip-on or stable form factor]] would be ideal.",
+        "I\u2019d like [[FM radio for occasional listening]].",
+        "I need [[enough storage for music and podcasts]].",
+        "I\u2019m trying to spend [[around $70 and not more than $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_005",
+      "gender": "female",
+      "background": "Language learner using audio immersion during daily walks and chores.",
+      "ground_truth_need": "She wants a dedicated MP3 player to avoid phone distractions while listening to language lessons and audiobooks. The most important factor is long battery life to support extended listening sessions. Bluetooth compatibility is required for wireless earbuds. Navigation through long audio files must be smooth, including resume playback. Storage should handle many audiobook files. She prefers buying locally and values reliability over cutting-edge features. Budget-wise, she targets $120 with a firm ceiling at $200.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[very long battery life for hours of listening]].",
+        "I need [[Bluetooth support for wireless earbuds]].",
+        "It should handle [[audiobooks with proper resume playback]].",
+        "I want [[enough storage for many large audio files]].",
+        "I prefer [[a reliable, distraction-free device]].",
+        "Buying from [[local or easily shipped options]] matters to me.",
+        "My budget is [[around $120 with a maximum of $200]]."
+      ]
+    },
+    {
+      "id": "mp3 player_006",
+      "gender": "male",
+      "background": "Budget-conscious student who wants offline music without draining a phone battery.",
+      "ground_truth_need": "He is looking for a basic MP3 player focused on affordability above all else. Price is the primary constraint, as long as the device reliably plays music. Storage must be at least moderate for a personal library, and shuffle playback is essential. Battery life should cover a full day of use. He doesn\u2019t care about Bluetooth, radio, or premium materials. His ideal spend is under $30, with a strict maximum of $40.",
+      "context_trail": [
+        "I want to buy an mp3 player.",
+        "My main concern is [[keeping the price as low as possible]].",
+        "It must support [[shuffle playback for my music]].",
+        "I need [[enough storage for a basic music library]].",
+        "I want [[battery life that lasts all day]].",
+        "I\u2019m fine with [[very basic build and features]].",
+        "I don\u2019t need [[Bluetooth or radio at all]].",
+        "I really need it [[under $40, ideally closer to $30]]."
+      ]
+    },
+    {
+      "id": "mp3 player_007",
+      "gender": "unspecified",
+      "background": "Office worker using background music at a small business location.",
+      "ground_truth_need": "They need a durable MP3 player that stays plugged in most of the time and plays a small set of tracks on repeat. File management without proprietary software is critical, as updates are done infrequently. A larger screen is preferred for visibility across a counter. Battery life is irrelevant, but reliability and stable playback matter a lot. Storage needs are minimal. The budget target is $50, with flexibility up to $90 if durability is clearly better.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[easy file management without special software]].",
+        "It needs to be [[reliable for continuous, plugged-in use]].",
+        "I prefer [[a larger, easy-to-see screen]].",
+        "I only need [[space for a small set of tracks]].",
+        "Battery life [[doesn\u2019t really matter for my use]].",
+        "I want [[durable hardware that won\u2019t fail quickly]].",
+        "I\u2019m aiming for [[about $50, up to $90 if necessary]]."
+      ]
+    },
+    {
+      "id": "mp3 player_008",
+      "gender": "female",
+      "background": "Swimmer looking for music during pool training sessions.",
+      "ground_truth_need": "She wants a fully waterproof MP3 player suitable for swimming laps. Waterproofing depth and reliability are absolute dealbreakers. The device should be simple to operate without a touchscreen, as usage is entirely in water. Storage should handle workout playlists, and battery life must last several swim sessions. Sound quality should be clear through waterproof earphones. Budget is secondary to waterproof performance, targeting $100 but stretching to $180 if necessary.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most critical requirement is [[true waterproofing suitable for swimming]].",
+        "It must work with [[waterproof earphones designed for pools]].",
+        "I need [[simple controls that work without touchscreens]].",
+        "It should have [[enough storage for workout playlists]].",
+        "I want [[battery life that lasts multiple swim sessions]].",
+        "Clear [[audio quality underwater]] is important to me.",
+        "I\u2019m expecting to spend [[around $100, up to $180 for reliability]]."
+      ]
+    },
+    {
+      "id": "mp3 player_009",
+      "gender": "male",
+      "background": "Tech-averse commuter replacing an aging, unreliable music player.",
+      "ground_truth_need": "He wants a straightforward MP3 player that feels similar to older models he\u2019s used before. Stability and ease of navigation are more important than new features. Physical buttons and a predictable interface are essential. Battery life should comfortably last a workweek. Storage should support a sizable but static library. He dislikes frequent firmware updates or app dependencies. Budget-wise, he aims for $60\u2013$100 and won\u2019t exceed $120.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My top priority is [[a simple, stable interface without quirks]].",
+        "I strongly prefer [[physical buttons over touch controls]].",
+        "I want [[battery life that lasts several days]].",
+        "It should support [[a large but mostly unchanging music library]].",
+        "I don\u2019t want [[apps or frequent software updates]].",
+        "I want [[something similar to older, reliable players]].",
+        "My budget is [[between $60 and $100, max $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_010",
+      "gender": "female",
+      "background": "Casual listener who wants background music while doing household tasks.",
+      "ground_truth_need": "She is looking for a basic MP3 player that\u2019s easy to use around the house. Simplicity and quick startup are the main drivers, with no need for advanced features. Sound quality should be pleasant through small speakers or wired earbuds. Battery life should last at least a couple of days. Storage requirements are minimal. She wants something inexpensive and low-risk, targeting $30\u2013$50 with a firm cap at $70.",
+      "context_trail": [
+        "I want an mp3 player.",
+        "The most important thing is [[simple, hassle-free operation]].",
+        "I want [[quick startup without long boot times]].",
+        "I need [[pleasant sound quality for casual listening]].",
+        "Battery life should [[last a few days at least]].",
+        "I only need [[minimal storage capacity]].",
+        "I prefer [[wired headphones or small speakers]].",
+        "I want to keep the cost [[between $30 and $50, max $70]]."
+      ]
+    },
+    {
+      "id": "mp3 player_011",
+      "gender": "male",
+      "background": "Audiophile on a budget who dislikes using smartphones for music playback.",
+      "ground_truth_need": "He wants an MP3 player with noticeably better sound quality than a phone, even at lower volumes. Audio output power and DAC quality matter most. He is willing to accept a bulkier device and fewer smart features. Storage should support lossless files. Battery life should handle long listening sessions. He avoids Apple products. Budget-wise, he targets $150 but can stretch to $250 if sound quality is significantly better.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[clearly better sound quality than a phone]].",
+        "I want [[strong audio output even at low volume]].",
+        "It should support [[high-quality or lossless audio files]].",
+        "I\u2019m okay with [[a bulkier design if it sounds better]].",
+        "Battery life needs to [[last through long listening sessions]].",
+        "I want to [[avoid Apple-branded devices]].",
+        "I\u2019m aiming for [[around $150, up to $250 for real gains]]."
+      ]
+    },
+    {
+      "id": "mp3 player_012",
+      "gender": "unspecified",
+      "background": "Frequent traveler who wants offline entertainment without phone dependency.",
+      "ground_truth_need": "They want a reliable MP3 player for flights and long trips, mainly for music and podcasts. Battery life is the top priority, needing to last multiple travel days. Storage should handle a large offline library. Bluetooth is preferred for wireless headphones. Durability matters due to travel wear. Interface should be simple to navigate in cramped spaces. Budget is flexible, targeting $100\u2013$150 with a maximum of $200.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[very long battery life for travel]].",
+        "I need [[lots of storage for offline content]].",
+        "I prefer [[Bluetooth for wireless headphones]].",
+        "It should be [[durable enough for frequent travel]].",
+        "I want [[simple navigation for podcasts and music]].",
+        "I don\u2019t want to rely on [[my phone at all while traveling]].",
+        "My budget is [[around $100\u2013150, max $200]]."
+      ]
+    },
+    {
+      "id": "mp3 player_013",
+      "gender": "female",
+      "background": "Parent buying a music device for a young child.",
+      "ground_truth_need": "She wants an MP3 player suitable for a child, prioritizing durability and simplicity. The device must survive drops and rough handling. Volume limiting is important to protect hearing. Controls should be intuitive with minimal menus. Storage requirements are low, limited to playlists she manages. Battery life should last several days. Budget is strict, aiming for $40 with a maximum of $70.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[strong durability for drops and rough use]].",
+        "I need [[simple, kid-friendly controls]].",
+        "It should have [[safe volume limits]].",
+        "I only need [[small storage for a few playlists]].",
+        "Battery life should [[last several days]].",
+        "I want [[easy setup and management by an adult]].",
+        "I need it [[around $40 and no more than $70]]."
+      ]
+    },
+    {
+      "id": "mp3 player_014",
+      "gender": "male",
+      "background": "Runner training for marathons who listens to radio as well as music.",
+      "ground_truth_need": "He wants a lightweight MP3 player for long runs, with FM radio being a key feature for variety. Secure fit and low weight are essential. Battery life must support multi-hour runs. Physical buttons are preferred for use while moving. Storage needs are moderate. Bluetooth is optional. Budget target is $80, with a hard cap of $130.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My top priority is [[having built-in FM radio for runs]].",
+        "It must be [[lightweight and comfortable while moving]].",
+        "I need [[battery life for long training runs]].",
+        "I prefer [[physical buttons I can use while running]].",
+        "Storage should [[handle music and podcasts]].",
+        "Bluetooth is [[nice but not essential]].",
+        "I\u2019m aiming to spend [[around $80, max $130]]."
+      ]
+    },
+    {
+      "id": "mp3 player_015",
+      "gender": "female",
+      "background": "Minimalist who wants fewer digital distractions in daily life.",
+      "ground_truth_need": "She wants a dedicated MP3 player to replace phone-based music listening. Distraction-free use is the main driver, with no apps or notifications. The interface should be minimal and calm. Battery life should last several days. Storage should handle curated playlists. Audio quality should be decent but not audiophile-grade. Budget-wise, she targets $70\u2013$100 and won\u2019t exceed $130.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[a distraction-free, single-purpose device]].",
+        "I want [[no apps, notifications, or extras]].",
+        "Battery life should [[last multiple days]].",
+        "I need [[enough storage for curated playlists]].",
+        "I prefer [[a clean, minimal interface]].",
+        "Sound quality just needs to [[be solid, not premium]].",
+        "My budget is [[around $70\u2013100, max $130]]."
+      ]
+    },
+    {
+      "id": "mp3 player_016",
+      "gender": "male",
+      "background": "Car owner with an older vehicle lacking modern infotainment features.",
+      "ground_truth_need": "He wants an MP3 player dedicated for permanent car use, connected through an adapter or AUX. Reliability and consistent playback are critical. The player should resume playback automatically when powered. Storage should handle a full music collection. Battery life is irrelevant as it stays plugged in. Interface simplicity matters. Budget target is $50\u2013$80, with a maximum of $120.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[reliable playback in a car environment]].",
+        "It should [[resume playback automatically when powered]].",
+        "I need [[enough storage for my full music collection]].",
+        "Battery life [[doesn\u2019t matter since it\u2019s always plugged in]].",
+        "I want [[simple, no-fuss controls]].",
+        "It must work well with [[car adapters or AUX inputs]].",
+        "I\u2019m aiming for [[$50\u201380, with a max of $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_017",
+      "gender": "unspecified",
+      "background": "Office worker who listens to podcasts throughout the workday.",
+      "ground_truth_need": "They want an MP3 player mainly for podcasts, prioritizing playback controls like skip and resume. Battery life must last a full workday and beyond. Bluetooth is required for desk headphones. Storage should handle many episodes. Interface clarity matters for quickly finding content. Budget is mid-range, targeting $90 with a hard limit of $150.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[good controls for podcasts and long audio]].",
+        "Battery life must [[last a full workday or more]].",
+        "I need [[Bluetooth for my desk headphones]].",
+        "Storage should [[handle lots of podcast episodes]].",
+        "I want [[clear navigation for finding content]].",
+        "I don\u2019t need [[extra entertainment features]].",
+        "My budget is [[around $90, max $150]]."
+      ]
+    },
+    {
+      "id": "mp3 player_018",
+      "gender": "male",
+      "background": "Outdoor enthusiast who hikes and camps regularly.",
+      "ground_truth_need": "He wants a rugged MP3 player for outdoor use, where durability and battery life are critical. The device should handle drops, dust, and occasional moisture. Battery life must last multiple days without charging. Physical buttons are preferred. Storage should be sufficient for offline music. Audio quality is secondary. Budget target is $100, with a maximum of $160.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[rugged durability for outdoor use]].",
+        "I need [[very long battery life off the grid]].",
+        "It should handle [[dust and light moisture]].",
+        "I prefer [[physical buttons over touchscreens]].",
+        "Storage should [[support offline music for trips]].",
+        "Sound quality is [[not my main concern]].",
+        "I\u2019m aiming for [[around $100, up to $160]]."
+      ]
+    },
+    {
+      "id": "mp3 player_019",
+      "gender": "female",
+      "background": "Fitness class instructor who uses music during sessions.",
+      "ground_truth_need": "She needs a reliable MP3 player for leading fitness classes, where quick access and consistent playback are crucial. The player must connect easily to external speakers. Battery life should last several classes in a row. Controls need to be quick and responsive. Storage should handle multiple playlists. Budget target is $80\u2013$120, with a hard maximum of $150.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[reliable playback during classes]].",
+        "It must [[connect easily to external speakers]].",
+        "Battery life should [[last several classes back-to-back]].",
+        "I want [[quick, responsive controls]].",
+        "Storage should [[handle many playlists]].",
+        "I don\u2019t need [[fancy smart features]].",
+        "My budget is [[around $80\u2013120, max $150]]."
+      ]
+    },
+    {
+      "id": "mp3 player_020",
+      "gender": "unspecified",
+      "background": "Collector of older media who prefers managing their own music files.",
+      "ground_truth_need": "They want an MP3 player that respects local file ownership and supports many formats. File compatibility and open file systems are the top priority. Storage should be expandable if possible. Interface doesn\u2019t need to be flashy but must be functional. Battery life should be decent. They avoid locked-down ecosystems. Budget-wise, they target $90\u2013$140, with a maximum of $180.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[full support for local files and formats]].",
+        "I want [[an open file system without ecosystem lock-in]].",
+        "Storage should be [[expandable if possible]].",
+        "I\u2019m fine with [[a simple, functional interface]].",
+        "Battery life should [[be solid for daily use]].",
+        "I want to [[avoid proprietary software entirely]].",
+        "My budget is [[around $90\u2013140, max $180]]."
+      ]
+    },
+    {
+      "id": "mp3 player_021",
+      "gender": "female",
+      "background": "Daily public-transit commuter who listens to playlists and prefers a dedicated device to keep her phone battery intact.",
+      "ground_truth_need": "She wants a compact MP3 player for commuting that starts quickly and is easy to operate one-handed. Her top priority is strong battery life so she can go several days without charging. Second, she needs reliable Bluetooth for earbuds with stable pairing. She also wants enough storage for a sizable offline library and a straightforward folder or artist view. She dislikes fragile screens and wants a sturdy build for bags and pockets. Her target budget is $80 with a hard maximum of $130, and she\u2019s willing to sacrifice premium audio codecs to stay under budget.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My top priority is [[battery life that lasts multiple days between charges]].",
+        "I need [[reliable Bluetooth that pairs easily with my earbuds]].",
+        "I want [[enough storage for lots of offline music]].",
+        "It should have [[a simple library view that\u2019s easy to navigate]].",
+        "I\u2019d prefer [[a sturdy build that won\u2019t crack in a bag]].",
+        "I want [[fast startup so I can play audio immediately]].",
+        "I\u2019m trying to keep it [[around $80 and absolutely under $130]]."
+      ]
+    },
+    {
+      "id": "mp3 player_022",
+      "gender": "male",
+      "background": "Gym regular who clips music gear to clothing and wants hands-free control during interval training.",
+      "ground_truth_need": "He needs an MP3 player for workouts where the device must stay secure and be easy to control while moving. The primary requirement is a clip-on or ultra-secure attachment that won\u2019t bounce or fall. Next, he wants physical buttons for skipping tracks without looking. He prefers a sweat-tolerant setup and is okay with wired earphones to keep it simple. Storage only needs to hold workout playlists, but battery should last a week of sessions. He targets $50 with a hard max of $90 and prefers rugged, no-frills designs.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[a secure clip-on design that won\u2019t fall off while I move]].",
+        "I really need [[physical buttons for skipping tracks without looking]].",
+        "It should be [[comfortable to use during sweaty workouts]].",
+        "I\u2019m fine with [[wired headphones instead of Bluetooth]].",
+        "I only need [[enough space for workout playlists]].",
+        "Battery should [[last through a week of gym sessions]].",
+        "I want to spend [[about $50 and no more than $90]]."
+      ]
+    },
+    {
+      "id": "mp3 player_023",
+      "gender": "unspecified",
+      "background": "Driver who uses an older car stereo and wants a reliable way to play stored music without relying on a phone plan.",
+      "ground_truth_need": "They want an MP3 player mainly for car listening, and the top priority is compatibility with older car audio setups, including adapters when needed. Second, they want dependable playback with minimal connection noise and stable output. Storage should be ample for a large library, while the interface can be basic as long as it\u2019s easy to select albums. Battery life is not important because it will stay plugged in. They prefer durable hardware. Budget target is $40\u2013$70 with a firm maximum of $100.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[working smoothly with older car audio setups and adapters]].",
+        "I need [[stable playback without buzzing or connection noise]].",
+        "I want [[a lot of storage for my car music library]].",
+        "The interface should [[make it easy to pick albums while parked]].",
+        "Battery life [[isn\u2019t important since it\u2019ll stay plugged in]].",
+        "I\u2019d like [[durable hardware that won\u2019t fail in the glovebox]].",
+        "I\u2019m aiming for [[$40\u2013$70, and I won\u2019t go above $100]]."
+      ]
+    },
+    {
+      "id": "mp3 player_024",
+      "gender": "female",
+      "background": "Caregiver buying a simple audio device for an elderly relative who listens to spoken-word recordings daily.",
+      "ground_truth_need": "She needs an MP3 player for an elderly relative who listens to audiobooks and voice recordings. The top priority is ease of use with clearly labeled, tactile controls and a readable screen. Second, it must support straightforward drag-and-drop loading from a computer without special software. She needs reliable resume playback so long files continue where they left off. Storage can be modest but should handle many hours of audio. Battery should last at least a couple days. She targets $60 and will not exceed $100.",
+      "context_trail": [
+        "I want an mp3 player.",
+        "The most important thing is [[very simple, tactile controls that are easy to understand]].",
+        "It must allow [[drag-and-drop loading without special software]].",
+        "I really need [[reliable resume playback for long audiobooks]].",
+        "The screen should be [[easy to read with clear text]].",
+        "It should hold [[many hours of spoken audio]].",
+        "Battery life should [[last at least a couple of days]].",
+        "I need to keep it [[around $60 and definitely under $100]]."
+      ]
+    },
+    {
+      "id": "mp3 player_025",
+      "gender": "male",
+      "background": "DIY-minded listener who manages a large local music collection and dislikes locked ecosystems.",
+      "ground_truth_need": "He wants an MP3 player that treats his library like files, not like a subscription service. The main priority is open file transfer and management without proprietary syncing tools. Second, he wants broad format support and sensible metadata handling for artist/album navigation. Expandable storage via microSD is strongly preferred. Battery life should be decent for daily use, and he wants a responsive interface rather than flashy visuals. Budget target is $120 with a hard cap of $200, and he avoids Apple-branded devices entirely.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My top priority is [[open file transfer without proprietary syncing software]].",
+        "I need [[good metadata and format support for organizing my library]].",
+        "I strongly prefer [[expandable storage with a microSD slot]].",
+        "It should have [[smooth navigation through artists and albums]].",
+        "Battery life should be [[solid for everyday listening]].",
+        "I want [[a responsive interface, not a gimmicky one]].",
+        "I\u2019m budgeting [[around $120 and won\u2019t go above $200]]."
+      ]
+    },
+    {
+      "id": "mp3 player_026",
+      "gender": "female",
+      "background": "Pool and beach traveler who wants music around water and is tired of replacing gear after splashes and sand.",
+      "ground_truth_need": "She needs a water-ready MP3 player for vacations and occasional swimming, where water resistance is the primary dealbreaker. Second, she needs included or compatible waterproof earphones that won\u2019t fail with splashes or brief submersion. She wants a compact device that\u2019s easy to operate without complex menus. Storage can be moderate for trip playlists, and battery should last a full day out. She prefers a device that seals well against sand. Target budget is $70 with a hard max of $120.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The main requirement is [[water resistance that can handle swimming and splashes]].",
+        "It needs to work with [[proper waterproof earphones that won\u2019t die from moisture]].",
+        "I want [[simple controls and menus]].",
+        "It should be [[compact for travel and beach days]].",
+        "I only need [[moderate storage for trip playlists]].",
+        "It should handle [[sand and outdoor conditions reasonably well]].",
+        "I\u2019m aiming for [[about $70 and no more than $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_027",
+      "gender": "non-binary",
+      "background": "Frequent flyer who uses long-haul trips to catch up on podcasts and language lessons without phone distractions.",
+      "ground_truth_need": "They want a dedicated MP3 player for flights and travel days, primarily for podcasts and language audio. The top priority is battery life that can survive long-haul travel without constant charging. Second, they need reliable playback controls for long files (skip, seek, and resume). Bluetooth is preferred for travel headphones, and storage should hold lots of episodes offline. They want a compact device that\u2019s easy to pack and operate in cramped seats. Target budget is $100 with a hard cap at $170.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My highest priority is [[battery life that can handle long travel days]].",
+        "I need [[good controls for podcasts, including reliable resume]].",
+        "I prefer [[Bluetooth for my travel headphones]].",
+        "It should have [[enough storage for lots of offline episodes]].",
+        "I want [[a compact size that\u2019s easy to pack]].",
+        "I\u2019d like [[simple operation without extra distractions]].",
+        "I\u2019m budgeting [[around $100, with a hard limit of $170]]."
+      ]
+    },
+    {
+      "id": "mp3 player_028",
+      "gender": "male",
+      "background": "Construction worker who wants music on the job and needs gear that survives dust, bumps, and rough pockets.",
+      "ground_truth_need": "He needs an MP3 player for a dusty, physically demanding job site. The top priority is rugged durability, including impact resistance and a solid outer shell. Second, he wants physical buttons that work with gloves and don\u2019t require precision tapping. Battery life should last an entire workweek with partial daily use. Storage needs are moderate. He doesn\u2019t care about Bluetooth or fancy screens, but he wants a loud enough headphone output in noisy environments. Target budget is $60 with a hard cap of $110.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[rugged durability for dust, bumps, and drops]].",
+        "I really need [[physical buttons that work easily, even with gloves]].",
+        "Battery life should [[last through a workweek without hassle]].",
+        "I want [[output loud enough to hear in noisy environments]].",
+        "I only need [[moderate storage for my playlists]].",
+        "I don\u2019t care about [[Bluetooth or fancy screens]].",
+        "I\u2019m trying to stay [[around $60 and under $110]]."
+      ]
+    },
+    {
+      "id": "mp3 player_029",
+      "gender": "female",
+      "background": "College student who wants an inexpensive player for the library and campus walks without using phone data.",
+      "ground_truth_need": "She wants a cheap MP3 player for studying and walking, with budget as the primary constraint. Second, she needs at least moderate storage so she can keep music and a few audiobooks offline. She wants simple navigation and a reliable shuffle option. Battery life should last all day. She prefers a small, pocketable device and doesn\u2019t require Bluetooth. Target budget is $25 with a hard maximum of $45.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[keeping it very cheap]].",
+        "I need [[enough storage for music and a few audiobooks]].",
+        "It must have [[a shuffle function that actually works]].",
+        "Battery life should [[last all day]].",
+        "I want [[simple navigation without extra features]].",
+        "I prefer [[a small, pocketable size]].",
+        "I need it [[around $25 and definitely under $45]]."
+      ]
+    },
+    {
+      "id": "mp3 player_030",
+      "gender": "male",
+      "background": "Retro car owner who still uses cassette decks and is tired of flimsy accessories failing every few months.",
+      "ground_truth_need": "He wants an MP3 player solution for an older car setup and is frustrated with accessories that break quickly. The main priority is a dependable connection method for a cassette-deck car, favoring long-lasting build quality. Second, he wants clean, consistent audio without intermittent dropouts. The MP3 player itself can be basic, but it must be easy to control while driving (simple buttons and predictable playback). Storage should be enough for road-trip playlists. Budget target is $50 with a hard cap at $90.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My top priority is [[a durable, long-lasting way to connect in a cassette-deck car]].",
+        "I need [[clean audio without dropouts or crackling]].",
+        "Controls should be [[simple enough to use while driving]].",
+        "I want [[predictable playback that doesn\u2019t do weird resets]].",
+        "I only need [[enough storage for road-trip playlists]].",
+        "I\u2019m fine with [[a basic device as long as it\u2019s reliable]].",
+        "I\u2019m aiming for [[about $50 and no more than $90]]."
+      ]
+    },
+    {
+      "id": "mp3 player_031",
+      "gender": "unspecified",
+      "background": "Language-immersion enthusiast who prefers dedicated tools and wants quick access to lessons without phone notifications.",
+      "ground_truth_need": "They want an MP3 player dedicated to language lessons and audiobooks. The top priority is fast, frictionless access\u2014quick boot and easy continuation so listening starts immediately. Second, they need dependable Bluetooth for wireless earbuds during walks. They care about good bookmarking or resume behavior for long tracks and want an interface that makes it easy to navigate folders by course. Battery should last at least a day. Storage should be moderate to high. Target budget is $120 with a hard maximum of $190.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[quick access so I can start listening with minimal steps]].",
+        "I need [[Bluetooth that stays connected to my earbuds]].",
+        "It should have [[reliable resume for long lesson files]].",
+        "I want [[folder-based navigation that works well for courses]].",
+        "Battery life should [[last at least a full day]].",
+        "I need [[enough storage for lots of lesson audio]].",
+        "I\u2019m budgeting [[around $120 and won\u2019t go above $190]]."
+      ]
+    },
+    {
+      "id": "mp3 player_032",
+      "gender": "female",
+      "background": "Photographer who spends long days outdoors and wants a simple music device that won\u2019t drain her phone during shoots.",
+      "ground_truth_need": "She wants an MP3 player for long outdoor workdays where power outlets aren\u2019t available. The top priority is battery life that lasts all day and then some. Second, she wants a compact, lightweight device that doesn\u2019t add bulk to gear bags. She prefers physical buttons for quick control and wants enough storage for varied playlists. Durability matters, especially resistance to minor drops and dust. Bluetooth is optional; wired is fine. Budget target is $90 with a hard cap of $150.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[battery life that lasts through long outdoor days]].",
+        "I want [[a compact, lightweight device that won\u2019t add bulk]].",
+        "I prefer [[physical buttons for quick control]].",
+        "It should have [[enough storage for a variety of playlists]].",
+        "I\u2019d like [[reasonable durability for minor drops]].",
+        "I\u2019m okay with [[wired headphones instead of Bluetooth]].",
+        "I\u2019m trying to stay [[around $90 and under $150]]."
+      ]
+    },
+    {
+      "id": "mp3 player_033",
+      "gender": "male",
+      "background": "Home office worker who plays background music and wants something dependable that doesn\u2019t require app updates or accounts.",
+      "ground_truth_need": "He wants a no-nonsense MP3 player for desk use, and his main requirement is reliability and stability over time. Second, he wants straightforward file transfer with no account sign-ins or proprietary syncing. He prefers a simple interface that remembers the last played track and doesn\u2019t randomly reshuffle. Battery life is not critical since it can stay plugged in, but it shouldn\u2019t be terrible. Storage needs are moderate. He targets $60 with a hard cap of $110.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[reliable, stable playback without glitches]].",
+        "I need [[simple file transfer without accounts or syncing software]].",
+        "I want [[it to remember where I left off in a playlist]].",
+        "A [[simple interface]] is strongly preferred.",
+        "Battery life [[isn\u2019t a big deal since it can stay plugged in]].",
+        "I only need [[moderate storage capacity]].",
+        "I\u2019m aiming for [[around $60 and no more than $110]]."
+      ]
+    },
+    {
+      "id": "mp3 player_034",
+      "gender": "female",
+      "background": "Recreational jogger who wants an ultra-light music device and hates the feel of a phone bouncing in a pocket.",
+      "ground_truth_need": "She needs a very small MP3 player for jogging, with portability as the top priority. Second, she wants Bluetooth so she can use wireless earbuds without snagging cords. Battery life should last at least a full day of intermittent listening. She wants simple controls and doesn\u2019t care about fancy screens. Storage requirements are modest. Durability should be decent for occasional drops. Budget target is $100 with a hard cap of $180, as she values comfort and convenience.",
+      "context_trail": [
+        "I want an mp3 player.",
+        "My main priority is [[a super small, lightweight device for jogging]].",
+        "I need [[Bluetooth for my wireless earbuds]].",
+        "Battery life should [[last a full day of use]].",
+        "I want [[simple controls without complicated menus]].",
+        "I don\u2019t need [[a fancy screen or extra features]].",
+        "It should be [[durable enough for the occasional drop]].",
+        "I\u2019m trying to keep it [[around $100 and under $180]]."
+      ]
+    },
+    {
+      "id": "mp3 player_035",
+      "gender": "male",
+      "background": "Audiobook listener who rewinds frequently and needs precise navigation while commuting and doing errands.",
+      "ground_truth_need": "He wants an MP3 player primarily for audiobooks, and the top priority is precise navigation controls like skip-back, variable seeking, and consistent bookmarking. Second, he wants a screen and UI that make it easy to browse long files and chapters without confusion. Battery life should last at least two days. Bluetooth is preferred, but he can accept wired if controls are excellent. Storage should accommodate many audiobooks. Target budget is $110 with a hard cap of $170.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[excellent controls for audiobooks, like easy rewind and bookmarking]].",
+        "I need [[a clear interface for navigating long files]].",
+        "Battery life should [[last at least a couple of days]].",
+        "I prefer [[Bluetooth for headphones if possible]].",
+        "I need [[enough storage for lots of audiobooks]].",
+        "I want [[reliable resume behavior every time]].",
+        "I\u2019m budgeting [[around $110 and won\u2019t exceed $170]]."
+      ]
+    },
+    {
+      "id": "mp3 player_036",
+      "gender": "unspecified",
+      "background": "Swim-training hobbyist who wants a dedicated player because phones and regular earbuds don\u2019t survive water sessions.",
+      "ground_truth_need": "They need a waterproof MP3 player for regular pool workouts. The top priority is trustworthy waterproofing rated for repeated submersion. Second, they require a secure fit solution, such as a strap or clip system that stays put while swimming. Controls must be operable when wet and without looking. Storage can be moderate for workout mixes, and battery should handle multiple sessions. They care more about reliability than premium sound. Target budget is $120 with a hard cap of $200.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The dealbreaker is [[reliable waterproofing for repeated pool sessions]].",
+        "I need [[a secure way to keep it attached while swimming]].",
+        "Controls must be [[usable when wet and without looking]].",
+        "It should have [[enough storage for workout mixes]].",
+        "Battery life should [[cover multiple swim sessions]].",
+        "I care most about [[reliability over fancy sound features]].",
+        "I\u2019m aiming for [[around $120, with a max of $200]]."
+      ]
+    },
+    {
+      "id": "mp3 player_037",
+      "gender": "female",
+      "background": "Small-business owner who uses music for ambience and wants a device that\u2019s easy to update without technical hassle.",
+      "ground_truth_need": "She needs an MP3 player for a storefront ambience playlist. The top priority is simple updating: she wants to add and remove tracks by file transfer without complicated software. Second, she needs dependable looping and consistent playback for long hours. A larger display is preferred for quick checks from behind the counter. Battery life is irrelevant since it stays plugged in. Storage needs are low to moderate. Budget target is $70 with a hard maximum of $120.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[easy updating by simple file transfer]].",
+        "I need [[reliable looping playback for long business hours]].",
+        "I\u2019d prefer [[a larger display for quick status checks]].",
+        "Battery life [[doesn\u2019t matter because it stays plugged in]].",
+        "I only need [[modest storage for a few playlists]].",
+        "I want [[stable performance without random resets]].",
+        "I\u2019m aiming for [[around $70 and under $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_038",
+      "gender": "male",
+      "background": "Budget-minded parent outfitting a child for sports practice who wants something simple and not fragile.",
+      "ground_truth_need": "He wants an MP3 player for a child to use during sports practice. The top priority is toughness: it must survive drops and being tossed in a bag. Second, he needs straightforward controls so the child can operate it without getting lost in menus. Battery should last a week of practices with light daily use. Storage can be small, and sound quality is not critical. He prefers wired headphones to reduce complexity. Target budget is $35 with a strict maximum of $60.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[durability so it can survive drops in a sports bag]].",
+        "I need [[simple controls a kid can use easily]].",
+        "Battery life should [[last a week of practices]].",
+        "I only need [[small storage for a few playlists]].",
+        "Sound quality [[doesn\u2019t have to be fancy]].",
+        "I prefer [[wired headphones to keep it simple]].",
+        "I need to keep it [[around $35 and under $60]]."
+      ]
+    },
+    {
+      "id": "mp3 player_039",
+      "gender": "non-binary",
+      "background": "Runner who loves local radio and wants a tiny device with modern wireless audio but old-school practicality.",
+      "ground_truth_need": "They want a small MP3 player for running that replaces a beloved older clip-style device. The top priority is having both FM radio and music playback in a tiny form factor. Second, they need Bluetooth for wireless headphones. They strongly prefer physical buttons for track and station changes mid-run. Expandable storage is a plus but not at the expense of the top features. Battery should last at least a day. Target budget is $90 with a hard cap at $150.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My top priority is [[a tiny player that includes FM radio]].",
+        "I need [[Bluetooth for my wireless headphones]].",
+        "I strongly prefer [[physical buttons for control while running]].",
+        "It should be [[lightweight and comfortable to carry]].",
+        "Battery life should [[last at least a full day]].",
+        "If possible, I\u2019d like [[expandable storage]].",
+        "I\u2019m aiming for [[around $90 and no more than $150]]."
+      ]
+    },
+    {
+      "id": "mp3 player_040",
+      "gender": "unspecified",
+      "background": "Practical shopper replacing a broken player and looking for a good-value device that won\u2019t die in a year.",
+      "ground_truth_need": "They want a dependable MP3 player to replace one that failed prematurely. The top priority is overall reliability and build quality, avoiding flimsy devices that stop working after light use. Second, they want a balance of storage and battery life for everyday listening, with simple navigation and a responsive interface. They prefer a non-Apple option and don\u2019t need streaming or apps. Bluetooth is optional, but shuffle is desired. Target budget is $70 with a hard maximum of $140, and they\u2019re willing to pay more for proven durability.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My main priority is [[a reliable device that won\u2019t fail quickly]].",
+        "I need [[good build quality so it doesn\u2019t feel flimsy]].",
+        "I want [[a solid mix of storage and battery life]].",
+        "I prefer [[simple navigation that feels responsive]].",
+        "I want [[a non-Apple option]].",
+        "A [[shuffle feature]] is important to me.",
+        "I\u2019m aiming for [[around $70, with a hard max of $140]]."
+      ]
+    },
+    {
+      "id": "mp3 player_041",
+      "gender": "male",
+      "background": "Night-shift worker who listens to music and podcasts during long, quiet hours to stay focused.",
+      "ground_truth_need": "He wants an MP3 player mainly for overnight work shifts where uninterrupted listening is essential. His top priority is long, reliable battery life that can cover an entire shift without anxiety. Second, he wants stable playback that won\u2019t pause, crash, or reshuffle unexpectedly. Storage should support a mix of music and podcasts, and controls should be easy to use in low light. He prefers wired headphones for reliability. Budget-wise, he targets $70 with a hard maximum of $120.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My most important requirement is [[battery life that lasts through long overnight shifts]].",
+        "I need [[stable playback that doesn\u2019t randomly stop or reset]].",
+        "It should have [[enough storage for music and podcasts]].",
+        "Controls need to be [[easy to use in low-light conditions]].",
+        "I prefer [[wired headphones for reliability]].",
+        "I don\u2019t need [[extra smart features or apps]].",
+        "I\u2019m aiming for [[around $70 and no more than $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_042",
+      "gender": "female",
+      "background": "Yoga instructor who uses calm playlists during classes and wants predictable, stress-free playback.",
+      "ground_truth_need": "She needs an MP3 player to run yoga class playlists smoothly. The top priority is predictable, uninterrupted playback without notifications or pop-ups. Second, she wants quick access to specific playlists without scrolling through clutter. Battery life should cover several classes in a row, and Bluetooth is preferred for connecting to speakers. Storage needs are modest. She values quiet operation and simple visuals. Budget target is $90 with a hard cap at $150.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[uninterrupted, predictable playback during classes]].",
+        "I need [[quick access to specific playlists]].",
+        "Battery life should [[last through multiple classes]].",
+        "I prefer [[Bluetooth for connecting to speakers]].",
+        "I only need [[modest storage for curated playlists]].",
+        "I want [[a calm, simple interface without distractions]].",
+        "I\u2019m budgeting [[around $90 and under $150]]."
+      ]
+    },
+    {
+      "id": "mp3 player_043",
+      "gender": "unspecified",
+      "background": "Warehouse employee who wants background music but can\u2019t risk damaging an expensive phone on the job.",
+      "ground_truth_need": "They want a low-cost MP3 player for use at work where damage is possible. The top priority is affordability, since loss or breakage is a real risk. Second, the device must be tough enough to survive drops and dusty environments. Battery life should last a full workday. Storage can be small but must support shuffle playback. They prefer physical buttons and don\u2019t need Bluetooth. Target budget is $30 with a firm maximum of $55.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My top priority is [[keeping the price very low]].",
+        "It needs to be [[durable enough for drops at work]].",
+        "Battery life should [[last a full workday]].",
+        "I need [[shuffle playback for music]].",
+        "I prefer [[physical buttons instead of touch controls]].",
+        "I don\u2019t need [[Bluetooth or extra features]].",
+        "I need it [[around $30 and under $55]]."
+      ]
+    },
+    {
+      "id": "mp3 player_044",
+      "gender": "male",
+      "background": "Long-distance cyclist transitioning from phone-based music to a more durable, sweat-resistant setup.",
+      "ground_truth_need": "He wants an MP3 player specifically for endurance cycling, where sweat resistance is a major concern. The top priority is compatibility with sweat-resistant or waterproof earphones that won\u2019t fail mid-ride. Second, he needs a player that can handle vibration and occasional drops. Battery life should last several long rides without recharging. He wants easy track skipping without looking. Storage needs are moderate. Budget target is $80 with a hard cap of $140.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[working reliably with sweat-resistant earphones]].",
+        "It needs to [[handle vibration and occasional drops]].",
+        "Battery life should [[last through multiple long rides]].",
+        "I want [[easy track skipping without looking]].",
+        "Storage should [[handle my cycling playlists]].",
+        "I don\u2019t care about [[screens or flashy visuals]].",
+        "I\u2019m aiming for [[around $80 and no more than $140]]."
+      ]
+    },
+    {
+      "id": "mp3 player_045",
+      "gender": "female",
+      "background": "Remote worker who listens to background music at home and values simplicity over advanced tech.",
+      "ground_truth_need": "She wants a simple MP3 player for home use to play background music during work. The top priority is ease of use, with minimal setup and no learning curve. Second, she wants stable playback that doesn\u2019t require frequent interaction. Battery life should last at least a couple of days, though it can be plugged in often. Storage should support a modest library. She prefers wired headphones or speakers. Budget target is $50 with a hard maximum of $90.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[very simple, intuitive operation]].",
+        "I want [[stable playback without constant interaction]].",
+        "Battery life should [[last a couple of days]].",
+        "It should support [[a modest music library]].",
+        "I\u2019m fine with [[wired audio connections]].",
+        "I don\u2019t want [[extra features or apps]].",
+        "I\u2019m aiming for [[around $50 and under $90]]."
+      ]
+    },
+    {
+      "id": "mp3 player_046",
+      "gender": "male",
+      "background": "Technology minimalist who wants a music-only device to reduce screen time.",
+      "ground_truth_need": "He wants an MP3 player strictly for music, with no apps, notifications, or internet features. The top priority is a distraction-free experience that feels focused and calm. Second, he wants solid battery life so the device can be left charging infrequently. Storage should handle a curated library, and controls should be tactile and reliable. Sound quality should be decent but not audiophile-grade. Budget target is $90 with a hard cap at $150.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[a distraction-free, music-only experience]].",
+        "I need [[good battery life with infrequent charging]].",
+        "It should support [[a curated personal music library]].",
+        "I prefer [[tactile, physical controls]].",
+        "Sound quality just needs to [[be solid and consistent]].",
+        "I don\u2019t want [[any internet or smart features]].",
+        "I\u2019m budgeting [[around $90 and no more than $150]]."
+      ]
+    },
+    {
+      "id": "mp3 player_047",
+      "gender": "unspecified",
+      "background": "Care facility staff member who sets up audio devices for multiple residents.",
+      "ground_truth_need": "They want MP3 players that are easy to configure and maintain for multiple users. The top priority is simple file management with drag-and-drop updates. Second, the devices must be robust and reliable to reduce maintenance issues. Controls should be intuitive, and playback should resume reliably. Storage needs are low. Battery life should last at least a day. Budget target is $60 per unit with a hard cap of $100.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[easy drag-and-drop setup and updates]].",
+        "I need [[reliable hardware that won\u2019t need constant fixing]].",
+        "Controls should be [[intuitive for different users]].",
+        "Playback must [[resume reliably every time]].",
+        "I only need [[small storage capacity]].",
+        "Battery life should [[last at least a full day]].",
+        "I\u2019m aiming for [[around $60 each and under $100]]."
+      ]
+    },
+    {
+      "id": "mp3 player_048",
+      "gender": "female",
+      "background": "Outdoor runner who trains in all weather and wants a dependable, sweat-proof music device.",
+      "ground_truth_need": "She wants an MP3 player for running outdoors year-round. The top priority is resistance to sweat and light rain so she doesn\u2019t have to worry about weather. Second, she needs a lightweight form factor that stays comfortable during long runs. Battery life should last several workouts. Controls must be easy to use while moving. Storage needs are moderate. Budget target is $90 with a hard maximum of $150.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[resistance to sweat and light rain]].",
+        "It needs to be [[lightweight and comfortable while running]].",
+        "Battery life should [[last through multiple workouts]].",
+        "Controls must be [[easy to use while moving]].",
+        "Storage should [[handle my running playlists]].",
+        "I don\u2019t need [[advanced smart features]].",
+        "I\u2019m budgeting [[around $90 and under $150]]."
+      ]
+    },
+    {
+      "id": "mp3 player_049",
+      "gender": "male",
+      "background": "Home DIY enthusiast who listens to music while working on projects in the garage.",
+      "ground_truth_need": "He wants an MP3 player for use in the garage, where dust and occasional bumps are common. The top priority is durability and resistance to rough handling. Second, he wants loud, clear audio output to compete with background noise. Battery life should last a full day of intermittent use. Storage should hold large playlists. He prefers simple controls and doesn\u2019t need Bluetooth. Budget target is $70 with a hard cap of $120.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My top priority is [[durability for dusty, rough environments]].",
+        "I need [[loud, clear audio output]].",
+        "Battery life should [[last a full day of use]].",
+        "I want [[enough storage for long playlists]].",
+        "Controls should be [[simple and easy to use]].",
+        "I don\u2019t need [[Bluetooth connectivity]].",
+        "I\u2019m aiming for [[around $70 and under $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_050",
+      "gender": "unspecified",
+      "background": "General consumer replacing an aging MP3 player and wanting something familiar but slightly improved.",
+      "ground_truth_need": "They want a straightforward replacement for an old MP3 player that finally stopped working. The top priority is familiarity: simple menus and predictable behavior similar to older devices. Second, they want improved battery life compared to their previous player. Storage should handle a typical personal library, and shuffle playback is important. They want to avoid overly modern, phone-like interfaces. Budget target is $60 with a hard maximum of $120.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My main priority is [[a familiar, old-school style interface]].",
+        "I want [[better battery life than my old player]].",
+        "It should have [[enough storage for my regular music library]].",
+        "Shuffle playback [[is important to me]].",
+        "I prefer [[predictable, simple menus]].",
+        "I don\u2019t want [[a phone-like experience]].",
+        "I\u2019m aiming for [[around $60 and under $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_051",
+      "gender": "female",
+      "background": "Fitness enthusiast who alternates between gym machines and outdoor walks.",
+      "ground_truth_need": "She wants an MP3 player versatile enough for gym workouts and outdoor walks. The top priority is secure, sweat-resistant performance that won\u2019t fail during exercise. Second, she needs Bluetooth support for wireless earbuds. Battery life should last several days of mixed use. Storage needs are moderate. She wants quick access to playlists and easy controls. Budget target is $100 with a hard cap of $160.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[reliable performance during sweaty workouts]].",
+        "I need [[Bluetooth for my wireless earbuds]].",
+        "Battery life should [[last several days of mixed use]].",
+        "I want [[quick access to my playlists]].",
+        "Storage should [[handle my workout and walk music]].",
+        "Controls must be [[easy to use while moving]].",
+        "I\u2019m budgeting [[around $100 and under $160]]."
+      ]
+    },
+    {
+      "id": "mp3 player_052",
+      "gender": "male",
+      "background": "Truck driver who spends long hours on the road and prefers owned music over streaming.",
+      "ground_truth_need": "He wants an MP3 player for long-haul driving where consistent playback matters. The top priority is very long battery life or reliable plugged-in operation without glitches. Second, he wants large storage for a huge music collection. The interface should make it easy to browse albums safely while stopped. He prefers physical buttons and strong audio output for truck speakers. Budget target is $90 with a hard cap at $150.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My top priority is [[reliable playback during long driving hours]].",
+        "I need [[a lot of storage for my music collection]].",
+        "Controls should be [[physical and easy to use]].",
+        "Audio output needs to [[work well with truck speakers]].",
+        "Battery life should [[handle long days on the road]].",
+        "I prefer [[owned music over streaming]].",
+        "I\u2019m aiming for [[around $90 and under $150]]."
+      ]
+    },
+    {
+      "id": "mp3 player_053",
+      "gender": "unspecified",
+      "background": "Retiree rediscovering a music collection and wanting a modern but not complicated device.",
+      "ground_truth_need": "They want an MP3 player to enjoy a long-collected music library without dealing with smartphones. The top priority is ease of navigation, with clear menus and readable text. Second, they want dependable playback that doesn\u2019t require constant troubleshooting. Battery life should last several days. Storage should handle many albums. They prefer wired headphones. Budget target is $70 with a hard maximum of $130.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[clear, easy-to-read navigation]].",
+        "I need [[dependable playback without fiddling]].",
+        "Battery life should [[last several days]].",
+        "It should support [[a large personal music library]].",
+        "I prefer [[wired headphones]].",
+        "I don\u2019t want [[a complicated or modern phone-like interface]].",
+        "I\u2019m aiming for [[around $70 and under $130]]."
+      ]
+    },
+    {
+      "id": "mp3 player_054",
+      "gender": "female",
+      "background": "University lecturer who plays audio clips during classes and needs fast, predictable control.",
+      "ground_truth_need": "She wants an MP3 player to play short audio clips during lectures. The top priority is fast, predictable control over playback without delays. Second, she wants clear labeling and organization of files for quick selection. Battery life should last a full teaching day. Storage needs are moderate. She prefers a device that connects easily to classroom audio systems. Budget target is $80 with a hard cap of $140.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My main priority is [[fast, predictable playback control]].",
+        "I need [[clear organization of audio files]].",
+        "Battery life should [[last a full teaching day]].",
+        "It should connect [[easily to classroom audio systems]].",
+        "Storage should [[handle my lecture audio clips]].",
+        "I want [[simple, reliable hardware]].",
+        "I\u2019m budgeting [[around $80 and under $140]]."
+      ]
+    },
+    {
+      "id": "mp3 player_055",
+      "gender": "male",
+      "background": "Runner replacing an old clip-style player that finally stopped working.",
+      "ground_truth_need": "He wants a replacement for an older clip-style MP3 player used for running. The top priority is a secure clip that stays attached to clothing. Second, he wants lightweight design and physical buttons. Battery life should last multiple runs. Storage can be modest. Bluetooth is optional but nice to have. Budget target is $70 with a hard cap at $120.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[a secure clip that stays on while running]].",
+        "I need [[a lightweight design]].",
+        "I prefer [[physical buttons for control]].",
+        "Battery life should [[last several runs]].",
+        "Storage only needs to [[handle my running playlists]].",
+        "Bluetooth is [[nice but not required]].",
+        "I\u2019m aiming for [[around $70 and under $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_056",
+      "gender": "female",
+      "background": "Frequent walker who listens to audiobooks daily and hates losing her place in long files.",
+      "ground_truth_need": "She wants an MP3 player mainly for audiobooks during daily walks. The top priority is reliable bookmarking and resume so she never loses her place. Second, she wants comfortable Bluetooth support for lightweight earbuds. Battery life should last several days. Storage needs are high due to large audiobook files. Controls should allow easy rewind. Budget target is $110 with a hard cap of $180.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[reliable bookmarking so I never lose my place]].",
+        "I need [[easy rewind and skip controls]].",
+        "Battery life should [[last several days]].",
+        "I want [[Bluetooth for lightweight earbuds]].",
+        "Storage must [[handle large audiobook files]].",
+        "Controls should be [[comfortable to use while walking]].",
+        "I\u2019m budgeting [[around $110 and under $180]]."
+      ]
+    },
+    {
+      "id": "mp3 player_057",
+      "gender": "unspecified",
+      "background": "General fitness user who alternates between rowing machines and stationary bikes.",
+      "ground_truth_need": "They want an MP3 player for gym equipment workouts, where sweat is unavoidable. The top priority is sweat resistance and compatibility with moisture-tolerant earphones. Second, they want a durable device that won\u2019t break if dropped on gym floors. Battery life should last several gym sessions. Controls need to be usable mid-workout. Storage requirements are modest. Budget target is $80 with a hard cap of $140.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[handling sweat without failing]].",
+        "It needs to [[survive drops on gym floors]].",
+        "Battery life should [[last multiple gym sessions]].",
+        "Controls must be [[usable during workouts]].",
+        "Storage only needs to [[hold workout playlists]].",
+        "I don\u2019t need [[advanced smart features]].",
+        "I\u2019m aiming for [[around $80 and under $140]]."
+      ]
+    },
+    {
+      "id": "mp3 player_058",
+      "gender": "male",
+      "background": "Home cook who listens to music or radio while cooking and wants quick, simple access.",
+      "ground_truth_need": "He wants an MP3 player for use in the kitchen, where ease of access and quick control matter. The top priority is simple operation with minimal steps to start playback. Second, he wants decent volume and clarity through speakers or wired headphones. Battery life should last several cooking sessions. Storage can be modest. He likes having FM radio as an option. Budget target is $60 with a hard cap at $110.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[quick, simple access to music]].",
+        "I need [[clear, loud enough audio for a kitchen]].",
+        "Battery life should [[last several cooking sessions]].",
+        "Storage only needs to [[hold a few playlists]].",
+        "I\u2019d like [[FM radio as an option]].",
+        "I prefer [[straightforward controls]].",
+        "I\u2019m aiming for [[around $60 and under $110]]."
+      ]
+    },
+    {
+      "id": "mp3 player_059",
+      "gender": "female",
+      "background": "Hobby swimmer who wants music during pool workouts but doesn\u2019t want to overspend.",
+      "ground_truth_need": "She wants a waterproof MP3 player for occasional swimming sessions. The top priority is sufficient waterproofing for pool use. Second, she wants a simple, no-fuss setup with compatible waterproof earphones. Battery life should cover several swims. Storage needs are moderate. She doesn\u2019t care about premium sound or screens. Budget target is $90 with a hard cap of $140.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main requirement is [[waterproofing suitable for pool workouts]].",
+        "It needs to work with [[waterproof earphones without hassle]].",
+        "Battery life should [[cover several swim sessions]].",
+        "I want [[simple setup and controls]].",
+        "Storage should [[handle workout music]].",
+        "I don\u2019t need [[premium sound or a big screen]].",
+        "I\u2019m aiming for [[around $90 and under $140]]."
+      ]
+    },
+    {
+      "id": "mp3 player_060",
+      "gender": "unspecified",
+      "background": "Everyday user who wants a reliable backup music device in case their phone battery dies.",
+      "ground_truth_need": "They want a small MP3 player to keep as a backup music device. The top priority is reliability, so it works whenever needed. Second, they want decent battery life that holds a charge even when unused for a while. Storage should support a basic music library. Controls should be simple and intuitive. They don\u2019t care about Bluetooth or advanced features. Budget target is $50 with a hard cap of $100.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My main priority is [[reliable operation whenever I pick it up]].",
+        "I need [[battery life that doesn\u2019t drain quickly when unused]].",
+        "Storage should [[handle a basic music library]].",
+        "Controls must be [[simple and intuitive]].",
+        "I don\u2019t need [[Bluetooth or smart features]].",
+        "I want [[a compact, easy-to-store device]].",
+        "I\u2019m aiming for [[around $50 and under $100]]."
+      ]
+    },
+    {
+      "id": "mp3 player_061",
+      "gender": "male",
+      "background": "City walker who listens to music and podcasts daily while commuting on foot.",
+      "ground_truth_need": "He wants a lightweight MP3 player for daily walks and commuting without draining his phone battery. The most important requirement is comfort and portability, so the device doesn\u2019t feel bulky in a pocket. Second, he wants Bluetooth connectivity for wireless earbuds. Battery life should last several days of daily walks. Storage needs are moderate for playlists and podcasts. Controls should be simple to use while walking. Budget-wise, he targets $80 with a hard cap at $140.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My top priority is [[a lightweight, pocket-friendly design]].",
+        "I need [[Bluetooth for my wireless earbuds]].",
+        "Battery life should [[last several days of walking]].",
+        "Storage should [[handle my music and podcasts]].",
+        "Controls need to [[be easy to use while moving]].",
+        "I don\u2019t need [[extra smart features]].",
+        "I\u2019m aiming for [[around $80 and under $140]]."
+      ]
+    },
+    {
+      "id": "mp3 player_062",
+      "gender": "female",
+      "background": "Budget-conscious shopper buying a simple music device for occasional home use.",
+      "ground_truth_need": "She wants a very affordable MP3 player for light use at home. The most important factor is price, as it\u2019s not a heavily used device. Second, she wants basic reliability so it plays music without crashing. Storage requirements are low, and battery life only needs to cover a couple of days. She prefers simple buttons and doesn\u2019t care about Bluetooth. Target budget is $25 with a strict maximum of $45.",
+      "context_trail": [
+        "I want an mp3 player.",
+        "My main priority is [[keeping the cost as low as possible]].",
+        "I need [[basic reliability for simple music playback]].",
+        "Storage only needs to [[hold a small music collection]].",
+        "Battery life should [[last a couple of days]].",
+        "I prefer [[simple physical buttons]].",
+        "I don\u2019t need [[Bluetooth or extra features]].",
+        "I\u2019m trying to spend [[around $25 and under $45]]."
+      ]
+    },
+    {
+      "id": "mp3 player_063",
+      "gender": "unspecified",
+      "background": "Office commuter who listens to radio and music interchangeably during travel.",
+      "ground_truth_need": "They want an MP3 player for commuting that offers both stored music and live radio. The top priority is having a reliable FM radio tuner with good reception. Second, they want easy switching between radio and saved tracks. Battery life should last a full commuting week. Storage needs are moderate. Bluetooth is optional. Budget target is $70 with a hard cap of $120.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[a reliable built-in FM radio]].",
+        "I want [[easy switching between radio and music]].",
+        "Battery life should [[last a full commuting week]].",
+        "Storage should [[handle my saved music]].",
+        "Bluetooth is [[nice but not required]].",
+        "I want [[simple navigation overall]].",
+        "I\u2019m budgeting [[around $70 and under $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_064",
+      "gender": "male",
+      "background": "Night-time jogger who needs a distraction-free music setup for safety and focus.",
+      "ground_truth_need": "He wants an MP3 player for jogging at night where focus and simplicity matter. The top priority is distraction-free operation with no notifications or complex menus. Second, he wants physical buttons so he doesn\u2019t need to look at a screen. Battery life should last several runs. Storage requirements are modest. He prefers wired earbuds for reliability. Budget target is $60 with a hard cap of $110.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My main priority is [[distraction-free operation]].",
+        "I need [[physical buttons I can use without looking]].",
+        "Battery life should [[last through several runs]].",
+        "Storage only needs to [[hold my running playlists]].",
+        "I prefer [[wired earbuds]].",
+        "I don\u2019t want [[screens or flashy features]].",
+        "I\u2019m aiming for [[around $60 and under $110]]."
+      ]
+    },
+    {
+      "id": "mp3 player_065",
+      "gender": "female",
+      "background": "Swim coach who plays music for personal training sessions in the pool.",
+      "ground_truth_need": "She wants a waterproof MP3 player suitable for regular pool use. The most important requirement is reliable waterproofing that holds up to frequent submersion. Second, she needs compatible waterproof earphones that stay secure while swimming. Controls must be simple to operate without vision. Battery life should cover multiple training sessions. Storage can be moderate. Budget target is $120 with a hard cap of $200.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The dealbreaker is [[reliable waterproofing for frequent swimming]].",
+        "It needs [[secure waterproof earphones]].",
+        "Controls must be [[usable without looking]].",
+        "Battery life should [[cover multiple pool sessions]].",
+        "Storage should [[handle my swim playlists]].",
+        "I care more about [[reliability than fancy features]].",
+        "I\u2019m budgeting [[around $120 and under $200]]."
+      ]
+    },
+    {
+      "id": "mp3 player_066",
+      "gender": "male",
+      "background": "High school student who wants offline music without using phone data.",
+      "ground_truth_need": "He wants an MP3 player for school and bus rides so he doesn\u2019t rely on streaming. The top priority is low cost. Second, he needs enough storage for his favorite albums. Battery life should last a school day and commute. Controls should be simple, and shuffle playback is important. He doesn\u2019t care about Bluetooth. Budget target is $30 with a hard cap of $55.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[keeping the price very low]].",
+        "I need [[enough storage for my albums]].",
+        "Battery life should [[last a full school day]].",
+        "Shuffle playback [[is important to me]].",
+        "Controls should [[be simple and easy]].",
+        "I don\u2019t need [[Bluetooth or extras]].",
+        "I\u2019m aiming for [[around $30 and under $55]]."
+      ]
+    },
+    {
+      "id": "mp3 player_067",
+      "gender": "unspecified",
+      "background": "Office administrator who plays background music quietly during work hours.",
+      "ground_truth_need": "They want a simple MP3 player for desk use with minimal interaction. The top priority is stable playback that doesn\u2019t require constant attention. Second, they want quick access to playlists. Battery life should last at least a workweek if unplugged, though it can stay connected often. Storage needs are modest. Budget target is $60 with a hard cap of $100.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[stable, uninterrupted playback]].",
+        "I want [[quick access to my playlists]].",
+        "Battery life should [[last most of a workweek]].",
+        "Storage only needs to [[hold background music]].",
+        "I prefer [[simple, uncluttered menus]].",
+        "I don\u2019t want [[extra features]].",
+        "I\u2019m budgeting [[around $60 and under $100]]."
+      ]
+    },
+    {
+      "id": "mp3 player_068",
+      "gender": "female",
+      "background": "Outdoor walker who often gets caught in light rain and wants worry-free music.",
+      "ground_truth_need": "She wants an MP3 player for outdoor walking in variable weather. The top priority is resistance to sweat and light rain. Second, she wants a compact device that\u2019s comfortable to carry. Battery life should last several walks. Storage requirements are moderate. Controls should be usable on the move. Budget target is $80 with a hard cap of $140.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main requirement is [[resistance to sweat and light rain]].",
+        "I want [[a compact, comfortable form factor]].",
+        "Battery life should [[last several walking sessions]].",
+        "Storage should [[handle my walking playlists]].",
+        "Controls must [[work well while moving]].",
+        "I don\u2019t need [[advanced features]].",
+        "I\u2019m aiming for [[around $80 and under $140]]."
+      ]
+    },
+    {
+      "id": "mp3 player_069",
+      "gender": "male",
+      "background": "Collector of rare recordings who wants a portable way to listen to his archive.",
+      "ground_truth_need": "He wants an MP3 player that respects local file ownership. The top priority is broad format support and reliable playback of uncommon audio files. Second, he wants expandable storage for a large archive. Battery life should be solid for long listening sessions. Interface can be simple as long as it\u2019s functional. Budget target is $120 with a hard cap of $200.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My top priority is [[support for many audio file formats]].",
+        "I strongly prefer [[expandable storage for my archive]].",
+        "Battery life should [[last long listening sessions]].",
+        "I\u2019m fine with [[a simple, functional interface]].",
+        "I want [[reliable playback without errors]].",
+        "I avoid [[locked ecosystems]].",
+        "I\u2019m budgeting [[around $120 and under $200]]."
+      ]
+    },
+    {
+      "id": "mp3 player_070",
+      "gender": "female",
+      "background": "Fitness class participant who wants her own music without depending on gym Wi-Fi.",
+      "ground_truth_need": "She wants an MP3 player for gym classes where connectivity is unreliable. The top priority is offline playback without needing Wi-Fi or data. Second, she wants Bluetooth for wireless earbuds. Battery life should last multiple classes. Storage should handle workout playlists. Controls should be easy mid-exercise. Budget target is $90 with a hard cap of $150.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[offline playback without internet]].",
+        "I need [[Bluetooth for my earbuds]].",
+        "Battery life should [[last through several classes]].",
+        "Storage should [[handle workout playlists]].",
+        "Controls must [[be easy during exercise]].",
+        "I don\u2019t need [[streaming apps]].",
+        "I\u2019m aiming for [[around $90 and under $150]]."
+      ]
+    },
+    {
+      "id": "mp3 player_071",
+      "gender": "unspecified",
+      "background": "Home renovator who wants background music while working with tools.",
+      "ground_truth_need": "They want an MP3 player for use during home renovation projects. The top priority is durability against dust and accidental drops. Second, they want loud audio output to hear music over tools. Battery life should last most of a workday. Storage needs are moderate. They prefer simple physical controls. Budget target is $70 with a hard cap of $120.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My main priority is [[durability for dusty, rough work]].",
+        "I need [[loud audio output]].",
+        "Battery life should [[last most of a workday]].",
+        "Storage should [[hold long playlists]].",
+        "I prefer [[physical controls]].",
+        "I don\u2019t need [[Bluetooth or extras]].",
+        "I\u2019m budgeting [[around $70 and under $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_072",
+      "gender": "male",
+      "background": "Library patron who studies for hours and wants uninterrupted background music.",
+      "ground_truth_need": "He wants an MP3 player for long study sessions in quiet environments. The top priority is silent, interruption-free operation with no alerts. Second, he wants long battery life to avoid charging during study. Storage should hold calming playlists and ambient tracks. Controls should be simple and quiet. Budget target is $60 with a hard cap of $110.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[silent, interruption-free operation]].",
+        "I need [[long battery life for extended study]].",
+        "Storage should [[hold my ambient playlists]].",
+        "Controls must [[be simple and quiet]].",
+        "I don\u2019t need [[advanced features]].",
+        "I prefer [[a straightforward design]].",
+        "I\u2019m aiming for [[around $60 and under $110]]."
+      ]
+    },
+    {
+      "id": "mp3 player_073",
+      "gender": "female",
+      "background": "Parent who wants a safe, simple music player for a child\u2019s bedtime routine.",
+      "ground_truth_need": "She wants an MP3 player for a child to use at bedtime. The top priority is simple, foolproof operation. Second, she wants volume limits to protect hearing. Battery life should last several nights. Storage can be small for bedtime stories and songs. Durability matters for occasional drops. Budget target is $40 with a hard cap of $70.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[very simple, foolproof operation]].",
+        "I need [[safe volume limits]].",
+        "Battery life should [[last several nights]].",
+        "Storage only needs to [[hold bedtime audio]].",
+        "It should be [[durable for a child]].",
+        "I don\u2019t need [[extra features]].",
+        "I\u2019m budgeting [[around $40 and under $70]]."
+      ]
+    },
+    {
+      "id": "mp3 player_074",
+      "gender": "male",
+      "background": "Cyclist commuting daily who wants a lightweight music solution without using a phone.",
+      "ground_truth_need": "He wants an MP3 player for daily cycling commutes. The top priority is sweat resistance and stable operation during movement. Second, he wants easy, blind track control. Battery life should last several commutes. Storage needs are moderate. He prefers a lightweight device with a secure fit. Budget target is $80 with a hard cap of $140.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[sweat-resistant performance while cycling]].",
+        "I need [[easy track control without looking]].",
+        "Battery life should [[last several commutes]].",
+        "Storage should [[handle my commute playlists]].",
+        "I want [[a lightweight, secure fit]].",
+        "I don\u2019t care about [[screens or visuals]].",
+        "I\u2019m aiming for [[around $80 and under $140]]."
+      ]
+    },
+    {
+      "id": "mp3 player_075",
+      "gender": "unspecified",
+      "background": "Office cleaner who listens to music for long stretches during after-hours shifts.",
+      "ground_truth_need": "They want an MP3 player for long cleaning shifts where continuous music helps pass time. The top priority is battery life that lasts an entire shift. Second, they want stable playback without crashes. Storage should support long playlists. Controls need to be simple and usable without looking. Budget target is $60 with a hard cap of $100.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[battery life that lasts a full shift]].",
+        "I need [[stable playback without crashes]].",
+        "Storage should [[handle long playlists]].",
+        "Controls must [[be easy to use without looking]].",
+        "I don\u2019t need [[Bluetooth or extras]].",
+        "I want [[simple, reliable hardware]].",
+        "I\u2019m budgeting [[around $60 and under $100]]."
+      ]
+    },
+    {
+      "id": "mp3 player_076",
+      "gender": "female",
+      "background": "Morning walker who listens to calming music and prefers minimal tech.",
+      "ground_truth_need": "She wants an MP3 player for peaceful morning walks. The top priority is simplicity, with no cluttered menus or notifications. Second, she wants good battery life so she doesn\u2019t have to charge often. Storage needs are small for curated playlists. Controls should be intuitive. Budget target is $50 with a hard cap of $90.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[simple, calm operation]].",
+        "I need [[battery life that lasts several days]].",
+        "Storage only needs to [[hold a few playlists]].",
+        "Controls should [[feel intuitive]].",
+        "I don\u2019t want [[extra features]].",
+        "I prefer [[a minimal design]].",
+        "I\u2019m aiming for [[around $50 and under $90]]."
+      ]
+    },
+    {
+      "id": "mp3 player_077",
+      "gender": "male",
+      "background": "Warehouse supervisor who wants a backup player for long shifts when his phone battery dies.",
+      "ground_truth_need": "He wants an MP3 player as a backup music device at work. The top priority is reliability so it works whenever needed. Second, he wants decent battery life that holds charge over time. Storage should support a basic music library. Controls should be simple. He doesn\u2019t care about Bluetooth. Budget target is $50 with a hard cap of $90.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My main priority is [[reliable operation as a backup device]].",
+        "I need [[battery life that holds charge over time]].",
+        "Storage should [[handle my basic music library]].",
+        "Controls must [[be simple and intuitive]].",
+        "I don\u2019t need [[Bluetooth features]].",
+        "I want [[a compact form factor]].",
+        "I\u2019m budgeting [[around $50 and under $90]]."
+      ]
+    },
+    {
+      "id": "mp3 player_078",
+      "gender": "female",
+      "background": "Language student who uses audio lessons during chores and commutes.",
+      "ground_truth_need": "She wants an MP3 player mainly for language-learning audio. The top priority is reliable resume playback so lessons continue where they stopped. Second, she wants clear organization by folders or courses. Battery life should last several days. Storage should handle many lesson files. Bluetooth is preferred. Budget target is $100 with a hard cap of $160.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[reliable resume playback for lessons]].",
+        "I need [[clear folder-based organization]].",
+        "Battery life should [[last several days]].",
+        "Storage must [[handle many lesson files]].",
+        "I prefer [[Bluetooth for earbuds]].",
+        "I don\u2019t want [[phone-like distractions]].",
+        "I\u2019m budgeting [[around $100 and under $160]]."
+      ]
+    },
+    {
+      "id": "mp3 player_079",
+      "gender": "unspecified",
+      "background": "Occasional traveler who wants offline entertainment on planes without relying on in-flight systems.",
+      "ground_truth_need": "They want an MP3 player for flights and occasional travel. The top priority is long battery life for flights without charging. Second, they want enough storage for music and podcasts offline. Controls should be simple and usable in tight spaces. Bluetooth is optional. Budget target is $80 with a hard cap of $140.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My main priority is [[battery life suitable for flights]].",
+        "I need [[enough storage for offline entertainment]].",
+        "Controls should [[work well in tight spaces]].",
+        "I prefer [[simple navigation]].",
+        "Bluetooth is [[nice but optional]].",
+        "I don\u2019t need [[extra smart features]].",
+        "I\u2019m aiming for [[around $80 and under $140]]."
+      ]
+    },
+    {
+      "id": "mp3 player_080",
+      "gender": "male",
+      "background": "Practical user who wants a dependable everyday music player without unnecessary complexity.",
+      "ground_truth_need": "He wants an MP3 player for everyday listening that just works. The top priority is overall reliability and consistent performance. Second, he wants a balance of battery life and storage for daily use. Controls should be simple and predictable. He prefers a non-Apple device and doesn\u2019t care about smart features. Budget target is $70 with a hard cap of $120.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[reliable, consistent performance]].",
+        "I want [[a good balance of battery life and storage]].",
+        "Controls should [[be simple and predictable]].",
+        "I prefer [[a non-Apple option]].",
+        "I don\u2019t need [[smart features or apps]].",
+        "I want [[a straightforward everyday device]].",
+        "I\u2019m aiming for [[around $70 and under $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_081",
+      "gender": "female",
+      "background": "Daily subway commuter who listens to playlists and podcasts to unwind after work.",
+      "ground_truth_need": "She wants a compact MP3 player for commuting so she can avoid draining her phone battery. Her top priority is long battery life that comfortably lasts several days of commuting. Second, she needs reliable Bluetooth pairing with wireless earbuds. Storage should be enough for music and podcasts offline, and navigation should be simple when standing on a train. She prefers a lightweight device that slips easily into a pocket. Budget-wise, she targets $90 with a hard cap at $150, and is willing to sacrifice advanced audio features to stay within budget.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[battery life that lasts several days of commuting]].",
+        "I need [[reliable Bluetooth for my wireless earbuds]].",
+        "Storage should [[handle music and podcasts offline]].",
+        "Navigation needs to [[be easy to use while standing or walking]].",
+        "I want [[a lightweight, pocket-friendly design]].",
+        "I don\u2019t need [[advanced audio tuning or smart features]].",
+        "I\u2019m aiming for [[around $90 and under $150]]."
+      ]
+    },
+    {
+      "id": "mp3 player_082",
+      "gender": "male",
+      "background": "Early-morning runner who values simplicity and minimal gear while exercising.",
+      "ground_truth_need": "He wants a no-frills MP3 player for running without the bulk of a smartphone. The most important requirement is a lightweight form factor that doesn\u2019t bounce or weigh him down. Second, he wants physical buttons so he can control playback without looking. Battery life should cover several runs, and storage only needs to handle workout playlists. He prefers wired earphones for simplicity. His budget target is $60 with a strict maximum of $110.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My top priority is [[a lightweight design that won\u2019t bounce while running]].",
+        "I need [[physical buttons for blind control]].",
+        "Battery life should [[last through several runs]].",
+        "Storage only needs to [[hold workout playlists]].",
+        "I prefer [[wired earphones over Bluetooth]].",
+        "I don\u2019t want [[screens or extra features]].",
+        "I\u2019m budgeting [[around $60 and under $110]]."
+      ]
+    },
+    {
+      "id": "mp3 player_083",
+      "gender": "unspecified",
+      "background": "Office employee who listens to music quietly while working at a desk.",
+      "ground_truth_need": "They want an MP3 player for desk use to play background music without distractions. The top priority is stable, uninterrupted playback that doesn\u2019t require frequent interaction. Second, they want quick access to playlists without complex menus. Battery life should last several days, though it may stay plugged in often. Storage needs are modest. They prefer a simple interface and no smart features. Budget target is $70 with a hard cap of $120.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[stable playback without interruptions]].",
+        "I want [[quick access to my playlists]].",
+        "Battery life should [[last several days]].",
+        "Storage only needs to [[handle background music]].",
+        "I prefer [[simple, uncluttered menus]].",
+        "I don\u2019t need [[any smart features]].",
+        "I\u2019m aiming for [[around $70 and under $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_084",
+      "gender": "female",
+      "background": "Outdoor fitness enthusiast who trains in all weather conditions.",
+      "ground_truth_need": "She wants an MP3 player for outdoor workouts where exposure to sweat and light rain is common. The top priority is water and sweat resistance so she doesn\u2019t worry about damage. Second, she needs a secure, comfortable fit that stays put during movement. Battery life should last multiple workouts, and controls must be usable mid-exercise. Storage needs are moderate. Budget target is $100 with a hard cap of $160.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My main requirement is [[resistance to sweat and light rain]].",
+        "It needs [[a secure, comfortable fit during workouts]].",
+        "Battery life should [[last multiple training sessions]].",
+        "Controls must [[be easy to use while moving]].",
+        "Storage should [[handle my workout playlists]].",
+        "I don\u2019t care about [[smart or streaming features]].",
+        "I\u2019m aiming for [[around $100 and under $160]]."
+      ]
+    },
+    {
+      "id": "mp3 player_085",
+      "gender": "male",
+      "background": "Long-haul commuter who prefers owned music over streaming services.",
+      "ground_truth_need": "He wants an MP3 player for long daily commutes, prioritizing dependable offline playback. The top priority is long battery life so he doesn\u2019t have to charge frequently. Second, he wants enough storage for a large personal music library. Controls should be simple and predictable. He prefers wired connections for reliability and doesn\u2019t want ecosystem lock-in. Budget target is $80 with a hard cap at $140.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My top priority is [[long battery life for extended commutes]].",
+        "I need [[a lot of storage for my music library]].",
+        "Controls should [[be simple and predictable]].",
+        "I prefer [[wired audio connections]].",
+        "I want [[offline playback without streaming]].",
+        "I avoid [[locked ecosystems]].",
+        "I\u2019m budgeting [[around $80 and under $140]]."
+      ]
+    },
+    {
+      "id": "mp3 player_086",
+      "gender": "female",
+      "background": "Caregiver who sets up simple audio devices for older family members.",
+      "ground_truth_need": "She needs an MP3 player for an older relative who listens to audiobooks daily. The most important requirement is very simple, intuitive controls. Second, it must support drag-and-drop file loading without special software. Battery life should last several days to reduce charging hassle. Storage can be modest but should handle long audiobooks. Durability matters for accidental drops. Budget target is $60 with a hard cap of $100.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[very simple, intuitive controls]].",
+        "It must allow [[drag-and-drop file loading]].",
+        "Battery life should [[last several days]].",
+        "Storage should [[handle long audiobooks]].",
+        "It should be [[durable for accidental drops]].",
+        "I don\u2019t need [[advanced features]].",
+        "I\u2019m aiming for [[around $60 and under $100]]."
+      ]
+    },
+    {
+      "id": "mp3 player_087",
+      "gender": "unspecified",
+      "background": "Student who studies in the library and wants uninterrupted background music.",
+      "ground_truth_need": "They want an MP3 player for long study sessions in quiet spaces. The top priority is silent, interruption-free operation with no notifications. Second, they need long battery life to avoid charging during study time. Storage should hold calming playlists and ambient tracks. Controls should be quiet and simple. Budget target is $50 with a hard cap of $90.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[silent, interruption-free operation]].",
+        "I need [[long battery life for extended study sessions]].",
+        "Storage should [[hold ambient and focus playlists]].",
+        "Controls must [[be quiet and unobtrusive]].",
+        "I don\u2019t need [[extra features or apps]].",
+        "I prefer [[a simple, focused design]].",
+        "I\u2019m budgeting [[around $50 and under $90]]."
+      ]
+    },
+    {
+      "id": "mp3 player_088",
+      "gender": "male",
+      "background": "Home workshop hobbyist who listens to music while building and repairing projects.",
+      "ground_truth_need": "He wants an MP3 player for use in a dusty workshop environment. The top priority is rugged durability to survive drops and debris. Second, he wants loud, clear audio output to hear over tools. Battery life should last most of a workday. Storage needs are moderate for long playlists. Controls should be physical and easy to use. Budget target is $70 with a hard cap of $120.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My top priority is [[rugged durability for a workshop environment]].",
+        "I need [[loud, clear audio output]].",
+        "Battery life should [[last most of a workday]].",
+        "Storage should [[handle long playlists]].",
+        "Controls must [[be physical and easy to use]].",
+        "I don\u2019t need [[Bluetooth or smart features]].",
+        "I\u2019m aiming for [[around $70 and under $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_089",
+      "gender": "female",
+      "background": "Traveler who takes long flights and wants offline entertainment without using a phone.",
+      "ground_truth_need": "She wants an MP3 player mainly for flights and travel days. The top priority is battery life that can last long-haul flights without charging. Second, she wants enough storage for music and podcasts offline. Controls should be simple and usable in tight spaces. Bluetooth is preferred but not essential. Budget target is $90 with a hard cap of $150.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[battery life suitable for long flights]].",
+        "I need [[enough storage for offline music and podcasts]].",
+        "Controls should [[work well in cramped spaces]].",
+        "I prefer [[simple navigation]].",
+        "Bluetooth is [[nice but optional]].",
+        "I don\u2019t need [[streaming or smart features]].",
+        "I\u2019m budgeting [[around $90 and under $150]]."
+      ]
+    },
+    {
+      "id": "mp3 player_090",
+      "gender": "unspecified",
+      "background": "Casual listener who wants a basic backup device in case their phone battery runs out.",
+      "ground_truth_need": "They want a small MP3 player as a backup music option. The top priority is reliability so it works whenever needed. Second, they want decent battery life that holds charge even when unused for a while. Storage should support a basic music library. Controls should be intuitive. Budget target is $50 with a hard cap of $100.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My main priority is [[reliable operation as a backup device]].",
+        "I need [[battery life that holds charge over time]].",
+        "Storage should [[handle a basic music library]].",
+        "Controls must [[be intuitive and simple]].",
+        "I don\u2019t need [[Bluetooth or extra features]].",
+        "I want [[a compact, easy-to-store device]].",
+        "I\u2019m aiming for [[around $50 and under $100]]."
+      ]
+    },
+    {
+      "id": "mp3 player_091",
+      "gender": "male",
+      "background": "Audiobook fan who listens during daily chores and hates losing track position.",
+      "ground_truth_need": "He wants an MP3 player primarily for audiobooks at home and while walking. The top priority is reliable bookmarking and resume playback. Second, he needs easy rewind and skip controls. Battery life should last several days. Storage must handle large audiobook files. Bluetooth is optional. Budget target is $100 with a hard cap of $170.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[reliable bookmarking so I never lose my place]].",
+        "I need [[easy rewind and skip controls]].",
+        "Battery life should [[last several days]].",
+        "Storage must [[handle large audiobook files]].",
+        "Bluetooth is [[nice but optional]].",
+        "I don\u2019t want [[phone-like distractions]].",
+        "I\u2019m budgeting [[around $100 and under $170]]."
+      ]
+    },
+    {
+      "id": "mp3 player_092",
+      "gender": "female",
+      "background": "Minimalist who wants a calm, single-purpose music device.",
+      "ground_truth_need": "She wants an MP3 player that does only one thing: play music. The top priority is a distraction-free experience with no apps, notifications, or internet features. Second, she wants long battery life so she doesn\u2019t think about charging. Storage should handle curated playlists. Controls should be tactile and simple. Budget target is $80 with a hard cap of $140.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[a distraction-free, music-only experience]].",
+        "I need [[long battery life with infrequent charging]].",
+        "Storage should [[handle my curated playlists]].",
+        "Controls must [[be tactile and simple]].",
+        "I don\u2019t want [[apps or internet features]].",
+        "I prefer [[a calm, minimal design]].",
+        "I\u2019m aiming for [[around $80 and under $140]]."
+      ]
+    },
+    {
+      "id": "mp3 player_093",
+      "gender": "unspecified",
+      "background": "Swimmer who trains casually and wants music during pool workouts.",
+      "ground_truth_need": "They want a waterproof MP3 player for pool use a few times a week. The top priority is reliable waterproofing suitable for repeated submersion. Second, they need compatible waterproof earphones that stay secure. Battery life should cover several swim sessions. Storage needs are moderate. They don\u2019t care about premium sound or screens. Budget target is $100 with a hard cap of $160.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The dealbreaker is [[waterproofing suitable for regular pool use]].",
+        "It must work with [[secure waterproof earphones]].",
+        "Battery life should [[cover several swim sessions]].",
+        "Storage should [[handle my swim playlists]].",
+        "Controls need to [[be simple and reliable]].",
+        "I don\u2019t need [[fancy sound features]].",
+        "I\u2019m budgeting [[around $100 and under $160]]."
+      ]
+    },
+    {
+      "id": "mp3 player_094",
+      "gender": "male",
+      "background": "DIY car owner who listens to music through an older stereo system.",
+      "ground_truth_need": "He wants an MP3 player for use in an older car without modern infotainment. The top priority is compatibility with older car audio connections. Second, he wants stable, noise-free playback. Storage should handle road-trip playlists. Battery life is not critical since it stays plugged in. Controls should be simple and safe to use while parked. Budget target is $60 with a hard cap of $110.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[compatibility with older car audio systems]].",
+        "I need [[stable, noise-free playback]].",
+        "Storage should [[handle road-trip playlists]].",
+        "Battery life [[isn\u2019t important since it stays plugged in]].",
+        "Controls should [[be simple and predictable]].",
+        "I don\u2019t need [[smart or streaming features]].",
+        "I\u2019m aiming for [[around $60 and under $110]]."
+      ]
+    },
+    {
+      "id": "mp3 player_095",
+      "gender": "female",
+      "background": "Jogger who alternates between treadmill workouts and outdoor runs.",
+      "ground_truth_need": "She wants an MP3 player that works for both gym and outdoor running. The top priority is sweat resistance so it doesn\u2019t fail during workouts. Second, she wants a lightweight, comfortable device that doesn\u2019t bounce. Battery life should last several workouts. Controls need to be usable while moving. Storage needs are moderate. Budget target is $90 with a hard cap of $150.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[sweat-resistant performance during workouts]].",
+        "I need [[a lightweight, comfortable design]].",
+        "Battery life should [[last several workouts]].",
+        "Controls must [[be usable while running]].",
+        "Storage should [[handle my workout playlists]].",
+        "I don\u2019t need [[advanced smart features]].",
+        "I\u2019m budgeting [[around $90 and under $150]]."
+      ]
+    },
+    {
+      "id": "mp3 player_096",
+      "gender": "unspecified",
+      "background": "Podcast listener who queues long episodes for daily errands and chores.",
+      "ground_truth_need": "They want an MP3 player mainly for podcasts. The top priority is good playback controls for long audio, including skip intervals and resume. Second, they want reliable battery life that lasts several days. Storage should handle many episodes offline. Bluetooth is preferred. Budget target is $100 with a hard cap of $160.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "The most important thing is [[good controls for long podcast episodes]].",
+        "I need [[reliable resume playback]].",
+        "Battery life should [[last several days]].",
+        "Storage should [[handle many podcast episodes]].",
+        "I prefer [[Bluetooth for earbuds]].",
+        "I don\u2019t want [[phone-like distractions]].",
+        "I\u2019m aiming for [[around $100 and under $160]]."
+      ]
+    },
+    {
+      "id": "mp3 player_097",
+      "gender": "male",
+      "background": "Runner who prefers FM radio over playlists during long training runs.",
+      "ground_truth_need": "He wants an MP3 player for running that includes FM radio. The top priority is a reliable radio tuner with good reception while moving. Second, he wants a lightweight design that stays comfortable during long runs. Battery life should last at least a day of training. Storage needs are modest for backup music. Budget target is $80 with a hard cap of $140.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "My main priority is [[a reliable FM radio for running]].",
+        "I need [[a lightweight, comfortable design]].",
+        "Battery life should [[last a full day of training]].",
+        "Storage only needs to [[handle backup music]].",
+        "Controls must [[be usable while moving]].",
+        "I don\u2019t need [[Bluetooth or smart features]].",
+        "I\u2019m budgeting [[around $80 and under $140]]."
+      ]
+    },
+    {
+      "id": "mp3 player_098",
+      "gender": "female",
+      "background": "Parent who wants a simple, durable music player for a child\u2019s backpack.",
+      "ground_truth_need": "She wants an MP3 player for a child to carry to school. The top priority is durability so it survives drops and rough handling. Second, she wants simple, intuitive controls suitable for a child. Battery life should last several days. Storage can be small for a few playlists. Volume limits are preferred. Budget target is $40 with a hard cap of $70.",
+      "context_trail": [
+        "I need an mp3 player.",
+        "The most important thing is [[durability for drops and rough handling]].",
+        "I need [[simple, child-friendly controls]].",
+        "Battery life should [[last several days]].",
+        "Storage only needs to [[hold a few playlists]].",
+        "I\u2019d like [[safe volume limits]].",
+        "I don\u2019t need [[extra features]].",
+        "I\u2019m aiming for [[around $40 and under $70]]."
+      ]
+    },
+    {
+      "id": "mp3 player_099",
+      "gender": "unspecified",
+      "background": "Older adult replacing a broken device and wanting something familiar and easy.",
+      "ground_truth_need": "They want an MP3 player similar to older models they\u2019re used to. The top priority is a familiar, easy-to-understand interface. Second, they want dependable playback without glitches. Battery life should last several days. Storage should handle a moderate music library. They prefer wired headphones. Budget target is $70 with a hard cap of $120.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[a familiar, easy-to-understand interface]].",
+        "I need [[dependable playback without glitches]].",
+        "Battery life should [[last several days]].",
+        "Storage should [[handle my music library]].",
+        "I prefer [[wired headphones]].",
+        "I don\u2019t want [[modern phone-like features]].",
+        "I\u2019m budgeting [[around $70 and under $120]]."
+      ]
+    },
+    {
+      "id": "mp3 player_100",
+      "gender": "male",
+      "background": "Practical buyer who wants a single dependable music player for everyday use.",
+      "ground_truth_need": "He wants an MP3 player that works reliably for everyday listening. The top priority is overall reliability and build quality so it doesn\u2019t fail prematurely. Second, he wants a good balance of battery life and storage for daily use. Controls should be straightforward and predictable. He prefers a non-Apple device and doesn\u2019t care about smart features. Budget target is $80 with a hard cap of $140.",
+      "context_trail": [
+        "I\u2019m looking for an mp3 player.",
+        "My main priority is [[overall reliability and solid build quality]].",
+        "I want [[a good balance of battery life and storage]].",
+        "Controls should [[be straightforward and predictable]].",
+        "I prefer [[a non-Apple option]].",
+        "I don\u2019t need [[smart features or apps]].",
+        "I want [[a dependable everyday device]].",
+        "I\u2019m aiming for [[around $80 and under $140]]."
+      ]
+    }
+  ]
+}

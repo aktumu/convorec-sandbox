@@ -1,0 +1,1604 @@
+{
+  "personas": [
+    {
+      "id": "mattress_001",
+      "gender": "female",
+      "background": "Mid-career professional sharing a bedroom with a partner in a warm apartment, sensitive to sleep quality and long workdays.",
+      "ground_truth_need": "She needs a queen mattress for nightly use with a partner, prioritizing temperature regulation above all else because she sleeps hot year-round. Motion isolation matters next to avoid being woken by partner movement. Budget is important but flexible; she targets $1,200 and will not exceed $1,500 if durability and cooling are convincing. She prefers medium firmness that supports side and back sleeping without pressure points. She dislikes all-foam beds that trap heat and avoids strong chemical odors. Edge support is a minor preference, while brand prestige is largely irrelevant.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main issue is that [[I sleep very hot and need strong cooling performance]].",
+        "I also really need [[good motion isolation so my partner doesn\u2019t wake me up]].",
+        "I\u2019m aiming to stay [[around $1,200 and absolutely under $1,500]].",
+        "I prefer [[a medium firmness that works for side and back sleeping]].",
+        "I want to avoid [[all-foam mattresses that trap heat]].",
+        "I\u2019ve had bad experiences with [[strong chemical smells off new beds]].",
+        "Having [[decent edge support]] would be nice but not critical."
+      ]
+    },
+    {
+      "id": "mattress_002",
+      "gender": "male",
+      "background": "Recent college graduate moving into a first solo apartment after relocating for a new job.",
+      "ground_truth_need": "He wants a full-size mattress to replace an old childhood bed, with budget as the primary constraint due to early-career finances. His target spend is $500 with a hard cap of $650. He wants something that will last at least three to four years without sagging. Firmness should be on the firmer side to support stomach sleeping. Noise matters because the mattress will sit on a slatted frame. Cooling is a mild preference, while brand names and luxury materials are unimportant.",
+      "context_trail": [
+        "I need a new mattress.",
+        "The biggest factor for me is [[keeping the price under $650]].",
+        "I need [[something that won\u2019t sag badly within a few years]].",
+        "I sleep on my stomach so [[a firmer feel is important]].",
+        "It needs to be [[quiet on a slatted bed frame]].",
+        "I\u2019d prefer [[a full size that fits a small bedroom]].",
+        "I don\u2019t want [[overly plush or pillow-top designs]].",
+        "Some [[basic cooling would be nice]] but it\u2019s not essential."
+      ]
+    },
+    {
+      "id": "mattress_003",
+      "gender": "non-binary",
+      "background": "Remote worker with chronic back discomfort who spends long hours seated during the day.",
+      "ground_truth_need": "They are seeking a queen mattress that prioritizes spinal support to manage lower back pain, making firmness and support the top priority. Latex or hybrid constructions are preferred for resilience. Budget is mid-range, targeting $1,800 with a firm ceiling at $2,200 if pain relief is clear. They need durability over at least seven years. Heat neutrality matters but is secondary. They dislike memory foam sinkage and want minimal motion transfer, though they sleep alone.",
+      "context_trail": [
+        "I\u2019m shopping for a mattress.",
+        "My top priority is [[strong spinal support for back pain]].",
+        "I\u2019m specifically interested in [[latex or hybrid construction]].",
+        "My budget is [[around $1,800 with a hard max of $2,200]].",
+        "I need [[something that holds up for many years]].",
+        "I want to avoid [[that deep memory foam sinking feeling]].",
+        "I\u2019d like [[neutral temperature performance]].",
+        "Some [[motion isolation is nice but not essential]]."
+      ]
+    },
+    {
+      "id": "mattress_004",
+      "gender": "female",
+      "background": "Parent of a young child, concerned about spills, allergens, and practical home maintenance.",
+      "ground_truth_need": "She needs a twin mattress for a child\u2019s room, with durability and easy maintenance as the top drivers. Budget is constrained, targeting $300 and not exceeding $400. Waterproof compatibility with a protector is essential. The mattress should be medium-firm to support growth and avoid sagging. Chemical safety and low odor are important. Cooling, luxury feel, and brand reputation are secondary considerations.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "The most important thing is [[durability that can handle kid use]].",
+        "I need to keep it [[under $400 total]].",
+        "It has to work well with [[a waterproof protector]].",
+        "I want [[medium-firm support for a growing child]].",
+        "I\u2019m concerned about [[low chemical odor and safety]].",
+        "I\u2019d prefer [[materials that don\u2019t trigger allergies]].",
+        "Anything [[extra plush or fancy isn\u2019t necessary]]."
+      ]
+    },
+    {
+      "id": "mattress_005",
+      "gender": "male",
+      "background": "Tall side sleeper living in a hot climate with no central air conditioning.",
+      "ground_truth_need": "He wants a queen mattress that stays cool in warm conditions, making temperature regulation the primary requirement. Size and pressure relief for shoulders and hips come next due to side sleeping and height. Budget is moderate, aiming for $1,000 with a maximum of $1,300. He prefers hybrid designs with breathable materials. Durability over five years matters, while brand reputation and aesthetics are low priority.",
+      "context_trail": [
+        "I want to buy a mattress.",
+        "My biggest need is [[a mattress that stays cool at night]].",
+        "As a side sleeper, I need [[good pressure relief for shoulders and hips]].",
+        "I\u2019m looking to spend [[about $1,000 and no more than $1,300]].",
+        "I prefer [[hybrid designs with airflow]].",
+        "It should be [[comfortable for a tall sleeper]].",
+        "I want [[reasonable durability over several years]].",
+        "I don\u2019t really care about [[brand prestige or looks]]."
+      ]
+    },
+    {
+      "id": "mattress_006",
+      "gender": "female",
+      "background": "Couple furnishing a new shared apartment and upgrading from mismatched old furniture.",
+      "ground_truth_need": "She and her partner need a king mattress that balances two different firmness preferences, making adaptability the key concern. Budget is secondary but defined, targeting $1,600 with a hard cap at $2,000. Motion isolation matters due to different schedules. They want something they can try risk-free, valuing return policies. Cooling is a moderate preference. Long-term durability is desired but not strictly BIFL.",
+      "context_trail": [
+        "We\u2019re looking for a mattress.",
+        "The hardest part is [[balancing two different firmness preferences]].",
+        "We want to stay [[under $2,000 total]].",
+        "[[Good motion isolation]] is important for our schedules.",
+        "We really want [[a solid trial or return policy]].",
+        "Some [[cooling features would help]].",
+        "We\u2019d like [[something that lasts several years]].",
+        "Brand name matters [[less than comfort and flexibility]]."
+      ]
+    },
+    {
+      "id": "mattress_007",
+      "gender": "male",
+      "background": "Older adult with joint stiffness who values routine and consistent sleep surfaces.",
+      "ground_truth_need": "He needs a firm queen mattress that maintains its feel over time, with firmness consistency as the top priority. He dislikes mattresses that soften quickly. Budget is flexible, targeting $2,000 and stretching to $2,500 if longevity is proven. Latex is preferred for resilience. He wants minimal motion transfer and low noise. Cooling is less important, as he sleeps cold.",
+      "context_trail": [
+        "I\u2019m searching for a mattress.",
+        "My main requirement is [[a consistently firm feel over time]].",
+        "I\u2019m interested in [[latex for long-term resilience]].",
+        "I can spend [[up to $2,500 if it truly lasts]].",
+        "I want to avoid [[beds that soften after a year]].",
+        "[[Low motion transfer]] is important to me.",
+        "I also need [[a quiet mattress when moving]].",
+        "Cooling matters [[very little since I sleep cold]]."
+      ]
+    },
+    {
+      "id": "mattress_008",
+      "gender": "unspecified",
+      "background": "Apartment renter planning to move again within a few years and minimizing long-term commitments.",
+      "ground_truth_need": "They want a queen mattress that offers good value without long-term investment, making budget the top concern. Target spend is $600 with a hard cap at $800. It should be comfortable enough for back and side sleeping and last about five years. Lightweight construction is preferred for future moves. Noise and edge support matter somewhat. Premium materials and luxury branding are unnecessary.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top concern is [[keeping costs as low as possible]].",
+        "I want to stay [[under $800 all in]].",
+        "It should be [[comfortable for back and side sleeping]].",
+        "I only need it to [[last around five years]].",
+        "I\u2019d prefer [[a lighter mattress for moving]].",
+        "I want to avoid [[noisy springs or squeaks]].",
+        "I don\u2019t care about [[luxury branding]]."
+      ]
+    },
+    {
+      "id": "mattress_009",
+      "gender": "female",
+      "background": "Health-conscious shopper attentive to materials and environmental impact in home purchases.",
+      "ground_truth_need": "She is looking for a queen mattress made with non-toxic, low-VOC materials, making material safety the primary driver. Organic or natural components are preferred. Budget is moderate, aiming for $2,000 with a ceiling of $2,400. Comfort should be medium with gentle contouring. She wants durability and transparent sourcing. Cooling and motion isolation are secondary but welcome.",
+      "context_trail": [
+        "I want to buy a mattress.",
+        "My biggest concern is [[non-toxic, low-VOC materials]].",
+        "I prefer [[organic or natural components]].",
+        "My budget is [[around $2,000 and under $2,400]].",
+        "I want [[medium comfort with light contouring]].",
+        "Durability and [[transparent sourcing]] matter to me.",
+        "Some [[cooling would be helpful]].",
+        "[[Motion isolation]] is a nice bonus."
+      ]
+    },
+    {
+      "id": "mattress_010",
+      "gender": "male",
+      "background": "Light sleeper sharing a bed with a restless partner and an early morning schedule.",
+      "ground_truth_need": "He needs a queen mattress with excellent motion isolation as the top priority to avoid sleep disruptions. Comfort should be medium-soft for side sleeping. Budget is mid-range, targeting $1,300 with a hard cap at $1,600. Foam or hybrid designs are acceptable if motion control is strong. He wants low noise and minimal bounce. Cooling is moderately important.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "The most important thing is [[excellent motion isolation]].",
+        "I prefer [[a medium-soft feel for side sleeping]].",
+        "I\u2019m aiming for [[$1,300 and no more than $1,600]].",
+        "I want to avoid [[bouncy or springy surfaces]].",
+        "[[Low noise when moving]] matters a lot.",
+        "I\u2019m open to [[foam or hybrid designs]].",
+        "Some [[cooling support would help]]."
+      ]
+    },
+    {
+      "id": "mattress_011",
+      "gender": "female",
+      "background": "Graduate student managing stress and irregular sleep schedules on a limited income.",
+      "ground_truth_need": "She wants a full mattress that balances comfort and affordability, with budget as the primary constraint. Target spend is $400 with a strict maximum of $550. She needs decent support for back sleeping and minimal sagging over three to four years. Easy online ordering and delivery matter. Cooling is a minor preference, and brand reputation is largely irrelevant.",
+      "context_trail": [
+        "I need a mattress.",
+        "My biggest limitation is [[keeping it affordable]].",
+        "I need to stay [[under $550 total]].",
+        "It should provide [[good back support]].",
+        "I want [[minimal sagging for a few years]].",
+        "[[Easy online ordering]] is important.",
+        "Some [[cooling would be nice]].",
+        "I don\u2019t care much about [[brand names]]."
+      ]
+    },
+    {
+      "id": "mattress_012",
+      "gender": "male",
+      "background": "Athletic individual experiencing muscle soreness and recovery needs after training.",
+      "ground_truth_need": "He is seeking a queen mattress that offers pressure relief and support for muscle recovery, making comfort and contouring the top priority. Medium firmness with responsive support is ideal. Budget is flexible, targeting $1,500 with a cap at $2,000. Cooling matters due to night sweating. Durability and edge support are secondary concerns.",
+      "context_trail": [
+        "I\u2019m shopping for a mattress.",
+        "My top priority is [[pressure relief for muscle recovery]].",
+        "I want [[medium firmness with responsive support]].",
+        "I plan to spend [[around $1,500 and under $2,000]].",
+        "[[Cooling performance]] matters because I sweat at night.",
+        "I need [[consistent support over time]].",
+        "[[Edge support]] would be helpful.",
+        "I\u2019m flexible on [[materials and brand]]."
+      ]
+    },
+    {
+      "id": "mattress_013",
+      "gender": "unspecified",
+      "background": "Homeowner replacing a worn-out mattress after years of use and dissatisfaction.",
+      "ground_truth_need": "They want a queen mattress that will not sag prematurely, making durability the primary concern. Budget is planned, targeting $1,400 with a maximum of $1,800. Firmness should be medium-firm for mixed sleeping positions. They are skeptical of flashy marketing and prefer proven constructions. Cooling and motion isolation are secondary needs.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main concern is [[long-term durability without sagging]].",
+        "I want to stay [[under $1,800]].",
+        "I prefer [[medium-firm support]].",
+        "I\u2019m wary of [[overhyped marketing claims]].",
+        "I want [[proven construction methods]].",
+        "[[Cooling features]] are a plus.",
+        "[[Motion isolation]] is helpful but secondary."
+      ]
+    },
+    {
+      "id": "mattress_014",
+      "gender": "female",
+      "background": "Partnered sleeper with allergies and sensitivity to dust and fabrics.",
+      "ground_truth_need": "She needs a queen mattress that minimizes allergens, making hypoallergenic properties the top priority. Materials should resist dust mites and mold. Budget is moderate, targeting $1,200 with a hard cap at $1,500. Comfort should be medium. She prefers removable or compatible protectors. Cooling and motion isolation are lower priorities.",
+      "context_trail": [
+        "I\u2019m looking to buy a mattress.",
+        "My biggest concern is [[hypoallergenic materials]].",
+        "I need [[resistance to dust mites and mold]].",
+        "My budget is [[around $1,200 and under $1,500]].",
+        "I want [[medium comfort]].",
+        "It should work well with [[a removable protector]].",
+        "[[Cooling]] would be helpful.",
+        "[[Motion isolation]] is less important."
+      ]
+    },
+    {
+      "id": "mattress_015",
+      "gender": "male",
+      "background": "Frequent mover who relocates every few years for contract-based work.",
+      "ground_truth_need": "He wants a queen mattress that is easy to move and replace, making portability and price the top concerns. Target budget is $700 with a strict cap at $900. Comfort should be acceptable for back sleeping. He prefers boxed mattresses. Durability beyond five years is unnecessary. Cooling and edge support are minor considerations.",
+      "context_trail": [
+        "I need a mattress.",
+        "The most important thing is [[easy portability for moving]].",
+        "I need to keep it [[under $900]].",
+        "I prefer [[boxed mattresses for transport]].",
+        "It should be [[comfortable for back sleeping]].",
+        "I only need [[short- to mid-term durability]].",
+        "Some [[cooling is nice]].",
+        "[[Edge support]] isn\u2019t a big deal."
+      ]
+    },
+    {
+      "id": "mattress_016",
+      "gender": "female",
+      "background": "Lightweight sleeper frustrated by mattresses that feel too firm and unyielding.",
+      "ground_truth_need": "She is seeking a queen mattress with softness and pressure relief as the top priority. Plush comfort without bottoming out is key. Budget is flexible, targeting $1,300 with a cap at $1,700. She prefers foam or hybrid with cushioning. Durability is important but secondary to comfort. Cooling is mildly important.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[a soft, pressure-relieving feel]].",
+        "I don\u2019t want [[anything that feels too firm]].",
+        "I\u2019m budgeting [[around $1,300 up to $1,700]].",
+        "I prefer [[foam or cushioned hybrids]].",
+        "I still want [[reasonable durability]].",
+        "[[Cooling]] would help.",
+        "I\u2019m flexible on [[brand choice]]."
+      ]
+    },
+    {
+      "id": "mattress_017",
+      "gender": "male",
+      "background": "Married homeowner prioritizing long-term value and reduced replacement cycles.",
+      "ground_truth_need": "He wants a king mattress intended to last a decade or more, making longevity the primary requirement. Construction quality and materials matter more than price. Budget target is $2,200 with a maximum of $2,800. Firmness should be medium-firm. He prefers well-reviewed, established designs. Cooling and motion isolation are secondary.",
+      "context_trail": [
+        "I\u2019m shopping for a mattress.",
+        "My main goal is [[very long-term durability]].",
+        "I care a lot about [[construction quality and materials]].",
+        "I\u2019m willing to spend [[up to $2,800]].",
+        "I prefer [[medium-firm support]].",
+        "I trust [[well-reviewed established designs]].",
+        "[[Cooling features]] are a bonus.",
+        "[[Motion isolation]] is helpful but not critical."
+      ]
+    },
+    {
+      "id": "mattress_018",
+      "gender": "female",
+      "background": "Sleeper with chronic insomnia who values comfort experimentation and low-risk purchases.",
+      "ground_truth_need": "She needs a queen mattress that allows trial and adjustment, making risk-free returns the top priority. Comfort should be adaptable, leaning medium. Budget is secondary, targeting $1,400 with a cap at $1,800. She wants low pressure points and minimal heat retention. Durability is important but less critical than finding the right feel.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "The most important thing is [[a generous trial and return policy]].",
+        "I want [[adaptable medium comfort]].",
+        "I plan to spend [[around $1,400 and under $1,800]].",
+        "I need [[low pressure points]].",
+        "I want to avoid [[heat buildup]].",
+        "[[Decent durability]] matters.",
+        "Brand reputation is [[secondary to comfort]]."
+      ]
+    },
+    {
+      "id": "mattress_019",
+      "gender": "unspecified",
+      "background": "Guest room setup for visiting family members of varying ages and preferences.",
+      "ground_truth_need": "They want a queen mattress that appeals to a wide range of sleepers, making versatility the top priority. Medium firmness is preferred. Budget is controlled, targeting $800 with a maximum of $1,000. Durability should be adequate for occasional use. Easy maintenance matters. Cooling, luxury feel, and advanced features are low priorities.",
+      "context_trail": [
+        "I need a mattress.",
+        "The main goal is [[broad comfort for many sleepers]].",
+        "I\u2019m looking for [[medium firmness]].",
+        "I want to stay [[under $1,000]].",
+        "It only needs [[moderate durability for guest use]].",
+        "[[Easy maintenance]] is important.",
+        "[[Cooling]] isn\u2019t critical.",
+        "I don\u2019t need [[luxury features]]."
+      ]
+    },
+    {
+      "id": "mattress_020",
+      "gender": "male",
+      "background": "Tech-savvy shopper overwhelmed by online mattress options and conflicting reviews.",
+      "ground_truth_need": "He wants a queen mattress with clear value and transparency, making trustworthiness the primary concern. Budget is mid-range, targeting $1,100 with a cap at $1,400. Comfort should be medium. He wants straightforward specs and honest reviews. Durability and cooling are secondary, while brand hype is actively disliked.",
+      "context_trail": [
+        "I\u2019m looking to buy a mattress.",
+        "My biggest concern is [[clear, trustworthy information]].",
+        "I want to avoid [[overhyped or misleading brands]].",
+        "I\u2019m budgeting [[around $1,100 up to $1,400]].",
+        "I\u2019m looking for [[medium comfort]].",
+        "[[Straightforward specs]] matter to me.",
+        "[[Durability]] is important but secondary.",
+        "Some [[cooling features]] would be nice."
+      ]
+    },
+    {
+      "id": "mattress_021",
+      "gender": "female",
+      "background": "Urban renter upgrading a bed setup for better sleep while sharing a small bedroom with a partner and a pet.",
+      "ground_truth_need": "She needs a queen mattress that reduces motion disturbance because she wakes easily when her partner shifts and the cat jumps up. Cooling matters because the room runs warm, but it\u2019s secondary to motion control. She wants medium firmness for mostly side sleeping, with enough support to avoid back soreness. Budget is important: she\u2019s targeting $1,000 and will not exceed $1,300 even if the bed has premium features. She prefers a hybrid feel over slow-sinking foam and dislikes strong off-gassing smells. :contentReference[oaicite:0]{index=0}",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[excellent motion isolation]].",
+        "I need [[a medium feel for side sleeping comfort]].",
+        "I want to keep it [[around $1,000 and under $1,300]].",
+        "I\u2019d prefer [[a hybrid feel instead of deep foam sink]].",
+        "I also need [[decent cooling since my room runs warm]].",
+        "I\u2019m trying to avoid [[strong chemical odors when it\u2019s new]].",
+        "[[Solid edge support]] would be nice but not a dealbreaker."
+      ]
+    },
+    {
+      "id": "mattress_022",
+      "gender": "male",
+      "background": "Budget-focused early-career worker furnishing a first apartment and trying to avoid expensive long-term purchases.",
+      "ground_truth_need": "He wants a queen mattress that\u2019s supportive and won\u2019t quickly form a dip, but he\u2019s primarily constrained by price. He\u2019s targeting $450 and has a hard cap of $600. He prefers a firmer feel for back sleeping and occasional stomach sleeping. The mattress will go on a slatted frame, so he wants minimal squeaking or bounce. He expects to use it for about five years and then upgrade, so lifetime durability is not required. He dislikes overly plush pillow-top styles.",
+      "context_trail": [
+        "I need a mattress.",
+        "The biggest factor is [[staying under $600]].",
+        "I want [[a firmer feel for better support]].",
+        "I need [[something that won\u2019t develop a big dip quickly]].",
+        "It should be [[quiet on a slatted frame]].",
+        "I only need [[about five years of use]].",
+        "I want to avoid [[overly plush pillow-top designs]].",
+        "I\u2019m fine with [[simple materials as long as it works]]."
+      ]
+    },
+    {
+      "id": "mattress_023",
+      "gender": "non-binary",
+      "background": "Homeowner with a history of shoulder pain who sleeps primarily on one side and values consistent comfort.",
+      "ground_truth_need": "They need a queen mattress with strong pressure relief at the shoulder and hip as the top priority to reduce nighttime pain. Support should be medium to medium-soft, but still stable enough to avoid spine misalignment. Budget is flexible: target $1,700 with a hard maximum of $2,200 if the pressure relief is clearly better. They prefer responsive materials like latex or a cushioned hybrid and dislike slow-response foam that feels \u201cstuck.\u201d Cooling is helpful but less important than pain reduction.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main priority is [[pressure relief for shoulder pain]].",
+        "I prefer [[medium to medium-soft comfort]].",
+        "My budget is [[around $1,700 and no more than $2,200]].",
+        "I\u2019d like [[latex or a responsive hybrid feel]].",
+        "I want to avoid [[slow foam that makes me feel stuck]].",
+        "[[Cooling]] would help but isn\u2019t the main issue.",
+        "I still need [[stable support so my spine stays aligned]]."
+      ]
+    },
+    {
+      "id": "mattress_024",
+      "gender": "female",
+      "background": "Couple setting up a guest room that needs to work for visiting relatives of different ages and sleep styles.",
+      "ground_truth_need": "She needs a queen mattress for a guest room where different people will sleep, so broad comfort is the top priority. Medium firmness is preferred to suit most guests. Budget matters because it\u2019s not the primary bed: target $700 with a maximum of $950. Durability should be adequate for occasional use without noticeable sagging. She wants easy delivery and setup. Cooling and luxury materials are low priority, and she doesn\u2019t care about brand prestige.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "The main goal is [[comfortable for a wide range of guests]].",
+        "I\u2019m aiming for [[a medium firmness]].",
+        "I need to keep it [[under $950]].",
+        "It should have [[decent durability for occasional use]].",
+        "I\u2019d like [[easy delivery and setup]].",
+        "[[Cooling]] is not a major concern.",
+        "I don\u2019t care about [[premium branding]]."
+      ]
+    },
+    {
+      "id": "mattress_025",
+      "gender": "male",
+      "background": "Hot sleeper in a humid region who relies on fans at night and struggles with sweaty sleep.",
+      "ground_truth_need": "He wants a queen mattress that sleeps cool above all else, because overheating wakes him repeatedly. He prefers breathable construction, ideally a hybrid with coils for airflow. Budget is secondary but bounded: target $1,200 with a hard cap at $1,500. He sleeps mostly on his back and side and wants medium-firm support without a marshmallow feel. He dislikes memory foam heat retention and wants a surface that feels temperature-neutral. Motion isolation is a minor preference since he sleeps alone.",
+      "context_trail": [
+        "I need a mattress.",
+        "My number one need is [[strong cooling and airflow]].",
+        "I\u2019d prefer [[a coil-based hybrid design]].",
+        "I\u2019m trying to stay [[around $1,200 and under $1,500]].",
+        "I want [[medium-firm support for back and side sleeping]].",
+        "I want to avoid [[heat-trapping memory foam]].",
+        "I prefer [[a temperature-neutral surface feel]].",
+        "[[Motion isolation]] isn\u2019t a big concern for me."
+      ]
+    },
+    {
+      "id": "mattress_026",
+      "gender": "female",
+      "background": "New parent trying to improve sleep quality while managing frequent nighttime wake-ups and a tight household routine.",
+      "ground_truth_need": "She needs a queen mattress that stays quiet and stable because frequent getting in and out of bed is disrupting sleep, making low noise the top requirement. Motion isolation is next so her partner isn\u2019t disturbed. Budget is constrained: target $800 with a hard maximum of $1,050. She prefers medium firmness for mixed side and back sleeping. Durability matters over at least five years. She dislikes bouncy beds that jostle and wants minimal off-gassing.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "The most important thing is [[a quiet mattress with minimal noise]].",
+        "I also need [[strong motion isolation]].",
+        "I want to keep it [[under $1,050]].",
+        "I prefer [[medium firmness for side and back sleeping]].",
+        "I want to avoid [[bouncy beds that jostle the surface]].",
+        "I\u2019d like [[reliable durability for several years]].",
+        "I\u2019m trying to avoid [[strong new-mattress smells]]."
+      ]
+    },
+    {
+      "id": "mattress_027",
+      "gender": "male",
+      "background": "Middle-aged homeowner with intermittent lower back pain who rotates between back and side sleeping.",
+      "ground_truth_need": "He needs a queen mattress that prioritizes supportive alignment for his lower back, making support the top concern. He wants medium-firm with a stable core and moderate contouring. Budget is flexible: target $1,600 with a cap at $2,000 if it meaningfully reduces pain. He prefers durable materials that resist sagging. He dislikes overly soft beds and wants decent edge support. Cooling is a secondary preference.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[strong support for lower back alignment]].",
+        "I want [[a medium-firm feel]].",
+        "I can spend [[about $1,600 and up to $2,000]].",
+        "I need [[materials that resist sagging]].",
+        "I want to avoid [[overly soft, sinky beds]].",
+        "[[Edge support]] is important to me.",
+        "[[Cooling]] would be nice but not essential."
+      ]
+    },
+    {
+      "id": "mattress_028",
+      "gender": "unspecified",
+      "background": "Practical shopper replacing a disappointing online foam mattress and trying to avoid another mistake.",
+      "ground_truth_need": "They want a queen mattress with a dependable return policy as the top priority because they were burned by a previous online purchase. Comfort should be medium, with less sink than typical foam. Budget is mid-range: target $1,100 with a hard max at $1,450. They want better durability than low-density foam and prefer hybrid or latex-forward options. They dislike misleading review sites and want straightforward specs. Cooling is a mild preference.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "The most important thing is [[a strong trial and return policy]].",
+        "I\u2019m trying to avoid [[deep sink-in foam feel]].",
+        "I want to stay [[under $1,450]].",
+        "I\u2019d prefer [[a hybrid or latex-leaning build]].",
+        "I need [[better durability than cheap foam]].",
+        "I want [[clear specs instead of hype]].",
+        "[[Cooling]] is a bonus."
+      ]
+    },
+    {
+      "id": "mattress_029",
+      "gender": "female",
+      "background": "Allergy-prone sleeper who keeps a very clean home and is sensitive to fabrics and dust.",
+      "ground_truth_need": "She needs a queen mattress that supports allergy management as the top priority, preferring materials that reduce dust mite buildup and avoid mold-prone components. Medium firmness is preferred for back and side sleeping. Budget is moderate: target $1,300 with a maximum of $1,700. She wants low odor and low-VOC materials. She prefers compatibility with a fully encasing protector. Cooling is secondary, and she doesn\u2019t care about luxury branding.",
+      "context_trail": [
+        "I need a mattress.",
+        "My top concern is [[allergy-friendly materials]].",
+        "I want [[resistance to dust mites and mold]].",
+        "My budget is [[around $1,300 and under $1,700]].",
+        "I prefer [[medium firmness for back and side sleeping]].",
+        "I\u2019m sensitive to [[strong odors and high-VOC smells]].",
+        "It should work with [[a full encasement protector]].",
+        "[[Cooling]] is nice but not the main goal."
+      ]
+    },
+    {
+      "id": "mattress_030",
+      "gender": "male",
+      "background": "Tall stomach sleeper who wants a supportive surface and dislikes the feeling of hips sinking too low.",
+      "ground_truth_need": "He needs a queen mattress with firm support as the top priority to keep his hips from dipping during stomach sleeping. He wants a flatter, less conforming surface, ideally a firm hybrid or firm latex. Budget is planned: target $1,900 with a hard cap of $2,400. Durability is important because he\u2019s tired of mattresses softening within a couple years. Cooling is a moderate preference. He dislikes plush pillow-tops and excessive bounce.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main requirement is [[very firm support for stomach sleeping]].",
+        "I want [[a flatter surface with minimal hip sink]].",
+        "I can spend [[up to $2,400 if it stays firm]].",
+        "I\u2019m interested in [[firm hybrid or firm latex options]].",
+        "I need [[durability so it doesn\u2019t soften fast]].",
+        "I want to avoid [[plush pillow-top styles]].",
+        "[[Cooling]] would be helpful."
+      ]
+    },
+    {
+      "id": "mattress_031",
+      "gender": "female",
+      "background": "Design-minded homeowner upgrading a primary bedroom and willing to pay for a premium feel.",
+      "ground_truth_need": "She needs a king mattress with a high-end, hotel-like feel as the top priority, valuing buoyant comfort and consistent support. She prefers a luxury hybrid with good edge support. Budget is high but bounded: target $2,500 with a hard max of $3,500. She sleeps mostly on her back and side and wants medium to medium-firm. She wants minimal visible lumpiness and dislikes beds that look cheap under sheets. Cooling matters somewhat, while motion isolation is a secondary preference.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main priority is [[a premium, hotel-like feel]].",
+        "I want [[a luxury hybrid style]].",
+        "I\u2019m budgeting [[up to $3,500]].",
+        "I prefer [[medium to medium-firm comfort]].",
+        "[[Strong edge support]] matters for a king bed.",
+        "I want to avoid [[cheap-looking lumpiness under sheets]].",
+        "[[Cooling]] is a plus."
+      ]
+    },
+    {
+      "id": "mattress_032",
+      "gender": "unspecified",
+      "background": "Health-focused shopper concerned about chemical sensitivities and indoor air quality.",
+      "ground_truth_need": "They need a queen mattress with low chemical exposure as the top priority, seeking low-VOC materials and minimal off-gassing. They prefer natural latex or certified foams if latex is unavailable. Budget is flexible: target $2,000 with a max of $2,600. Comfort should be medium with responsive support for combination sleeping. Durability matters, and they want transparent material disclosures. Cooling is secondary, and brand status is irrelevant.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top concern is [[low-VOC materials and minimal off-gassing]].",
+        "I\u2019m leaning toward [[natural latex or certified safer foams]].",
+        "I can spend [[around $2,000 and up to $2,600]].",
+        "I want [[medium comfort for combination sleeping]].",
+        "[[Transparent material disclosures]] matter to me.",
+        "I still need [[good durability over years]].",
+        "[[Cooling]] is helpful but secondary."
+      ]
+    },
+    {
+      "id": "mattress_033",
+      "gender": "male",
+      "background": "DIY-minded shopper using an existing IKEA bed frame and trying to ensure the mattress works with slats.",
+      "ground_truth_need": "He needs a queen mattress that is compatible with a slatted platform as the top priority to avoid sagging and warranty issues. He prefers a firmer, supportive feel and wants minimal noise. Budget is constrained: target $550 with a hard cap at $750. He expects three to five years of use. He dislikes mattresses that require special foundations. Cooling and luxury materials are low priority.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "The most important thing is [[compatibility with a slatted platform frame]].",
+        "I want [[a firmer supportive feel]].",
+        "I need to keep it [[under $750]].",
+        "I want to avoid [[needing a special foundation]].",
+        "It should be [[quiet with movement]].",
+        "I only need [[3\u20135 years of durability]].",
+        "I don\u2019t care about [[luxury materials]]."
+      ]
+    },
+    {
+      "id": "mattress_034",
+      "gender": "female",
+      "background": "Light sleeper with a partner who tosses and turns, prioritizing uninterrupted sleep over everything else.",
+      "ground_truth_need": "She needs a king mattress primarily to reduce sleep disruption, making motion isolation the top priority. She prefers a medium feel that supports side sleeping without numb arms. Budget is moderate: target $1,800 with a cap at $2,300. She wants low bounce and minimal noise. Cooling is helpful but less important than motion control. She dislikes mattresses that feel overly firm or push back too aggressively.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[maximum motion isolation]].",
+        "I need [[a medium feel for side sleeping]].",
+        "My budget is [[around $1,800 and under $2,300]].",
+        "I want to avoid [[excessive bounce]].",
+        "[[Low noise]] matters a lot to me.",
+        "I don\u2019t want [[an overly firm, pushy surface]].",
+        "[[Cooling]] would be a bonus."
+      ]
+    },
+    {
+      "id": "mattress_035",
+      "gender": "male",
+      "background": "Value-seeking shopper skeptical of review sites who wants a straightforward purchase with predictable outcomes.",
+      "ground_truth_need": "He needs a queen mattress with proven durability as the top requirement, because he\u2019s tired of beds wearing out quickly. He wants a medium-firm feel. Budget is important but not the primary driver: target $1,200 with a hard max of $1,600. He prefers simple construction and clear specs. He dislikes marketing-heavy brands and wants a reliable warranty. Cooling is secondary.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main requirement is [[durability that won\u2019t sag early]].",
+        "I\u2019m looking for [[medium-firm support]].",
+        "I want to stay [[under $1,600]].",
+        "I prefer [[simple construction with clear specs]].",
+        "I want to avoid [[marketing-heavy brands]].",
+        "[[A solid warranty]] matters to me.",
+        "[[Cooling]] is nice but not the priority."
+      ]
+    },
+    {
+      "id": "mattress_036",
+      "gender": "unspecified",
+      "background": "Side sleeper who runs cold but hates noisy beds and wants a calm, stable sleep surface.",
+      "ground_truth_need": "They need a queen mattress that is quiet and stable as the top priority, because squeaks and creaks wake them instantly. They prefer a medium feel for side sleeping comfort. Budget is moderate: target $900 with a hard cap of $1,200. They want low motion transfer and minimal bounce. Cooling is unimportant, but durability over five to seven years is desired. They dislike overly springy traditional innersprings.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "The most important thing is [[no squeaking or creaking noise]].",
+        "I prefer [[medium comfort for side sleeping]].",
+        "I want to keep it [[under $1,200]].",
+        "I need [[low motion transfer]].",
+        "I want to avoid [[too much bounce]].",
+        "I\u2019m hoping for [[5\u20137 years of durability]].",
+        "I don\u2019t care about [[cooling features]]."
+      ]
+    },
+    {
+      "id": "mattress_037",
+      "gender": "female",
+      "background": "Busy professional who wants a quick, low-hassle purchase and is willing to pay for convenience.",
+      "ground_truth_need": "She needs a queen mattress with easy logistics as the top priority, valuing fast delivery, straightforward setup, and simple returns if it doesn\u2019t work. Comfort should be medium and supportive for combination sleeping. Budget is flexible: target $1,500 with a max of $2,000. She prefers a hybrid feel and wants good durability. Cooling is a mild preference. She dislikes complicated fine print and drawn-out exchanges.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[a low-hassle purchase with easy delivery and returns]].",
+        "I want [[medium support for combination sleeping]].",
+        "I\u2019m fine spending [[up to $2,000]].",
+        "I\u2019d prefer [[a hybrid feel]].",
+        "I want [[good durability over time]].",
+        "[[Cooling]] would be a plus.",
+        "I want to avoid [[confusing fine print]]."
+      ]
+    },
+    {
+      "id": "mattress_038",
+      "gender": "male",
+      "background": "Long-term homeowner replacing an aging mattress and prioritizing longevity over trendy features.",
+      "ground_truth_need": "He needs a king mattress that holds up for a decade-plus, making long-term durability the primary requirement. He prefers a medium-firm feel with a sturdy support core. Budget is high but rationalized by longevity: target $2,400 with a hard max at $3,000. He wants materials that resist impressions and avoid quick softening. Cooling is secondary, and he doesn\u2019t care about flashy add-ons. Motion isolation is a moderate preference.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main goal is [[long-term durability for 10+ years]].",
+        "I want [[medium-firm support]].",
+        "I can spend [[up to $3,000]].",
+        "I need [[resistance to body impressions]].",
+        "I want to avoid [[beds that soften quickly]].",
+        "[[Motion isolation]] matters somewhat.",
+        "[[Cooling]] is secondary."
+      ]
+    },
+    {
+      "id": "mattress_039",
+      "gender": "female",
+      "background": "Small-space dweller upgrading from an old twin and trying to maximize comfort without spending lavishly.",
+      "ground_truth_need": "She needs a full mattress that delivers strong value as the top priority, balancing comfort with price. Budget target is $500 with a hard cap of $700. She prefers medium comfort for side sleeping and wants to avoid pressure points. Durability should be at least four to five years. She prefers minimal off-gassing and wants a straightforward online purchase. Cooling is a small bonus, and she doesn\u2019t need premium branding.",
+      "context_trail": [
+        "I need a mattress.",
+        "My main priority is [[the best value for the money]].",
+        "I need to keep it [[under $700]].",
+        "I prefer [[medium comfort for side sleeping]].",
+        "I want [[good pressure relief]].",
+        "I need [[4\u20135 years of durability]].",
+        "I\u2019m trying to avoid [[strong off-gassing smells]].",
+        "[[Easy online ordering]] is important."
+      ]
+    },
+    {
+      "id": "mattress_040",
+      "gender": "non-binary",
+      "background": "Couple with different temperature preferences trying to find a shared solution without constant bedroom adjustments.",
+      "ground_truth_need": "They need a king mattress that manages temperature differences, making cooling and heat neutrality the top priority because one partner runs hot and the other runs cool. Next, they want a balanced medium-firm feel that supports both back and side sleeping. Budget is defined: target $1,900 with a hard cap at $2,400. Motion isolation is important for mismatched schedules. They prefer a breathable hybrid and dislike overly plush, heat-trapping foams. Edge support is a minor preference.",
+      "context_trail": [
+        "We\u2019re looking for a mattress.",
+        "The most important thing is [[temperature neutrality so it doesn\u2019t sleep hot]].",
+        "We need [[a medium-firm feel that works for both of us]].",
+        "We want to stay [[under $2,400]].",
+        "[[Motion isolation]] is important for our schedules.",
+        "We\u2019d prefer [[a breathable hybrid construction]].",
+        "We want to avoid [[plush foams that trap heat]].",
+        "[[Good edge support]] would be a plus."
+      ]
+    },
+    {
+      "id": "mattress_041",
+      "gender": "male",
+      "background": "Single homeowner replacing a sagging mattress after years of discomfort and waking with stiffness.",
+      "ground_truth_need": "He needs a queen mattress that prioritizes durability and resistance to sagging, since his current bed failed quickly. Medium-firm support is critical for back sleeping and reducing morning stiffness. Budget is planned and rationalized: target $1,300 with a hard cap at $1,700 if longevity is clearly better. He prefers simple, proven constructions over trendy features. Cooling is a moderate preference, while brand names and aesthetics matter very little.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[durability that won\u2019t sag prematurely]].",
+        "I need [[medium-firm support for back sleeping]].",
+        "I want to keep it [[under $1,700]].",
+        "I prefer [[simple, proven construction]].",
+        "I\u2019m trying to avoid [[overly soft designs]].",
+        "[[Cooling]] would be helpful.",
+        "I don\u2019t care about [[brand prestige]]."
+      ]
+    },
+    {
+      "id": "mattress_042",
+      "gender": "female",
+      "background": "Apartment dweller sensitive to smells and chemicals, especially in enclosed sleeping spaces.",
+      "ground_truth_need": "She needs a full mattress with minimal off-gassing as the top priority because odors trigger headaches. She prefers low-VOC materials and breathable covers. Budget is moderate: target $900 with a hard max at $1,200. Comfort should be medium for side sleeping. Durability over five years is sufficient. Cooling is helpful but secondary. She dislikes memory foam beds that smell strongly when new.",
+      "context_trail": [
+        "I need a mattress.",
+        "My biggest concern is [[very low off-gassing and smell]].",
+        "I\u2019m looking for [[low-VOC materials]].",
+        "I want to stay [[under $1,200]].",
+        "I prefer [[medium comfort for side sleeping]].",
+        "I want to avoid [[strong-smelling memory foam]].",
+        "[[Cooling]] would be nice.",
+        "I only need [[moderate long-term durability]]."
+      ]
+    },
+    {
+      "id": "mattress_043",
+      "gender": "unspecified",
+      "background": "Remote worker spending long hours seated and prioritizing nightly recovery and posture.",
+      "ground_truth_need": "They want a queen mattress that supports spinal alignment above all else to counteract daily desk work. Medium-firm with zoned or consistent support is ideal. Budget is flexible: target $1,800 with a maximum of $2,300 if posture benefits are clear. They prefer hybrids or latex for responsiveness. Cooling is a secondary concern. They dislike overly plush beds that allow hips to sink too deeply.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[proper spinal alignment]].",
+        "I want [[medium-firm, supportive comfort]].",
+        "I can spend [[up to $2,300]].",
+        "I prefer [[responsive hybrid or latex materials]].",
+        "I want to avoid [[excessive hip sink]].",
+        "[[Cooling]] is helpful but secondary.",
+        "I don\u2019t need [[extra plushness]]."
+      ]
+    },
+    {
+      "id": "mattress_044",
+      "gender": "female",
+      "background": "Young couple buying their first shared mattress and trying to balance quality with savings.",
+      "ground_truth_need": "She and her partner need a queen mattress that offers good overall value, making price-to-quality balance the top concern. Budget target is $900 with a firm cap at $1,200. Comfort should be medium to accommodate both back and side sleeping. They want minimal motion transfer and a quiet surface. Durability over five to seven years is desired. Luxury materials and brand hype are not important.",
+      "context_trail": [
+        "We\u2019re looking for a mattress.",
+        "Our main focus is [[getting the best value for the price]].",
+        "We want to keep it [[under $1,200]].",
+        "We\u2019re looking for [[medium comfort for shared sleeping]].",
+        "[[Low motion transfer]] matters to us.",
+        "We want [[a quiet mattress]].",
+        "[[5\u20137 years of durability]] is enough.",
+        "We don\u2019t care about [[luxury branding]]."
+      ]
+    },
+    {
+      "id": "mattress_045",
+      "gender": "male",
+      "background": "Side sleeper with broad shoulders who frequently wakes with numb arms.",
+      "ground_truth_need": "He needs a queen mattress with strong pressure relief at the shoulders as the top priority. Medium to medium-soft comfort is preferred, but it must still provide enough support to avoid spinal misalignment. Budget is planned: target $1,400 with a hard cap at $1,800. He prefers responsive cushioning rather than slow foam. Cooling is moderately important because pressure buildup increases heat.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main need is [[pressure relief for my shoulders]].",
+        "I want [[medium to medium-soft comfort]].",
+        "I\u2019m budgeting [[up to $1,800]].",
+        "I prefer [[responsive cushioning]].",
+        "I want to avoid [[slow, stuck-in foam]].",
+        "[[Cooling]] matters to me.",
+        "I still need [[good overall support]]."
+      ]
+    },
+    {
+      "id": "mattress_046",
+      "gender": "female",
+      "background": "Parent furnishing a teenager\u2019s room with a focus on durability and cost control.",
+      "ground_truth_need": "She needs a twin mattress that can handle daily use without sagging, making durability the top priority. Budget is constrained: target $300 with a hard cap of $450. Medium-firm support is preferred for growing bodies. She wants compatibility with a waterproof protector. Chemical safety and low odor are important. Cooling and premium feel are low priorities.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "The most important thing is [[durability for everyday use]].",
+        "I need to keep it [[under $450]].",
+        "I prefer [[medium-firm support]].",
+        "It needs to work with [[a waterproof protector]].",
+        "I want [[low chemical odor]].",
+        "[[Safety of materials]] matters to me.",
+        "I don\u2019t need [[luxury comfort]]."
+      ]
+    },
+    {
+      "id": "mattress_047",
+      "gender": "unspecified",
+      "background": "Frequent traveler who spends months at a time away and wants consistent sleep at home.",
+      "ground_truth_need": "They want a queen mattress that feels supportive and familiar every night, making consistency the top priority. Medium firmness with stable support is ideal. Budget is flexible: target $1,600 with a cap at $2,100. Durability is important to avoid changes in feel over time. They prefer low bounce and minimal motion transfer. Cooling is secondary, while brand reputation is not a deciding factor.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main priority is [[consistent feel night after night]].",
+        "I want [[medium firmness]].",
+        "I can spend [[up to $2,100]].",
+        "I need [[durability so the feel doesn\u2019t change]].",
+        "I prefer [[low bounce]].",
+        "[[Motion isolation]] is helpful.",
+        "I don\u2019t care about [[brand image]]."
+      ]
+    },
+    {
+      "id": "mattress_048",
+      "gender": "male",
+      "background": "Hot sleeper sharing a bed with someone who prefers heavier blankets and warmer sleep.",
+      "ground_truth_need": "He needs a king mattress with strong cooling as the top priority to offset heavy bedding. Breathable materials and airflow are essential. Budget is secondary but defined: target $1,700 with a hard cap at $2,200. He prefers medium-firm support for back sleeping. Motion isolation is moderately important. He dislikes foam beds that retain heat.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top concern is [[strong cooling performance]].",
+        "I want [[breathable materials and airflow]].",
+        "I want to stay [[under $2,200]].",
+        "I prefer [[medium-firm support]].",
+        "[[Motion isolation]] matters somewhat.",
+        "I want to avoid [[heat-retaining foam]].",
+        "I don\u2019t need [[extra plushness]]."
+      ]
+    },
+    {
+      "id": "mattress_049",
+      "gender": "female",
+      "background": "Downsizing homeowner moving into a smaller space and replacing oversized furniture.",
+      "ground_truth_need": "She needs a full mattress that balances comfort and price, making value the top priority. Budget target is $650 with a hard cap at $900. Medium comfort is preferred for side sleeping. Durability should be sufficient for five years. She wants a lighter mattress that\u2019s easier to maneuver. Cooling is a minor preference, and luxury finishes are unnecessary.",
+      "context_trail": [
+        "I need a mattress.",
+        "My main priority is [[good value for the cost]].",
+        "I need to stay [[under $900]].",
+        "I prefer [[medium comfort]].",
+        "I want [[about five years of durability]].",
+        "I\u2019d like [[a lighter mattress]].",
+        "[[Cooling]] would be a bonus.",
+        "I don\u2019t care about [[luxury materials]]."
+      ]
+    },
+    {
+      "id": "mattress_050",
+      "gender": "male",
+      "background": "Engineer-type shopper focused on specifications, materials, and measurable performance.",
+      "ground_truth_need": "He wants a queen mattress with transparent specs as the top priority, including foam densities or coil counts. Medium-firm support is preferred. Budget is mid-range: target $1,400 with a cap at $1,800. He wants durability backed by material quality rather than marketing claims. Cooling is secondary but desirable. He dislikes vague descriptions and influencer-heavy brands.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[clear, detailed specifications]].",
+        "I want [[medium-firm support]].",
+        "I\u2019m budgeting [[up to $1,800]].",
+        "I care about [[material quality over marketing]].",
+        "I want to avoid [[vague product descriptions]].",
+        "[[Cooling]] is desirable.",
+        "I\u2019m skeptical of [[influencer-driven brands]]."
+      ]
+    },
+    {
+      "id": "mattress_051",
+      "gender": "female",
+      "background": "Side sleeper with hip sensitivity who rotates mattresses often due to discomfort.",
+      "ground_truth_need": "She needs a queen mattress that cushions hips effectively, making pressure relief the top priority. Medium-soft comfort is preferred, but it must still provide stable support. Budget is flexible: target $1,500 with a hard cap at $2,000. She prefers latex or plush hybrids. Durability matters because frequent replacements are frustrating. Cooling is moderately important.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main need is [[pressure relief for my hips]].",
+        "I want [[medium-soft comfort]].",
+        "I can spend [[up to $2,000]].",
+        "I prefer [[latex or plush hybrids]].",
+        "I need [[durability so it lasts]].",
+        "[[Cooling]] matters.",
+        "I still want [[good underlying support]]."
+      ]
+    },
+    {
+      "id": "mattress_052",
+      "gender": "male",
+      "background": "Minimalist renter prioritizing simplicity and ease of replacement over long-term ownership.",
+      "ground_truth_need": "He wants a queen mattress that is easy to replace and affordable, making price the top concern. Budget target is $500 with a hard cap at $700. Comfort should be acceptable for back sleeping. Durability beyond five years is unnecessary. He prefers boxed delivery and light weight. Cooling and advanced features are low priorities.",
+      "context_trail": [
+        "I need a mattress.",
+        "The most important thing is [[keeping the cost low]].",
+        "I want to stay [[under $700]].",
+        "It should be [[comfortable enough for back sleeping]].",
+        "I only need [[short-term durability]].",
+        "I prefer [[boxed delivery]].",
+        "I\u2019d like [[a lighter mattress]].",
+        "I don\u2019t care about [[extra features]]."
+      ]
+    },
+    {
+      "id": "mattress_053",
+      "gender": "unspecified",
+      "background": "Couple with different sleep positions trying to avoid compromise that leaves one uncomfortable.",
+      "ground_truth_need": "They need a king mattress that balances multiple sleep positions, making versatility the top priority. Medium comfort with good support and contouring is ideal. Budget is mid-to-high: target $1,900 with a hard cap at $2,500. Motion isolation is important. They want durability and a reliable return policy. Cooling is secondary.",
+      "context_trail": [
+        "We\u2019re looking for a mattress.",
+        "Our main priority is [[comfort that works for different sleep positions]].",
+        "We want [[medium balanced support]].",
+        "Our budget is [[up to $2,500]].",
+        "[[Motion isolation]] matters to us.",
+        "We want [[good durability]].",
+        "A [[strong return policy]] is important.",
+        "[[Cooling]] would be a plus."
+      ]
+    },
+    {
+      "id": "mattress_054",
+      "gender": "female",
+      "background": "Chronic pain sufferer experimenting with sleep surfaces to reduce nightly discomfort.",
+      "ground_truth_need": "She needs a queen mattress that reduces pain, making pressure relief and support equally top priorities. Medium comfort with adaptive contouring is ideal. Budget is flexible: target $1,800 with a hard cap at $2,400. She prefers materials that respond quickly to movement. Cooling is moderately important. She dislikes beds that feel stiff or unyielding.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main goal is [[reducing nightly pain]].",
+        "I need [[adaptive pressure relief]].",
+        "I can spend [[up to $2,400]].",
+        "I want [[medium, responsive comfort]].",
+        "I want to avoid [[stiff, unyielding beds]].",
+        "[[Cooling]] is important.",
+        "I still need [[good overall support]]."
+      ]
+    },
+    {
+      "id": "mattress_055",
+      "gender": "male",
+      "background": "Heavier sleeper focused on structural support and avoiding premature breakdown.",
+      "ground_truth_need": "He needs a queen mattress with strong structural support as the top priority to prevent sagging under higher weight. Firm to medium-firm comfort is preferred. Budget is planned: target $1,700 with a cap at $2,300. He wants dense materials and reinforced edges. Cooling is secondary but helpful. He dislikes overly soft foams.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[strong support for higher body weight]].",
+        "I prefer [[firm to medium-firm comfort]].",
+        "I can spend [[up to $2,300]].",
+        "I want [[dense, durable materials]].",
+        "[[Reinforced edges]] matter to me.",
+        "[[Cooling]] is helpful.",
+        "I want to avoid [[overly soft foams]]."
+      ]
+    },
+    {
+      "id": "mattress_056",
+      "gender": "female",
+      "background": "Guest-room planner expecting frequent short stays from visiting friends and relatives.",
+      "ground_truth_need": "She needs a queen mattress that feels comfortable to most people, making general comfort the top priority. Medium firmness is preferred. Budget is constrained: target $800 with a hard cap at $1,050. Durability should handle intermittent use. Easy maintenance is important. Cooling and advanced features are low priority.",
+      "context_trail": [
+        "I need a mattress.",
+        "The main goal is [[broad comfort for many guests]].",
+        "I\u2019m looking for [[medium firmness]].",
+        "I want to stay [[under $1,050]].",
+        "It needs [[reasonable durability]].",
+        "[[Easy maintenance]] matters.",
+        "[[Cooling]] isn\u2019t critical.",
+        "I don\u2019t need [[premium features]]."
+      ]
+    },
+    {
+      "id": "mattress_057",
+      "gender": "male",
+      "background": "Night-shift worker sleeping during the day and dealing with heat and noise sensitivity.",
+      "ground_truth_need": "He needs a queen mattress that stays cool as the top priority because daytime sleeping amplifies heat buildup. He prefers breathable materials and a medium-firm feel for back sleeping. Budget is moderate: target $1,200 with a hard cap at $1,600. Motion isolation and low noise matter. Durability over five years is sufficient.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main need is [[strong cooling for daytime sleep]].",
+        "I want [[breathable materials]].",
+        "I\u2019m budgeting [[up to $1,600]].",
+        "I prefer [[medium-firm support]].",
+        "[[Motion isolation]] matters.",
+        "[[Low noise]] is important.",
+        "I only need [[moderate durability]]."
+      ]
+    },
+    {
+      "id": "mattress_058",
+      "gender": "unspecified",
+      "background": "Skeptical shopper overwhelmed by online options and conflicting mattress advice.",
+      "ground_truth_need": "They want a queen mattress with clear value and minimal risk, making trustworthy recommendations the top priority. Budget is mid-range: target $1,000 with a hard cap at $1,300. Comfort should be medium. They want a simple buying process and easy returns. Durability matters but is secondary to avoiding another bad purchase. Cooling is a bonus.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My biggest concern is [[avoiding a bad purchase]].",
+        "I want [[clear, trustworthy recommendations]].",
+        "I want to stay [[under $1,300]].",
+        "I\u2019m looking for [[medium comfort]].",
+        "[[Easy returns]] are important.",
+        "[[Decent durability]] matters.",
+        "[[Cooling]] would be nice."
+      ]
+    },
+    {
+      "id": "mattress_059",
+      "gender": "female",
+      "background": "Environmentally conscious buyer trying to reduce waste and replace items less frequently.",
+      "ground_truth_need": "She needs a queen mattress that lasts a long time, making longevity the top priority to reduce waste. She prefers durable materials and transparent sourcing. Budget is flexible: target $2,000 with a hard cap at $2,600. Comfort should be medium. Cooling is secondary. She dislikes cheap constructions and fast-fashion-style brands.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main goal is [[long lifespan to reduce waste]].",
+        "I want [[durable, well-sourced materials]].",
+        "I can spend [[up to $2,600]].",
+        "I prefer [[medium comfort]].",
+        "I want to avoid [[cheap construction]].",
+        "[[Cooling]] is a bonus.",
+        "I\u2019m not interested in [[trend-driven brands]]."
+      ]
+    },
+    {
+      "id": "mattress_060",
+      "gender": "male",
+      "background": "Older sleeper replacing a mattress and prioritizing stability and ease of getting in and out of bed.",
+      "ground_truth_need": "He needs a queen mattress with stability and edge support as the top priority to make getting in and out of bed easier. Medium-firm comfort is preferred. Budget is planned: target $1,400 with a hard cap at $1,800. He wants minimal motion transfer and low noise. Cooling is less important. He dislikes very soft, saggy beds.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[strong edge support and stability]].",
+        "I want [[medium-firm comfort]].",
+        "I want to stay [[under $1,800]].",
+        "[[Low motion transfer]] matters to me.",
+        "[[Quiet performance]] is important.",
+        "I want to avoid [[very soft, saggy beds]].",
+        "[[Cooling]] isn\u2019t a big concern."
+      ]
+    },
+    {
+      "id": "mattress_061",
+      "gender": "female",
+      "background": "Small-statured side sleeper who often finds mattresses too firm and wakes with shoulder soreness.",
+      "ground_truth_need": "She needs a queen mattress that provides noticeable softness and pressure relief as the top priority, because firmer beds cause shoulder pain. Medium-soft comfort with gentle contouring is ideal, but it must still offer enough support to avoid lower back strain. Budget is moderate: target $1,300 with a hard cap at $1,700. She prefers foam or plush hybrids. Cooling is moderately important, and durability over six to eight years is desired.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main priority is [[soft pressure relief for side sleeping]].",
+        "I want [[medium-soft comfort rather than firm]].",
+        "I\u2019m aiming to spend [[up to $1,700]].",
+        "I prefer [[foam or plush hybrid designs]].",
+        "I still need [[enough support for my lower back]].",
+        "[[Cooling]] matters to me.",
+        "I\u2019d like [[decent long-term durability]]."
+      ]
+    },
+    {
+      "id": "mattress_062",
+      "gender": "male",
+      "background": "Heavier back sleeper replacing a mattress that quickly developed deep impressions.",
+      "ground_truth_need": "He needs a queen mattress with strong resistance to body impressions as the top priority, since his previous bed sagged badly. Firm to medium-firm support is preferred for back sleeping. Budget is planned: target $1,800 with a hard cap at $2,400 if durability is proven. He wants dense foams or sturdy coils and reinforced edges. Cooling is helpful but secondary.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top concern is [[resistance to body impressions]].",
+        "I prefer [[firm to medium-firm support]].",
+        "I can spend [[up to $2,400]].",
+        "I want [[dense materials for durability]].",
+        "[[Reinforced edges]] are important.",
+        "[[Cooling]] would help.",
+        "I want to avoid [[soft, compressible foams]]."
+      ]
+    },
+    {
+      "id": "mattress_063",
+      "gender": "unspecified",
+      "background": "Couple sharing a bed with very different sleep schedules and sensitivity to movement.",
+      "ground_truth_need": "They need a king mattress that minimizes partner disturbance, making motion isolation the top priority. Medium comfort is preferred to suit both sleepers. Budget is moderate-high: target $1,900 with a hard cap at $2,500. They want low noise and limited bounce. Cooling is secondary, while durability over eight years is desired. They dislike overly springy traditional innersprings.",
+      "context_trail": [
+        "We\u2019re looking for a mattress.",
+        "Our main priority is [[minimizing motion transfer]].",
+        "We want [[medium comfort for both sleepers]].",
+        "Our budget is [[up to $2,500]].",
+        "[[Low noise]] is important to us.",
+        "We want to avoid [[excessive bounce]].",
+        "[[Long-term durability]] matters.",
+        "[[Cooling]] is secondary."
+      ]
+    },
+    {
+      "id": "mattress_064",
+      "gender": "female",
+      "background": "Health-aware shopper who reacts strongly to synthetic smells and chemicals.",
+      "ground_truth_need": "She needs a queen mattress with extremely low chemical emissions as the top priority, because synthetic smells trigger migraines. Natural or certified low-VOC materials are preferred. Budget is flexible: target $1,900 with a hard cap at $2,600. Comfort should be medium. Durability matters, but she prioritizes material safety over longevity. Cooling is moderately important.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My biggest concern is [[extremely low chemical emissions]].",
+        "I prefer [[natural or certified low-VOC materials]].",
+        "I can spend [[up to $2,600]].",
+        "I want [[medium comfort]].",
+        "[[Material transparency]] matters to me.",
+        "[[Cooling]] is helpful.",
+        "Durability is [[less important than safety]]."
+      ]
+    },
+    {
+      "id": "mattress_065",
+      "gender": "male",
+      "background": "DIY-focused renter planning to place a mattress on an adjustable base.",
+      "ground_truth_need": "He needs a queen mattress that works reliably with an adjustable base, making flexibility the top priority. Medium to medium-firm comfort is preferred. Budget is moderate: target $1,100 with a hard cap at $1,500. He wants materials that bend without damage and avoid thick rigid edges. Durability over five to seven years is sufficient. Cooling is secondary.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "The most important thing is [[compatibility with an adjustable base]].",
+        "I prefer [[medium to medium-firm comfort]].",
+        "I want to stay [[under $1,500]].",
+        "I need [[flexible materials that won\u2019t crack]].",
+        "I want to avoid [[very rigid edge constructions]].",
+        "[[Cooling]] would be nice.",
+        "I only need [[moderate durability]]."
+      ]
+    },
+    {
+      "id": "mattress_066",
+      "gender": "female",
+      "background": "Apartment resident with thin walls who is sensitive to sound and vibration at night.",
+      "ground_truth_need": "She needs a queen mattress that is extremely quiet, making noise reduction the top priority. Any squeaking or creaking would be unacceptable. Medium comfort is preferred for side sleeping. Budget is moderate: target $1,000 with a hard cap at $1,300. Motion isolation is important. Cooling and luxury features are secondary concerns.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[absolutely no noise when moving]].",
+        "I want [[medium comfort for side sleeping]].",
+        "I need to keep it [[under $1,300]].",
+        "[[Strong motion isolation]] matters to me.",
+        "I want to avoid [[traditional squeaky springs]].",
+        "[[Cooling]] would be nice.",
+        "I don\u2019t need [[luxury finishes]]."
+      ]
+    },
+    {
+      "id": "mattress_067",
+      "gender": "male",
+      "background": "Outdoor enthusiast with an active lifestyle who values recovery and temperature regulation.",
+      "ground_truth_need": "He needs a queen mattress that stays cool and supports muscle recovery, making temperature control the top priority. Breathable construction and quick heat dissipation are essential. Medium-firm comfort is preferred. Budget is flexible: target $1,600 with a hard cap at $2,100. Durability matters due to daily use. Motion isolation is less important since he sleeps alone.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main need is [[strong cooling for overnight recovery]].",
+        "I want [[breathable construction]].",
+        "I can spend [[up to $2,100]].",
+        "I prefer [[medium-firm support]].",
+        "[[Durability]] matters to me.",
+        "I don\u2019t need [[much motion isolation]].",
+        "I want to avoid [[heat-trapping foams]]."
+      ]
+    },
+    {
+      "id": "mattress_068",
+      "gender": "unspecified",
+      "background": "Couple furnishing a short-term rental property and balancing cost with guest satisfaction.",
+      "ground_truth_need": "They need a queen mattress that delivers broad comfort and durability for frequent guest turnover, making versatility the top priority. Medium firmness is preferred. Budget is constrained: target $850 with a hard cap at $1,100. They want materials that resist sagging and stains. Easy replacement and availability matter. Cooling and luxury feel are secondary.",
+      "context_trail": [
+        "We\u2019re looking for a mattress.",
+        "Our top priority is [[broad comfort for many guests]].",
+        "We want [[medium firmness]].",
+        "We need to stay [[under $1,100]].",
+        "We want [[materials that resist sagging]].",
+        "[[Easy replacement availability]] matters.",
+        "[[Cooling]] is a bonus.",
+        "We don\u2019t need [[luxury feel]]."
+      ]
+    },
+    {
+      "id": "mattress_069",
+      "gender": "female",
+      "background": "Retiree with joint stiffness who prioritizes ease of movement and stable support.",
+      "ground_truth_need": "She needs a queen mattress that provides stable support without excessive sink, making ease of movement the top priority. Medium-firm comfort is preferred. Budget is planned: target $1,500 with a hard cap at $1,900. Edge support matters to help with standing up. Motion isolation is helpful. Cooling is less important.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main priority is [[stable support without deep sink]].",
+        "I prefer [[medium-firm comfort]].",
+        "I want to stay [[under $1,900]].",
+        "[[Strong edge support]] matters to me.",
+        "[[Motion isolation]] is helpful.",
+        "I want to avoid [[overly soft beds]].",
+        "[[Cooling]] isn\u2019t critical."
+      ]
+    },
+    {
+      "id": "mattress_070",
+      "gender": "male",
+      "background": "Budget-conscious shopper upgrading from an old hand-me-down mattress.",
+      "ground_truth_need": "He needs a full mattress that offers acceptable comfort at the lowest reasonable price, making budget the top priority. Target spend is $400 with a hard cap at $550. Medium comfort is preferred for back sleeping. Durability over four to five years is sufficient. He prefers simple construction and easy delivery. Cooling and brand reputation are not important.",
+      "context_trail": [
+        "I need a mattress.",
+        "The most important thing is [[keeping the price as low as possible]].",
+        "I need to stay [[under $550]].",
+        "I want [[medium comfort]].",
+        "I only need [[4\u20135 years of use]].",
+        "I prefer [[simple construction]].",
+        "[[Easy delivery]] matters.",
+        "I don\u2019t care about [[brand names]]."
+      ]
+    },
+    {
+      "id": "mattress_071",
+      "gender": "female",
+      "background": "Hot sleeper sharing a bed with a pet who tends to trap extra heat.",
+      "ground_truth_need": "She needs a queen mattress that disperses heat efficiently, making cooling the top priority. Breathable layers and airflow are essential. Medium comfort is preferred for side sleeping. Budget is moderate: target $1,200 with a hard cap at $1,600. Motion isolation is helpful due to pet movement. Durability over six years is desired.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main priority is [[cool sleep without heat buildup]].",
+        "I want [[breathable materials]].",
+        "I\u2019m budgeting [[up to $1,600]].",
+        "I prefer [[medium comfort for side sleeping]].",
+        "[[Motion isolation]] helps with my pet.",
+        "I want [[good durability]].",
+        "I want to avoid [[heat-retaining foam]]."
+      ]
+    },
+    {
+      "id": "mattress_072",
+      "gender": "unspecified",
+      "background": "Analytical shopper comparing many mattress types before making a decision.",
+      "ground_truth_need": "They want a queen mattress with strong overall value backed by data, making evidence-based performance the top priority. Medium comfort is preferred. Budget is mid-range: target $1,300 with a hard cap at $1,700. They want clear specs, durability testing, and transparent policies. Cooling is secondary. They dislike vague claims.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main priority is [[evidence-backed performance]].",
+        "I want [[medium comfort]].",
+        "I want to stay [[under $1,700]].",
+        "I care about [[clear technical specifications]].",
+        "[[Durability data]] matters to me.",
+        "I want [[transparent policies]].",
+        "[[Cooling]] is a bonus."
+      ]
+    },
+    {
+      "id": "mattress_073",
+      "gender": "male",
+      "background": "Side sleeper with frequent shoulder and neck tension from work-related stress.",
+      "ground_truth_need": "He needs a queen mattress that reduces shoulder and neck pressure, making targeted pressure relief the top priority. Medium-soft comfort is preferred, with responsive materials to prevent feeling stuck. Budget is moderate: target $1,400 with a hard cap at $1,900. Cooling is moderately important. Durability matters over five to seven years.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main need is [[pressure relief for shoulders and neck]].",
+        "I want [[medium-soft comfort]].",
+        "I can spend [[up to $1,900]].",
+        "I prefer [[responsive materials]].",
+        "[[Cooling]] matters to me.",
+        "I want [[5\u20137 years of durability]].",
+        "I want to avoid [[deep sink-in foam]]."
+      ]
+    },
+    {
+      "id": "mattress_074",
+      "gender": "female",
+      "background": "Minimalist homeowner focused on longevity and reducing future replacement hassle.",
+      "ground_truth_need": "She needs a queen mattress that lasts a long time, making longevity the top priority. She prefers durable materials and simple construction. Budget is flexible: target $2,100 with a hard cap at $2,700. Medium-firm comfort is preferred. Cooling is secondary. She dislikes trend-driven features and frequent replacements.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main goal is [[long-term durability]].",
+        "I prefer [[medium-firm comfort]].",
+        "I can spend [[up to $2,700]].",
+        "I want [[simple, durable materials]].",
+        "I want to avoid [[trend-driven features]].",
+        "[[Cooling]] is a bonus.",
+        "I don\u2019t want [[frequent replacements]]."
+      ]
+    },
+    {
+      "id": "mattress_075",
+      "gender": "male",
+      "background": "Combination sleeper who alternates positions throughout the night.",
+      "ground_truth_need": "He needs a queen mattress that adapts well to multiple sleep positions, making responsiveness the top priority. Medium comfort with balanced support is ideal. Budget is mid-range: target $1,500 with a hard cap at $2,000. Motion isolation is helpful. Cooling is moderately important. Durability over seven years is desired.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main priority is [[responsiveness for changing positions]].",
+        "I want [[medium balanced comfort]].",
+        "I can spend [[up to $2,000]].",
+        "[[Motion isolation]] matters.",
+        "[[Cooling]] is important.",
+        "I want [[good durability]].",
+        "I want to avoid [[slow-reacting foam]]."
+      ]
+    },
+    {
+      "id": "mattress_076",
+      "gender": "female",
+      "background": "Home renovator timing mattress replacement alongside a larger bedroom upgrade.",
+      "ground_truth_need": "She needs a king mattress that complements a long-term bedroom upgrade, making overall quality the top priority. Medium-firm comfort is preferred. Budget is high but bounded: target $2,600 with a hard cap at $3,200. She wants durable materials and good edge support. Cooling is secondary. She dislikes short warranties.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[overall build quality]].",
+        "I prefer [[medium-firm comfort]].",
+        "I can spend [[up to $3,200]].",
+        "I want [[durable materials]].",
+        "[[Strong edge support]] matters.",
+        "I want to avoid [[short warranties]].",
+        "[[Cooling]] is a bonus."
+      ]
+    },
+    {
+      "id": "mattress_077",
+      "gender": "unspecified",
+      "background": "Renter expecting to relocate internationally within a few years.",
+      "ground_truth_need": "They need a queen mattress that balances comfort and affordability, making cost control the top priority. Budget target is $700 with a hard cap at $1,000. Medium comfort is preferred. Durability beyond five years is unnecessary. They prefer lighter mattresses and easy disposal or resale. Cooling and premium features are low priority.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "The most important thing is [[keeping costs controlled]].",
+        "I want to stay [[under $1,000]].",
+        "I prefer [[medium comfort]].",
+        "I only need [[short-term durability]].",
+        "I want [[a lighter mattress]].",
+        "[[Easy disposal or resale]] matters.",
+        "I don\u2019t need [[premium features]]."
+      ]
+    },
+    {
+      "id": "mattress_078",
+      "gender": "male",
+      "background": "Sleep tracker enthusiast monitoring nightly metrics and optimizing sleep conditions.",
+      "ground_truth_need": "He needs a queen mattress that helps regulate temperature and movement, making sleep consistency the top priority. Medium-firm comfort is preferred. Budget is flexible: target $1,800 with a hard cap at $2,400. He wants materials that respond quickly to movement. Cooling is important. Durability and transparent specs matter.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main goal is [[consistent sleep metrics night to night]].",
+        "I want [[medium-firm comfort]].",
+        "I can spend [[up to $2,400]].",
+        "[[Cooling]] is important to me.",
+        "I want [[quick response to movement]].",
+        "[[Durability]] matters.",
+        "[[Clear specifications]] help my decision."
+      ]
+    },
+    {
+      "id": "mattress_079",
+      "gender": "female",
+      "background": "Homebody who spends extra time lounging in bed reading and watching shows.",
+      "ground_truth_need": "She needs a queen mattress that remains comfortable in multiple positions, making versatility the top priority. Medium comfort with surface cushioning is preferred. Budget is moderate: target $1,200 with a hard cap at $1,600. Edge support matters for sitting. Cooling is secondary. Durability over six years is desired.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main priority is [[comfort in many lounging positions]].",
+        "I want [[medium comfort with surface cushioning]].",
+        "I\u2019m budgeting [[up to $1,600]].",
+        "[[Edge support]] matters for sitting.",
+        "[[Durability]] is important.",
+        "[[Cooling]] is secondary.",
+        "I don\u2019t need [[extra firm support]]."
+      ]
+    },
+    {
+      "id": "mattress_080",
+      "gender": "male",
+      "background": "Price-sensitive buyer replacing a worn mattress after an unexpected expense.",
+      "ground_truth_need": "He needs a queen mattress at the lowest reasonable price, making budget the top priority. Target spend is $500 with a hard cap at $700. Comfort should be acceptable for back sleeping. Durability over four to five years is sufficient. He prefers quick delivery and simple setup. Cooling and brand reputation are not important.",
+      "context_trail": [
+        "I need a mattress.",
+        "The most important thing is [[keeping the cost very low]].",
+        "I need to stay [[under $700]].",
+        "I want [[basic comfort for back sleeping]].",
+        "I only need [[4\u20135 years of use]].",
+        "[[Quick delivery]] matters.",
+        "I prefer [[simple setup]].",
+        "I don\u2019t care about [[brand reputation]]."
+      ]
+    },
+    {
+      "id": "mattress_081",
+      "gender": "female",
+      "background": "Couple with limited time who wants to avoid endless showroom visits and prefers a confident, streamlined decision.",
+      "ground_truth_need": "She and her partner need a queen mattress that balances comfort for two sleepers, with motion isolation as the top priority since one partner is a light sleeper. Medium comfort is preferred. Budget is important but not the sole factor: target $1,500 with a hard cap at $2,000. They want low noise and a reasonable return policy. Cooling is a secondary preference because their room can get warm. Durability over seven to nine years is desired, and they want to avoid overly bouncy surfaces.",
+      "context_trail": [
+        "We\u2019re looking for a mattress.",
+        "Our main priority is [[strong motion isolation]].",
+        "We want [[medium comfort for both sleepers]].",
+        "We need to keep it [[under $2,000]].",
+        "We want [[a quiet surface when moving]].",
+        "[[A solid return policy]] is important to us.",
+        "[[Cooling]] would help in our room.",
+        "We want to avoid [[too much bounce]]."
+      ]
+    },
+    {
+      "id": "mattress_082",
+      "gender": "male",
+      "background": "Hot sleeper living in an older building where the bedroom runs warm most of the year.",
+      "ground_truth_need": "He needs a queen mattress that sleeps cool above all else because overheating wakes him multiple times per night. A breathable hybrid is preferred to promote airflow. Budget is moderate: target $1,200 with a strict cap at $1,600. He wants medium-firm support for back sleeping and occasional side sleeping. Durability matters over at least six years. He dislikes memory foam that traps heat and wants minimal off-gassing.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top need is [[strong cooling so I don\u2019t overheat]].",
+        "I prefer [[a breathable hybrid design]].",
+        "I want to stay [[under $1,600]].",
+        "I\u2019m looking for [[medium-firm support]].",
+        "I want to avoid [[heat-trapping memory foam]].",
+        "[[Good durability]] matters to me.",
+        "I\u2019m trying to avoid [[strong off-gassing smells]]."
+      ]
+    },
+    {
+      "id": "mattress_083",
+      "gender": "non-binary",
+      "background": "Allergy-prone sleeper in a humid climate who is careful about bedroom air quality and cleanliness.",
+      "ground_truth_need": "They need a queen mattress that supports allergy control as the top priority, preferring materials that reduce dust mite buildup and resist mold in humidity. Medium comfort is preferred. Budget is flexible: target $1,600 with a hard cap at $2,200. They want low odor and transparent material information. Cooling is secondary. Durability is desired, but allergy performance is more important than luxury feel.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My biggest concern is [[allergy-friendly materials]].",
+        "I need [[resistance to dust mites and mold]].",
+        "I can spend [[up to $2,200]].",
+        "I prefer [[medium comfort]].",
+        "I\u2019m sensitive to [[strong odors]].",
+        "[[Transparent material info]] matters to me.",
+        "[[Cooling]] is a bonus."
+      ]
+    },
+    {
+      "id": "mattress_084",
+      "gender": "female",
+      "background": "Recently moved renter furnishing on a tight budget while prioritizing basic comfort and reliability.",
+      "ground_truth_need": "She needs a full mattress with budget as the top priority due to moving costs. Target spend is $400 with a strict cap at $550. Comfort should be medium for back sleeping with some side sleeping. Durability over four to five years is sufficient. She wants easy online ordering and delivery. She dislikes beds that sag quickly and wants minimal noise on a basic frame.",
+      "context_trail": [
+        "I need a mattress.",
+        "The most important thing is [[keeping it under $550]].",
+        "I want [[medium comfort]].",
+        "I need [[decent support for back sleeping]].",
+        "I want to avoid [[quick sagging]].",
+        "[[Easy online ordering]] matters to me.",
+        "I\u2019d like [[quiet performance on my frame]].",
+        "I don\u2019t need [[premium features]]."
+      ]
+    },
+    {
+      "id": "mattress_085",
+      "gender": "male",
+      "background": "Stomach sleeper with a history of hip dip issues who is frustrated by mattresses softening too fast.",
+      "ground_truth_need": "He needs a queen mattress that stays firm and prevents hip sink, making firmness consistency the top priority. A firm hybrid or firm latex is preferred. Budget is higher because he\u2019s replacing frequently: target $2,000 with a hard cap at $2,600. Durability is critical to avoid softening within a couple years. Cooling is secondary. He dislikes plush pillow-tops and overly conforming foams.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main requirement is [[a firm feel that doesn\u2019t soften quickly]].",
+        "I need [[minimal hip sink for stomach sleeping]].",
+        "I can spend [[up to $2,600]].",
+        "I\u2019m interested in [[firm hybrid or firm latex]].",
+        "[[High durability]] is important to me.",
+        "I want to avoid [[plush pillow-tops]].",
+        "[[Cooling]] would be nice."
+      ]
+    },
+    {
+      "id": "mattress_086",
+      "gender": "female",
+      "background": "Older adult prioritizing ease of movement and stable edges for getting in and out of bed.",
+      "ground_truth_need": "She needs a queen mattress with strong edge support and stability as the top priority to help with mobility. Medium-firm comfort is preferred. Budget is moderate: target $1,500 with a hard cap at $1,900. She wants minimal sink and a surface that\u2019s easy to reposition on. Motion isolation is helpful. Cooling is low priority, and she dislikes overly soft beds.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[strong edge support and stability]].",
+        "I prefer [[medium-firm comfort]].",
+        "I want to stay [[under $1,900]].",
+        "I need [[a surface that\u2019s easy to move on]].",
+        "I want to avoid [[deep sink-in feel]].",
+        "[[Motion isolation]] is helpful.",
+        "[[Cooling]] isn\u2019t important to me."
+      ]
+    },
+    {
+      "id": "mattress_087",
+      "gender": "unspecified",
+      "background": "Short-term planner expecting a major life change in a few years and avoiding overspending now.",
+      "ground_truth_need": "They need a queen mattress intended for only about five years, making budget and short-term value the top priorities. Target spend is $600 with a hard cap at $850. They prefer medium-firm support to avoid dips. Quiet performance matters. Durability is desired but only within the planned timeframe. They prefer simple construction and easy delivery, and they don\u2019t care about luxury branding.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "The main thing is [[a good short-term option for about five years]].",
+        "I need to keep it [[under $850]].",
+        "I prefer [[medium-firm support]].",
+        "I want to avoid [[forming a big dip]].",
+        "[[Quiet performance]] matters.",
+        "[[Easy delivery]] is important.",
+        "I don\u2019t need [[luxury branding]]."
+      ]
+    },
+    {
+      "id": "mattress_088",
+      "gender": "male",
+      "background": "Data-driven shopper who distrusts review sites and wants clear specs and policies before buying online.",
+      "ground_truth_need": "He needs a queen mattress with transparent specifications as the top priority, including materials and durability indicators, because he distrusts generic rankings. Medium-firm support is preferred. Budget is mid-range: target $1,300 with a hard cap at $1,700. He wants a reliable trial period and straightforward returns. Cooling is secondary. He dislikes vague marketing and influencer-heavy brands.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[transparent specs and materials info]].",
+        "I want [[medium-firm support]].",
+        "I want to stay [[under $1,700]].",
+        "[[A real trial period]] is important to me.",
+        "I want [[straightforward return terms]].",
+        "I want to avoid [[vague marketing claims]].",
+        "[[Cooling]] is a bonus."
+      ]
+    },
+    {
+      "id": "mattress_089",
+      "gender": "female",
+      "background": "Homeowner furnishing a guest room for frequent family visits and prioritizing broad comfort over niche features.",
+      "ground_truth_need": "She needs a queen mattress for a guest room that feels comfortable to most sleepers, making broad comfort the top priority. Medium firmness is preferred. Budget is constrained: target $750 with a hard cap at $1,000. Durability should handle regular guest use without obvious sagging. Easy maintenance matters. Cooling is secondary, and luxury feel or brand prestige is not important.",
+      "context_trail": [
+        "I need a mattress.",
+        "The main goal is [[comfortable for many different guests]].",
+        "I\u2019m aiming for [[medium firmness]].",
+        "I want to keep it [[under $1,000]].",
+        "I need [[durability for repeated guest stays]].",
+        "[[Easy maintenance]] matters.",
+        "[[Cooling]] is a nice bonus.",
+        "I don\u2019t need [[luxury materials]]."
+      ]
+    },
+    {
+      "id": "mattress_090",
+      "gender": "male",
+      "background": "Nightly back-pain sufferer seeking better sleep support after a disappointing foam purchase.",
+      "ground_truth_need": "He needs a queen mattress that improves back pain through strong support and alignment, making support the top priority. Medium-firm comfort is preferred. Budget is moderate: target $1,500 with a hard cap at $2,000. He prefers a hybrid or latex-forward feel over basic polyfoam. Durability matters because his previous mattress broke down quickly. Cooling is secondary, and he dislikes overly soft beds.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[support that helps my back pain]].",
+        "I prefer [[medium-firm comfort]].",
+        "I can spend [[up to $2,000]].",
+        "I\u2019d like [[a hybrid or latex-leaning feel]].",
+        "[[Durability]] is important to me.",
+        "I want to avoid [[overly soft beds]].",
+        "[[Cooling]] would be a plus."
+      ]
+    },
+    {
+      "id": "mattress_091",
+      "gender": "unspecified",
+      "background": "Busy professional prioritizing convenience, quick delivery, and the ability to reverse a decision if needed.",
+      "ground_truth_need": "They need a queen mattress with low-hassle logistics as the top priority, valuing easy delivery, setup, and returns. Comfort should be medium for combination sleeping. Budget is flexible: target $1,600 with a hard cap at $2,200. They prefer a stable, quiet surface with decent motion isolation. Cooling is a bonus. They dislike complicated policies and drawn-out exchanges.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[easy delivery and hassle-free returns]].",
+        "I want [[medium comfort for combination sleeping]].",
+        "I\u2019m budgeting [[up to $2,200]].",
+        "I want [[a quiet sleep surface]].",
+        "[[Motion isolation]] matters to me.",
+        "[[Solid durability]] is important.",
+        "I want to avoid [[complicated policy fine print]]."
+      ]
+    },
+    {
+      "id": "mattress_092",
+      "gender": "female",
+      "background": "Eco-conscious shopper trying to choose materials that feel natural and reduce long-term waste.",
+      "ground_truth_need": "She needs a queen mattress that lasts a long time, making longevity the top priority to reduce waste. She prefers natural-feeling materials like latex and breathable covers. Budget is higher but bounded: target $2,200 with a hard cap at $2,800. Medium comfort is preferred. She wants transparent sourcing and low odor. Cooling is secondary, and brand prestige is not a deciding factor.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main goal is [[a long lifespan to avoid replacing it soon]].",
+        "I prefer [[natural-feeling materials like latex]].",
+        "I can spend [[up to $2,800]].",
+        "I want [[medium comfort]].",
+        "[[Transparent sourcing]] matters to me.",
+        "I\u2019m trying to avoid [[strong odors]].",
+        "[[Cooling]] is a bonus."
+      ]
+    },
+    {
+      "id": "mattress_093",
+      "gender": "male",
+      "background": "Athletic back sleeper seeking a supportive surface for recovery and reduced morning tightness.",
+      "ground_truth_need": "He needs a queen mattress that provides stable support for recovery, making support the top priority. Medium-firm comfort is preferred. Budget is moderate: target $1,400 with a hard cap at $1,900. Cooling is moderately important due to night sweating. Durability over seven years is desired. He prefers responsive materials and dislikes deep, slow foam sink.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[stable support for recovery]].",
+        "I want [[medium-firm comfort]].",
+        "I can spend [[up to $1,900]].",
+        "[[Cooling]] matters because I sweat at night.",
+        "I prefer [[responsive materials]].",
+        "[[Good durability]] is important.",
+        "I want to avoid [[deep sink-in foam]]."
+      ]
+    },
+    {
+      "id": "mattress_094",
+      "gender": "female",
+      "background": "Apartment resident with a squeaky frame who wants the mattress to minimize noise and vibration.",
+      "ground_truth_need": "She needs a queen mattress that stays quiet as the top priority, since her current setup amplifies sound. Low noise and low bounce are essential. Medium comfort is preferred. Budget is constrained: target $900 with a hard cap at $1,200. Motion isolation is important. Cooling is secondary. She dislikes traditional innersprings that creak and transfer vibration.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main priority is [[quiet performance with minimal noise]].",
+        "I want [[low bounce]].",
+        "I need to stay [[under $1,200]].",
+        "[[Motion isolation]] matters to me.",
+        "I want [[medium comfort]].",
+        "I want to avoid [[creaky traditional springs]].",
+        "[[Cooling]] is a bonus."
+      ]
+    },
+    {
+      "id": "mattress_095",
+      "gender": "non-binary",
+      "background": "Hot sleeper trying to balance cooling needs with comfort, while buying online for the first time.",
+      "ground_truth_need": "They need a queen mattress that sleeps cool as the top priority, since they regularly wake up overheated. They also want a strong trial period because buying online is new to them. Medium comfort is preferred for side and back sleeping. Budget is moderate: target $1,300 with a hard cap at $1,700. They prefer breathable hybrids and dislike heat-trapping foams. Durability over six years is desired.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top need is [[a mattress that sleeps cool]].",
+        "I really want [[a generous trial period]].",
+        "I want to keep it [[under $1,700]].",
+        "I prefer [[medium comfort]].",
+        "I\u2019m leaning toward [[breathable hybrid construction]].",
+        "I want to avoid [[heat-trapping foam]].",
+        "[[Good durability]] matters to me."
+      ]
+    },
+    {
+      "id": "mattress_096",
+      "gender": "male",
+      "background": "Long-term planner upgrading to a king bed frame and aiming for a mattress that will last through the next decade.",
+      "ground_truth_need": "He needs a king mattress with long-term durability as the top priority, aiming for a decade of use without major sagging. Medium-firm comfort is preferred. Budget is high but bounded: target $2,600 with a hard cap at $3,300. He wants strong edge support and materials that resist impressions. Cooling is secondary. He dislikes short warranties and vague constructions.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My main priority is [[10+ year durability]].",
+        "I prefer [[medium-firm comfort]].",
+        "I can spend [[up to $3,300]].",
+        "I want [[resistance to body impressions]].",
+        "[[Strong edge support]] matters.",
+        "I want to avoid [[short warranties]].",
+        "[[Cooling]] is secondary."
+      ]
+    },
+    {
+      "id": "mattress_097",
+      "gender": "female",
+      "background": "Practical buyer furnishing a spare room for occasional use and trying to avoid overspending on something rarely used.",
+      "ground_truth_need": "She needs a full mattress for occasional guest use, making budget and value the top priorities. Target spend is $500 with a hard cap at $700. Medium firmness is preferred to satisfy most guests. Durability should be adequate for sporadic use without obvious sagging. Easy ordering and delivery are important. Cooling and luxury materials are low priorities.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "The main thing is [[keeping it affordable for a spare room]].",
+        "I need to stay [[under $700]].",
+        "I\u2019m aiming for [[medium firmness]].",
+        "I want [[decent durability for occasional use]].",
+        "[[Easy ordering]] matters.",
+        "[[Easy delivery]] matters.",
+        "I don\u2019t need [[luxury materials]]."
+      ]
+    },
+    {
+      "id": "mattress_098",
+      "gender": "male",
+      "background": "Side sleeper with a restless partner and a preference for a calmer, less bouncy sleep surface.",
+      "ground_truth_need": "He needs a queen mattress that reduces partner disturbance, making motion isolation the top priority. Medium comfort is preferred for side sleeping. Budget is moderate: target $1,400 with a hard cap at $1,900. He wants low bounce and quiet performance. Cooling is secondary. He dislikes overly springy beds and wants durable materials that won\u2019t sag quickly.",
+      "context_trail": [
+        "I\u2019m looking for a mattress.",
+        "My top priority is [[motion isolation so I\u2019m not woken up]].",
+        "I prefer [[medium comfort for side sleeping]].",
+        "I want to stay [[under $1,900]].",
+        "I want [[low bounce]].",
+        "[[Quiet performance]] matters.",
+        "I want [[durable materials]].",
+        "I want to avoid [[overly springy beds]]."
+      ]
+    },
+    {
+      "id": "mattress_099",
+      "gender": "unspecified",
+      "background": "Student moving into shared housing and trying to maximize comfort while strictly controlling spending.",
+      "ground_truth_need": "They need a twin XL mattress for a small room, with budget as the top priority. Target spend is $350 with a strict cap at $500. Medium-firm support is preferred. Durability over three to four years is sufficient. They want easy delivery and minimal odor. Cooling is a minor preference. Brand name and luxury materials don\u2019t matter.",
+      "context_trail": [
+        "I need a mattress.",
+        "The most important thing is [[keeping it under $500]].",
+        "I need [[twin XL size]].",
+        "I prefer [[medium-firm support]].",
+        "I only need [[3\u20134 years of use]].",
+        "[[Easy delivery]] matters to me.",
+        "I want to avoid [[strong smells]].",
+        "[[Cooling]] is a small bonus."
+      ]
+    },
+    {
+      "id": "mattress_100",
+      "gender": "male",
+      "background": "Couple upgrading to a king bed and prioritizing long-term comfort without overheating at night.",
+      "ground_truth_need": "He and his partner need a king mattress that stays cool, making temperature regulation the top priority because one partner runs hot. They want medium firmness to work for mixed back and side sleeping. Budget is important but flexible: target $2,000 with a hard cap at $2,800 if durability is strong. Motion isolation is important for different sleep schedules. They prefer breathable hybrid construction, want low odor, and dislike overly plush, heat-trapping foams.",
+      "context_trail": [
+        "We\u2019re looking for a mattress.",
+        "Our top priority is [[cool sleep and temperature regulation]].",
+        "We want [[medium firmness for back and side sleeping]].",
+        "We can spend [[up to $2,800]].",
+        "[[Motion isolation]] matters to us.",
+        "We prefer [[breathable hybrid construction]].",
+        "We want to avoid [[heat-trapping plush foam]].",
+        "We\u2019re trying to avoid [[strong off-gassing smells]]."
+      ]
+    }
+  ]
+}
